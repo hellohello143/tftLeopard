@@ -1,0 +1,402 @@
+{
+  "schema": "TFTLeopard/modern-hud-qa-aggregate/1",
+  "gate": {
+    "readable_exact_rate_minimum": 0.95,
+    "warmed_full_frame_p95_ms_maximum": 100,
+    "status": "not_met",
+    "abstentions_are_misses": true,
+    "locked_1000_started": false
+  },
+  "scope": "Static high/low resolution public preview images were used solely in private recognition diagnostics, not training or redistribution. Live-listing context and staged pre-release official context do not establish actual capture date, current patch, independent matches or native full-resolution gameplay. All results candidate-only. No media, per-row labels, source identifiers or prediction rows are included. All diagnostic cohorts are small and nonrepresentative; no deployment readiness claim.",
+  "experiments": {
+    "lowres_480x270_active": {
+      "sources": 7,
+      "source_groups": 6,
+      "scope": "letterboxed low-resolution static previews; upgraded variants of underlying source images are not independent repeats",
+      "arms": {
+        "operational": {
+          "metrics": {
+            "excluded_or_unavailable": 4,
+            "hidden": 14,
+            "hidden_false_accepts": 0,
+            "visible": 3,
+            "abstain": 3,
+            "diagnostic_any_agreed_value": 0
+          },
+          "warm_timing": {
+            "n": 35,
+            "p50_ms": 40.405749,
+            "p95_nearest_rank_ms": 80.66399,
+            "max_ms": 83.39783
+          },
+          "eligible_region_attempts": 0,
+          "ocr_attempts": 0,
+          "scope": "operational gate, no fast-reject qualification"
+        },
+        "diagnostic_all_fields": {
+          "metrics": {
+            "excluded_or_unavailable": 4,
+            "hidden": 14,
+            "hidden_false_accepts": 0,
+            "visible": 3,
+            "abstain": 3,
+            "diagnostic_any_agreed_value": 0
+          },
+          "warm_timing": {
+            "n": 35,
+            "p50_ms": 62.439068,
+            "p95_nearest_rank_ms": 187.502971,
+            "max_ms": 249.753469
+          },
+          "eligible_region_attempts": 0,
+          "ocr_attempts": 210,
+          "scope": "diagnostic-only attempts do not become output candidates"
+        }
+      }
+    },
+    "highres_live_v1": {
+      "sources": 9,
+      "scope": "same underlying resolution upgrade; heldout had stage only, no visible economic HUD",
+      "arms": {
+        "operational": {
+          "counts": {
+            "visible": 9,
+            "correct": 2,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 1,
+            "hidden": 18,
+            "hidden_false_accept": 0,
+            "abstain": 7
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 9,
+              "correct": 2,
+              "abstain": 7
+            },
+            "lobby.level": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            }
+          },
+          "warm_timing": {
+            "n": 45,
+            "p50_ms": 103.390787,
+            "p95_nearest_rank_ms": 158.811979,
+            "max_ms": 221.345658
+          },
+          "eligible_region_attempts": 45,
+          "ocr_region_attempts": 45,
+          "field_ocr_attempts": {
+            "phase.round_raw": 45,
+            "lobby.level": 0,
+            "economy.gold": 0
+          }
+        },
+        "diagnostic_all_fields": {
+          "counts": {
+            "visible": 9,
+            "correct": 2,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 1,
+            "hidden": 18,
+            "hidden_false_accept": 0,
+            "abstain": 7
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 9,
+              "correct": 2,
+              "abstain": 7
+            },
+            "lobby.level": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            }
+          },
+          "warm_timing": {
+            "n": 45,
+            "p50_ms": 155.353449,
+            "p95_nearest_rank_ms": 297.625793,
+            "max_ms": 526.809837
+          },
+          "eligible_region_attempts": 45,
+          "ocr_region_attempts": 315,
+          "field_ocr_attempts": {
+            "phase.round_raw": 135,
+            "lobby.level": 90,
+            "economy.gold": 90
+          }
+        }
+      }
+    },
+    "targeted_shop_v1": {
+      "sources": 3,
+      "scope": "three predeclared selected-by-visible-shop sources; new against v1",
+      "arms": {
+        "operational": {
+          "counts": {
+            "visible": 7,
+            "abstain": 6,
+            "correct": 1,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 1,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 1,
+            "hidden": 2,
+            "hidden_false_accept": 0
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 2,
+              "abstain": 1,
+              "correct": 1,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "lobby.level": {
+              "visible": 2,
+              "abstain": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "visible": 3,
+              "abstain": 3
+            }
+          },
+          "warm_timing": {
+            "n": 15,
+            "p50_ms": 77.630832,
+            "p95_nearest_rank_ms": 91.893245,
+            "max_ms": 91.893245
+          },
+          "eligible_region_attempts": 5,
+          "ocr_region_attempts": 5,
+          "field_ocr_attempts": {
+            "phase.round_raw": 5,
+            "lobby.level": 0,
+            "economy.gold": 0
+          }
+        },
+        "diagnostic_all_fields": {
+          "counts": {
+            "visible": 7,
+            "abstain": 6,
+            "correct": 1,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 1,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 1,
+            "hidden": 2,
+            "hidden_false_accept": 0
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 2,
+              "abstain": 1,
+              "correct": 1,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "lobby.level": {
+              "visible": 2,
+              "abstain": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "visible": 3,
+              "abstain": 3
+            }
+          },
+          "warm_timing": {
+            "n": 15,
+            "p50_ms": 149.953353,
+            "p95_nearest_rank_ms": 389.269493,
+            "max_ms": 389.269493
+          },
+          "eligible_region_attempts": 5,
+          "ocr_region_attempts": 105,
+          "field_ocr_attempts": {
+            "phase.round_raw": 45,
+            "lobby.level": 30,
+            "economy.gold": 30
+          }
+        }
+      }
+    },
+    "targeted_shop_v2": {
+      "sources": 3,
+      "scope": "same three targeted sources independently held out from v2 model scientist until immutable freeze",
+      "arms": {
+        "operational": {
+          "counts": {
+            "visible": 7,
+            "correct": 2,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 2,
+            "abstain": 5,
+            "hidden": 2,
+            "hidden_false_accept": 0
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 2,
+              "correct": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "lobby.level": {
+              "visible": 2,
+              "abstain": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "visible": 3,
+              "abstain": 3
+            }
+          },
+          "warm_timing": {
+            "n": 30,
+            "p50_ms": 86.730002,
+            "p95_nearest_rank_ms": 130.561921,
+            "max_ms": 154.908771
+          },
+          "eligible_region_attempts": 60,
+          "ocr_region_attempts": 180,
+          "field_ocr_attempts": {
+            "phase.round_raw": 60,
+            "lobby.level": 60,
+            "economy.gold": 60
+          }
+        },
+        "diagnostic_all_fields": {
+          "counts": {
+            "visible": 7,
+            "correct": 2,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 2,
+            "abstain": 5,
+            "hidden": 2,
+            "hidden_false_accept": 0
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 2,
+              "correct": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "lobby.level": {
+              "visible": 2,
+              "abstain": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "visible": 3,
+              "abstain": 3
+            }
+          },
+          "warm_timing": {
+            "n": 30,
+            "p50_ms": 87.446651,
+            "p95_nearest_rank_ms": 220.03186,
+            "max_ms": 285.973352
+          },
+          "eligible_region_attempts": 60,
+          "ocr_region_attempts": 210,
+          "field_ocr_attempts": {
+            "phase.round_raw": 90,
+            "lobby.level": 60,
+            "economy.gold": 60
+          }
+        }
+      }
+    },
+    "official_staged_manual_crop_recognition": {
+      "sources": 16,
+      "scope": "one publisher pre-release staged context; exact manually reviewed native glyph crops. 30 hidden fields omitted by manual review; not an automatic gate result.",
+      "arms": {
+        "robust": {
+          "counts": {
+            "hidden": 30,
+            "hidden_manual_omitted": 30,
+            "visible": 18,
+            "abstain": 4,
+            "correct": 14
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 6,
+              "abstain": 2,
+              "correct": 4
+            },
+            "lobby.level": {
+              "visible": 6,
+              "correct": 6
+            },
+            "economy.gold": {
+              "visible": 6,
+              "correct": 4,
+              "abstain": 2
+            }
+          }
+        },
+        "private_hybrid": {
+          "counts": {
+            "hidden": 30,
+            "hidden_manual_omitted": 30,
+            "visible": 18,
+            "correct": 16,
+            "abstain": 2
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 6,
+              "correct": 5,
+              "abstain": 1
+            },
+            "lobby.level": {
+              "visible": 6,
+              "correct": 6
+            },
+            "economy.gold": {
+              "visible": 6,
+              "correct": 5,
+              "abstain": 1
+            }
+          }
+        },
+        "pp_complete_token": {
+          "counts": {
+            "hidden": 30,
+            "hidden_manual_omitted": 30,
+            "visible": 18,
+            "correct": 18
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 6,
+              "correct": 6
+            },
+            "lobby.level": {
+              "visible": 6,
+              "correct": 6
+            },
+            "economy.gold": {
+              "visible": 6,
+              "correct": 6
+            }
+          }
+        }
+      }
+    }
+  }
+}

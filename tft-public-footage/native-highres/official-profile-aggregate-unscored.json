@@ -1,0 +1,20 @@
+{
+  "scope": "16 official staged Set19 whole-playfield illustrations, 6 reviewed visible full triads, 10 reviewed hidden all; manual exact glyph ROI/availability known and conditional readback, no automated scene/layout/visibility claim. No truth values read; official geometry as separate development diagnostic, not live heldout. No model fitting.",
+  "predictions_sha256": "0b9c8ec94620c7e29d9a22bf4319e5ec2ee83e4fcc31736647c41631a6757d53",
+  "source_count": 16,
+  "reviewed_visible_targets": 18,
+  "omitted_targets": 30,
+  "candidate_counts": {
+    "robust": 14,
+    "private_hybrid": 16,
+    "pp_complete_token": 18
+  },
+  "crop_three_method_timing_ms": {
+    "p50_ms": 49.43869849989824,
+    "p95_ms": 144.130361150178,
+    "n": 18
+  },
+  "gold_grammar": "complete regex 0..9999, proper optional thousands comma; no substring, no 3-digit truncation used to authorize long gold candidates; PP two-view exact agreement",
+  "level_grammar": "exact numeric 1..11 by official Set19 level11 mechanic, independent PP 2 view agreement",
+  "official_mechanic_url": "https://teamfighttactics.leagueoflegends.com/en-us/news/media/tft-set-19-prismatic-tour-overview/"
+}

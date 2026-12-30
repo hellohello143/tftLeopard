@@ -1,0 +1,286 @@
+{
+  "scope": "Private highres live static preview group holdout, patch/unique-match status unverified; no native uncompressed VOD benchmark. Official Set19 staged group is separate reviewed crop recognition diagnostic.",
+  "highres_v1_heldout": {
+    "source_count": 9,
+    "gate_met": false,
+    "models": {
+      "operational": {
+        "counts": {
+          "visible": 9,
+          "correct": 2,
+          "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+          "roi_iou_ge05_vs_rater2_roi_xyxy": 1,
+          "hidden": 18,
+          "hidden_false_accept": 0,
+          "abstain": 7
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 9,
+            "correct": 2,
+            "abstain": 7
+          },
+          "lobby.level": {
+            "hidden": 9,
+            "hidden_false_accept": 0
+          },
+          "economy.gold": {
+            "hidden": 9,
+            "hidden_false_accept": 0
+          }
+        },
+        "warm_timing": {
+          "n": 45,
+          "p50_ms": 103.390787,
+          "p95_nearest_rank_ms": 158.811979,
+          "max_ms": 221.345658
+        },
+        "eligible_region_attempts": 45,
+        "ocr_region_attempts": 45,
+        "field_ocr_attempts": {
+          "phase.round_raw": 45,
+          "lobby.level": 0,
+          "economy.gold": 0
+        }
+      },
+      "diagnostic_all_fields": {
+        "counts": {
+          "visible": 9,
+          "correct": 2,
+          "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+          "roi_iou_ge05_vs_rater2_roi_xyxy": 1,
+          "hidden": 18,
+          "hidden_false_accept": 0,
+          "abstain": 7
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 9,
+            "correct": 2,
+            "abstain": 7
+          },
+          "lobby.level": {
+            "hidden": 9,
+            "hidden_false_accept": 0
+          },
+          "economy.gold": {
+            "hidden": 9,
+            "hidden_false_accept": 0
+          }
+        },
+        "warm_timing": {
+          "n": 45,
+          "p50_ms": 155.353449,
+          "p95_nearest_rank_ms": 297.625793,
+          "max_ms": 526.809837
+        },
+        "eligible_region_attempts": 45,
+        "ocr_region_attempts": 315,
+        "field_ocr_attempts": {
+          "phase.round_raw": 135,
+          "lobby.level": 90,
+          "economy.gold": 90
+        }
+      }
+    }
+  },
+  "official_staged_reviewed_crop_ocr": {
+    "scope": "Staged official source-bound manual reviewed glyph crops, not automatic locator/visibility or independent matches. Hidden fields were omitted by reviewed geometry (NOT automatic withholding proof). Frozen candidate artifact scored after independent rater consensus.",
+    "methods": {
+      "robust": {
+        "counts": {
+          "hidden": 30,
+          "hidden_manual_omitted": 30,
+          "visible": 18,
+          "abstain": 4,
+          "correct": 14
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 6,
+            "abstain": 2,
+            "correct": 4
+          },
+          "lobby.level": {
+            "visible": 6,
+            "correct": 6
+          },
+          "economy.gold": {
+            "visible": 6,
+            "correct": 4,
+            "abstain": 2
+          }
+        }
+      },
+      "private_hybrid": {
+        "counts": {
+          "hidden": 30,
+          "hidden_manual_omitted": 30,
+          "visible": 18,
+          "correct": 16,
+          "abstain": 2
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 6,
+            "correct": 5,
+            "abstain": 1
+          },
+          "lobby.level": {
+            "visible": 6,
+            "correct": 6
+          },
+          "economy.gold": {
+            "visible": 6,
+            "correct": 5,
+            "abstain": 1
+          }
+        }
+      },
+      "pp_complete_token": {
+        "counts": {
+          "hidden": 30,
+          "hidden_manual_omitted": 30,
+          "visible": 18,
+          "correct": 18
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 6,
+            "correct": 6
+          },
+          "lobby.level": {
+            "visible": 6,
+            "correct": 6
+          },
+          "economy.gold": {
+            "visible": 6,
+            "correct": 6
+          }
+        }
+      }
+    }
+  },
+  "highres_v2_dev_unscored": {
+    "scope": "9 development-only geometry sources, no numeric labels read; independent old historical shop gate; no heldout access; warm runtime conditional candidate attempts counted",
+    "development_counts": {
+      "phase.round_raw": 8,
+      "lobby.level": 0,
+      "economy.gold": 0
+    },
+    "shop_geometry_eligible_frames": 6,
+    "all_diagnostic_probe_ms": {
+      "p50": 101.765959,
+      "p95": 211.90939559999995
+    },
+    "warm_runtime_ms": {
+      "p50": 73.238601,
+      "p95": 128.31580579999996,
+      "max": 191.507082
+    },
+    "warm_attempt_counts": {
+      "runs": 45,
+      "attempted_stage": 100,
+      "attempted_level": 60,
+      "attempted_gold": 60
+    },
+    "predictor_sha256": "68a946bbb84fc3d2e6194d8f77fd1fcc49268a4c9a8afc369ec80ffd4106c997",
+    "profile_sha256": "b2775cb79d180cc5498a068be227b56ed17f96a9bfea8055e275040aa307304e",
+    "shop_model_sha256": "1bee2288405c8ec129aa09cf64950e4969b230da4fedb76979f274793bf05e96"
+  },
+  "limits": [
+    "No 95% gate qualified. 9 live heldout field opportunities all stage; 18 own economy hidden.",
+    "Official staged 18/18 PP recognition is conditional on exact manually reviewed glyph crops and visible fields; all 30 hidden manually omitted.",
+    "V2 development candidate counts are not scored correctness; NEW wave3 heldout separate, no tuning on v1 result.",
+    "No source IDs, private coefficients or source-specific ROI rows released."
+  ],
+  "wave3_v2_targeted_heldout": {
+    "scope": "targeted new own-shop/partial source group, now seen regression after frozen v2; not representative",
+    "models": {
+      "operational": {
+        "counts": {
+          "visible": 7,
+          "correct": 2,
+          "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+          "roi_iou_ge05_vs_rater2_roi_xyxy": 2,
+          "abstain": 5,
+          "hidden": 2,
+          "hidden_false_accept": 0
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 2,
+            "correct": 2,
+            "hidden": 1,
+            "hidden_false_accept": 0
+          },
+          "lobby.level": {
+            "visible": 2,
+            "abstain": 2,
+            "hidden": 1,
+            "hidden_false_accept": 0
+          },
+          "economy.gold": {
+            "visible": 3,
+            "abstain": 3
+          }
+        },
+        "warm_timing": {
+          "n": 30,
+          "p50_ms": 86.730002,
+          "p95_nearest_rank_ms": 130.561921,
+          "max_ms": 154.908771
+        },
+        "eligible_region_attempts": 60,
+        "ocr_region_attempts": 180,
+        "field_ocr_attempts": {
+          "phase.round_raw": 60,
+          "lobby.level": 60,
+          "economy.gold": 60
+        }
+      },
+      "diagnostic_all_fields": {
+        "counts": {
+          "visible": 7,
+          "correct": 2,
+          "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 2,
+          "roi_iou_ge05_vs_rater2_roi_xyxy": 2,
+          "abstain": 5,
+          "hidden": 2,
+          "hidden_false_accept": 0
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "visible": 2,
+            "correct": 2,
+            "hidden": 1,
+            "hidden_false_accept": 0
+          },
+          "lobby.level": {
+            "visible": 2,
+            "abstain": 2,
+            "hidden": 1,
+            "hidden_false_accept": 0
+          },
+          "economy.gold": {
+            "visible": 3,
+            "abstain": 3
+          }
+        },
+        "warm_timing": {
+          "n": 30,
+          "p50_ms": 87.446651,
+          "p95_nearest_rank_ms": 220.03186,
+          "max_ms": 285.973352
+        },
+        "eligible_region_attempts": 60,
+        "ocr_region_attempts": 210,
+        "field_ocr_attempts": {
+          "phase.round_raw": 90,
+          "lobby.level": 60,
+          "economy.gold": 60
+        }
+      }
+    }
+  }
+}

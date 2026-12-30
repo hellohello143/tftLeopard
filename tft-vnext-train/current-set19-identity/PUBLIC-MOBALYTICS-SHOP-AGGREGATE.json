@@ -1,0 +1,61 @@
+{
+  "hidden_or_sold_slots_not_scored": 4,
+  "image_previews": 4,
+  "independent_match_accuracy": null,
+  "likely_source_group": 1,
+  "scope": "Four rendered preview images from public Mobalytics Dec21 Set19 guide. Direct CDN originals 403; never bypassed, public displayed preview bytes only (resized). Capture date/patch unverified. One likely shared source/capture session. Manual agent read exact printed names; hidden/sold slots separately noted, no fabricated labels. Frozen before predictions.",
+  "thresholds_unchanged": {
+    "margin": 0.095,
+    "score": 0.79
+  },
+  "unique_named_champions": 10,
+  "visible_shop_metrics": {
+    "correct_admitted": 14,
+    "known": 16,
+    "known_coverage": 0.875,
+    "known_exact_recall": 0.875,
+    "p50_ms": 0.7644305,
+    "p95_ms": 3.7134175,
+    "per_kind": {
+      "board_upgrade": {
+        "correct": 4,
+        "known": 5,
+        "top1": 5,
+        "top3": 5,
+        "withheld": 1,
+        "wrong": 0
+      },
+      "minion_loot": {
+        "correct": 4,
+        "known": 4,
+        "top1": 4,
+        "top3": 4,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "positioning": {
+        "correct": 2,
+        "known": 2,
+        "top1": 2,
+        "top3": 2,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "shop": {
+        "correct": 4,
+        "known": 5,
+        "top1": 5,
+        "top3": 5,
+        "withheld": 1,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": 1.0,
+    "top1": 16,
+    "top3": 16,
+    "unknown": 0,
+    "unknown_false_admitted": 0,
+    "withheld_known": 2,
+    "wrong_admitted": 0
+  }
+}
