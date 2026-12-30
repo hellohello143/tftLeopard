@@ -1,0 +1,12 @@
+# Partial upper tooltip candidate experiments (not promoted)
+Full dark-rectangle detection can miss partially occluded tooltips. First arm estimates visible upper regions only from partial dark backing rows and adaptive local icon/text geometry; padding is an internal blank processing convenience, not invented hidden UI. No full-panel bound, semantics, canonical name, item owner or consumable target is inferred.
+
+60 original procedural trials (30 partially occluded, 30 intact): first arm found 0/30 occluded title regions and 12/30 intact at ≥80% containment, 15/60 icon bounds, ten noise controls zero proposals. A separate icon-plus-adjacent-text candidate prototype was frozen and tested only on a different synthetic set: 12/30 occluded title regions, 19/30 intact, 38/60 icon coverage, 84 proposals, zero on ten random-noise controls. These are generated fixture counts, not a real-game accuracy measure. The icon-plus-text arm was not run on actual sources and is not promoted.
+
+## Independent Portuguese consumable + no-panel control
+Two source VODs, separate creators, 1280×720 direct public static previews. Two reviewers independently agreed printed title, six remaining use count and named consumable target; target does not mean an equipped owner, body identity, inventory link or successful use. Frozen generic baseline/adaptive header and approved first partial arm, no after-the-fact tuning.
+* Generic panel: one actual tooltip, one proposal, outer IoU .794/.803 against both raters. No panel proposals on no-panel control. All fixed/adaptive printed title, remaining-use and target text candidates withheld. Supplied rectangle oracle title also withheld; one wrong provisional footer string in one rater's crop, never admitted.
+* Partial upper geometry: two candidates on the positive, icon containment ≥80% for both raters, title geometry disagreement and text withheld. Eight spurious generic proposals on the independently reviewed no-panel negative. Decode + geometry p95 327.5ms, vs baseline+adaptive 104.8ms. Reject partial as default.
+* No automated inventory, body, owner, consumable target or semantic admission. No real rank claim. All source text and image pixels are excluded from the public package.
+
+Run python -m unittest -v test_upper for two generated regression checks. generated.py and generated_icon.py replay independent deterministic fixture stress sets; portuguese_score.py requires previous frozen source and approved private source manifest. Only original source and aggregate counts.

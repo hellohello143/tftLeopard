@@ -1,0 +1,60 @@
+{
+  "scope": "Separate original native exact-speed and viewport source, generated tests, prose and prior-dev aggregate only. Existing lowres-exact, guarded native and compact OCR source dependencies. No private pixels/rows/checkpoints.",
+  "files": [
+    {
+      "path": "NATIVE720-EXACT-VIEWPORT.md",
+      "bytes": 4560,
+      "sha256": "1cabe1216398c462dbc153bd260d688e0952ba82c39082ebc787d0ab318ab46c"
+    },
+    {
+      "path": "native720_exact_speed.py",
+      "bytes": 6990,
+      "sha256": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d"
+    },
+    {
+      "path": "eval_native720_exact_speed_dev.py",
+      "bytes": 2763,
+      "sha256": "5c67c1952811c3d4a1a8120f4b4e225a920344b7bbb39a394a2106d64e3392bb"
+    },
+    {
+      "path": "test_native720_exact_speed.py",
+      "bytes": 1299,
+      "sha256": "6066133dc9711962c698fea9b3056af95685d434dc5448eaaf648086e58c7398"
+    },
+    {
+      "path": "native720-v38-exact-dev-aggregate.json",
+      "bytes": 1845,
+      "sha256": "cc2de0a014f2f927581c9abaa05563c15753570fa2ff8165bc1d3847ce1d258d"
+    },
+    {
+      "path": "native720_viewport_router.py",
+      "bytes": 6423,
+      "sha256": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05"
+    },
+    {
+      "path": "native720_viewport_router_v1.py",
+      "bytes": 6173,
+      "sha256": "cab60f3cfd37886d0aa53c1fb167af6f16d7f19dbd1d1c9990abc498a9796717"
+    },
+    {
+      "path": "eval_native720_viewport_dev.py",
+      "bytes": 3172,
+      "sha256": "94d76a9ca00df76699a18e878cb57927bd421a0b57a285984365af8d805a0c2a"
+    },
+    {
+      "path": "test_native720_viewport.py",
+      "bytes": 2299,
+      "sha256": "b05bc9d93261bcdc4da20a2a20adbce6aa600971f7c90f92fffa2d3cae7671d7"
+    },
+    {
+      "path": "native720-viewport-dev-aggregate.json",
+      "bytes": 7191,
+      "sha256": "af5ec0903936e952ea5cd5c12fb44e51d385389cdcedee878f855da7d0139c49"
+    },
+    {
+      "path": "native720-viewport-v2-dev-aggregate.json",
+      "bytes": 7141,
+      "sha256": "c43b215123f9a89c3f301cb536ffe522e0bb36d26d89a96377f4526e052e1703"
+    }
+  ]
+}

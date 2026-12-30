@@ -1,0 +1,278 @@
+{
+  "scope": "Nine previous known live dev and sixteen official staged 1280 sources, each with generated scale/centered matte/irregular desktop/padding or explicit ROI transforms. Not actual larger/native footage or fresh holdout. Timing is first full call inclusive routing+normalization+all fields (not representative warm p95). Native1280 model code unchanged; no arbitrary inferred viewport resize.",
+  "code_sha256": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+  "counts": {
+    "live_dev/native_direct": {
+      "correct": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "live_dev/scale1600": {
+      "abstain": 2,
+      "hidden_withheld": 14,
+      "correct": 10,
+      "excluded": 1
+    },
+    "live_dev/scale1920": {
+      "abstain": 2,
+      "hidden_withheld": 14,
+      "correct": 10,
+      "excluded": 1
+    },
+    "live_dev/centered_exact_pixel_matte": {
+      "correct": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "live_dev/vertical_matte_scaled": {
+      "abstain": 1,
+      "hidden_withheld": 14,
+      "correct": 11,
+      "excluded": 1
+    },
+    "live_dev/asymmetric_window": {
+      "abstain": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "live_dev/explicit_window": {
+      "correct": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "live_dev/one_sided_padding": {
+      "abstain": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "live_dev/variable_desktop_surround": {
+      "abstain": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "live_dev/unsupported_low_quality": {
+      "abstain": 12,
+      "hidden_withheld": 14,
+      "excluded": 1
+    },
+    "staged/native_direct": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/scale1600": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/scale1920": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/centered_exact_pixel_matte": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/vertical_matte_scaled": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/asymmetric_window": {
+      "hidden_withheld": 30,
+      "abstain": 18
+    },
+    "staged/explicit_window": {
+      "hidden_withheld": 30,
+      "correct": 18
+    },
+    "staged/one_sided_padding": {
+      "hidden_withheld": 30,
+      "abstain": 18
+    },
+    "staged/variable_desktop_surround": {
+      "hidden_withheld": 30,
+      "abstain": 18
+    },
+    "staged/unsupported_low_quality": {
+      "hidden_withheld": 30,
+      "abstain": 18
+    }
+  },
+  "routes": {
+    "live_dev/native_direct": {
+      "complete_source_raster_aspect": 9
+    },
+    "live_dev/scale1600": {
+      "complete_source_raster_aspect": 9
+    },
+    "live_dev/scale1920": {
+      "complete_source_raster_aspect": 9
+    },
+    "live_dev/centered_exact_pixel_matte": {
+      "symmetric_uniform_matte_viewport": 9
+    },
+    "live_dev/vertical_matte_scaled": {
+      "symmetric_uniform_matte_viewport": 9
+    },
+    "live_dev/asymmetric_window": {
+      "asymmetric_matte_or_displaced_viewport": 9
+    },
+    "live_dev/explicit_window": {
+      "declared_source_viewport_not_automatic": 9
+    },
+    "live_dev/one_sided_padding": {
+      "asymmetric_matte_or_displaced_viewport": 9
+    },
+    "live_dev/variable_desktop_surround": {
+      "asymmetric_matte_or_displaced_viewport": 9
+    },
+    "live_dev/unsupported_low_quality": {
+      "source_raster_outside_high_quality_bounds": 9
+    },
+    "staged/native_direct": {
+      "complete_source_raster_aspect": 15,
+      "asymmetric_matte_or_displaced_viewport": 1
+    },
+    "staged/scale1600": {
+      "complete_source_raster_aspect": 15,
+      "asymmetric_matte_or_displaced_viewport": 1
+    },
+    "staged/scale1920": {
+      "complete_source_raster_aspect": 15,
+      "asymmetric_matte_or_displaced_viewport": 1
+    },
+    "staged/centered_exact_pixel_matte": {
+      "symmetric_uniform_matte_viewport": 15,
+      "matte_inner_transition_uncertain": 1
+    },
+    "staged/vertical_matte_scaled": {
+      "symmetric_uniform_matte_viewport": 15,
+      "matte_inner_transition_uncertain": 1
+    },
+    "staged/asymmetric_window": {
+      "asymmetric_matte_or_displaced_viewport": 16
+    },
+    "staged/explicit_window": {
+      "declared_source_viewport_not_automatic": 16
+    },
+    "staged/one_sided_padding": {
+      "asymmetric_matte_or_displaced_viewport": 16
+    },
+    "staged/variable_desktop_surround": {
+      "asymmetric_matte_or_displaced_viewport": 16
+    },
+    "staged/unsupported_low_quality": {
+      "source_raster_outside_high_quality_bounds": 16
+    }
+  },
+  "exact_parity": {
+    "native_direct_exact": 24,
+    "centered_exact_pixel_matte_exact": 24,
+    "explicit_window_exact": 25
+  },
+  "full_call_ms": {
+    "live_dev/native_direct": {
+      "n": 9,
+      "p50": 71.277,
+      "p95_nearest_rank": 148.605
+    },
+    "live_dev/scale1600": {
+      "n": 9,
+      "p50": 100.806,
+      "p95_nearest_rank": 290.773
+    },
+    "live_dev/scale1920": {
+      "n": 9,
+      "p50": 128.297,
+      "p95_nearest_rank": 263.075
+    },
+    "live_dev/centered_exact_pixel_matte": {
+      "n": 9,
+      "p50": 77.748,
+      "p95_nearest_rank": 176.324
+    },
+    "live_dev/vertical_matte_scaled": {
+      "n": 9,
+      "p50": 98.012,
+      "p95_nearest_rank": 145.002
+    },
+    "live_dev/asymmetric_window": {
+      "n": 9,
+      "p50": 16.153,
+      "p95_nearest_rank": 20.669
+    },
+    "live_dev/explicit_window": {
+      "n": 9,
+      "p50": 55.949,
+      "p95_nearest_rank": 75.768
+    },
+    "live_dev/one_sided_padding": {
+      "n": 9,
+      "p50": 10.272,
+      "p95_nearest_rank": 49.052
+    },
+    "live_dev/variable_desktop_surround": {
+      "n": 9,
+      "p50": 20.61,
+      "p95_nearest_rank": 30.389
+    },
+    "live_dev/unsupported_low_quality": {
+      "n": 9,
+      "p50": 0.019,
+      "p95_nearest_rank": 0.02
+    },
+    "staged/native_direct": {
+      "n": 16,
+      "p50": 51.899,
+      "p95_nearest_rank": 125.806
+    },
+    "staged/scale1600": {
+      "n": 16,
+      "p50": 107.713,
+      "p95_nearest_rank": 242.229
+    },
+    "staged/scale1920": {
+      "n": 16,
+      "p50": 113.204,
+      "p95_nearest_rank": 246.399
+    },
+    "staged/centered_exact_pixel_matte": {
+      "n": 16,
+      "p50": 55.677,
+      "p95_nearest_rank": 169.755
+    },
+    "staged/vertical_matte_scaled": {
+      "n": 16,
+      "p50": 88.021,
+      "p95_nearest_rank": 425.926
+    },
+    "staged/asymmetric_window": {
+      "n": 16,
+      "p50": 16.128,
+      "p95_nearest_rank": 43.654
+    },
+    "staged/explicit_window": {
+      "n": 16,
+      "p50": 33.563,
+      "p95_nearest_rank": 97.853
+    },
+    "staged/one_sided_padding": {
+      "n": 16,
+      "p50": 10.818,
+      "p95_nearest_rank": 43.751
+    },
+    "staged/variable_desktop_surround": {
+      "n": 16,
+      "p50": 21.97,
+      "p95_nearest_rank": 41.352
+    },
+    "staged/unsupported_low_quality": {
+      "n": 16,
+      "p50": 0.019,
+      "p95_nearest_rank": 0.022
+    }
+  }
+}

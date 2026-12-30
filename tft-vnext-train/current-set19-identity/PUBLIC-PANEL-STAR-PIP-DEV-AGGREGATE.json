@@ -1,0 +1,10 @@
+{
+  "source_stills": 1,
+  "known_reviewed_visible_pips": 2,
+  "candidate_visible_pips": 2,
+  "status": "unconfirmed_visible_pip_candidate",
+  "candidate_count_agreement": true,
+  "warm_candidate_ms": 25.115126,
+  "trusted_counts": 0,
+  "scope": "Previously reviewed Phoenixaa development source only; selected panel geometry given manually, no independent accuracy. Shape candidate not unit tier. No tune or alternate crop after score. Source-local details private."
+}

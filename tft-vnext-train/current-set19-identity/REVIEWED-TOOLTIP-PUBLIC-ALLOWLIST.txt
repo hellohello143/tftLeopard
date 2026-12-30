@@ -1,0 +1,7 @@
+REVIEWED-TOOLTIP-EVIDENCE-REPORT.md
+reviewed_tooltip_evidence.py
+test_reviewed_tooltip_evidence.py
+replay_reviewed_tooltips.py
+PUBLIC-REVIEWED-TOOLTIP-EVIDENCE-SMOKE-AGGREGATE.json
+replay_reviewed_consumable.py
+PUBLIC-REVIEWED-CONSUMABLE-EVIDENCE-SMOKE-AGGREGATE.json

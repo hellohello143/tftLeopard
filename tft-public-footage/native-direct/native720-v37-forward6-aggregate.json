@@ -1,0 +1,333 @@
+{
+  "scope": "Six newly released actual 1280x720 published static previews after all tested code froze. Two dual manual-agent-referenced three-source cohorts, six VODs, four creator groups, Phoenixaa three distinct VODs from same creator. Capture-native/patch/timeline not established. Both scout and item-armory chooser intentionally hidden own economy; no Tactician label or tooltip total treated as own. Per-worker warmed decoded full-frame timing ten calls/source/policy (60 each); no file decode/IPC. No prior heldout replay or retuning, no 95% gate.",
+  "consensus_sha256": [
+    "308400582ae48dbd7ead52f3b28ba59d5359377b9784772a042494be1a505a04",
+    "9b5d1ddc0828b07d31a134295ad8018c466b6cddc8dbb4cd8637548c3250969f"
+  ],
+  "code_pins": {
+    "roi_panel_guarded_predictor.py": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046",
+    "stage_crosscheck_predictor.py": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "266114dec49ae831fd623e316223928f48c1b6d36c465ba18eb622cb28e48f3a",
+  "source_count": 6,
+  "unique_vod_groups": 6,
+  "creator_count": 4,
+  "creator_sizes": {
+    "creator_a": 1,
+    "creator_b": 1,
+    "creator_c": 1,
+    "creator_d": 3
+  },
+  "visible_fields": 14,
+  "hidden_fields": 4,
+  "models": {
+    "v35": {
+      "counts": {
+        "correct": 13,
+        "hidden_withheld": 4,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 6
+        },
+        "lobby.level": {
+          "correct": 4,
+          "hidden_withheld": 2
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_cohort": {
+        "extra3": {
+          "correct": 7,
+          "hidden_withheld": 2
+        },
+        "phoenix3": {
+          "correct": 6,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_a": {
+          "correct": 3
+        },
+        "creator_b": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "creator_c": {
+          "correct": 3
+        },
+        "creator_d": {
+          "correct": 6,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_visibility_case": {
+        "own_numeric_visible": {
+          "correct": 11,
+          "abstain": 1
+        },
+        "scout_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "armory_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "attempts_first_call": {
+        "shop_gate_eligible": 5,
+        "phase.round_raw_attempted_regions": 18,
+        "lobby.level_attempted_regions": 5,
+        "economy.gold_attempted_regions": 5,
+        "shop_gate_ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "all": {
+          "n": 60,
+          "p50": 93.233,
+          "p95_nearest_rank": 205.928
+        },
+        "extra3": {
+          "n": 30,
+          "p50": 117.789,
+          "p95_nearest_rank": 211.94
+        },
+        "own_numeric_visible": {
+          "n": 40,
+          "p50": 113.552,
+          "p95_nearest_rank": 211.94
+        },
+        "scout_hidden_own_economy": {
+          "n": 10,
+          "p50": 31.8,
+          "p95_nearest_rank": 116.601
+        },
+        "phoenix3": {
+          "n": 30,
+          "p50": 85.659,
+          "p95_nearest_rank": 205.928
+        },
+        "armory_hidden_own_economy": {
+          "n": 10,
+          "p50": 67.82,
+          "p95_nearest_rank": 205.928
+        }
+      }
+    },
+    "v36": {
+      "counts": {
+        "correct": 13,
+        "hidden_withheld": 4,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 6
+        },
+        "lobby.level": {
+          "correct": 4,
+          "hidden_withheld": 2
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_cohort": {
+        "extra3": {
+          "correct": 7,
+          "hidden_withheld": 2
+        },
+        "phoenix3": {
+          "correct": 6,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_a": {
+          "correct": 3
+        },
+        "creator_b": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "creator_c": {
+          "correct": 3
+        },
+        "creator_d": {
+          "correct": 6,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_visibility_case": {
+        "own_numeric_visible": {
+          "correct": 11,
+          "abstain": 1
+        },
+        "scout_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "armory_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "attempts_first_call": {
+        "shop_gate_eligible": 5,
+        "phase.round_raw_attempted_regions": 23,
+        "lobby.level_attempted_regions": 5,
+        "economy.gold_attempted_regions": 5,
+        "shop_gate_ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "all": {
+          "n": 60,
+          "p50": 107.019,
+          "p95_nearest_rank": 218.052
+        },
+        "extra3": {
+          "n": 30,
+          "p50": 116.125,
+          "p95_nearest_rank": 225.368
+        },
+        "own_numeric_visible": {
+          "n": 40,
+          "p50": 117.288,
+          "p95_nearest_rank": 225.368
+        },
+        "scout_hidden_own_economy": {
+          "n": 10,
+          "p50": 41.718,
+          "p95_nearest_rank": 64.703
+        },
+        "phoenix3": {
+          "n": 30,
+          "p50": 102.913,
+          "p95_nearest_rank": 170.15
+        },
+        "armory_hidden_own_economy": {
+          "n": 10,
+          "p50": 103.991,
+          "p95_nearest_rank": 132.143
+        }
+      }
+    },
+    "v37": {
+      "counts": {
+        "correct": 13,
+        "hidden_withheld": 4,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 6
+        },
+        "lobby.level": {
+          "correct": 4,
+          "hidden_withheld": 2
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_cohort": {
+        "extra3": {
+          "correct": 7,
+          "hidden_withheld": 2
+        },
+        "phoenix3": {
+          "correct": 6,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_a": {
+          "correct": 3
+        },
+        "creator_b": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "creator_c": {
+          "correct": 3
+        },
+        "creator_d": {
+          "correct": 6,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_visibility_case": {
+        "own_numeric_visible": {
+          "correct": 11,
+          "abstain": 1
+        },
+        "scout_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "armory_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "attempts_first_call": {
+        "shop_gate_eligible": 5,
+        "phase.round_raw_attempted_regions": 23,
+        "lobby.level_attempted_regions": 5,
+        "economy.gold_attempted_regions": 5,
+        "shop_gate_ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "all": {
+          "n": 60,
+          "p50": 86.589,
+          "p95_nearest_rank": 155.159
+        },
+        "extra3": {
+          "n": 30,
+          "p50": 90.584,
+          "p95_nearest_rank": 155.345
+        },
+        "own_numeric_visible": {
+          "n": 40,
+          "p50": 99.903,
+          "p95_nearest_rank": 155.159
+        },
+        "scout_hidden_own_economy": {
+          "n": 10,
+          "p50": 46.819,
+          "p95_nearest_rank": 63.552
+        },
+        "phoenix3": {
+          "n": 30,
+          "p50": 86.589,
+          "p95_nearest_rank": 141.344
+        },
+        "armory_hidden_own_economy": {
+          "n": 10,
+          "p50": 84.726,
+          "p95_nearest_rank": 201.072
+        }
+      }
+    }
+  },
+  "accuracy_gate": false
+}

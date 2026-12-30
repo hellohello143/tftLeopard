@@ -1,0 +1,12 @@
+{
+  "scope": "Older previously observed dev frames plus one scene-unknown negative; complete path includes local file read, decode, geometry, OCR, JSONL string serialization, excludes one-time model startup and subsequent schema validation. No truth or candidate accuracy measured, no per-image text exported. All produced records validated separately.",
+  "frames": 4,
+  "literal_records_per_single_pass": 17,
+  "nonempty_unverified_candidates": 0,
+  "known_state_records": 0,
+  "stable_repeats": true,
+  "warmed_calls": 24,
+  "one_time_reader_init_ms": 73.1,
+  "full_path_p50_ms": 89.7,
+  "full_path_p95_ms": 373.6
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Original source, generated tests, schema and aggregate timing only. No source media, labels, names, per-row literals or weights. Uses earlier sibling overlay geometry modules.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2033a680fb0ad170e0c481d366e522ffa798c87f66265307618ca15cca65d43d",
+      "bytes": 2392
+    },
+    {
+      "path": "literal.py",
+      "sha256": "91cc9ab2517a5c539451863cd70549abfd4b975be39629c82da7fad534b7f78e",
+      "bytes": 4974
+    },
+    {
+      "path": "sidecar.schema.json",
+      "sha256": "5429a21ec3dd9fcd47e43c10c86e75e9bb5db2cfe8123b34a1255b5d601db9e8",
+      "bytes": 1485
+    },
+    {
+      "path": "test_literal.py",
+      "sha256": "eef7b7884cdbf56cca3654cf9e7a5cf759533caae8a125875bb7dbd6e9f0ed7d",
+      "bytes": 1676
+    },
+    {
+      "path": "test_sidecar_schema.py",
+      "sha256": "a7d87b081906ccdf02fcbb1b6cacaabcf76a69c55f37a51df59d0a6b7bf37cbf",
+      "bytes": 870
+    },
+    {
+      "path": "benchmark.py",
+      "sha256": "db849a15cb956cff0c94fba8f683b464468f70e7c0af07a0214ce23aac8c6ff2",
+      "bytes": 2140
+    },
+    {
+      "path": "public/dev-smoke.json",
+      "sha256": "1f9c8d9782628fe01d2ac88187244e0ac69c9b20596945f80f80f8f3aa269468",
+      "bytes": 619
+    }
+  ]
+}

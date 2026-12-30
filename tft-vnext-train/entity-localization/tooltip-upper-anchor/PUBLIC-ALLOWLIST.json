@@ -1,0 +1,55 @@
+{
+  "scope": "Original source, generated tests and aggregate counts only. No third-party media or per-source labels. The icon-anchor arm is synthetic-only and not deployed. Requires sibling original frozen modules.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "289c96170dffd16125bcecbaa5130b1021be09cd820d7048bfd3be1357708046",
+      "bytes": 2536
+    },
+    {
+      "path": "upper.py",
+      "sha256": "b048c03c26391d3c9cb914f8bce10febfb7caa25c2c8ba78bc471a28c71a8451",
+      "bytes": 3882
+    },
+    {
+      "path": "icon_anchor.py",
+      "sha256": "a614c5a544b6d08a89cc24d65612f988a54bdc3146d736f94f77ddfc9fa5096e",
+      "bytes": 2901
+    },
+    {
+      "path": "generated.py",
+      "sha256": "f7f1fa38641e19da3fbcd58460cf128ae4357a219adc27db96cca48d8c781b01",
+      "bytes": 1686
+    },
+    {
+      "path": "generated_icon.py",
+      "sha256": "9c888398cf6b7212dc31a4afc808f0906b3f1603172d56d49aeb6856504071d5",
+      "bytes": 1532
+    },
+    {
+      "path": "portuguese_score.py",
+      "sha256": "38599694c4ddd2ab15d52f381d43cadec62be11446d4ff002044809c6d9cf844",
+      "bytes": 6582
+    },
+    {
+      "path": "test_upper.py",
+      "sha256": "1ce0476cb21a7a134809766e894b3151efbb2190d4446481ebd955425324e402",
+      "bytes": 441
+    },
+    {
+      "path": "public/generated.json",
+      "sha256": "ed20c03bcaa1f4105e7081e6a005aa90f4436342c3bbd17a87b3b1008b8672eb",
+      "bytes": 479
+    },
+    {
+      "path": "public/icon-anchor-generated.json",
+      "sha256": "8e503d99244a4bbcc83ca8f605d538a4e6b651d6b3417f28da7abe5c5c5d22e8",
+      "bytes": 387
+    },
+    {
+      "path": "public/portuguese.json",
+      "sha256": "80a3959067f0fd0b0f5a8fbd7196bddff36fd234c6e0f12ecaccff61ecda444c",
+      "bytes": 3788
+    }
+  ]
+}

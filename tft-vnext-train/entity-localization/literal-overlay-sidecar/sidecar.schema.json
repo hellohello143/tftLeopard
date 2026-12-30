@@ -1,0 +1,29 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Literal overlay text machine evidence",
+ "type":"object",
+ "required":["evidence_id","source_sha256","frame_size","bbox_xyxy_px","roi_sha256","hash_basis","locale_hint","locale_evidence","field_id","evidence_origin","status","value","candidate","temporal_scope","capture_patch","canonical_id","owner","world_target","state_write"],
+ "properties":{
+  "evidence_id":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+  "source_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+  "roi_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+  "hash_basis":{"const":"raw_rgb"},
+  "frame_size":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"integer","minimum":1}},
+  "bbox_xyxy_px":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"integer","minimum":0}},
+  "locale_hint":{"type":"string","pattern":"^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8}){0,4}$"},
+  "locale_evidence":{"enum":["caller_supplied_unverified","unknown"]},
+  "field_id":{"const":"hud.text_raw"},
+  "evidence_origin":{"const":"machine_prediction"},
+  "status":{"const":"unknown"},
+  "value":{"type":"null"},
+  "candidate":{"type":["string","null"]},
+  "literal_candidate":{"type":["string","null"]},
+  "temporal_scope":{"const":"still_only"},
+  "capture_patch":{"type":"null"},
+  "canonical_id":{"type":"null"},
+  "owner":{"type":"null"},
+  "world_target":{"type":"null"},
+  "numeric_value":{"type":"null"},
+  "state_write":{"const":false}
+ }
+}

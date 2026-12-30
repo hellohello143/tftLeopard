@@ -1,0 +1,30 @@
+{
+  "scope": "Original source and schemas/generated tests only, no external media or private data. Requires sibling frozen modules.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "82dac12f9aa02153fc7d1fb10545f5559a27d18bb0f32bf178850d4c906cc962",
+      "bytes": 1615
+    },
+    {
+      "path": "review.py",
+      "sha256": "1c2fa26473915bbf44e759b158c01818b3d59a97506061928ea31918837f158e",
+      "bytes": 2636
+    },
+    {
+      "path": "review.schema.json",
+      "sha256": "7e841a173ef4ffe7a52661195cb3e984b59c57db91916d0ab805e91f0537868f",
+      "bytes": 1527
+    },
+    {
+      "path": "test_review.py",
+      "sha256": "aa524b50ab759d930b7e7db54f68fce6c57082284420ac98735260b66df95f40",
+      "bytes": 1327
+    },
+    {
+      "path": "test_schema.py",
+      "sha256": "e465787b7ef0415adb2a6c24d7b97d4b3c9ea0069d178ed85ef1c16a1a52d86f",
+      "bytes": 897
+    }
+  ]
+}

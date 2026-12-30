@@ -1,0 +1,45 @@
+{
+  "scope": "Original source, generated tests and aggregate metrics only. No media/reference rows/weights. Depends on earlier generic panel locator.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "671845485a1de32efc449626f4b7680b5559ff8c247629cb46ca24b24a69cddf",
+      "bytes": 2047
+    },
+    {
+      "path": "header.py",
+      "sha256": "a6b609e1331fc2a09f994babbc0ff1d504b31fe82d6d00d4ef45e888f8976aef",
+      "bytes": 3321
+    },
+    {
+      "path": "synthetic.py",
+      "sha256": "d03bef968a7beaa78b9993e60434765293740d604ae6e699e9697de4565ec10b",
+      "bytes": 2992
+    },
+    {
+      "path": "test_header.py",
+      "sha256": "4b60ca21ccdab306f60ae1110a33095314f9abcbb18978bfa6d75b1785efcf77",
+      "bytes": 907
+    },
+    {
+      "path": "compare.py",
+      "sha256": "ef27518bf9019bcd1410e0f10442a345e19938ebf1dacc43adc4f91570406d46",
+      "bytes": 4731
+    },
+    {
+      "path": "french_score.py",
+      "sha256": "11189bf3c8c3a164c98a679d0dda71a4558598928fafdd08bc6bdc97bf907c01",
+      "bytes": 4777
+    },
+    {
+      "path": "public/procedural.json",
+      "sha256": "7ddb9d8c07b09bff89b1342e578b04fb71c126665c09320413e6fdd20092c4ba",
+      "bytes": 544
+    },
+    {
+      "path": "public/french.json",
+      "sha256": "0158e3577a1f01d3809cbdef666af56ffb160a8c2590014be61d8555974bbac9",
+      "bytes": 1431
+    }
+  ]
+}

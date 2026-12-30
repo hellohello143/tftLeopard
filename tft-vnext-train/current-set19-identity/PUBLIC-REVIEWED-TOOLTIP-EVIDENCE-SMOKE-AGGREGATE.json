@@ -1,0 +1,22 @@
+{
+  "source_creator_groups": 2,
+  "counts": {
+    "source_stills": 3,
+    "atlas_claims": 19,
+    "literal_known_claims": 12,
+    "known_item_unit_holder_claims": 0,
+    "unknown_footer_sources": 2
+  },
+  "visual_observation_counts": {
+    "printed_item_tooltip_title": 3,
+    "printed_tooltip_stat_text": 4,
+    "reviewed_tooltip_description_summary": 2,
+    "printed_armory_offer_title": 4,
+    "printed_equipped_item_owner_footer": 1
+  },
+  "display_association_role_counts": {
+    "printed_equipped_item_owner_footer": 1
+  },
+  "trusted_automatic_identity_assignments": 0,
+  "scope": "Previously reviewed two English Phoenixaa and one French bysands 1280 native-source tooltip contexts, all exact source hashes. Literal tooltip titles, stat fragments and offered titles are manual reviewed UI text only. Phoenixaa combat printed equipped-item owner footer recorded as UI label, not world-body/holder relation; armory and obscured French footers unknown. Two English description summaries nonliteral. No clicked/chosen/equipped outcome, item identity or consumable target inference; no new model scoring. Full Atlas and graph stay private."
+}

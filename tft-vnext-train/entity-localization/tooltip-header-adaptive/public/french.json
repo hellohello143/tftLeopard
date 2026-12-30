@@ -1,0 +1,41 @@
+{
+  "oracle_scope": "Separate diagnostic given the reviewer-supplied outer box, not automatic extraction, no detector promotion.",
+  "oracle_adaptive": {
+    "root": {
+      "header_candidate": true,
+      "footer_candidate": false,
+      "title_exact": true,
+      "title_abstained": false,
+      "title_wrong_candidate": false,
+      "icon_contains80": false,
+      "title_contains80": true
+    },
+    "luna": {
+      "header_candidate": true,
+      "footer_candidate": false,
+      "title_exact": true,
+      "title_abstained": false,
+      "title_wrong_candidate": false,
+      "icon_contains80": false,
+      "title_contains80": true
+    }
+  },
+  "scope": "One independent French item-tooltip still, partially obscured, two independent geometry raters, approved source hash. Frozen generic panel and adaptive candidate algorithms unchanged. Exact accent-sensitive printed title; exact stat fragments only. No visible owner established; any lower text remains untrusted, never interpreted as holder. Geometry wall-clock file decode+all panels+adaptive geometry, no OCR startup/read. No raw reference text or media.",
+  "panel_count": 0,
+  "by_reviewer": {
+    "root": {
+      "outer_matched": false,
+      "outer_iou": null,
+      "methods": {}
+    },
+    "luna": {
+      "outer_matched": false,
+      "outer_iou": null,
+      "methods": {}
+    }
+  },
+  "decode_and_adaptive_geometry_p50_p95_ms": [
+    72.59,
+    102.09
+  ]
+}

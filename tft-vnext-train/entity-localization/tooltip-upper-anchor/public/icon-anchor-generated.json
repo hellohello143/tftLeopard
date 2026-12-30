@@ -1,0 +1,11 @@
+{
+  "scope": "Different 60 generated panels (30 occluded/30 intact) independent of six original development examples; >=80% title and icon containment. Ten random-noise controls. Not real gameplay or identity proof.",
+  "result": {
+    "frames": 60,
+    "intact_titles": 19,
+    "occluded_titles": 12,
+    "total_proposals": 84,
+    "noise_proposals": 0,
+    "icon_match_count": 38
+  }
+}

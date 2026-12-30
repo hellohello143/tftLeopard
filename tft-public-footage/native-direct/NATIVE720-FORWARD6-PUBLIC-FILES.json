@@ -1,0 +1,20 @@
+{
+  "scope": "Frozen native-size forward evaluation source/prose/aggregate only; existing original guarded HUD and compact reader dependencies. No source pixels or reviewer/prediction rows/weights.",
+  "files": [
+    {
+      "path": "NATIVE720-FORWARD6.md",
+      "bytes": 2652,
+      "sha256": "dc3c5937739720d80dff8495bbabf40dd892b555cfaa86606fc369d70bdbac21"
+    },
+    {
+      "path": "replay_native720_forward6.py",
+      "bytes": 6606,
+      "sha256": "222da1fedac885c21dc26c385feba606317a346e9743fe3923c1e774bb307fab"
+    },
+    {
+      "path": "native720-v37-forward6-aggregate.json",
+      "bytes": 8432,
+      "sha256": "0cb04a2caf151d75f904996e2fd3bdd57ac1aa22707180ed181d9e293b36b687"
+    }
+  ]
+}

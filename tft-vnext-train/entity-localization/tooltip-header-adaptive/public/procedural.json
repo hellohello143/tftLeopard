@@ -1,0 +1,15 @@
+{
+  "scope": "100 deterministic generated fake dark panels, no third-party imagery or real text. Exact procedural geometry, supplied panel crop only. No semantic recognition metric or real-game evidence.",
+  "result": {
+    "sample_count": 100,
+    "header_proposals": 99,
+    "header_icon_contains80": 96,
+    "header_line_contains80": 85,
+    "footer_positive": 50,
+    "footer_proposals_on_positive": 50,
+    "footer_icon_contains80": 50,
+    "footer_line_contains80": 23,
+    "footer_absent": 50,
+    "footer_candidates_on_absent": 0
+  }
+}

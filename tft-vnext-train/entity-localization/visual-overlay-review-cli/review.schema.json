@@ -1,0 +1,17 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Source-bound visual overlay candidate document",
+ "type":"object",
+ "required":["version","source_sha256","frame_size","coordinates","caller_scene_hint","scene_verified","groups","canonical_state","state_write"],
+ "properties":{
+   "version":{"const":"visual-overlay-review/0.1"},
+   "source_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+   "frame_size":{"type":"array","prefixItems":[{"type":"integer","minimum":1},{"type":"integer","minimum":1}],"minItems":2,"maxItems":2},
+   "coordinates":{"const":"source_pixel_xyxy_half_open"},
+   "caller_scene_hint":{"enum":["unknown","augment_choice","item_tooltip","trait_tooltip","generic_overlay","armory","damage_panel"]},
+   "scene_verified":{"const":false},
+   "canonical_state":{"type":"null"},
+   "state_write":{"const":false},
+   "groups":{"type":"object","propertyNames":{"enum":["card_candidates","overlay_candidates","repeated_icon_candidates","damage_row_candidates"]},"additionalProperties":{"type":"array","items":{"type":"object","required":["candidate_key","status"],"properties":{"candidate_key":{"type":"string","pattern":"^[a-f0-9]{64}:[a-z_]+:[0-9]+$"},"status":{"const":"unreviewed_candidate"},"canonical_item_id":{"type":"null"},"canonical_augment_id":{"type":"null"},"canonical_trait_id":{"type":"null"},"canonical_unit_id":{"type":"null"},"owner":{"type":"null"},"holder":{"type":"null"},"numeric_damage":{"type":"null"},"selection":{"type":"null"},"rank":{"type":"null"}}}}}
+ }
+}

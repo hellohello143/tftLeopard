@@ -1,0 +1,22 @@
+{
+  "source_stills": 1,
+  "native_source_size": [
+    1280,
+    720
+  ],
+  "locale": "pt_BR",
+  "literal_known_claims": 2,
+  "known_item_unit_holder_claims": 0,
+  "visual_observation_counts": {
+    "printed_item_tooltip_title": 1,
+    "visible_consumable_remaining_uses_count": 1,
+    "reviewed_tooltip_description_summary": 1,
+    "printed_consumable_target_footer": 1
+  },
+  "consumable_target_display_edges": 1,
+  "equipped_owner_display_edges": 0,
+  "displayed_consumable_uses_count": 6,
+  "prior_private_graphs_revalidated": 4,
+  "trusted_automatic_identity_assignments": 0,
+  "scope": "Two-reviewer Portuguese consumable source: literal tooltip title, reviewed visible remaining-use count six, nonliteral reviewed description summary and printed target footer token. Target UI relation is explicitly not equipped item owner, world body, item application or clicked outcome. Exact source hash; no new model scoring or canonical item identity. Earlier private graph validations only; no source rows/media exported."
+}

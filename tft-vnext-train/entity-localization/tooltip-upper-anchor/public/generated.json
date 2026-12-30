@@ -1,0 +1,15 @@
+{
+  "scope": "60 synthetic unrelated UI-like panels and ten random-noise controls. Exact generated geometry; visible upper title/icons checked with \u226580% containment. Not real gameplay performance.",
+  "result": {
+    "frames": 60,
+    "partial": 30,
+    "unoccluded": 30,
+    "proposals": 32,
+    "matched_header": 12,
+    "matched_icon": 15,
+    "partial_matched_header": 0,
+    "unoccluded_matched_header": 12,
+    "negative_frames": 10,
+    "negative_proposals": 0
+  }
+}

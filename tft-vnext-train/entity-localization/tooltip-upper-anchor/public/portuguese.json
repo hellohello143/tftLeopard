@@ -1,0 +1,101 @@
+{
+  "scope": "One fresh Portuguese consumable tooltip and one independently reviewed no-detail-panel control, two independent raters. Printed target is a PREVIEW CONSUMABLE TARGET, not equipped owner, body identity or indication of successful use. Fixed and adaptive header/footer use same frozen generic panel; separate partial upper candidates and supplied outer-box oracle clearly labeled. Title exact case/accents, distinct exact-title-prefix plus other printed text diagnostic. Remaining-use number requires matching explicit locale word. No semantic admission or owner assignment. Timing geometry-only including decode. No external media/per-source label rows.",
+  "results": {
+    "positive_proposals": {
+      "generic": 1,
+      "partial": 2
+    },
+    "by_reviewer": {
+      "root": {
+        "outer_matched": true,
+        "outer_iou": 0.794,
+        "fixed": {
+          "title_region_contains80": false,
+          "icon_region_contains80": false,
+          "target_footer_region_contains80": false,
+          "title_candidate": "withheld",
+          "remaining_uses_text_exact": false,
+          "printed_consumable_target_candidate": "withheld",
+          "ownership": null,
+          "world_target": null
+        },
+        "adaptive": {
+          "title_region_contains80": false,
+          "icon_region_contains80": false,
+          "target_footer_region_contains80": false,
+          "title_candidate": "withheld",
+          "remaining_uses_text_exact": false,
+          "printed_consumable_target_candidate": "withheld",
+          "ownership": null,
+          "world_target": null
+        },
+        "partial": {
+          "title_region_contains80": false,
+          "icon_region_contains80": true,
+          "title_candidate": "withheld",
+          "full_panel_known": false,
+          "world_target": null
+        },
+        "reviewer_supplied_outer_adaptive_oracle": {
+          "title_region_contains80": false,
+          "icon_region_contains80": true,
+          "title_candidate": "withheld",
+          "printed_consumable_target_candidate": "withheld",
+          "target_footer_region_contains80": false
+        }
+      },
+      "luna": {
+        "outer_matched": true,
+        "outer_iou": 0.803,
+        "fixed": {
+          "title_region_contains80": true,
+          "icon_region_contains80": false,
+          "target_footer_region_contains80": false,
+          "title_candidate": "withheld",
+          "remaining_uses_text_exact": false,
+          "printed_consumable_target_candidate": "withheld",
+          "ownership": null,
+          "world_target": null
+        },
+        "adaptive": {
+          "title_region_contains80": false,
+          "icon_region_contains80": false,
+          "target_footer_region_contains80": false,
+          "title_candidate": "withheld",
+          "remaining_uses_text_exact": false,
+          "printed_consumable_target_candidate": "withheld",
+          "ownership": null,
+          "world_target": null
+        },
+        "partial": {
+          "title_region_contains80": true,
+          "icon_region_contains80": true,
+          "title_candidate": "withheld",
+          "full_panel_known": false,
+          "world_target": null
+        },
+        "reviewer_supplied_outer_adaptive_oracle": {
+          "title_region_contains80": true,
+          "icon_region_contains80": true,
+          "title_candidate": "withheld",
+          "printed_consumable_target_candidate": "wrong_candidate",
+          "target_footer_region_contains80": false
+        }
+      }
+    },
+    "negative_panel_control": {
+      "generic_overlays": 0,
+      "partial_upper_candidates": 8
+    }
+  },
+  "decode_geometry_p50_p95_ms": {
+    "generic_adaptive": [
+      79.7,
+      104.8
+    ],
+    "partial_upper": [
+      239.2,
+      327.5
+    ]
+  }
+}

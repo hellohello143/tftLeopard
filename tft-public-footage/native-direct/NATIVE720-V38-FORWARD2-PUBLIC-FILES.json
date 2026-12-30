@@ -1,0 +1,20 @@
+{
+  "scope": "Original exact forward-two evaluator/docs/aggregate only. No private source previews, labels or weights.",
+  "files": [
+    {
+      "path": "NATIVE720-V38-FORWARD2.md",
+      "bytes": 1624,
+      "sha256": "44e8f9dcb261afa9828fe0cb84f90e6d40451a1798bed297c05b976b2ccf26d1"
+    },
+    {
+      "path": "replay_native720_v38_forward2.py",
+      "bytes": 5065,
+      "sha256": "ce09093c24e64cd9767478805222915359925720f6e3bf392a36faae1c52c2b3"
+    },
+    {
+      "path": "native720-v38-forward2-aggregate.json",
+      "bytes": 2742,
+      "sha256": "346a8de91f6e28cc23e0c28e9a8049c199f95e09f5e3b733a0c29b0c53041411"
+    }
+  ]
+}

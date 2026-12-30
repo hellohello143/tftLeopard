@@ -1,0 +1,91 @@
+{
+  "scope": "Two distinct creator/VOD actual 1280x720 static source previews, Portuguese/Spanish UI, all six independently reviewed visible HUD fields, no hidden-reference opportunities. All tested code frozen before source release. Exact full field/attempt/panel/geometry dict comparison excluding timings. Paired warm full decoded-frame CPU 20 calls per source/policy, 40 each, no disk decode. No old six or preceding scored sources reused, no tuning, no representative gate.",
+  "consensus_sha256": "ff98c7fb615cc6a049e7d6e9daf6eb7f8264e8e07e46637461381d7c6b523791",
+  "code_pins": {
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "stage_crosscheck_predictor.py": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "roi_panel_guarded_predictor.py": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046"
+  },
+  "prediction_sha256": "f5a2269403022ba028e0b128561de1f9562753e56469ea3a3012c3e979fbab55",
+  "source_count": 2,
+  "creator_count": 2,
+  "visible_fields": 6,
+  "hidden_fields": 0,
+  "parity": {
+    "panel_candidate_lists_exact": 2,
+    "proposal_lists_exact": 6,
+    "full_frame_outputs_exact": 2,
+    "field_outputs_exact": 6
+  },
+  "models": {
+    "v37": {
+      "counts": {
+        "abstain": 3,
+        "correct": 3
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 2
+        },
+        "lobby.level": {
+          "correct": 1,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "abstain": 1,
+          "correct": 2
+        },
+        "creator_1": {
+          "abstain": 2,
+          "correct": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 40,
+        "p50": 127.355,
+        "p95_nearest_rank": 199.089
+      }
+    },
+    "v38_exact": {
+      "counts": {
+        "abstain": 3,
+        "correct": 3
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 2
+        },
+        "lobby.level": {
+          "correct": 1,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "abstain": 1,
+          "correct": 2
+        },
+        "creator_1": {
+          "abstain": 2,
+          "correct": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 40,
+        "p50": 105.024,
+        "p95_nearest_rank": 153.037
+      }
+    }
+  },
+  "accuracy_gate": false
+}

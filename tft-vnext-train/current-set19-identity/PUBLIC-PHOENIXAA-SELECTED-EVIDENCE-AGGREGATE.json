@@ -1,0 +1,22 @@
+{
+  "source_stills": 1,
+  "native_size": [
+    1280,
+    720
+  ],
+  "atlas_claims": 5,
+  "atlas_literal_and_geometry_known_claims": 2,
+  "atlas_known_unit_item_or_holder_claims": 0,
+  "visual_observations": 4,
+  "reviewed_source_local_selection_edges": 1,
+  "reviewed_appearance_group_edges": 1,
+  "visible_panel_star_pips": 2,
+  "visible_panel_icon_squares": 2,
+  "visible_selected_body_icon_squares": 2,
+  "icon_fixed_partition_mean_direct_cosine": 0.3855684995651245,
+  "icon_fixed_partition_mean_swapped_cosine": 0.03159470111131668,
+  "icon_correspondence_margin": 0.35397379845380783,
+  "icon_comparison_ms": 1.402833,
+  "trusted_automatic_identity_assignments": 0,
+  "scope": "One actual source-local manually reviewed direct selection. Atlas literal observed name and reviewed bbox are known manual observations; canonical unit and item identities/holder ownership remain unknown. Companion graph contains two reviewed edges, not machine-inferred. Star pips are literal visual count, not inferred unit tier. Icon group correspondence is reviewed appearance only; fixed split cosine compares correlated same-source group partitions, not independent distractor validation, not individual item identity or calibrated confidence. No capture patch/PTS/owner. Per-source Atlas and graph remain private."
+}

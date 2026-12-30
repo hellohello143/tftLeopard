@@ -1,0 +1,28 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 54,
+  "additional_new_distinct_scenes": 7,
+  "distinct_scenes_total": 61,
+  "saved_file_variants_total": 68,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 25,
+    "640x360": 36
+  },
+  "same_scene_resolution_upgrades": 7,
+  "total_bytes_all_saved_variants": 9362674,
+  "additional_scene_evidence": [
+    "source-local printed unlock progress tooltip",
+    "Portuguese consumable-target tooltip and visible shop/HUD",
+    "Spanish clean visible shop/HUD no panel",
+    "two visible placement grid/drag contexts",
+    "French Double Up/coaching selected detail panel with visible glyph and bench highlight, review pending",
+    "English inventory consumable tooltip contrast, no owner printed"
+  ],
+  "two_rater_additional": {
+    "shop_named_priced_agreed": 9,
+    "shop_empty_agreed": 1,
+    "hud_visible_agreed": 6,
+    "explicit_consumable_target_footer_display_token": 1
+  },
+  "note": "Only newly saved distinct source scenes counted; one earlier proposed link returned 404 and was excluded. No engine-derived ground truth. Exact labels remain private."
+}
