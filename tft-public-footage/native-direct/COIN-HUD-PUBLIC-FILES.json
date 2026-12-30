@@ -1,0 +1,100 @@
+{
+  "scope": "Allowlist only: original Python, aggregate numeric diagnostics, documentation and generated tests. No external visual material, real source-row labels or source-derived weights. These are not independently runnable end-to-end without the private owner inputs described in COIN-HUD-RESEARCH.md.",
+  "files": [
+    {
+      "path": "COIN-HUD-RESEARCH.md",
+      "bytes": 4560,
+      "sha256": "361c1c7d87f8b1c34eea08bea576f9c7a1ec5587229701ad49782e2dd34cd9f8"
+    },
+    {
+      "path": "coin_anchor_predictor.py",
+      "bytes": 4059,
+      "sha256": "a771f85fe365e31cd63b72ebe591be108f1f120fcf7dfef86ba31e598d840a1d"
+    },
+    {
+      "path": "coin_guarded_predictor.py",
+      "bytes": 1342,
+      "sha256": "765cb0e348c0c75d83bbda2f8532ff5bb10d1e34b11cd30d16b2e43b6e15f59b"
+    },
+    {
+      "path": "roi_panel_guarded_predictor.py",
+      "bytes": 6807,
+      "sha256": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046"
+    },
+    {
+      "path": "eval_coin_dev.py",
+      "bytes": 3512,
+      "sha256": "e3700a36395954303559d5db8cab0c3be162dd5129e7ca9e7daecb24ae2b3592"
+    },
+    {
+      "path": "eval_coin_guarded_dev.py",
+      "bytes": 3514,
+      "sha256": "3f9f3cebefcd9ccf5de474806629b34444bb05ef777446cb481c16fd93691ef1"
+    },
+    {
+      "path": "coin_hidden_controls.py",
+      "bytes": 2598,
+      "sha256": "eac1db79df1d4493594593443a61528a3c0cc5c897e23528662110ff1f3b4219"
+    },
+    {
+      "path": "coin_guarded_hidden_controls.py",
+      "bytes": 2600,
+      "sha256": "0fa61f0b45b4fe9b8333f1e27714699ca1b4eaf86fc00e47edae4cfa89e9756b"
+    },
+    {
+      "path": "eval_roi_panel_exact.py",
+      "bytes": 2877,
+      "sha256": "a08e5b1ddec1e629d626e142d32c0bee85d75d47bc6a86fb16d9b3e29475c061"
+    },
+    {
+      "path": "replay_frozen_gold_probe.py",
+      "bytes": 2432,
+      "sha256": "9608c954359c05e83fd721a31beb0e60576b47e568779d5443ece96317bd56da"
+    },
+    {
+      "path": "score_frozen_gold_probe.py",
+      "bytes": 2137,
+      "sha256": "b0088974858bccca7d0e08c5edb0cd33860d31fb4fb7449e1f759eb8ca75498b"
+    },
+    {
+      "path": "test_coin_panel_regression.py",
+      "bytes": 3094,
+      "sha256": "db49442c810000e3cc7213fcd133f3f5b9a76e98b724360ced491f2a47ba4a6e"
+    },
+    {
+      "path": "v33-coin-dev-aggregate.json",
+      "bytes": 4115,
+      "sha256": "4812bc690867f85be90682526639de95bcf7f7007372aea3bbad2e7059498c8c"
+    },
+    {
+      "path": "v33-coin-hidden-controls.json",
+      "bytes": 711,
+      "sha256": "c7b007fc633d115315a8f52d32823e552283ab5a4e683cb9ae4dfff393ff0a54"
+    },
+    {
+      "path": "v34-coin-dev-aggregate.json",
+      "bytes": 4117,
+      "sha256": "c72405bbcb763da69f5f599ba5480140966b8a7a5520f290ab0d775a5988c0a2"
+    },
+    {
+      "path": "v34-coin-hidden-controls.json",
+      "bytes": 704,
+      "sha256": "ece9a52f9089a89938aa2209d2c10899b9edfbd6dead977a462bd7bc44991567"
+    },
+    {
+      "path": "v35-exact-panel-aggregate.json",
+      "bytes": 1672,
+      "sha256": "576a7f5f4adebe02c4d980a25e79930ff61c3181c07bd55f00a15611bcc7e046"
+    },
+    {
+      "path": "fresh-two-gold-aggregate.json",
+      "bytes": 3013,
+      "sha256": "4854273bbc687174361f428858781f78e7c7cf2b3e013972f4927305563d0f89"
+    },
+    {
+      "path": "fresh-followup-same-creator-gold-aggregate.json",
+      "bytes": 2488,
+      "sha256": "a8a907b1c5000c417888ecf38582a50c82c44488026ac21d3c4a63f49e26364a"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_groups": 1,
+  "crops": 1,
+  "class_count": 94,
+  "frozen_model": "DINO dense logistic original; no new fit",
+  "previously_unseen_source": true,
+  "group": "Enzo Zalamea/Fanstanza Nov15 Set19 pre-release, stage 3-5",
+  "target_name": "Baron Nashor",
+  "rank": 18,
+  "first_rank_agreement": 0,
+  "top3_agreement": 0,
+  "top10_agreement": 0,
+  "trusted_identity_assignments": 0,
+  "live_19_2_games": 0,
+  "evidence": "Two pre-prediction reviewers corroborated distinctive central multi-legged body and printed selected Baron Nashor panel; exact selection highlight not established, neighboring bodies overlap. Association diagnostic, not direct body truth. Stage 3-6 combat withheld. Never pool this with labeled competitive game accuracy."
+}

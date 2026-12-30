@@ -1,0 +1,40 @@
+{
+  "scope": "Original research, docs, tests and aggregate counts only. No images, per-row sources or binary weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "086a3089c892955b685fe0a5ddb4e7932ca7aac830ea78119ab6facc150916e8",
+      "bytes": 2859
+    },
+    {
+      "path": "rail.py",
+      "sha256": "09d1235a4ecd88a4c5fba45b222bf860698ae6b3920679104c1d702e4686f425",
+      "bytes": 3473
+    },
+    {
+      "path": "train_rail.py",
+      "sha256": "7801b93ea5d10b7461e2737e8f0286fc01e4dee3fab144dd5c85fedb8f709b63",
+      "bytes": 4233
+    },
+    {
+      "path": "evaluate_rail.py",
+      "sha256": "728a5f2b116f9c2bb0ff46b23b727d96279abe0f2b946686824b47ff1eb3ee2b",
+      "bytes": 4828
+    },
+    {
+      "path": "test_rails.py",
+      "sha256": "cefdbc84a39befd54c0063e5e298ccc2673c592604d18c924b6595df71496f22",
+      "bytes": 1220
+    },
+    {
+      "path": "public/real-aggregate.json",
+      "sha256": "094e8bb6ea094ed3d32f52feba347461c0f6abcd5a9b2b41f5c3fd311adb2ba6",
+      "bytes": 13191
+    },
+    {
+      "path": "public/synthetic.json",
+      "sha256": "c833c7bb3d4aa5b52e94dedb1623d9f62189b3b4cca0c062545c3c5b0cd89044",
+      "bytes": 860
+    }
+  ]
+}

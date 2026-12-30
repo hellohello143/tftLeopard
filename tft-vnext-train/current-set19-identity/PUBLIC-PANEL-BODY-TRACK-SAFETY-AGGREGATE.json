@@ -1,0 +1,11 @@
+{
+  "source_groups": 2,
+  "real_static_frames": 2,
+  "geometry_position_observations": 16,
+  "reviewed_owner_deployment_positions": 10,
+  "unknown_identity_positions": 16,
+  "static_frames_without_time": 2,
+  "verified_time_addressable_real_pairs": 0,
+  "real_trajectory_accuracy": null,
+  "scope": "Actual retained prior development geometry adapter smoke only. Patches/timestamps not verified, no named selection association. No independent holdout touched; no identities or track hypotheses emitted. Separately 13 generated unit tests verify reset/ambiguity contract."
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "Additional one 1280x720 static public preview, same Korean creator as earlier Korean source, distinct new video. Three visible HUD fields; no hidden targets. Two separate manual agent reviewers agreed before evaluation. V3.1/V3.3/V3.4 innovation hashes preceded incoming labels. V3.5 is computation-only parity check after label disclosure, not another independent model result. Single-source timing is repeated-frame CPU diagnostic, not global accuracy/speed.",
+  "sources": 1,
+  "new_video_groups": 1,
+  "new_creator_groups": 0,
+  "visible_fields": 3,
+  "hidden_targets": 0,
+  "reviewer_sha256": [
+    "827e573e3cf4154f9be3f807af9e92157b46430659fcb22cfc40dc40442ae375",
+    "827e573e3cf4154f9be3f807af9e92157b46430659fcb22cfc40dc40442ae375"
+  ],
+  "predictions_sha256": "ebb81edea56f3a757fdce79ec832fd75e475ef41356db3bdcce075db2a21173b",
+  "models": {
+    "v31": {
+      "code_sha256": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+      "by_field": {
+        "phase.round_raw": "correct",
+        "lobby.level": "abstain",
+        "economy.gold": "abstain"
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 2,
+      "latency_ms": {
+        "n": 12,
+        "p50": 110.896,
+        "p95_nearest_rank": 303.319
+      }
+    },
+    "v33": {
+      "code_sha256": "a771f85fe365e31cd63b72ebe591be108f1f120fcf7dfef86ba31e598d840a1d",
+      "by_field": {
+        "phase.round_raw": "correct",
+        "lobby.level": "abstain",
+        "economy.gold": "abstain"
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 2,
+      "latency_ms": {
+        "n": 12,
+        "p50": 104.144,
+        "p95_nearest_rank": 148.588
+      }
+    },
+    "v34": {
+      "code_sha256": "765cb0e348c0c75d83bbda2f8532ff5bb10d1e34b11cd30d16b2e43b6e15f59b",
+      "by_field": {
+        "phase.round_raw": "correct",
+        "lobby.level": "abstain",
+        "economy.gold": "abstain"
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 2,
+      "latency_ms": {
+        "n": 12,
+        "p50": 107.129,
+        "p95_nearest_rank": 159.613
+      }
+    }
+  },
+  "v35_post_disclosure_exact_compute": {
+    "all_fields_and_prior_attempts_identical": true,
+    "new_model_efficacy_claim": false,
+    "paired_warm_latency_ms": {
+      "v34": {
+        "samples": 18,
+        "p50": 107.066,
+        "p95_nearest_rank": 194.473
+      },
+      "v35": {
+        "samples": 18,
+        "p50": 84.333,
+        "p95_nearest_rank": 156.239
+      }
+    }
+  }
+}

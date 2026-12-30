@@ -1,0 +1,23 @@
+{
+  "new_publisher_groups": 1,
+  "provenance": "Author-published Nov15 Set19 pre-release; 2 static displayed screenshots, same likely controlled/PBE source; no exact build, not current 19.2 competitive footage. Diagnostic only. No source media or predictions exported.",
+  "freeze_sha256": "b2d29b5ed6cc884efa29f971c10a7ea2809d4afc96ba0fe422ae9f8cf725f6ba",
+  "frames": 2,
+  "known": 8,
+  "visible_empties": 2,
+  "ocr_calls": 6,
+  "art": {
+    "correct": 4,
+    "wrong_named": 0,
+    "empty_false_pos": 0,
+    "known_unassigned": 4,
+    "warm_roi_p95_ms": 1.1154682999999999
+  },
+  "fused": {
+    "correct": 6,
+    "wrong_named": 0,
+    "empty_false_pos": 0,
+    "known_unassigned": 2,
+    "warm_roi_p95_ms": 10.872884999999998
+  }
+}

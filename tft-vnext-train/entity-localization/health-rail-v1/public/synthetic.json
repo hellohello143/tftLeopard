@@ -1,0 +1,38 @@
+{
+  "scope": "Original generated scenes and colored/dark rails; no external pixel data, no screenshot fitting. Candidate recall is against procedural rails only, not unit bodies. Classification scores are not probabilities of known game state. Threshold chosen only on synthetic calibration candidate F1.",
+  "scenes": [
+    65,
+    15,
+    15
+  ],
+  "fit_candidates": 4593,
+  "fit_positive": 921,
+  "candidate_recalled_per_total": {
+    "fit": [
+      824,
+      935
+    ],
+    "cal": [
+      195,
+      219
+    ],
+    "test": [
+      194,
+      219
+    ]
+  },
+  "threshold": 0.7000000000000001,
+  "cal": {
+    "tp": 199,
+    "fp": 6,
+    "fn": 21,
+    "f1": 0.9364705882352942
+  },
+  "test": {
+    "tp": 186,
+    "fp": 15,
+    "fn": 27,
+    "f1": 0.8985507246376812
+  },
+  "model_sha256": "d406a2e0c7c9be1c50abd7afa08509c2c3b79fdc7e49a324a871c6f8baf11b15"
+}

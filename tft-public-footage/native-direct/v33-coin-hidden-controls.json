@@ -1,0 +1,21 @@
+{
+  "scope": "Two original real dev frames, two fabricated gold-hidden edits each. All other pixels retained, including real shop. Not four independent games; separate from natural hidden cohort. Do not infer a real-world false-positive rate.",
+  "results": {
+    "fast_v31:numbers_removed_real_plate": {
+      "shop_still_eligible": 2,
+      "withheld": 2
+    },
+    "coin_v33:numbers_removed_real_plate": {
+      "shop_still_eligible": 2,
+      "withheld": 2
+    },
+    "fast_v31:unrelated_neighbor_ui_in_gold_area": {
+      "shop_still_eligible": 2,
+      "false_candidate": 2
+    },
+    "coin_v33:unrelated_neighbor_ui_in_gold_area": {
+      "shop_still_eligible": 2,
+      "false_candidate": 2
+    }
+  }
+}

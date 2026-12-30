@@ -1,0 +1,35 @@
+{
+  "scope": "Original registration/occupancy source, generated tests and source-free aggregate. Depends on the parent manual mapper. Exclude private/, all screenshots, landmark templates, review profiles, per-frame predictions and __pycache__.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5096,
+      "sha256": "0cb175ac92e34e43d48e9aacd32e72c65a82d4f1d04694d6a3d9f6b34886cfc2"
+    },
+    {
+      "path": "arena_registration.py",
+      "bytes": 13846,
+      "sha256": "5eb7a16b482d03fdd1834744c421cc61301f5520031652b2597e88354fc2e438"
+    },
+    {
+      "path": "occupancy_view.py",
+      "bytes": 3809,
+      "sha256": "4606b26df638f0195d1100efce0ff73c4aaba283651a23dc72ab8f0f149798c6"
+    },
+    {
+      "path": "test_arena_registration.py",
+      "bytes": 7163,
+      "sha256": "2c92ab1d2d8a7cb947b7642810ebef886b57948fd3110f860afebc3862231549"
+    },
+    {
+      "path": "replay_registration.py",
+      "bytes": 4837,
+      "sha256": "f74c391adc3bbe4b113865c4ca5d2e2570df04f9a7aef8ac3c1c30ae5f8ee50d"
+    },
+    {
+      "path": "REGISTRATION-DIAGNOSTIC.json",
+      "bytes": 6646,
+      "sha256": "903634526d7dfbb40935ae5e044c3eb620036e5c1ac4b2787cabe6dd7782824b"
+    }
+  ]
+}

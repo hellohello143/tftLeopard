@@ -1,0 +1,106 @@
+{
+  "scope": "Two new 1280x720 static public source JPEGs from separate new December video IDs; both show own-shop values. Two manual agent reviewers independently agreed on all six fields before scoring. Shurkou appears in older sources, Korean creator not found under checked names in prior manifests. Distinct videos, not a proven creator-independent or native match benchmark. Prior exact code hashes predate incoming reviewer labels. Timings decoded in-memory, not video decode. No tuning, no hidden targets, not a qualification benchmark.",
+  "source_frames": 2,
+  "consensus_visible_core_fields": 6,
+  "hidden_targets": 0,
+  "prediction_sha256": "2d79a3158f0bf15de8b42995e1b7789de093ef300b77cb68385654ef28a46969",
+  "reviewer_hashes": [
+    "7d9034c25036fb37b24397a71e737e728684c70c8ade310914429cf9879f74ec",
+    "da3d2100faf3b0bb2e4fe33df8c00024f26b33a793ffed7f1e26c3508c1cc37d"
+  ],
+  "models": {
+    "v31": {
+      "code_sha256": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+      "counts": {
+        "wrong": 1,
+        "correct": 2,
+        "abstain": 3
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "wrong": 1,
+          "correct": 1
+        },
+        "lobby.level": {
+          "correct": 1,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "abstain": 2
+        }
+      },
+      "sum_attempted_regions_per_two_frames": {
+        "phase.round_raw": 6,
+        "lobby.level": 1,
+        "economy.gold": 0
+      },
+      "latency_ms": {
+        "n": 24,
+        "p50": 81.794,
+        "p95_nearest_rank": 126.941
+      }
+    },
+    "v33": {
+      "code_sha256": "a771f85fe365e31cd63b72ebe591be108f1f120fcf7dfef86ba31e598d840a1d",
+      "counts": {
+        "wrong": 1,
+        "correct": 4,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "wrong": 1,
+          "correct": 1
+        },
+        "lobby.level": {
+          "correct": 1,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "sum_attempted_regions_per_two_frames": {
+        "phase.round_raw": 6,
+        "lobby.level": 1,
+        "economy.gold": 2
+      },
+      "latency_ms": {
+        "n": 24,
+        "p50": 101.967,
+        "p95_nearest_rank": 152.293
+      }
+    },
+    "v34": {
+      "code_sha256": "765cb0e348c0c75d83bbda2f8532ff5bb10d1e34b11cd30d16b2e43b6e15f59b",
+      "counts": {
+        "wrong": 1,
+        "correct": 4,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "wrong": 1,
+          "correct": 1
+        },
+        "lobby.level": {
+          "correct": 1,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "sum_attempted_regions_per_two_frames": {
+        "phase.round_raw": 6,
+        "lobby.level": 1,
+        "economy.gold": 2
+      },
+      "latency_ms": {
+        "n": 24,
+        "p50": 104.763,
+        "p95_nearest_rank": 130.569
+      }
+    }
+  }
+}

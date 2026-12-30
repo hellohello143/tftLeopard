@@ -1,0 +1,151 @@
+{
+  "scope": "Known development 9 and staged 16 source only. No new six, prior twelve replay images, or reserved Penguin later screenshots used. Static decoded 1280x720. No training, independent generalization or benchmark-gate claim.",
+  "model_sha256": "765cb0e348c0c75d83bbda2f8532ff5bb10d1e34b11cd30d16b2e43b6e15f59b",
+  "cohorts": {
+    "dev": {
+      "fast_v31": {
+        "counts": {
+          "correct": 10,
+          "hidden_withheld": 14,
+          "excluded": 1,
+          "abstain": 2
+        },
+        "full_frame_calls": 45,
+        "actual_region_attempts_and_reported_pp_count": {
+          "phase.round_raw": 105,
+          "phase.round_raw:pp_calls_reported": 95,
+          "lobby.level": 10,
+          "lobby.level:pp_calls_reported": 10,
+          "economy.gold": 5,
+          "economy.gold:pp_calls_reported": 5
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "correct": 8,
+            "excluded": 1
+          },
+          "lobby.level": {
+            "hidden_withheld": 7,
+            "correct": 2
+          },
+          "economy.gold": {
+            "hidden_withheld": 7,
+            "abstain": 2
+          }
+        },
+        "timing_ms": {
+          "n": 45,
+          "p50": 91.883,
+          "p95_nearest_rank": 140.448
+        }
+      },
+      "coin_v34": {
+        "counts": {
+          "correct": 12,
+          "hidden_withheld": 14,
+          "excluded": 1
+        },
+        "full_frame_calls": 45,
+        "actual_region_attempts_and_reported_pp_count": {
+          "phase.round_raw": 105,
+          "phase.round_raw:pp_calls_reported": 95,
+          "lobby.level": 10,
+          "lobby.level:pp_calls_reported": 10,
+          "economy.gold": 15,
+          "economy.gold:pp_calls_reported": 25
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "correct": 8,
+            "excluded": 1
+          },
+          "lobby.level": {
+            "hidden_withheld": 7,
+            "correct": 2
+          },
+          "economy.gold": {
+            "hidden_withheld": 7,
+            "correct": 2
+          }
+        },
+        "timing_ms": {
+          "n": 45,
+          "p50": 97.934,
+          "p95_nearest_rank": 184.647
+        }
+      }
+    },
+    "staged": {
+      "fast_v31": {
+        "counts": {
+          "hidden_withheld": 30,
+          "correct": 13,
+          "abstain": 5
+        },
+        "full_frame_calls": 80,
+        "actual_region_attempts_and_reported_pp_count": {
+          "phase.round_raw": 105,
+          "phase.round_raw:pp_calls_reported": 25,
+          "lobby.level": 30,
+          "lobby.level:pp_calls_reported": 50,
+          "economy.gold": 5,
+          "economy.gold:pp_calls_reported": 10
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "lobby.level": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "economy.gold": {
+            "hidden_withheld": 10,
+            "abstain": 5,
+            "correct": 1
+          }
+        },
+        "timing_ms": {
+          "n": 80,
+          "p50": 81.582,
+          "p95_nearest_rank": 147.674
+        }
+      },
+      "coin_v34": {
+        "counts": {
+          "hidden_withheld": 30,
+          "correct": 18
+        },
+        "full_frame_calls": 80,
+        "actual_region_attempts_and_reported_pp_count": {
+          "phase.round_raw": 105,
+          "phase.round_raw:pp_calls_reported": 25,
+          "lobby.level": 30,
+          "lobby.level:pp_calls_reported": 50,
+          "economy.gold": 35,
+          "economy.gold:pp_calls_reported": 70
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "lobby.level": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "economy.gold": {
+            "hidden_withheld": 10,
+            "correct": 6
+          }
+        },
+        "timing_ms": {
+          "n": 80,
+          "p50": 72.279,
+          "p95_nearest_rank": 161.067
+        }
+      }
+    }
+  }
+}

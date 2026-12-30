@@ -1,0 +1,64 @@
+{
+  "scope": "Exact panel arithmetic optimization only, no model/threshold change, checked on prior live-development and staged frames only. Timing includes same complete diagnostic input work. No held-out or new creator frames consumed. CPU timings vary with host load.",
+  "candidate_code_sha256": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046",
+  "results": {
+    "development": {
+      "unique_inputs": 9,
+      "exact_all_four_panel_records": 9,
+      "exact_all_fields_including_attempts": 9,
+      "panel_ms": {
+        "whole": {
+          "n": 45,
+          "p50": 44.797,
+          "p95_nearest_rank": 73.066
+        },
+        "roi": {
+          "n": 45,
+          "p50": 16.177,
+          "p95_nearest_rank": 28.432
+        }
+      },
+      "full_frame_ms": {
+        "v34": {
+          "n": 45,
+          "p50": 88.991,
+          "p95_nearest_rank": 134.911
+        },
+        "v35": {
+          "n": 45,
+          "p50": 67.661,
+          "p95_nearest_rank": 114.653
+        }
+      }
+    },
+    "staged": {
+      "unique_inputs": 16,
+      "exact_all_four_panel_records": 16,
+      "exact_all_fields_including_attempts": 16,
+      "panel_ms": {
+        "whole": {
+          "n": 80,
+          "p50": 42.958,
+          "p95_nearest_rank": 71.846
+        },
+        "roi": {
+          "n": 80,
+          "p50": 17.326,
+          "p95_nearest_rank": 25.925
+        }
+      },
+      "full_frame_ms": {
+        "v34": {
+          "n": 80,
+          "p50": 70.151,
+          "p95_nearest_rank": 204.152
+        },
+        "v35": {
+          "n": 80,
+          "p50": 43.175,
+          "p95_nearest_rank": 140.098
+        }
+      }
+    }
+  }
+}

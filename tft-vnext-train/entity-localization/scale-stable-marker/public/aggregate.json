@@ -1,0 +1,196 @@
+{
+  "scope": "Source-bound localization experiment with identical unchanged marker hypotheses and counts; no training/fitting, class or item assignments. Primary frozen two BoxBox stills, separate VOD groups but same creator, one 19.2 LIVE and one 19.2B broadcast caption. Other cohorts development or contextual comparison. Reference-relative IoU>=0.5 one-to-one; reference not guaranteed exhaustive. Runtime measures only projection from cached marker coordinates; do not compare with end-to-end HUD latency. No raw source rows/media in this aggregate.",
+  "frozen_geometry_sha256": "cbe41189512567d9a39b8f77b467c1de11872f0d560a9fed540b4acaf8cb2f97",
+  "predeclaration_sha256": "47dccd28a682d0d11941faa5e58db5cd74d5e5c37ab05f4e0160973cecf6bc85",
+  "results": {
+    "predeclared_BoxBox_two_VOD_groups": {
+      "frames": 2,
+      "no_visible_reference_frames": 1,
+      "arms": {
+        "prior": {
+          "proposals": 1,
+          "matches": 0,
+          "refs": 5,
+          "misses": 5,
+          "unmatched": 1,
+          "reference_precision": 0.0,
+          "reference_recall": 0.0,
+          "reference_f1": 0.0
+        },
+        "stable": {
+          "proposals": 1,
+          "matches": 0,
+          "refs": 5,
+          "misses": 5,
+          "unmatched": 1,
+          "reference_precision": 0.0,
+          "reference_recall": 0.0,
+          "reference_f1": 0.0
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.011998
+    },
+    "previous_four_diagnostic": {
+      "frames": 4,
+      "no_visible_reference_frames": 0,
+      "arms": {
+        "prior": {
+          "proposals": 23,
+          "matches": 2,
+          "refs": 34,
+          "misses": 32,
+          "unmatched": 21,
+          "reference_precision": 0.08695652173913043,
+          "reference_recall": 0.058823529411764705,
+          "reference_f1": 0.07017543859649122
+        },
+        "stable": {
+          "proposals": 23,
+          "matches": 2,
+          "refs": 34,
+          "misses": 32,
+          "unmatched": 21,
+          "reference_precision": 0.08695652173913043,
+          "reference_recall": 0.058823529411764705,
+          "reference_f1": 0.07017543859649122
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.076975
+    },
+    "development18": {
+      "frames": 18,
+      "no_visible_reference_frames": 1,
+      "arms": {
+        "prior": {
+          "proposals": 155,
+          "matches": 30,
+          "refs": 221,
+          "misses": 191,
+          "unmatched": 125,
+          "reference_precision": 0.1935483870967742,
+          "reference_recall": 0.13574660633484162,
+          "reference_f1": 0.1595744680851064
+        },
+        "stable": {
+          "proposals": 155,
+          "matches": 20,
+          "refs": 221,
+          "misses": 201,
+          "unmatched": 135,
+          "reference_precision": 0.12903225806451613,
+          "reference_recall": 0.09049773755656108,
+          "reference_f1": 0.10638297872340426
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.133598
+    },
+    "penguin_dev5": {
+      "frames": 5,
+      "no_visible_reference_frames": 0,
+      "arms": {
+        "prior": {
+          "proposals": 38,
+          "matches": 12,
+          "refs": 55,
+          "misses": 43,
+          "unmatched": 26,
+          "reference_precision": 0.3157894736842105,
+          "reference_recall": 0.21818181818181817,
+          "reference_f1": 0.25806451612903225
+        },
+        "stable": {
+          "proposals": 38,
+          "matches": 19,
+          "refs": 55,
+          "misses": 36,
+          "unmatched": 19,
+          "reference_precision": 0.5,
+          "reference_recall": 0.34545454545454546,
+          "reference_f1": 0.40860215053763443
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.049754
+    },
+    "ggfactory_crops4": {
+      "frames": 4,
+      "no_visible_reference_frames": 0,
+      "arms": {
+        "prior": {
+          "proposals": 14,
+          "matches": 11,
+          "refs": 19,
+          "misses": 8,
+          "unmatched": 3,
+          "reference_precision": 0.7857142857142857,
+          "reference_recall": 0.5789473684210527,
+          "reference_f1": 0.6666666666666666
+        },
+        "stable": {
+          "proposals": 14,
+          "matches": 3,
+          "refs": 19,
+          "misses": 16,
+          "unmatched": 11,
+          "reference_precision": 0.21428571428571427,
+          "reference_recall": 0.15789473684210525,
+          "reference_f1": 0.18181818181818182
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.036164
+    },
+    "official_staged_3": {
+      "frames": 3,
+      "no_visible_reference_frames": 0,
+      "arms": {
+        "prior": {
+          "proposals": 8,
+          "matches": 4,
+          "refs": 22,
+          "misses": 18,
+          "unmatched": 4,
+          "reference_precision": 0.5,
+          "reference_recall": 0.18181818181818182,
+          "reference_f1": 0.26666666666666666
+        },
+        "stable": {
+          "proposals": 8,
+          "matches": 6,
+          "refs": 22,
+          "misses": 16,
+          "unmatched": 2,
+          "reference_precision": 0.75,
+          "reference_recall": 0.2727272727272727,
+          "reference_f1": 0.4
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.03365
+    },
+    "earlier_contextual_3": {
+      "frames": 3,
+      "no_visible_reference_frames": 0,
+      "arms": {
+        "prior": {
+          "proposals": 16,
+          "matches": 4,
+          "refs": 24,
+          "misses": 20,
+          "unmatched": 12,
+          "reference_precision": 0.25,
+          "reference_recall": 0.16666666666666666,
+          "reference_f1": 0.2
+        },
+        "stable": {
+          "proposals": 16,
+          "matches": 6,
+          "refs": 24,
+          "misses": 18,
+          "unmatched": 10,
+          "reference_precision": 0.375,
+          "reference_recall": 0.25,
+          "reference_f1": 0.3
+        }
+      },
+      "stable_geometry_only_incremental_p95_ms": 0.035803
+    }
+  }
+}

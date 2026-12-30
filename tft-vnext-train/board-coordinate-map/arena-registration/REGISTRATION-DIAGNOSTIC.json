@@ -1,0 +1,190 @@
+{
+  "schema_version": "arena-registration-diagnostic/0.1.0",
+  "scope": "predeclared source-local template registration only",
+  "positive_queries": 7,
+  "positive_registered": 7,
+  "unrelated_negative_queries": 2,
+  "unrelated_negative_registered": 0,
+  "position_claims_admitted": 0,
+  "cases": [
+    {
+      "scope": "real gameplay derived; only four already designated earlier development stills",
+      "diagnostics": [
+        {
+          "relation": "same_source_family",
+          "frame_size": [
+            1000,
+            525
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 10,
+          "matched_withheld": 6,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 7.832102143740585e-14,
+          "max_grid_shift_from_resize_reference_px": 1.2710574864626038e-13,
+          "warm_median_ms": 15.608491,
+          "warm_p95_ms": 20.413314749999998
+        },
+        {
+          "relation": "same_source_family",
+          "frame_size": [
+            1000,
+            525
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 10,
+          "matched_withheld": 5,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 0.14631132620640877,
+          "max_grid_shift_from_resize_reference_px": 0.3375965569993804,
+          "warm_median_ms": 14.758321500000001,
+          "warm_p95_ms": 21.5786286
+        },
+        {
+          "relation": "same_source_family",
+          "frame_size": [
+            1000,
+            525
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 9,
+          "matched_withheld": 6,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 2.667612500686279e-13,
+          "max_grid_shift_from_resize_reference_px": 2.2737367544323206e-13,
+          "warm_median_ms": 13.1139845,
+          "warm_p95_ms": 14.853961699999996
+        },
+        {
+          "relation": "same_source_family",
+          "frame_size": [
+            1000,
+            525
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 10,
+          "matched_withheld": 4,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 8.709584642567778e-14,
+          "max_grid_shift_from_resize_reference_px": 1.2710574864626038e-13,
+          "warm_median_ms": 13.273917,
+          "warm_p95_ms": 25.530014349999995
+        },
+        {
+          "relation": "unrelated_arena_aspect_matched_negative",
+          "frame_size": [
+            1280,
+            720
+          ],
+          "status": "withheld",
+          "reason": "insufficient distinct confident fit and withheld scene landmarks",
+          "matched_fit": 0,
+          "matched_withheld": 0,
+          "projected_board_cells": 0,
+          "projected_bench": 0,
+          "withheld_rmse_reference_px": null,
+          "max_grid_shift_from_resize_reference_px": null,
+          "warm_median_ms": 25.098105,
+          "warm_p95_ms": 77.65339954999996
+        }
+      ]
+    },
+    {
+      "scope": "separate official staged arena source, low-resolution reference then alternative same-demo views",
+      "diagnostics": [
+        {
+          "relation": "same_source_family",
+          "frame_size": [
+            480,
+            360
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 8,
+          "matched_withheld": 6,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 5.2455188851160274e-14,
+          "max_grid_shift_from_resize_reference_px": 6.355287432313019e-14,
+          "warm_median_ms": 7.0475555,
+          "warm_p95_ms": 24.486031799999996
+        },
+        {
+          "relation": "same_source_family",
+          "frame_size": [
+            480,
+            360
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 8,
+          "matched_withheld": 6,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 5.2455188851160274e-14,
+          "max_grid_shift_from_resize_reference_px": 6.355287432313019e-14,
+          "warm_median_ms": 11.0220325,
+          "warm_p95_ms": 17.12184509999999
+        },
+        {
+          "relation": "same_source_family_other_resolution",
+          "frame_size": [
+            1280,
+            720
+          ],
+          "status": "registered",
+          "reason": null,
+          "matched_fit": 8,
+          "matched_withheld": 5,
+          "projected_board_cells": 28,
+          "projected_bench": 9,
+          "withheld_rmse_reference_px": 5.710925079657192e-14,
+          "max_grid_shift_from_resize_reference_px": 6.355287432313019e-14,
+          "warm_median_ms": 21.488615,
+          "warm_p95_ms": 57.52385869999999
+        },
+        {
+          "relation": "unrelated_arena_aspect_matched_negative",
+          "frame_size": [
+            1280,
+            720
+          ],
+          "status": "withheld",
+          "reason": "insufficient distinct confident fit and withheld scene landmarks",
+          "matched_fit": 0,
+          "matched_withheld": 0,
+          "projected_board_cells": 0,
+          "projected_bench": 0,
+          "withheld_rmse_reference_px": null,
+          "max_grid_shift_from_resize_reference_px": null,
+          "warm_median_ms": 15.9123985,
+          "warm_p95_ms": 18.304921099999998
+        }
+      ]
+    }
+  ],
+  "timing_boundary": "warm CPU registration, normalized viewport resize, template matching, check fit and geometry assembly; excludes file read/decode, reference extraction/contact detection",
+  "timed_iterations_per_query": 30,
+  "caveats": [
+    "Manually selected landmark templates from two separately calibrated reference images.",
+    "Query frames grouped by the same source and arena, not a held-out match or camera generalization test.",
+    "Withheld matching landmarks check the camera warp, not unshown target hex centers.",
+    "No lock-box Penguin images, timestamps, deployment or unit identity claims."
+  ],
+  "bbox_bridge_smoke": {
+    "scope": "four same-family earlier development previews, untrusted bbox bottom center only, not recognized units or checked hex ground truth",
+    "input_boxes": 45,
+    "with_position_candidates": 45,
+    "reviewed_contacts_admitted": 0,
+    "planning_occupancy_admitted": 0
+  },
+  "generated_tests_passed": 9
+}

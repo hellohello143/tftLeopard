@@ -1,0 +1,35 @@
+{
+  "scope": "Original research, docs, tests and aggregate counts only. No images, per-row sources or binary weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3afa024b44f662a29e53b45f756a88631cfe7c2345ac91d37231191b94224169",
+      "bytes": 1459
+    },
+    {
+      "path": "stable.py",
+      "sha256": "cbe41189512567d9a39b8f77b467c1de11872f0d560a9fed540b4acaf8cb2f97",
+      "bytes": 1477
+    },
+    {
+      "path": "evaluate_stable.py",
+      "sha256": "e5e525769b51d0e325fdda4d88514ac545ee171baa31528ece4860ccbdf84cdf",
+      "bytes": 4908
+    },
+    {
+      "path": "test_stable.py",
+      "sha256": "b48ccc151486aac9ef2bd8ed46fe3b1c5b737113ebc9242708281c0e09f645fb",
+      "bytes": 833
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "c0a5ddb986b2c51ecbe8fe5665ecc3e12074bae1ee808deba5c2164722f7015b",
+      "bytes": 6045
+    },
+    {
+      "path": "public/korean-extension.json",
+      "sha256": "e4796227e91a55708e4705e175cc2c60d0c3fd8d59a879f55616915250bef543",
+      "bytes": 6842
+    }
+  ]
+}
