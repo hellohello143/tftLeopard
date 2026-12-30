@@ -1,0 +1,5 @@
+{
+ "scope":"Experimental automatic standard right-side detail-panel geometry proposal, exact native 1280×720 or 640×360. No verified panel presence, name, ownership, star rank or capture patch. Explicit non-full viewport unsupported. Separate from manual-panel-gated star cue; do not feed automatic proposals as reviewed panel evidence.",
+ "rule":"Fixed canonical right-panel profile with HP row y251–266 and mana row y267–281, x1121–1279. Long contiguous green and blue pixel runs relative to expected width, threshold 28% HP and 12% mana; dark body region y293–520 ratio≥.32. Unknown otherwise. Alternate layouts, zero bars, occlusion or other UI can fail. No fit to new sources.",
+ "validation":"Previously used named-panel 1280 resolution pairs and Phoenixaa source plus earlier standard-shop development images without detail panels only. Repeated source diagnostics not new independent accuracy. Do not inspect held Shaunz/mecmeno/Toon for tuning; actual future scoring requires separate source review."
+}

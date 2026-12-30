@@ -1,0 +1,22 @@
+{
+  "source_stills": 1,
+  "native_size": [
+    1280,
+    720
+  ],
+  "atlas_literal_known_and_reviewed_geometry_claims": 2,
+  "known_canonical_unit_or_item_holder_claims": 0,
+  "reviewed_source_selection_edges": 1,
+  "reviewed_icon_group_edges": 0,
+  "reviewed_visible_panel_star_pips": 1,
+  "visible_panel_item_icons_reviewed_count": 0,
+  "visible_panel_item_slot_squares_reviewed_count": 3,
+  "body_item_group_status": "unknown",
+  "reviewed_contact_disagreement_px": 9.22,
+  "conservative_contact_radius_px": 12,
+  "display_region_status": "reviewed_source_display_region_only",
+  "display_region_kind": "near_bench_display_strip",
+  "view_role": "unknown",
+  "trusted_automatic_identity_assignments": 0,
+  "scope": "One source-local manual two-reviewer selected bench display body; literal Gragas panel text, one visible header pip, three visible empty panel slots/zero carried panel icon pixels. No inferred unit tier/equipment, body item group remains unknown. Near-bench rectangle and root contact reviewed; independent contact disagreement explicitly expanded with conservative (not calibrated) radius, entirely inside display strip. No deployment/slot or player ownership. Source coaching/observer context noted; typed view role unknown (no camera/owner verification). Exact capture patch/PTS unverified. No automatic selection/identity or source rows published."
+}

@@ -1,0 +1,36 @@
+{
+  "source_stills": 1,
+  "native_size": [
+    1280,
+    720
+  ],
+  "strict_and_broad_same_source": true,
+  "panel_review_manifest_sha256": "f3c6abcf55cf32ac6264d339187f77d1eed92fc83fc0cdffb806a93007dd7a09",
+  "competitor_review_manifest_sha256": "aab37eab090a61912bac504fc7a191dd17bb22e1fdc12839280089d859a04c7e",
+  "results": {
+    "strict_plausible": {
+      "competitor_count": 4,
+      "observed_contacts": 2,
+      "target_overlap_mapped": true,
+      "target_shape_rank": 1,
+      "spatial_shortlist_count": 0,
+      "target_agreement": 0,
+      "target_disagreement": 0,
+      "unknown_spatial_output": true,
+      "warm_frame_competitor_ms": 139.044271
+    },
+    "broad_with_contaminants": {
+      "competitor_count": 8,
+      "observed_contacts": 2,
+      "target_overlap_mapped": true,
+      "target_shape_rank": 1,
+      "spatial_shortlist_count": 0,
+      "target_agreement": 0,
+      "target_disagreement": 0,
+      "unknown_spatial_output": true,
+      "warm_frame_competitor_ms": 107.976725
+    }
+  },
+  "trusted_identity_assignments": 0,
+  "scope": "Independent reviewer-proposed whole field/bench competitors with partial visibility and mostly uncertain contact estimates, strict plausible actors and broad distractors separately. Direct reviewed cyan outline-selected display body mapped to competitor by pre-inference unique IoU overlap; no competitor coords changed. Frozen original ring-shape cue; shape may not represent cyan outline. No automatic selected association, owner, deployment or canonical identity. Same one source, no independent increase for sensitivity run. No tuning or per-row output."
+}

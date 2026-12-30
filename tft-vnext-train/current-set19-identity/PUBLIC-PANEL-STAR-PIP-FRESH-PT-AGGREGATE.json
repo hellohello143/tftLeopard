@@ -1,0 +1,16 @@
+{
+  "source_stills": 2,
+  "source_groups": 2,
+  "visible_positive": 2,
+  "explicit_visible_blank": 0,
+  "hidden_or_unclear": 0,
+  "correct_positive_candidate_counts": 0,
+  "wrong_positive_candidates": 0,
+  "withheld_positive": 2,
+  "blank_false_candidates": 0,
+  "unscorable_hidden_candidates": 0,
+  "warm_candidate_p95_ms": 6.2786078000000005,
+  "review_manifest_sha256": "6a204ecac3b2750d1f8e744806056be40c0772f4992ed941689a56d6c5129712",
+  "trusted_counts": 0,
+  "scope": "Exact-source reviewed panel geometry and independent visible-glyph labels; no automatic panel detection. Positive glyph count candidate only, explicit blank not unit tier zero, hidden/unclear not negatives. No patch/identity/ownership, no trusted star count. No thresholds changed or per-row data exported."
+}

@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "previous_visible_panel": {
+      "frames": 4,
+      "unconfirmed_proposals": 1
+    },
+    "previous_no_standard_panel": {
+      "frames": 4,
+      "unconfirmed_proposals": 0
+    }
+  },
+  "p95_ms_including_file_hash": 8.271975199999998,
+  "verified_panel_claims": 0,
+  "scope": "Already used development and repeated resolution sources, no new independent footage. Standard-panel proposal only; positive prior visible detail header, negative prior nonpanel/damage-chart/overlay context. No verified panel presence and no star inference. No prior holdout rerun for tuning, no per-source raw predictions exported."
+}

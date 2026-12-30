@@ -1,0 +1,7 @@
+SELECTED-PANEL-LITERAL-REPORT.md
+SELECTED-PANEL-LITERAL-FREEZE.json
+selected_panel_literal_candidate.py
+test_selected_panel_literal_candidate.py
+selected_panel_literal_dev.py
+PUBLIC-SELECTED-PANEL-LITERAL-DEV-AGGREGATE.json
+evaluate_selected_panel_literal.py

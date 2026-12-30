@@ -1,0 +1,10 @@
+{
+  "source_stills": 4,
+  "literal_exact": 3,
+  "literal_nonmatching": 1,
+  "literal_withheld": 0,
+  "corroborated_reference_candidates": 3,
+  "warm_candidate_p95_ms": 32.10550515,
+  "trusted_identity_assignments": 0,
+  "scope": "Previously used selected-panel source stills only, repeated high-resolution body diagnostics and reviewed Phoenixaa; no independent new panel accuracy. Exact source-local panel/portrait candidate agreement, no canonical identity, body link or sell cost inference. Source rows and OCR text not exported."
+}

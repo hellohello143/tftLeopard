@@ -1,0 +1,57 @@
+{
+  "scope": "Prior 14 readable-stage dev/staged frames; four generated edited hidden-stage distractors per frame (56 correlated controls). Fake text/bar only; not real hidden gameplay. Base policy unchanged, potential false candidate from new fallback counted separately.",
+  "code_sha256": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+  "counts": {
+    "live_dev/distant_unrelated_text/base": {
+      "withheld": 8
+    },
+    "live_dev/distant_unrelated_text/fallback": {
+      "withheld": 8
+    },
+    "live_dev/old_location_unrelated_text/base": {
+      "withheld": 8
+    },
+    "live_dev/old_location_unrelated_text/fallback": {
+      "withheld": 8
+    },
+    "live_dev/synthetic_progress_like_world_bar/base": {
+      "withheld": 8
+    },
+    "live_dev/synthetic_progress_like_world_bar/fallback": {
+      "withheld": 8
+    },
+    "live_dev/no_track_unrelated_text/base": {
+      "withheld": 8
+    },
+    "live_dev/no_track_unrelated_text/fallback": {
+      "withheld": 8
+    },
+    "staged/distant_unrelated_text/base": {
+      "withheld": 6
+    },
+    "staged/distant_unrelated_text/fallback": {
+      "withheld": 6
+    },
+    "staged/old_location_unrelated_text/base": {
+      "withheld": 6
+    },
+    "staged/old_location_unrelated_text/fallback": {
+      "withheld": 6
+    },
+    "staged/synthetic_progress_like_world_bar/base": {
+      "withheld": 6
+    },
+    "staged/synthetic_progress_like_world_bar/fallback": {
+      "withheld": 6
+    },
+    "staged/no_track_unrelated_text/base": {
+      "withheld": 6
+    },
+    "staged/no_track_unrelated_text/fallback": {
+      "withheld": 6
+    }
+  },
+  "incremental": {
+    "unchanged_or_no_extra_false": 56
+  }
+}

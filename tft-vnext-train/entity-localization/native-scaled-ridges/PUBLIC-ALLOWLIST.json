@@ -1,0 +1,45 @@
+{
+  "scope": "Original code, generated tests and aggregate only. No private screenshots, body/contact annotations, downloadable model or binary included. Requires sibling frozen ridge source.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "32e545e7b0b9af45596f9ca83c2251a35e89d9536a390ca04a0b0247c9310daf",
+      "bytes": 2797
+    },
+    {
+      "path": "native_ridge.py",
+      "sha256": "04bad3856d467a6561ab70257dacdf4a700e57b0429f9160686e86dedc16a421",
+      "bytes": 2540
+    },
+    {
+      "path": "evaluate_native.py",
+      "sha256": "7b208919ca414623ca83825a5a504e7d687a8372ae71dae9bcc617c3a6c17333",
+      "bytes": 4300
+    },
+    {
+      "path": "highres_frame.py",
+      "sha256": "04a0e5d45f3a2587427a163f2f85e0c7d069828c6ada9ad59bc461ffa6ef5ce4",
+      "bytes": 2456
+    },
+    {
+      "path": "test_native_scaled.py",
+      "sha256": "10ab0d512841c48c296be15a84689b5576b7dc9f2edb59f50c4b500e79db6434",
+      "bytes": 1459
+    },
+    {
+      "path": "benchmark_cli.py",
+      "sha256": "bca0133210c52036b14cb14319c34909e42ba20f7f8cffe4f3ff6a7be2dc87ee",
+      "bytes": 1792
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "24b7d3c697906132d8fa9ebb7dabd9864cc8e35700360667f3fd939baef2def3",
+      "bytes": 2825
+    },
+    {
+      "path": "public/cli-smoke.json",
+      "sha256": "e8b3978e613a63d3ecddd1c7fab17de02f1692e346630207aeeb3a9eb03fde25",
+      "bytes": 620
+    }
+  ]
+}

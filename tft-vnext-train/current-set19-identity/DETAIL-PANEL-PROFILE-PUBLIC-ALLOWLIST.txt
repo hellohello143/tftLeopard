@@ -1,0 +1,4 @@
+DETAIL-PANEL-PROFILE-FREEZE.json
+detail_panel_profile_candidate.py
+test_detail_panel_profile_candidate.py
+PUBLIC-DETAIL-PANEL-PROFILE-DEV-AGGREGATE.json

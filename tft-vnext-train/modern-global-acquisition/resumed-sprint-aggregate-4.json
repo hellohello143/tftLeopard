@@ -1,0 +1,21 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 61,
+  "additional_new_distinct_scenes": 5,
+  "distinct_scenes_total": 66,
+  "saved_file_variants_total": 73,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 28,
+    "640x360": 37,
+    "2560x1440": 1
+  },
+  "same_scene_resolution_upgrades": 7,
+  "total_bytes_all_saved_variants": 10452275,
+  "additional_scene_evidence": [
+    "two Portuguese selected detail panels, one visible header pip each",
+    "Spanish crafted-item tooltip with displayed owner footer",
+    "2560 English component tooltip and damage list, own level partly occluded",
+    "640 clipped selected detail panel showing three header pips and three occupied item icon slots; body link unclear"
+  ],
+  "note": "New source groups verified by exact original still hash, no per-source rows or media published. Clip listing attribution not proven actual in-game player or PTS."
+}

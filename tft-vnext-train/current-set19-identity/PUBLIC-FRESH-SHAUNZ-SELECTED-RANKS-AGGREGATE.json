@@ -1,0 +1,26 @@
+{
+  "source_stills": 1,
+  "native_source_size": [
+    1280,
+    720
+  ],
+  "native_body_crop_size": [
+    69,
+    73
+  ],
+  "native_panel_crop_size": [
+    160,
+    94
+  ],
+  "reference_classes": 94,
+  "printed_panel_name": "Gragas",
+  "body_rank": 1,
+  "panel_rank": 1,
+  "frozen_panel_would_admit": true,
+  "frozen_panel_correct_gate": true,
+  "warm_body_ms": 111.648634,
+  "warm_panel_ms": 1.590081,
+  "frozen_manifest_sha256": "ee8fb0ac5ca0f9f7b5cefda307f1b4eac923111dac52196618a5a62c35028df2",
+  "trusted_identity_assignments": 0,
+  "scope": "New original native 1280 source preview, independently reviewed literal printed panel name and direct cyan-outline bench display selected body. Exact root body crop, visually frozen existing panel portrait profile; no competing crop selection. Coaching Double Up source, no actual deployment, player ownership, capture patch or PTS. Original model/reference art matcher and thresholds unchanged. n=1 diagnosis not full-game or automatic board identity."
+}

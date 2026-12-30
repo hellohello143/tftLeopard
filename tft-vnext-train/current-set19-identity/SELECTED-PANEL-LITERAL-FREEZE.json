@@ -1,0 +1,5 @@
+{
+ "scope":"Reviewed selected-detail-panel existence/geometry only; fixed standard source-native 640×360 or 1280×720 profile. Literal text/portrait review candidates, not body association or verified identity. Latin exact en/fr/es/pt/de aliases only; no fuzzy normalization/variant guessing. Unsupported locale preserves portrait candidate and literal null.",
+ "rule":"Full panel art strip canonical [1120,136,1280,230], printed-name row [1122,231,1246,250] excluding right price token, scale only coordinates for exact native size. Reviewed outer panel must align within small fixed tolerances. Persistent existing complete-line Tesseract English OCR; exact normalized locale alias uniquely maps and unchanged original art threshold must agree. Ambiguous printed variants remain unknown even with art hit. No canonical/body identity, owner, patch or timeline.",
+ "validation":"Previously scored high-resolution named-panel development sources only, same screenshot evidence not independent. Future genuinely new selected portrait sources frozen beforehand; no test tuning. Literal OCR candidate text stays private. Panel sell-cost/price not inferred."
+}

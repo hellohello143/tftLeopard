@@ -1,0 +1,18 @@
+{
+  "scope": "Complete local file read -> SHA -> decode -> body geometry -> source-coordinate candidate JSON serialization across the 12 prior reviewed 1280 stills. Paired interleaved calls, 4 postwarm each arm/frame, not OCR/identity/cell accuracy or qualified FPS. Full emitted records deterministic per source; no private rows exported.",
+  "frames": 12,
+  "arms": {
+    "halfscale": {
+      "candidates": 96,
+      "timed_calls": 48,
+      "p50_ms": 40.86,
+      "p95_ms": 70.47
+    },
+    "native_scale": {
+      "candidates": 96,
+      "timed_calls": 48,
+      "p50_ms": 102.01,
+      "p95_ms": 166.95
+    }
+  }
+}

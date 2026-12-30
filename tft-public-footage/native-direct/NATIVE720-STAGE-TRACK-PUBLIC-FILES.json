@@ -1,0 +1,60 @@
+{
+  "scope": "Original source, generated tests, docs and prior-development aggregate including rejected prototypes and negative failures; no private source rows/media/weights; no promotion.",
+  "files": [
+    {
+      "path": "NATIVE720-STAGE-TRACK-RESEARCH.md",
+      "bytes": 4452,
+      "sha256": "3344f9e22114471e3de47265d1d5487e9df8d09a3d09a4b3a7aa4d4d3cfba359"
+    },
+    {
+      "path": "native720_stage_track_fallback.py",
+      "bytes": 6419,
+      "sha256": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c"
+    },
+    {
+      "path": "native720_stage_track_v1_frozen.py",
+      "bytes": 4540,
+      "sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c"
+    },
+    {
+      "path": "native720_stage_track_v2_unpromoted.py",
+      "bytes": 4554,
+      "sha256": "0cc637c89fcb940125c381f9b8e7d4ab3f77f7ad93c74d86a79b9ea156a84189"
+    },
+    {
+      "path": "eval_native720_stage_track_dev.py",
+      "bytes": 2334,
+      "sha256": "24740ffd547ea9adff6355e0841f4b1ecd4e6befdc5abcc93dbbcdda212f1356"
+    },
+    {
+      "path": "eval_native720_stage_track_negatives.py",
+      "bytes": 2249,
+      "sha256": "76f7d695e8a6ded5a05b74740210746293b9a0d995738583340fc380b66a9c45"
+    },
+    {
+      "path": "test_native720_stage_track.py",
+      "bytes": 2194,
+      "sha256": "1351aa4d303c36be0d595094f077486000098f69de394170689f2f1bc100c3d3"
+    },
+    {
+      "path": "native720-stage-track-dev-aggregate.json",
+      "bytes": 5318,
+      "sha256": "b5758198589822e03bcc279995733aa408a2abe2dd7e9d98c31cd78d351d125e"
+    },
+    {
+      "path": "native720-stage-track-negative-v2-aggregate.json",
+      "bytes": 1751,
+      "sha256": "41b3eee52a8ed248a1f0efaf893947d6e3e11f490b8d5592eaefd9e4d21b1155"
+    },
+    {
+      "path": "native720-stage-track-v3-dev-aggregate.json",
+      "bytes": 5300,
+      "sha256": "56e374b635e6961cb341ce89b6d02412d5b1f9e2b8ece4b612511640e6ac1879"
+    },
+    {
+      "path": "native720-stage-track-negative-v3-aggregate.json",
+      "bytes": 1693,
+      "sha256": "0d2ebdb546b816029a0413a91f43d767e3f334dd8ac42486fb0f3658ab9e6e9e"
+    }
+  ]
+}

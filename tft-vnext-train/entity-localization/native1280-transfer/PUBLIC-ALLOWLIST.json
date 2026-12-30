@@ -1,0 +1,25 @@
+{
+  "scope": "Original aggregate-only evaluation code, generated tests and aggregate results. No source pixels, geometry/identity reference rows, private weights or binaries.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "6beb261d533cd83ef0d36fd46b51aea8484a1906e3915ef7b6b7ae18804092c8",
+      "bytes": 2334
+    },
+    {
+      "path": "transfer.py",
+      "sha256": "a5a629c2d9a4ffd72a761d6a59f14c1025fb34741f6e8c9f8491be37152adb3f",
+      "bytes": 5219
+    },
+    {
+      "path": "test_transfer.py",
+      "sha256": "eb480a64bf3823314c8eb17b31149b2fe3eb2b455254fc2931581cbb9d8fd4f3",
+      "bytes": 423
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "8da8d6801f02796e01bfa8d96ef96dc110a8a4e5d6a3659c7cf06c7269e891be",
+      "bytes": 7736
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "scope": "Previously designated nine live-dev and sixteen staged 1280 sources. Artificial translations of full top HUD strip and erased-stage controls, not additional actual matches or natural hidden scenes. New fallback only for base withheld. Original V3.8 code unchanged. All prior prospectively scored source cohorts untouched.",
+  "code_sha256": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+  "track_presence": {
+    "live_dev_visible_track_found": 7,
+    "live_dev_visible_total": 8,
+    "staged_visible_track_found": 6,
+    "staged_visible_total": 6
+  },
+  "counts": {
+    "live_dev/ordinary/v38": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/ordinary/track_fallback": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/left_shift/v38": {
+      "correct": 3,
+      "abstain": 5
+    },
+    "live_dev/left_shift/track_fallback": {
+      "correct": 6,
+      "abstain": 2
+    },
+    "live_dev/right_shift/v38": {
+      "abstain": 8
+    },
+    "live_dev/right_shift/track_fallback": {
+      "correct": 6,
+      "abstain": 2
+    },
+    "live_dev/low_shift/v38": {
+      "abstain": 6,
+      "correct": 2
+    },
+    "live_dev/low_shift/track_fallback": {
+      "correct": 7,
+      "abstain": 1
+    },
+    "live_dev/stage_erased/v38": {
+      "hidden_withheld": 8
+    },
+    "live_dev/stage_erased/track_fallback": {
+      "hidden_withheld": 8
+    },
+    "live_dev/shifted_stage_erased/v38": {
+      "hidden_withheld": 8
+    },
+    "live_dev/shifted_stage_erased/track_fallback": {
+      "hidden_withheld": 8
+    },
+    "staged/ordinary/v38": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/ordinary/track_fallback": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/left_shift/v38": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "staged/left_shift/track_fallback": {
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/right_shift/v38": {
+      "abstain": 6
+    },
+    "staged/right_shift/track_fallback": {
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/low_shift/v38": {
+      "correct": 1,
+      "abstain": 5
+    },
+    "staged/low_shift/track_fallback": {
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/stage_erased/v38": {
+      "hidden_withheld": 6
+    },
+    "staged/stage_erased/track_fallback": {
+      "hidden_withheld": 6
+    },
+    "staged/shifted_stage_erased/v38": {
+      "hidden_withheld": 6
+    },
+    "staged/shifted_stage_erased/track_fallback": {
+      "hidden_withheld": 6
+    }
+  },
+  "full_call_ms": {
+    "live_dev/ordinary/v38": {
+      "n": 9,
+      "p50": 32.503,
+      "p95_nearest_rank": 129.341
+    },
+    "live_dev/ordinary/track_fallback": {
+      "n": 9,
+      "p50": 47.033,
+      "p95_nearest_rank": 82.057
+    },
+    "live_dev/left_shift/v38": {
+      "n": 8,
+      "p50": 19.627,
+      "p95_nearest_rank": 59.785
+    },
+    "live_dev/left_shift/track_fallback": {
+      "n": 8,
+      "p50": 28.865,
+      "p95_nearest_rank": 69.944
+    },
+    "live_dev/right_shift/v38": {
+      "n": 8,
+      "p50": 21.144,
+      "p95_nearest_rank": 44.605
+    },
+    "live_dev/right_shift/track_fallback": {
+      "n": 8,
+      "p50": 48.583,
+      "p95_nearest_rank": 87.104
+    },
+    "live_dev/low_shift/v38": {
+      "n": 8,
+      "p50": 18.471,
+      "p95_nearest_rank": 43.4
+    },
+    "live_dev/low_shift/track_fallback": {
+      "n": 8,
+      "p50": 44.979,
+      "p95_nearest_rank": 58.904
+    },
+    "live_dev/stage_erased/v38": {
+      "n": 8,
+      "p50": 22.787,
+      "p95_nearest_rank": 47.471
+    },
+    "live_dev/stage_erased/track_fallback": {
+      "n": 8,
+      "p50": 29.64,
+      "p95_nearest_rank": 66.424
+    },
+    "live_dev/shifted_stage_erased/v38": {
+      "n": 8,
+      "p50": 19.614,
+      "p95_nearest_rank": 48.362
+    },
+    "live_dev/shifted_stage_erased/track_fallback": {
+      "n": 8,
+      "p50": 28.268,
+      "p95_nearest_rank": 60.843
+    },
+    "staged/ordinary/v38": {
+      "n": 16,
+      "p50": 16.824,
+      "p95_nearest_rank": 93.06
+    },
+    "staged/ordinary/track_fallback": {
+      "n": 16,
+      "p50": 24.353,
+      "p95_nearest_rank": 72.979
+    },
+    "staged/left_shift/v38": {
+      "n": 6,
+      "p50": 52.98,
+      "p95_nearest_rank": 92.514
+    },
+    "staged/left_shift/track_fallback": {
+      "n": 6,
+      "p50": 70.703,
+      "p95_nearest_rank": 100.093
+    },
+    "staged/right_shift/v38": {
+      "n": 6,
+      "p50": 53.675,
+      "p95_nearest_rank": 89.452
+    },
+    "staged/right_shift/track_fallback": {
+      "n": 6,
+      "p50": 100.6,
+      "p95_nearest_rank": 103.362
+    },
+    "staged/low_shift/v38": {
+      "n": 6,
+      "p50": 64.678,
+      "p95_nearest_rank": 94.904
+    },
+    "staged/low_shift/track_fallback": {
+      "n": 6,
+      "p50": 105.779,
+      "p95_nearest_rank": 141.856
+    },
+    "staged/stage_erased/v38": {
+      "n": 6,
+      "p50": 62.905,
+      "p95_nearest_rank": 65.632
+    },
+    "staged/stage_erased/track_fallback": {
+      "n": 6,
+      "p50": 76.243,
+      "p95_nearest_rank": 84.65
+    },
+    "staged/shifted_stage_erased/v38": {
+      "n": 6,
+      "p50": 54.392,
+      "p95_nearest_rank": 59.676
+    },
+    "staged/shifted_stage_erased/track_fallback": {
+      "n": 6,
+      "p50": 59.443,
+      "p95_nearest_rank": 73.398
+    }
+  }
+}

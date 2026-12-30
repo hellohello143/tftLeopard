@@ -1,0 +1,15 @@
+{
+  "scope": "Separate Portuguese native source forward-two aggregate/doc supplement only; prior frozen replay code used, no private rows/media/weights.",
+  "files": [
+    {
+      "path": "NATIVE720-STAGE-TRACK-PT-FORWARD2.md",
+      "bytes": 1497,
+      "sha256": "10705a3f3e8326430612f0787bf3637a4427588e2b9738096c809b4387683902"
+    },
+    {
+      "path": "native720-stage-track-pt-forward2-aggregate.json",
+      "bytes": 3390,
+      "sha256": "52bd58134ab1f166535ac1471e65ae3bddb54aaf9db38d38f64edb68d5ae6f3b"
+    }
+  ]
+}

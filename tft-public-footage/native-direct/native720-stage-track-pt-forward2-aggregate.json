@@ -1,0 +1,116 @@
+{
+  "scope": "Prospectively released actual 1280x720 public static previews; source-only dual manual-agent consensus manifests pinned and provided explicitly. No prior scored cohort rerun, no retune. Source capture-native/patch not established. Stage-track only attempts fallback on prior withheld stage, economy output exactly preserved. All readable fields, explicit hidden and separately unscored reference cases counted. Ten alternating warmed decoded full-frame calls per source/policy, no disk decode. Not representative promotion gate.",
+  "consensus_sha256": [
+    "19fba8e6a82a97328d6cbbacf3b7cf9f9bcd4721932110dff22a5c6d3420a9bc"
+  ],
+  "code_pins": {
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "stage_crosscheck_predictor.py": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "91b3a4d40d42edf026ee44d98cf66f77771b7777f3323404f5576928aa11ae61",
+  "source_count": 2,
+  "creator_count": 2,
+  "creator_sizes": {
+    "creator_2": 1,
+    "creator_1": 1
+  },
+  "reference_visibility": {
+    "readable": 6
+  },
+  "audit": {
+    "economy_field_exact": 4,
+    "existing_stage_preserved_exact": 2
+  },
+  "models": {
+    "v38": {
+      "counts": {
+        "correct": 5,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 2
+        },
+        "lobby.level": {
+          "abstain": 1,
+          "correct": 1
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_1": {
+          "correct": 3
+        }
+      },
+      "by_consensus_group": {
+        "consensus_1": {
+          "correct": 5,
+          "abstain": 1
+        }
+      },
+      "attempted_regions_first_pass": {
+        "phase.round_raw_attempted_regions": 7,
+        "lobby.level_attempted_regions": 2,
+        "economy.gold_attempted_regions": 3
+      },
+      "warm_full_frame_ms": {
+        "n": 20,
+        "p50": 81.296,
+        "p95_nearest_rank": 151.347
+      }
+    },
+    "stage_track": {
+      "counts": {
+        "correct": 5,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 2
+        },
+        "lobby.level": {
+          "abstain": 1,
+          "correct": 1
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_1": {
+          "correct": 3
+        }
+      },
+      "by_consensus_group": {
+        "consensus_1": {
+          "correct": 5,
+          "abstain": 1
+        }
+      },
+      "attempted_regions_first_pass": {
+        "phase.round_raw_attempted_regions": 7,
+        "lobby.level_attempted_regions": 2,
+        "economy.gold_attempted_regions": 3
+      },
+      "warm_full_frame_ms": {
+        "n": 20,
+        "p50": 91.504,
+        "p95_nearest_rank": 127.199
+      }
+    }
+  },
+  "accuracy_gate": false
+}

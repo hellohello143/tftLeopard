@@ -1,0 +1,17 @@
+# Reviewed selected-body display-region companion
+
+Source-local optional metadata only. Existing Atlas selected detail-panel graph must already contain independently reviewed direct local body association. The companion requires exact source SHA, matching native raster, two-reviewer observed contact and reviewed display-region rectangle. The uncertainty disc must lie fully inside the reviewed region, and the contact must correspond to the previously reviewed body box. Estimated/hidden/contact near edge or unresolved geometry remains unknown. This is solely a visually reviewed near-bench/far-bench/field display-region relation; does not identify board ownership, deployed unit, bench slot number, exact patch, canonical identity, timestamp, or game. Independently reviewed visible observer/scout/own/staged camera context can be represented, otherwise unknown. Coaching/video metadata alone cannot verify view role.
+
+Four generated contract tests passed: direct display-only association, estimated/uncertain or outside contact withheld, unreviewed view stays unknown, injected owner or wrong raster SHA rejected. No actual source performance claim; future independently reviewed location data may be exported locally. Existing Atlas schema and selected graph unchanged. No private rows or media included.
+
+## Actual reviewed Shaunz source integration
+
+One independently reviewed 1280×720 source, Double Up coaching/observer context, but typed view role unknown because camera ownership not proven. Literal printed panel name + root reviewed body bbox are 2 known manual Atlas observations, zero known canonical item/unit/holder facts. One direct reviewed selection edge. One visible header star-shaped pip, three visible empty panel item slot squares (zero visible carried item icons), body item group unknown and no reviewed icon-group correspondence. No unit tier/equipment inference.
+
+Two reviewers' contact points differ by 9.22px. Root reviewed point retained with conservative, uncalibrated radius 12px (ceil disagreement plus 2 pixels), fully inside reviewed near-bench display rectangle, with same body boundary checked. Companion records reviewed source display region only; no deployment, board owner, bench slot, canonical identity or timeline. Exact source/body crop SHA verified, source-local Atlas/graph private; aggregate PUBLIC-SHAUNZ-SELECTED-DISPLAY-EVIDENCE-AGGREGATE.json.
+
+## Separate frozen selected-body and panel art diagnostics
+
+Same reviewed source: original frozen DINO body candidate ranked directly printed Gragas first of 94, unchanged reference art full standard portrait also first and passes frozen gate. Native root body 69×73; visually verified same standard full 160×94 panel profile before scoring. Warm crop comparison 111.65ms body / 1.59ms panel. No automatic ID, deployment, camera owner or temporal claim. n=1. See PUBLIC-FRESH-SHAUNZ-SELECTED-RANKS-AGGREGATE.json.
+
+Frozen original ring shape cue on independent competitor review: target mapped uniquely by pre-inference bbox overlap and ranked first in both strict four plausible bodies and sensitivity eight including props/avatar/effect; both withheld, no candidate disagreement. Only two explicit observed contacts, others uncertain estimates. Cyan outline is not necessarily circular ring. No new independent sample from sensitivity run; no tuning. See PUBLIC-SHAUNZ-RING-CONTEXT-AGGREGATE.json. No automatic association; manual cyan outline selection remains the only reviewed link.
