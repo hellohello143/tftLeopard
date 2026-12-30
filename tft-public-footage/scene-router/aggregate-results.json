@@ -1,0 +1,248 @@
+{
+  "source_class": "original procedural footage-like shapes, not TFT",
+  "test_seed_range": [
+    300000,
+    300239
+  ],
+  "fixed_probe_threshold": 0.7,
+  "test": {
+    "board_shop": {
+      "n": 40,
+      "synthetic_correct": 40,
+      "synthetic_wrong": 0,
+      "synthetic_confident_correct": 26,
+      "synthetic_confident_wrong": 0,
+      "synthetic_abstain_at_point7": 14,
+      "historical_router_accepted": 0,
+      "historical_router_false_accept_on_unsupported": 0
+    },
+    "board_no_shop": {
+      "n": 40,
+      "synthetic_correct": 40,
+      "synthetic_wrong": 0,
+      "synthetic_confident_correct": 22,
+      "synthetic_confident_wrong": 0,
+      "synthetic_abstain_at_point7": 18,
+      "historical_router_accepted": 0,
+      "historical_router_false_accept_on_unsupported": 0
+    },
+    "choice_overlay": {
+      "n": 40,
+      "synthetic_correct": 40,
+      "synthetic_wrong": 0,
+      "synthetic_confident_correct": 32,
+      "synthetic_confident_wrong": 0,
+      "synthetic_abstain_at_point7": 8,
+      "historical_router_accepted": 0,
+      "historical_router_false_accept_on_unsupported": 0
+    },
+    "menu": {
+      "n": 40,
+      "synthetic_correct": 40,
+      "synthetic_wrong": 0,
+      "synthetic_confident_correct": 40,
+      "synthetic_confident_wrong": 0,
+      "synthetic_abstain_at_point7": 0,
+      "historical_router_accepted": 0,
+      "historical_router_false_accept_on_unsupported": 0
+    },
+    "loading": {
+      "n": 40,
+      "synthetic_correct": 40,
+      "synthetic_wrong": 0,
+      "synthetic_confident_correct": 38,
+      "synthetic_confident_wrong": 0,
+      "synthetic_abstain_at_point7": 2,
+      "historical_router_accepted": 0,
+      "historical_router_false_accept_on_unsupported": 0
+    },
+    "obstructed_overlay": {
+      "n": 40,
+      "synthetic_correct": 40,
+      "synthetic_wrong": 0,
+      "synthetic_confident_correct": 24,
+      "synthetic_confident_wrong": 0,
+      "synthetic_abstain_at_point7": 16,
+      "historical_router_accepted": 0,
+      "historical_router_false_accept_on_unsupported": 0
+    }
+  },
+  "calibration_summary": {
+    "status": "frozen before test scenes inspected",
+    "weights_sha256": "81e07deb58697e335c409748134f730d48cb25cfffee728e359fee8c037a44ae",
+    "historical_train": {
+      "board_shop": 25,
+      "board_no_shop": 10
+    },
+    "historical_calibration": {
+      "board_shop": 6,
+      "board_no_shop": 1
+    },
+    "calibration_known_correct": 7,
+    "calibration_wrong_plus_synthetic_false_route": 0,
+    "calibration_synthetic_negative": 120,
+    "support_distance_threshold": 0.8393567204475403,
+    "score_threshold": 0.95,
+    "synthetic_train": 600,
+    "synthetic_calibration": 180,
+    "synthetic_train_seed_range": [
+      100000,
+      100599
+    ],
+    "synthetic_calibration_seed_range": [
+      200000,
+      200179
+    ],
+    "coarse_manual_annotation_scope": "bottom card strip visible/not visible, not spectator or exact phase",
+    "field_values_used": false
+  },
+  "historical_heldout": {
+    "all": {
+      "n": 7,
+      "correct": 7,
+      "wrong": 0,
+      "withheld": 0,
+      "synthetic_probe_correct": 7,
+      "synthetic_probe_at_0_7_correct": 0,
+      "synthetic_probe_at_0_7_wrong": 0,
+      "synthetic_probe_at_0_7_abstain": 7
+    },
+    "by_scene": {
+      "board_shop": {
+        "n": 7,
+        "correct": 7,
+        "wrong": 0,
+        "withheld": 0
+      }
+    }
+  },
+  "external_historical": {
+    "all": {
+      "n": 12,
+      "correct": 11,
+      "wrong": 0,
+      "withheld": 1,
+      "synthetic_probe_correct": 10,
+      "synthetic_probe_at_0_7_correct": 0,
+      "synthetic_probe_at_0_7_wrong": 0,
+      "synthetic_probe_at_0_7_abstain": 12
+    },
+    "by_scene": {
+      "board_shop": {
+        "n": 10,
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 1
+      },
+      "board_no_shop": {
+        "n": 2,
+        "correct": 2,
+        "wrong": 0,
+        "withheld": 0
+      }
+    }
+  },
+  "modern_native_resolution_diagnostics": {
+    "all": {
+      "n": 3,
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 3,
+      "synthetic_probe_correct": 2,
+      "synthetic_probe_at_0_7_correct": 0,
+      "synthetic_probe_at_0_7_wrong": 0,
+      "synthetic_probe_at_0_7_abstain": 3
+    },
+    "by_scene": {
+      "board_shop": {
+        "n": 1,
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 1
+      },
+      "board_no_shop": {
+        "n": 1,
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 1
+      },
+      "choice_overlay": {
+        "n": 1,
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 1
+      }
+    }
+  },
+  "modern_note": "Three pinned Copilot README example frames, 1920x1080; source use private noncommercial diagnostics only. All unsupported geometry withheld by production-candidate gate. Synthetic probe top-class is diagnostic and not a route authorization. No independent-game claim.",
+  "ocr_effect_test": {
+    "localizer_only": {
+      "n": 21,
+      "readable": 21,
+      "hidden": 0,
+      "ocr_correct": 20,
+      "ocr_wrong": 0,
+      "ocr_readable_abstain": 1,
+      "hidden_ocr_accept": 0,
+      "hidden_layout_accept": 0
+    },
+    "scene_gate_plus_localizer": {
+      "n": 21,
+      "readable": 21,
+      "hidden": 0,
+      "ocr_correct": 20,
+      "ocr_wrong": 0,
+      "ocr_readable_abstain": 1,
+      "hidden_ocr_accept": 0,
+      "hidden_layout_accept": 0
+    }
+  },
+  "ocr_effect_external": {
+    "localizer_only": {
+      "n": 36,
+      "readable": 32,
+      "hidden": 4,
+      "ocr_correct": 29,
+      "ocr_wrong": 1,
+      "ocr_readable_abstain": 2,
+      "hidden_ocr_accept": 0,
+      "hidden_layout_accept": 0
+    },
+    "scene_gate_plus_localizer": {
+      "n": 36,
+      "readable": 32,
+      "hidden": 4,
+      "ocr_correct": 26,
+      "ocr_wrong": 1,
+      "ocr_readable_abstain": 5,
+      "hidden_ocr_accept": 0,
+      "hidden_layout_accept": 0
+    }
+  },
+  "occlusion_stress": {
+    "center_choice_cards": {
+      "n": 7,
+      "all_withheld": 7,
+      "obscured_field_route_leak": 0,
+      "affected_routes_count": 0
+    },
+    "full_bottom_cover": {
+      "n": 7,
+      "all_withheld": 7,
+      "obscured_field_route_leak": 0,
+      "affected_routes_count": 0
+    },
+    "top_stage_cover": {
+      "n": 7,
+      "all_withheld": 0,
+      "obscured_field_route_leak": 7,
+      "affected_routes_count": 7
+    },
+    "full_screen_loading": {
+      "n": 7,
+      "all_withheld": 7,
+      "obscured_field_route_leak": 0,
+      "affected_routes_count": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status":"preregistered_synthetic_only_no_real_game_accuracy",
+  "task":"Visible OCR outage recovery without emitting missing values; harder overlays, camera discontinuities and timestamp gaps",
+  "train":[["train",130],["train_shift",110],["rich_train",140],["gap_mixed_train",140],["gap_overlay_train",100]],
+  "calibration":[["calibration",44],["rich_shift_cal",55],["gap_mixed_cal",55],["gap_overlay_cal",55]],
+  "prior_frozen_replay":[["rich_test",75],["rich_shift_test",65],["rich_novel_stress",45]],
+  "new_holdout":[["gap_moderate_test",65],["gap_hard_test",75]],
+  "model_comparison":["previous_rich_strict","previous_rich_balanced","expanded_original_rich_strict","expanded_gap_aware_strict","expanded_gap_aware_high"],
+  "training":"fixed HistGradientBoostingClassifier, 85 iterations, 24 leaves, learning rate .10, min leaf70, L2 2.0, no random row early stopping",
+  "gate":{"strict_target_precision_per_field_per_calibration_domain":0.95,"high_target_precision_per_field_per_calibration_domain":0.975,"minimum_accepted_per_field_per_domain":100,"new_hard_desired_coverage":0.20,"required_unsafe_ineligible_or_missing_accepts":0,"unsupported_cause_confirmations":0,"actual_game_release":false},
+  "gap_rule":{"max_bridge_ms":1200,"past_decay_ms":900,"history_ms":2500,"no_emission_when_current_candidate_missing":true,"hard_mask_cut_pov_phase_patch_reset":true},
+  "evaluation":{"normalization":"source-family split, synthetic input only","test_tuning":"none; previous test sets are explicitly replay regressions; new seeds held until weights/gates freeze","bootstrap":"episode group 1000 replicates","slices":["after_visible_ocr_miss","after_cut_or_view_reset","overlay","current_candidate_absent","ineligible_mask","field"],"event_consumer":"preserve existing conservative event evidence brackets; no bridge across missing, hidden or cuts"}
+}

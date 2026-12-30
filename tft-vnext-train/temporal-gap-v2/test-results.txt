@@ -1,0 +1,28 @@
+test_batch_matches_previous_observer (test_gap.GapTests.test_batch_matches_previous_observer) ... ok
+test_cut_clears_gap (test_gap.GapTests.test_cut_clears_gap) ... ok
+test_direct_feature_prefix_equality (test_gap.GapTests.test_direct_feature_prefix_equality) ... ok
+test_duplicate_not_double_vote_after_visible_gap (test_gap.GapTests.test_duplicate_not_double_vote_after_visible_gap) ... ok
+test_generator_deterministic_and_valid (test_gap.GapTests.test_generator_deterministic_and_valid) ... ok
+test_generator_ocr_missing_vs_hidden_gold (test_gap.GapTests.test_generator_ocr_missing_vs_hidden_gold) ... ok
+test_hidden_clears_not_bridge (test_gap.GapTests.test_hidden_clears_not_bridge) ... ok
+test_invalid_roi_packet_refused (test_gap.GapTests.test_invalid_roi_packet_refused) ... ok
+test_long_gap_forgets_history (test_gap.GapTests.test_long_gap_forgets_history) ... ok
+test_new_base_episode_ranges_disjoint (test_gap.GapTests.test_new_base_episode_ranges_disjoint) ... ok
+test_no_event_across_missing (test_gap.GapTests.test_no_event_across_missing) ... ok
+test_phase_clears_gap (test_gap.GapTests.test_phase_clears_gap) ... ok
+test_prefix_invariance (test_gap.GapTests.test_prefix_invariance) ... ok
+test_resume_never_injects_old_value (test_gap.GapTests.test_resume_never_injects_old_value) ... ok
+test_scope_unknown_patch_even_visible (test_gap.GapTests.test_scope_unknown_patch_even_visible) ... ok
+test_short_visible_gap_no_output_and_history_reappears (test_gap.GapTests.test_short_visible_gap_no_output_and_history_reappears) ... ok
+test_timestamp_gap (test_gap.GapTests.test_timestamp_gap) ... ok
+test_view_clears_gap (test_gap.GapTests.test_view_clears_gap) ... ok
+test_visible_no_candidate_explicit_reason (test_gap.GapTests.test_visible_no_candidate_explicit_reason) ... ok
+test_all_reported_no_unsafe_or_confirmed_causes (test_gap_artifacts.ArtifactTests.test_all_reported_no_unsafe_or_confirmed_causes) ... ok
+test_demo_replay_exact (test_gap_artifacts.ArtifactTests.test_demo_replay_exact) ... ok
+test_hashes_and_gate_order (test_gap_artifacts.ArtifactTests.test_hashes_and_gate_order) ... ok
+test_previous_checkpoint_counts_reproduced (test_gap_artifacts.ArtifactTests.test_previous_checkpoint_counts_reproduced) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.890s
+
+OK
