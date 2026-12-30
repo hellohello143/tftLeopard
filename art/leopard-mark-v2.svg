@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t d">
+<title id="t">tftLeopard mark</title><desc id="d">A silver spotted snow leopard face in an icy hexagonal frame.</desc>
+<defs><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EEF7FC"/><stop offset="1" stop-color="#A5BCCB"/></linearGradient></defs>
+<path d="M128 5 237 67v122l-109 62L19 189V67Z" fill="#142C41" stroke="#6BB6C9" stroke-width="4"/>
+<path d="M56 88q-11-36 10-47 22-9 43 16m43 0q23-21 40-9 20 17 5 43" fill="url(#fur)" stroke="#7B95A6" stroke-width="3"/>
+<path d="m68 62 12-6 9 12-12 12Zm108 5 13-8 5 16-10 7Z" fill="#647989"/>
+<path d="M55 79q28-28 73-27 45-1 73 31 16 27 6 66-9 29-38 45-42 24-84 0-29-12-39-50-8-40 9-65Z" fill="url(#fur)" stroke="#7B95A6" stroke-width="3"/>
+<path d="M66 121q-13 6-13 24l9 11-3 11 16 6 2 12 24 2 27 16 26-16 25-3 2-10 15-8-3-12 9-12-14-20-20 18H86Z" fill="#EDF5F7"/>
+<g fill="#536877"><path d="m68 83 15-12 13 11-13 9Zm40-17 13-2 8 11-12 6Zm32-2 14 5-4 12-13-4Zm24 10 15-3 12 13-15 4Zm-41 24 9-10 9 11-9 9Zm-65 17 8-9 9 11-7 8Zm128-11 13 7 4 13-10 4Zm-112 48 9-11 10 10-9 7Zm102-10 11-7 8 10-9 8Z"/></g>
+<g fill="#405261"><path d="M79 120q17-14 38 1-19 13-38-1Z"/><path d="M144 120q19-15 38-1-17 14-38 1Z"/></g>
+<g fill="#76D4DF"><ellipse cx="98" cy="120" rx="11" ry="8"/><ellipse cx="162" cy="120" rx="11" ry="8"/></g>
+<g fill="#1D3448"><ellipse cx="99" cy="120" rx="3" ry="7"/><ellipse cx="161" cy="120" rx="3" ry="7"/></g>
+<g fill="#F5FFFF"><circle cx="95" cy="117" r="2.5"/><circle cx="158" cy="117" r="2.5"/></g>
+<path d="M117 147q12-7 26 0-3 12-13 15-11-3-13-15Z" fill="#354A58"/>
+<path d="M130 160v8m0 0q-9 8-17 5m17-5q10 7 19 3" stroke="#516A7B" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M110 159 76 154m34 12-35 6m76-12 33-6m-32 12 34 5" stroke="#819AAA" stroke-width="1.4" fill="none"/>
+<path d="M44 96V74h24m119 0h24v22M44 160v22h24m119 0h24v-22" fill="none" stroke="#83E0EC" stroke-width="3" stroke-linecap="round"/>
+</svg>

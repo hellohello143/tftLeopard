@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 376" width="1120" height="376" role="img" aria-labelledby="title desc">
+ <title id="title">tftLeopard — evidence-first TFT vision research</title>
+ <desc id="desc">A silver snow leopard on an angular glacial ridge, examining a hexagonal observation board.</desc>
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142C41"/><stop offset="1" stop-color="#0B1828"/></linearGradient>
+  <linearGradient id="fur" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F2FAFC"/><stop offset=".6" stop-color="#B5C9D6"/><stop offset="1" stop-color="#778D9D"/></linearGradient>
+  <linearGradient id="ridge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89B0C5"/><stop offset="1" stop-color="#375571"/></linearGradient>
+  <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#D5E8EF"/><stop offset="1" stop-color="#829EB3"/></linearGradient>
+  <pattern id="mesh" width="38" height="44" patternUnits="userSpaceOnUse"><path d="M19 1 37 11v22L19 43 1 33V11Z" fill="none" stroke="#8CB5CD" stroke-width=".8" opacity=".14"/></pattern>
+  <clipPath id="clip"><rect width="1120" height="376" rx="15"/></clipPath>
+  <g id="rosette"><path d="M-8 1Q-10-7-3-10M1-10Q9-9 10-1M10 3Q8 10 1 10M-3 9Q-9 6-8 1" fill="none" stroke="#455969" stroke-width="4" stroke-linecap="round"/><ellipse rx="2.7" ry="3.8" fill="#788A98"/></g>
+  <g id="spot"><path d="M0-6C5-5 7-1 5 3 3 6-3 7-6 3-8-1-4-6 0-6Z" fill="#405261"/></g>
+  <g id="hex"><path d="M0-19 16.5-9.5v19L0 19-16.5 9.5v-19Z" fill="none" stroke="#8DCDDA" stroke-width="1.5"/></g>
+ </defs>
+ <g clip-path="url(#clip)">
+  <rect width="1120" height="376" fill="url(#sky)"/>
+  <rect x="680" width="440" height="376" fill="url(#mesh)"/>
+  <path d="M475 376 592 256 663 278 721 185 791 244 863 113 934 209 988 152 1120 250v126Z" fill="#203B52"/>
+  <path d="m651 376 128-110 42 28 66-75 49 51 51-31 133 77v60Z" fill="#334E62"/>
+  <path d="M730 376 852 292 891 311 958 276 1027 305 1120 282v94Z" fill="url(#ridge)" opacity=".8"/>
+  <g fill="none" stroke="#A5C4D3" stroke-width="1" opacity=".18">
+   <path d="M465 345q116-34 202-105t174-93 142-10 157 21"/><path d="M493 354q110-28 196-95t164-100 150-11 145 18"/><path d="M529 363q106-17 184-83t155-103 161-14 118 20"/>
+   <path d="M770 38q68-20 108 13t66 8 80-36 104 20"/><path d="M783 51q56-14 91 14t66 8 80-36 108 19"/>
+  </g>
+  <path d="M55 43h139" stroke="#7CD6E0" stroke-width="3" stroke-linecap="round"/>
+  <text x="55" y="87" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#A5DAE1" font-weight="600">Research platform · offline</text>
+  <text x="50" y="169" font-family="Arial,Helvetica,sans-serif" font-size="79" font-weight="800" letter-spacing="-4" fill="#F2F8FC">tft<tspan fill="#89DEEA">Leopard</tspan></text>
+  <text x="55" y="220" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="650" fill="#EBF2F7">Every observation leaves evidence.</text>
+  <text x="56" y="263" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#B2C7D5">Recorded TFT → reviewable vision candidates → datasets</text>
+  <g transform="translate(56 305)" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600">
+   <rect width="140" height="37" rx="5" fill="#203F55" stroke="#59899D"/><circle cx="17" cy="18.5" r="4.5" fill="#8EDCE7"/><text x="30" y="24" fill="#D7F2F4">Local-first</text>
+   <rect x="153" width="201" height="37" rx="5" fill="#203F55" stroke="#59899D"/><circle cx="170" cy="18.5" r="4.5" fill="#8EDCE7"/><text x="183" y="24" fill="#D7F2F4">Research prototype</text>
+  </g>
+  <!-- Observation board: glacial hex grid -->
+  <g transform="translate(1011 279) scale(.86)" opacity=".7"><use href="#hex" x="-50" y="-28"/><use href="#hex" x="-17" y="-28"/><use href="#hex" x="16" y="-28"/><use href="#hex" x="49" y="-28"/><use href="#hex" x="-33.5"/><use href="#hex" x="-.5"/><use href="#hex" x="32.5"/><use href="#hex" x="-50" y="28"/><use href="#hex" x="-17" y="28"/><use href="#hex" x="16" y="28"/><use href="#hex" x="49" y="28"/><path d="M-17 9.5-33.5 0-17-9.5-.5 0Z" fill="#70D5E2" opacity=".4"/></g>
+  <!-- Snow leopard: original profile, with thick curled tail and dark rosettes -->
+  <g transform="translate(679 42)">
+   <!-- tail -->
+   <path d="M247 204q74-54 146-4c29 20 25 54-5 55-24 0-19-26-40-32-18-5-51 6-81 20" fill="none" stroke="#7590A1" stroke-width="46" stroke-linecap="round"/>
+   <path d="M247 201q74-54 146-4c29 20 25 54-5 55-24 0-19-26-40-32-18-5-51 6-81 20" fill="none" stroke="#C1D2DE" stroke-width="34" stroke-linecap="round"/>
+   <g fill="#4D6271" opacity=".9"><path d="m319 185 13 19-15 14-12-24Z"/><path d="m352 183 9 24-16 9-7-30Z"/><path d="m383 195 17 16-10 17-17-15Z"/><path d="m403 221 2 17-19 15-11-18Z"/></g>
+   <!-- flank -->
+   <path d="M98 129q63-46 139-25 68 19 110 91 16 33-13 59-15 13-47 12H133Q84 262 66 222 43 174 98 129Z" fill="url(#fur)" stroke="#4C6475" stroke-width="3"/>
+   <path d="M246 144q61 16 84 73-12 28-45 29l-33-22q34-45-6-80Z" fill="#94A8B6"/>
+   <path d="M102 205q20-7 45 5 31 25 60 27 29 1 52 27H134q-40 0-53-27Z" fill="#D7E5ED"/>
+   <g opacity=".94"><use href="#rosette" transform="translate(174 131) rotate(23) scale(.8)"/><use href="#rosette" transform="translate(215 129) rotate(50) scale(.95)"/><use href="#rosette" transform="translate(254 152) rotate(-20)"/><use href="#rosette" transform="translate(286 177) rotate(30)"/><use href="#rosette" transform="translate(307 215) rotate(-25) scale(.9)"/><use href="#rosette" transform="translate(236 198) rotate(35) scale(1.1)"/><use href="#rosette" transform="translate(190 178) rotate(-42)"/><use href="#rosette" transform="translate(150 163) rotate(65) scale(.8)"/><use href="#spot" transform="translate(142 205) scale(.62)"/><use href="#spot" transform="translate(205 222) scale(.64)"/><use href="#spot" transform="translate(266 230) scale(.7)"/><use href="#spot" transform="translate(280 146) scale(.7)"/></g>
+   <!-- near paw -->
+   <path d="M120 192q14 21 9 45l52 4q21 7 12 24l-89 2q-25-6-24-32l2-40Z" fill="#DDEAF0" stroke="#6F8796" stroke-width="2.5"/>
+   <path d="M151 250q-5 7-4 14m15-14q-4 8-4 14m14-13q-5 6-3 12" fill="none" stroke="#829AA9" stroke-width="1.8"/>
+   <!-- far paw -->
+   <path d="M282 221q17 8 21 22l33 6q11 10 0 17h-64q-21-3-18-24Z" fill="#B7C9D4" stroke="#718999" stroke-width="2"/>
+   <!-- ears and mane -->
+   <path d="M51 82q-12-33 7-44 23-13 40 15m62 0q23-25 42-7 12 16-5 39" fill="url(#fur)" stroke="#4C6475" stroke-width="3"/>
+   <path d="M59 60q10-16 24-5l-10 19Z" fill="#65788A"/><path d="M172 62q14-14 23-7l-7 18Z" fill="#65788A"/>
+   <path d="M55 71q19-26 66-22 49 0 78 31 15 28 2 62-10 24-41 38-42 28-80 6-35-14-44-47-12-32 19-68Z" fill="url(#fur)" stroke="#526A7E" stroke-width="3"/>
+   <path d="M59 94q-2 23-16 36l9 15-4 10 17 7 1 11 24 2 17 16 12-8 18 8 18-15 17-1 15-9-1-10 13-15-9-15q-6-2-9-20Z" fill="#E9F2F5" opacity=".9"/>
+   <!-- face markings -->
+   <g fill="#536877"><path d="m65 77 13-10 11 8-12 7Z"/><path d="m98 66 11-3 7 12-12 4Z"/><path d="m136 64 11 5-3 10-12-2Z"/><path d="m160 72 14 3 7 12-17-3Z"/><path d="m115 88 8-10 9 10-8 8Z"/><path d="m52 109 9-8 9 10-13 8Z"/><path d="m175 102 11-9 11 14-9 11Z"/><path d="m66 144 8-8 7 9-10 6Z"/><path d="m167 142 11-6 8 7-8 9Z"/></g>
+   <g fill="#3F5669"><path d="M70 112q16-11 38 2-17 13-38-2Z"/><path d="M140 111q21-15 38-1-17 14-38 1Z"/></g>
+   <g><ellipse cx="90" cy="113" rx="11" ry="8" fill="#69C9D6"/><ellipse cx="158" cy="112" rx="11" ry="8" fill="#69C9D6"/><ellipse cx="91" cy="113" rx="3.2" ry="7" fill="#192D3B"/><ellipse cx="157" cy="112" rx="3.2" ry="7" fill="#192D3B"/><circle cx="87" cy="110" r="2.6" fill="#F5FFFF"/><circle cx="154" cy="109" r="2.6" fill="#F5FFFF"/></g>
+   <path d="M111 125q11-9 24-2l12 22-12 17h-23l-18-16Z" fill="#EEF6F7"/>
+   <path d="M111 136q13-7 27 0-3 12-14 14-10-2-13-14Z" fill="#354A58"/>
+   <path d="M124 147v9m0 0q-9 8-18 5m18-5q9 8 18 4" stroke="#4E6070" fill="none" stroke-width="2.2" stroke-linecap="round"/>
+   <g stroke="#7593A3" stroke-width="1.2" opacity=".85" fill="none"><path d="m105 152-34-4m36 11-39 6m41-1-30 14m65-27 32-7m-33 13 35 5m-37 1 26 13"/></g>
+   <!-- optical evidence bracket, not a visor -->
+   <path d="M49 91V74h18m113 0h18v17M49 145v17h18m113 0h18v-17" fill="none" stroke="#79D9E7" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <path d="M696 323q91-6 153-2 91 6 200-10l71 29v36H690Z" fill="url(#ice)" opacity=".28"/>
+  <path d="M696 323q91-6 153-2 91 6 200-10" fill="none" stroke="#C8E3EE" stroke-width="2" opacity=".65"/>
+ </g>
+ <rect x=".8" y=".8" width="1118.4" height="374.4" rx="15" fill="none" stroke="#56798C" stroke-width="1.6"/>
+</svg>

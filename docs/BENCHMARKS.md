@@ -1,0 +1,41 @@
+# Benchmark notes
+
+The public results identify the corpus, denominator, baseline and experimental candidate. Do not combine synthetic and real-image accuracy, nor treat a seen-development rerun as a held-out validation.
+
+## Real historical still adaptation
+
+Seven held-out RF100 legacy source screenshots were distinct by exact source hash and filename-date partition. Training, calibration and test groups contained 35, seven and seven source images respectively. Unknown match/creator identity prevents a game-independent validation claim.
+
+| Task | Frozen baseline | Candidate | Interpretation |
+|---|---:|---:|---|
+| OCR correct visible fields | 17/21 | 20/21 | Zero wrong accepts, no hidden fields in test |
+| Entity body F1 | .404 | .606 | Source-reference relative IoU≥.50; 48 boxes |
+| HUD text ROI localization | 19/21 fixed; 0/21 synthetic gate | 21/21 | Local geometry on old square-resized images |
+| Known identity top-1 | 12/19 retrieval | 14/19 logistic | Oracle crops only; both accept zero final identities |
+
+Sources: [OCR report](../tft-public-footage/training/PUBLIC-SAFE-aggregate-report.md), [entity adaptation](../tft-public-footage/rf100-real-training/entity-adaptation/PUBLIC-README.md), [HUD gate](../tft-public-footage/hud-localizer/README.md), [identity adaptation](../tft-public-footage/rf100-real-training/identity-adaptation/PUBLIC-README.md).
+
+The OCR experiment retained a fixed prior operating score. The strict calibration attempt accepted no held-out fields. The entity adaptation matched 40/48 labels at IoU .50 but only 7/48 at IoU .75; labels may not cover all real entities. Open-set identity coverage remains zero because calibration support is insufficient. These limitations are as important as the favorable metrics.
+
+## Full-frame HUD engineering replay
+
+The [scene router](../tft-public-footage/scene-router/README.md) routed seven of seven examined historical square HUD images and 11 of 12 older diagnostics (one abstention). Scene routing, ROI localization and OCR together read 20 of 21 fields correctly on the same seven already examined images. Across 56 warmed repeats median latency was 26.1 ms, p95 46.9 ms, with no entity model or video decode. This 95.2% preliminary score is not an independent current-patch benchmark.
+
+## Historical diagnostic and synthetic experiments
+
+Earlier diagnostic images were used to investigate OCR, layout and score calibration. They must not be treated as independently sampled test games. The originally synthetic-only sequence, entity, layout and temporal models are separately documented.
+
+- [Benchmark harness and historical screenshot protocol](../tft-vnext-train/benchmark/README.md)
+- [Layout gate](../tft-vnext-train/layout-gate/README.md)
+- [Sequence OCR](../tft-vnext-train/sequence-ocr/README.md)
+- [Entity localization](../tft-vnext-train/entity-localization/README.md)
+- [Temporal filter](../tft-vnext-train/temporal-filter/README.md) and [gap-aware v2](../tft-vnext-train/temporal-gap-v2/README.md): 432,808 procedural candidate rows; unseen hard-family accepted precision/coverage 88.78%/9.92% baseline, 92.14%/9.41% gap-aware, 96.42%/4.44% high filter. No outputs during missing OCR (7,307 opportunities) or masks. These are synthetic results, not video claims.
+- [External OCR reuse audit](../tft-public-footage/ocr-reuse-report/REUSE-REPORT.md)
+
+Private exact-source data, row labels, per-source predictions and derived real-data weight artifacts are omitted from public release. Review the [release inventory](../PUBLIC_RELEASE.md) before attempting reproduction.
+
+## What counts as a promotion gate?
+
+A production claim will require authorized, representative native video held out by match, creator/source and patch family. Report per-field visible coverage, wrong accepted values, hidden false accepts, abstention, calibration risk, and evidence trace completeness. Entity boxes and identities require separate metrics, unknown classes and adjudication. Temporal state must not leak future observations into causal records.
+
+Zero wrong accepts on a tiny sample does not prove a low error probability. Keep synthetic and development metrics clearly separate from prospective tests. The [experiment ledger](../tft-progress/EXPERIMENT_LEDGER.md) records both gains and failure modes.

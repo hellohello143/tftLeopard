@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-labelledby="t d">
+<title id="t">Historical still-image adaptation benchmarks</title><desc id="d">OCR prior 17 correct, 4 abstained; fine-tuned 20 correct, 1 abstained, zero incorrect accepts in both. Entity localization F1 rose from 0.404 to 0.606 at IoU 0.50.</desc>
+<rect x=".7" y=".7" width="878.6" height="498.6" rx="12" fill="#122438" stroke="#46667D" stroke-width="1.4"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="40" y="50" font-size="31" font-weight="700" fill="#F1F6FA">Small real-image adaptation study</text>
+ <text x="40" y="82" font-size="20" fill="#ACC3D1">Seven held-out legacy screenshots · date-group split · not video</text>
+ <path d="M40 106h800" stroke="#36536B"/>
+ <text x="40" y="145" font-size="24" font-weight="700" fill="#E7F3F7">HUD OCR</text>
+ <text x="840" y="145" text-anchor="end" font-size="20" fill="#ACC3D1">21 visible field opportunities</text>
+ <text x="40" y="185" font-size="21" fill="#D9E7ED">Synthetic prior</text>
+ <rect x="246" y="163" width="520" height="34" rx="3" fill="#496073"/>
+ <rect x="246" y="163" width="421" height="34" rx="3" fill="#70C9D8"/>
+ <text x="680" y="187" font-size="20" fill="#F0F8FC" font-weight="700">17/21</text>
+ <text x="40" y="235" font-size="21" fill="#D9E7ED">Real-still tuned</text>
+ <rect x="246" y="213" width="520" height="34" rx="3" fill="#496073"/>
+ <rect x="246" y="213" width="495" height="34" rx="3" fill="#96DCE4"/>
+ <text x="736" y="237" text-anchor="end" font-weight="700" font-size="20" fill="#122438">20/21</text>
+ <rect x="246" y="263" width="15" height="15" rx="2" fill="#8BD5DF"/><text x="269" y="276" font-size="17" fill="#C8DAE5">Correct</text><rect x="370" y="263" width="15" height="15" rx="2" fill="#496073"/><text x="393" y="276" font-size="17" fill="#C8DAE5">Abstained</text><text x="840" y="276" text-anchor="end" font-size="17" fill="#C8DAE5">0 incorrect accepts in both</text>
+ <path d="M40 302h800" stroke="#36536B"/>
+ <text x="40" y="339" font-size="24" font-weight="700" fill="#E7F3F7">Entity localization</text><text x="840" y="339" text-anchor="end" font-size="20" fill="#ACC3D1">48 reference boxes · IoU ≥ 0.50</text>
+ <text x="40" y="378" font-size="21" fill="#D9E7ED">Frozen hybrid</text>
+ <rect x="246" y="355" width="520" height="34" rx="3" fill="#29445A"/><rect x="246" y="355" width="210.08" height="34" rx="3" fill="#70C9D8"/><text x="470" y="379" font-size="20" font-weight="700" fill="#EAF6FC">0.404 F1</text>
+ <text x="40" y="428" font-size="21" fill="#D9E7ED">Real-still tuned</text>
+ <rect x="246" y="405" width="520" height="34" rx="3" fill="#29445A"/><rect x="246" y="405" width="315.12" height="34" rx="3" fill="#96DCE4"/><text x="575" y="429" font-size="20" font-weight="700" fill="#EAF6FC">0.606 F1</text>
+ <text x="40" y="475" fill="#F1C887" font-size="17">Reference-relative metrics. No hidden OCR fields in this holdout; no current-patch guarantee.</text>
+</g>
+</svg>
