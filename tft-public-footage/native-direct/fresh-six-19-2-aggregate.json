@@ -1,0 +1,72 @@
+{
+  "scope": "New static 1280x720 JPEG preview sample, six frames from two creator-described 19.2 December uploads; one own-shop, five carousel/scout/choice screens. Distinct source videos, not six independent matches or confirmed native captures. Two manual agent reviewers froze source-only labels independently before scoring. No clips, audio, source pixels or records distributed. Warm CPU full-frame inference uses decoded images, excludes disk decode. No tuning or model selection on these six. Not a 95% or full-match qualification.",
+  "example_frames": 6,
+  "video_groups": 2,
+  "creator_groups": 2,
+  "reviewer_agreement_fields": 18,
+  "discordant_excluded": 0,
+  "prediction_freeze_sha256": "a424352e3ddc90278c1660fb88914b220735094f7e27c67ba51696f97136379a",
+  "reference_freeze_sha256": [
+    "d89f937d33f2fea61981d0c15c5217c91ab38e6ac8e576ab258e925c34a23bc7",
+    "46cef1276cda5be410273d21701bdc52e1ffef9cf6c217394ce24288592773ae"
+  ],
+  "qualified": false,
+  "models": {
+    "direct_v3": {
+      "model_sha256": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+      "counts": {
+        "correct": 7,
+        "hidden_withheld": 10,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 5,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 5,
+          "correct": 1
+        },
+        "economy.gold": {
+          "hidden_withheld": 5,
+          "correct": 1
+        }
+      },
+      "timing_ms": {
+        "n": 48,
+        "p50": 103.957,
+        "p95_nearest_rank": 188.397,
+        "max": 205.762
+      }
+    },
+    "fast_v31": {
+      "model_sha256": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+      "counts": {
+        "correct": 6,
+        "hidden_withheld": 10,
+        "abstain": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 5,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 5,
+          "correct": 1
+        },
+        "economy.gold": {
+          "hidden_withheld": 5,
+          "abstain": 1
+        }
+      },
+      "timing_ms": {
+        "n": 48,
+        "p50": 80.162,
+        "p95_nearest_rank": 93.397,
+        "max": 115.827
+      }
+    }
+  }
+}

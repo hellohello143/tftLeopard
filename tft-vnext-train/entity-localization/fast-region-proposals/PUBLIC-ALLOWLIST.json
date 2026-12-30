@@ -1,0 +1,95 @@
+{
+  "scope": "Allowlisted original source, documentation and aggregate counts/timings only. No privatized media, row annotations, opaque models or compiled library.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4037,
+      "sha256": "4fd0690312f766c2e36c467eed6abf7ac15918f7e41c5225a8633839e2e37f61"
+    },
+    {
+      "path": "proposals.py",
+      "bytes": 4270,
+      "sha256": "72f1f8b7ca9afeddb25158bde7d3eb0076fdd8b219a6d4c73b529e61ea0d1342"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 4398,
+      "sha256": "845e270968d80454ddab71a9b1a3149c0eaa7efca4fdf5a37c54fd220e2eec53"
+    },
+    {
+      "path": "item_shapes.py",
+      "bytes": 2168,
+      "sha256": "bd3e68035d8008ee863839713b7e94e7dfb912f880de28874040ed2ac359f0e1"
+    },
+    {
+      "path": "evaluate_items.py",
+      "bytes": 2488,
+      "sha256": "cf7aa24f97743e181dfafa1c6033c4e6b95ce5d5921812927fef1410c86ad663"
+    },
+    {
+      "path": "body_verifier.py",
+      "bytes": 1699,
+      "sha256": "5361f006b62050d11caa8df9a43893f9f51eb8e0558c8da0b60e4051e8628705"
+    },
+    {
+      "path": "calibrate_verifier.py",
+      "bytes": 3135,
+      "sha256": "bb29c9dd91fbd4586d54328db1489e2e53c2a7d2bc832c906189df58425223b7"
+    },
+    {
+      "path": "evaluate_cascade.py",
+      "bytes": 4115,
+      "sha256": "835198fe6d749c072428be804ab5496ad6cb94ce8c5f6fbf3940341be7291226"
+    },
+    {
+      "path": "region_stats.c",
+      "bytes": 2542,
+      "sha256": "9f4872fd8c01b804c86c89aa06443635fcf5cbb71a063d4770a0d1538a77ac1e"
+    },
+    {
+      "path": "native_marker.py",
+      "bytes": 1577,
+      "sha256": "b68d338a1a5b6fb1ad3e7c67d199b71efc32b785996f922e04ae1bfdea4617c6"
+    },
+    {
+      "path": "benchmark_native.py",
+      "bytes": 4361,
+      "sha256": "734f834fea4960c00638001a1d69357046998c52fbcb59ddc07bae3db7d60f73"
+    },
+    {
+      "path": "frame_candidates.py",
+      "bytes": 2304,
+      "sha256": "48136626b5982ad09289af6151276ce563b8ab6a54f1ccbf8740136f9b510f94"
+    },
+    {
+      "path": "test_region_contract.py",
+      "bytes": 1747,
+      "sha256": "07415aee365f2c95bf60136185f5d2649d888d180eededd662ac1d62d3ab4fb9"
+    },
+    {
+      "path": "public/aggregate.json",
+      "bytes": 4834,
+      "sha256": "57f51a896b96ccd45a9250c6c9a98e4a1be18da96f933f14501e0411a1a20c8b"
+    },
+    {
+      "path": "public/cascade-aggregate.json",
+      "bytes": 2862,
+      "sha256": "8205095b33b47a950cd98c07653e1ca6d247dcab09359ca1c726da57dc8f04a3"
+    },
+    {
+      "path": "public/item-aggregate.json",
+      "bytes": 1377,
+      "sha256": "aaa2209b9f3d97dc3b9b9fdcb94a65ab77918f37c4d9e59642852b0376b5c00e"
+    },
+    {
+      "path": "public/native-parity-aggregate.json",
+      "bytes": 3213,
+      "sha256": "e052d3f1658259963d59f05e740c70a183d8fd86f0cdc774aa140b8eef078a3c"
+    },
+    {
+      "path": "public/proxy-calibration.json",
+      "bytes": 745,
+      "sha256": "5ac4acfa275683d3ead0191ade9873b733ea6b23313d1134ee7d371b132be0db"
+    }
+  ]
+}

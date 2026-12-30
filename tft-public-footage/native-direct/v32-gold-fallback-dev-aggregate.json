@@ -1,0 +1,116 @@
+{
+  "scope": "Known development 9 and staged 16 source only. No new six, prior twelve replay images, or reserved Penguin later screenshots used. Static decoded 1280x720. No training, independent generalization or benchmark-gate claim.",
+  "model_sha256": "5a0fd11fb506b0e43e7beecd4ee94ea8bbc98984ad03328bb9b040f1497d309f",
+  "cohorts": {
+    "dev": {
+      "fast_v31": {
+        "counts": {
+          "correct": 10,
+          "hidden_withheld": 14,
+          "excluded": 1,
+          "abstain": 2
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "correct": 8,
+            "excluded": 1
+          },
+          "lobby.level": {
+            "hidden_withheld": 7,
+            "correct": 2
+          },
+          "economy.gold": {
+            "hidden_withheld": 7,
+            "abstain": 2
+          }
+        },
+        "timing_ms": {
+          "n": 45,
+          "p50": 77.693,
+          "p95_nearest_rank": 91.879
+        }
+      },
+      "fallback_v32": {
+        "counts": {
+          "correct": 10,
+          "hidden_withheld": 14,
+          "excluded": 1,
+          "abstain": 2
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "correct": 8,
+            "excluded": 1
+          },
+          "lobby.level": {
+            "hidden_withheld": 7,
+            "correct": 2
+          },
+          "economy.gold": {
+            "hidden_withheld": 7,
+            "abstain": 2
+          }
+        },
+        "timing_ms": {
+          "n": 45,
+          "p50": 78.825,
+          "p95_nearest_rank": 114.328
+        }
+      }
+    },
+    "staged": {
+      "fast_v31": {
+        "counts": {
+          "hidden_withheld": 30,
+          "correct": 13,
+          "abstain": 5
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "lobby.level": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "economy.gold": {
+            "hidden_withheld": 10,
+            "abstain": 5,
+            "correct": 1
+          }
+        },
+        "timing_ms": {
+          "n": 80,
+          "p50": 64.988,
+          "p95_nearest_rank": 123.311
+        }
+      },
+      "fallback_v32": {
+        "counts": {
+          "hidden_withheld": 30,
+          "correct": 18
+        },
+        "by_field": {
+          "phase.round_raw": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "lobby.level": {
+            "hidden_withheld": 10,
+            "correct": 6
+          },
+          "economy.gold": {
+            "hidden_withheld": 10,
+            "correct": 6
+          }
+        },
+        "timing_ms": {
+          "n": 80,
+          "p50": 64.02,
+          "p95_nearest_rank": 161.76
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "scope": "development/staged source groups only, geometry validation not independent, no numeric labels read, no source pixels trained; manual readback visibility proxy is not complete scene truth",
+  "profile_sha256": "081baec9d355f2177e4965aac4e54123f21614a579e44d0f7f15c7b81f37c270",
+  "panel_policy_sha256": "3809e01ac05f967a538813f2d82b333d466490f7fab7a9391767d1f0ba9c88a4",
+  "groups": {
+    "live_dev": {
+      "counts": {
+        "shop_panel": {
+          "frames": 9,
+          "visible_economy_proxy": 2,
+          "eligible": 3,
+          "visible_eligible": 2,
+          "hidden_eligible": 1
+        },
+        "phase.round_raw": {
+          "targets": 9,
+          "visible": 8,
+          "hidden": 1,
+          "any_proposals": 9,
+          "top1_iou_ge05": 6,
+          "top3_iou_ge05": 8,
+          "top5_iou_ge05": 8,
+          "top1_truth_coverage_ge075": 5
+        },
+        "lobby.level": {
+          "targets": 9,
+          "visible": 2,
+          "hidden": 7,
+          "any_proposals": 9,
+          "top1_iou_ge05": 1,
+          "top3_iou_ge05": 1,
+          "top5_iou_ge05": 2,
+          "top1_truth_coverage_ge075": 1
+        },
+        "economy.gold": {
+          "targets": 9,
+          "visible": 2,
+          "hidden": 7,
+          "any_proposals": 9,
+          "top1_iou_ge05": 2,
+          "top3_iou_ge05": 2,
+          "top5_iou_ge05": 2,
+          "top1_truth_coverage_ge075": 2
+        }
+      },
+      "geometry_only_latency_ms": {
+        "p50": 77.73647500016523,
+        "p95": 290.69470699996594,
+        "n": 9
+      }
+    },
+    "official_staged": {
+      "counts": {
+        "shop_panel": {
+          "frames": 16,
+          "visible_economy_proxy": 6,
+          "eligible": 6,
+          "visible_eligible": 6,
+          "hidden_eligible": 0
+        },
+        "phase.round_raw": {
+          "targets": 16,
+          "visible": 6,
+          "hidden": 10,
+          "any_proposals": 16,
+          "top1_iou_ge05": 1,
+          "top3_iou_ge05": 6,
+          "top5_iou_ge05": 6,
+          "top1_truth_coverage_ge075": 3
+        },
+        "lobby.level": {
+          "targets": 16,
+          "visible": 6,
+          "hidden": 10,
+          "any_proposals": 16,
+          "top1_iou_ge05": 2,
+          "top3_iou_ge05": 6,
+          "top5_iou_ge05": 6,
+          "top1_truth_coverage_ge075": 2
+        },
+        "economy.gold": {
+          "targets": 16,
+          "visible": 6,
+          "hidden": 10,
+          "any_proposals": 16,
+          "top1_iou_ge05": 2,
+          "top3_iou_ge05": 6,
+          "top5_iou_ge05": 6,
+          "top1_truth_coverage_ge075": 2
+        }
+      },
+      "geometry_only_latency_ms": {
+        "p50": 85.47380999993948,
+        "p95": 147.94408475017917,
+        "n": 16
+      }
+    }
+  }
+}

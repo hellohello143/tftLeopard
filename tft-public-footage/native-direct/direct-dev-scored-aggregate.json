@@ -1,0 +1,89 @@
+{
+  "scope": "development/staged reviewed source groups only, numeric truth revealed after candidate predictions frozen; not independent heldout or representative live quality",
+  "groups": {
+    "live_dev": {
+      "all": {
+        "targets": 27,
+        "readable": 12,
+        "hidden_or_unavailable": 15,
+        "correct": 9,
+        "wrong": 0,
+        "abstain": 3,
+        "hidden_false_accept": 0
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "targets": 9,
+          "readable": 8,
+          "hidden_or_unavailable": 1,
+          "correct": 8,
+          "wrong": 0,
+          "abstain": 0,
+          "hidden_false_accept": 0
+        },
+        "lobby.level": {
+          "targets": 9,
+          "readable": 2,
+          "hidden_or_unavailable": 7,
+          "correct": 1,
+          "wrong": 0,
+          "abstain": 1,
+          "hidden_false_accept": 0
+        },
+        "economy.gold": {
+          "targets": 9,
+          "readable": 2,
+          "hidden_or_unavailable": 7,
+          "correct": 0,
+          "wrong": 0,
+          "abstain": 2,
+          "hidden_false_accept": 0
+        }
+      },
+      "prediction_sha256": "99a945ec6cb4a6b38f1e2a670e8fa19ac9c35c22e46c6f25b6d75f861eb5e175",
+      "reference_sha256": "e0254c1799b458bf1d6026d12113b81cc89386379e1bf276e22413335d9dace6"
+    },
+    "official_staged": {
+      "all": {
+        "targets": 48,
+        "readable": 18,
+        "hidden_or_unavailable": 30,
+        "correct": 16,
+        "wrong": 0,
+        "abstain": 2,
+        "hidden_false_accept": 0
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "targets": 16,
+          "readable": 6,
+          "hidden_or_unavailable": 10,
+          "correct": 6,
+          "wrong": 0,
+          "abstain": 0,
+          "hidden_false_accept": 0
+        },
+        "lobby.level": {
+          "targets": 16,
+          "readable": 6,
+          "hidden_or_unavailable": 10,
+          "correct": 6,
+          "wrong": 0,
+          "abstain": 0,
+          "hidden_false_accept": 0
+        },
+        "economy.gold": {
+          "targets": 16,
+          "readable": 6,
+          "hidden_or_unavailable": 10,
+          "correct": 4,
+          "wrong": 0,
+          "abstain": 2,
+          "hidden_false_accept": 0
+        }
+      },
+      "prediction_sha256": "40d5b3e66fbe353a7213476c3da31ebf76b6049cfddbe1a5f8273074b00d9c86",
+      "reference_sha256": "ee3e79f8867bdf9922525af98dfa0080d7dcb6c6caf31284cf008ed85b53b91a"
+    }
+  }
+}

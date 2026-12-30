@@ -1,0 +1,25 @@
+{
+  "scope": "Only original procedural primitive scenes used; no screenshot pixels, labels, or source assets trained or calibrated. Synthetic calibration 3% positive rejection quantile frozen; not a real probability claim.",
+  "scenes": {
+    "fit": 60,
+    "calibration": 15,
+    "proxy_test": 15
+  },
+  "fit_boxes": 6079,
+  "threshold": 0.5822341928838525,
+  "calibration": {
+    "boxes": 1844,
+    "positives": 803,
+    "negatives": 1041,
+    "retained_positive": 779,
+    "retained_negative": 18
+  },
+  "synthetic_challenge": {
+    "boxes": 1684,
+    "positives": 744,
+    "negatives": 940,
+    "retained_positive": 719,
+    "retained_negative": 15
+  },
+  "model_sha256": "9e84b51793f89db3c32822abdaf1d0384b8f080a42ad7523634185ad650b3595"
+}

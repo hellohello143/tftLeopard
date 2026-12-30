@@ -1,0 +1,40 @@
+{
+  "scope": "development/staged source groups only, unscored candidate counts; no numeric truth read; no wave3/test source read; not independent performance",
+  "groups": {
+    "live_dev": {
+      "source_count": 9,
+      "unscored_candidate_counts": {
+        "phase.round_raw": 8,
+        "lobby.level": 1,
+        "economy.gold": 0
+      },
+      "panel_eligible": 3,
+      "predictions_sha256": "99a945ec6cb4a6b38f1e2a670e8fa19ac9c35c22e46c6f25b6d75f861eb5e175"
+    },
+    "official_staged": {
+      "source_count": 16,
+      "unscored_candidate_counts": {
+        "phase.round_raw": 6,
+        "lobby.level": 6,
+        "economy.gold": 4
+      },
+      "panel_eligible": 6,
+      "predictions_sha256": "40d5b3e66fbe353a7213476c3da31ebf76b6049cfddbe1a5f8273074b00d9c86"
+    }
+  },
+  "warm_timing_live_dev": {
+    "p50_ms": 149.026776,
+    "p95_ms": 321.1255727,
+    "max_ms": 414.14431,
+    "attempt_counts": {
+      "runs": 27,
+      "phase.round_raw_attempts": 63,
+      "pp_inferences": 132,
+      "lobby.level_attempts": 45,
+      "economy.gold_attempts": 27
+    }
+  },
+  "predictor_sha256": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+  "profile_sha256": "081baec9d355f2177e4965aac4e54123f21614a579e44d0f7f15c7b81f37c270",
+  "panel_policy_sha256": "3809e01ac05f967a538813f2d82b333d466490f7fab7a9391767d1f0ba9c88a4"
+}

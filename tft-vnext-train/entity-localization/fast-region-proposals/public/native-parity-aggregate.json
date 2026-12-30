@@ -1,0 +1,97 @@
+{
+  "scope": "No model/retraining change. Compares portable C region sums against NumPy for existing marker detector. On 31 source-disjoint stills verifies every 110-column feature matrix and every candidate dictionary (coordinates, rounded scores, statuses) exactly; decoded file to proposals, model load excluded; serial alternating trials on shared CPU. Does not imply all inputs supported, unit identities or 95% correctness. C falls back above 2.5 million pixels. No public screenshot, per-row output or shared binary.",
+  "synthetic_edge_roi_cases": 1245,
+  "source_sha256": "9f4872fd8c01b804c86c89aa06443635fcf5cbb71a063d4770a0d1538a77ac1e",
+  "model_sha256": "139fba08a04d422c79a38c59cf0b2ff1773ab5b27120dd0687d5f41f33f08c39",
+  "repeat_per_arm": 4,
+  "results": {
+    "development18": {
+      "frames": 18,
+      "exact_feature_matrix_and_output_frames": 18,
+      "intermediate_marker_components": 1655,
+      "prior_output_proposals": 155,
+      "arms": {
+        "prior": {
+          "warmed_calls": 72,
+          "p50_wall_ms": 116.874434,
+          "p95_wall_ms": 198.041956,
+          "p50_cpu_ms": 116.884613,
+          "p95_cpu_ms": 198.049397
+        },
+        "native": {
+          "warmed_calls": 72,
+          "p50_wall_ms": 75.854543,
+          "p95_wall_ms": 105.77254,
+          "p50_cpu_ms": 75.861694,
+          "p95_cpu_ms": 105.019699
+        }
+      }
+    },
+    "penguin_dev5": {
+      "frames": 5,
+      "exact_feature_matrix_and_output_frames": 5,
+      "intermediate_marker_components": 506,
+      "prior_output_proposals": 38,
+      "arms": {
+        "prior": {
+          "warmed_calls": 20,
+          "p50_wall_ms": 62.658315,
+          "p95_wall_ms": 82.48624,
+          "p50_cpu_ms": 62.66722,
+          "p95_cpu_ms": 77.71851
+        },
+        "native": {
+          "warmed_calls": 20,
+          "p50_wall_ms": 43.780633,
+          "p95_wall_ms": 89.720332,
+          "p50_cpu_ms": 43.787937,
+          "p95_cpu_ms": 89.724615
+        }
+      }
+    },
+    "ggfactory4": {
+      "frames": 4,
+      "exact_feature_matrix_and_output_frames": 4,
+      "intermediate_marker_components": 513,
+      "prior_output_proposals": 14,
+      "arms": {
+        "prior": {
+          "warmed_calls": 16,
+          "p50_wall_ms": 209.114101,
+          "p95_wall_ms": 304.978939,
+          "p50_cpu_ms": 209.103394,
+          "p95_cpu_ms": 301.492356
+        },
+        "native": {
+          "warmed_calls": 16,
+          "p50_wall_ms": 137.652251,
+          "p95_wall_ms": 235.512916,
+          "p50_cpu_ms": 137.659339,
+          "p95_cpu_ms": 235.452088
+        }
+      }
+    },
+    "new4": {
+      "frames": 4,
+      "exact_feature_matrix_and_output_frames": 4,
+      "intermediate_marker_components": 291,
+      "prior_output_proposals": 23,
+      "arms": {
+        "prior": {
+          "warmed_calls": 16,
+          "p50_wall_ms": 111.852974,
+          "p95_wall_ms": 240.793549,
+          "p50_cpu_ms": 111.860049,
+          "p95_cpu_ms": 240.540739
+        },
+        "native": {
+          "warmed_calls": 16,
+          "p50_wall_ms": 74.412323,
+          "p95_wall_ms": 155.424184,
+          "p50_cpu_ms": 74.420868,
+          "p95_cpu_ms": 154.122674
+        }
+      }
+    }
+  }
+}

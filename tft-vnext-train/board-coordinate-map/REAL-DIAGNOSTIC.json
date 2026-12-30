@@ -1,0 +1,94 @@
+{
+  "schema_version": "board-coordinate-diagnostic/0.1.0",
+  "scope": "two manually calibrated exact-source previews; held-back centers, no automatic fitting claim",
+  "source_groups": 2,
+  "withheld_centers": 22,
+  "withheld_nearest_cell_correct": 22,
+  "position_totals": {
+    "reviewed_position_contacts": 14,
+    "board_contacts": 11,
+    "near_bench_contacts": 3,
+    "correct": 13,
+    "board_correct": 10,
+    "near_bench_correct": 3,
+    "abstained": 1,
+    "wrong": 0,
+    "explicit_no_deployment": 2,
+    "correct_no_deployment": 2,
+    "incorrect_no_deployment": 0
+  },
+  "cases": [
+    {
+      "source_context": "dated current gameplay web-rendered static still; already designated development",
+      "frame_size": [
+        1000,
+        525
+      ],
+      "fit_centers": 10,
+      "withheld_centers": 11,
+      "withheld_nearest_cell_correct": 11,
+      "projective_withheld_rmse_px": 2.0063455605007605,
+      "projective_withheld_max_px": 3.1347215329073195,
+      "affine_withheld_rmse_px": 3.4913289009018933,
+      "covered_board_cells": 28,
+      "reviewed_bench_polygons": 9,
+      "position_counts": {
+        "reviewed_position_contacts": 6,
+        "board_contacts": 5,
+        "correct": 6,
+        "board_correct": 5,
+        "near_bench_contacts": 1,
+        "near_bench_correct": 1,
+        "explicit_no_deployment": 1,
+        "correct_no_deployment": 1
+      },
+      "cpu_warm_sample_count": 100,
+      "cpu_warm_median_ms": 3.8377090000000003,
+      "cpu_warm_p95_ms": 5.7290759
+    },
+    {
+      "source_context": "official pre-release narrated/staged demo, low-resolution public preview still only",
+      "frame_size": [
+        480,
+        360
+      ],
+      "fit_centers": 8,
+      "withheld_centers": 11,
+      "withheld_nearest_cell_correct": 11,
+      "projective_withheld_rmse_px": 1.2461165524634061,
+      "projective_withheld_max_px": 1.8978219865781771,
+      "affine_withheld_rmse_px": 2.6700712942383555,
+      "covered_board_cells": 28,
+      "reviewed_bench_polygons": 9,
+      "position_counts": {
+        "reviewed_position_contacts": 8,
+        "board_contacts": 6,
+        "correct": 7,
+        "board_correct": 5,
+        "abstained": 1,
+        "near_bench_contacts": 2,
+        "near_bench_correct": 2,
+        "explicit_no_deployment": 1,
+        "correct_no_deployment": 1
+      },
+      "cpu_warm_sample_count": 100,
+      "cpu_warm_median_ms": 5.119524999999999,
+      "cpu_warm_p95_ms": 11.376647799999997
+    }
+  ],
+  "timing_boundary": "map_frame CPU: includes projective fit, held-back validation, bench checks and all contacts; excludes raster read/decode, fingerprint, anchor review, contact detection and serialization",
+  "exclusions": [
+    "No native 1280x720 grid-visible gameplay here.",
+    "One real gameplay web-rendered preview and one official staged letterboxed preview.",
+    "Single-review diagnostic; no independent rater, automatic contact extraction, or held-out match claims.",
+    "No tuning or scoring of locked later Penguin screenshots.",
+    "No raw images, annotations, names, IDs or time series in this aggregate."
+  ],
+  "real_detector_adapter_smoke": {
+    "scope": "one seen gameplay preview; baseline full-board detector; no unit identity or detection-accuracy claim",
+    "input_body_hints": 5,
+    "with_geometry_candidates_only": 3,
+    "admitted_cells": 0,
+    "admitted_deployments": 0
+  }
+}

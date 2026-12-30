@@ -1,0 +1,22 @@
+{
+  "scope": "Source-only admission preflight. No heldout labels, pixels or predictions opened; no resize/pad or source-specific adaptation.",
+  "count": 12,
+  "supported_dimensions": [
+    1000,
+    525
+  ],
+  "supported": 0,
+  "dimension_counts": {
+    "1000x563": 2,
+    "768x490": 3,
+    "710x420": 1,
+    "768x403": 6
+  },
+  "source_manifest_sha256": "044baf00a949b85aceeeb84f92359a36f8e3bb97856b0e3913717d12fa258f3a",
+  "matcher_code_sha256": {
+    "predict.py": "66a5064d5452b9c48ee0912fab656b26abe1760f9f78eb6a146bb46c859d1397",
+    "predict_r2.py": "33182fdb0bad31a03a4ca42ebd6e9f9c8a202212acfe0a2561adc132905670e7"
+  },
+  "profile_sha256": "3fb1eead3d5628a37a20f6dc157338bffc71662963f21f57611f2bc6180bedf4",
+  "outcome": "0 eligible; no accuracy or latency benchmark; holdout remains sealed."
+}

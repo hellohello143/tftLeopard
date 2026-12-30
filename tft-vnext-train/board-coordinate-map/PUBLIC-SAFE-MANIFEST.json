@@ -1,0 +1,35 @@
+{
+  "scope": "Original source, generated tests, documentation and source-free aggregate only. Exclude private/ and all screenshots, review profiles, per-frame predictions and __pycache__.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6843,
+      "sha256": "79be2246cfc8f7096cae5cf35f8eec1e665157d3c7f0a85ce2ed02c20b9c24dd"
+    },
+    {
+      "path": "board_coordinates.py",
+      "bytes": 24270,
+      "sha256": "9dc879d8680182d39cad1fb705fa1946983675597e7fe0338a5bf72e9c910732"
+    },
+    {
+      "path": "test_board_coordinates.py",
+      "bytes": 8175,
+      "sha256": "f37c228d840fdecaafac20d65eb4876b7d96888965e3be7f4f1690e854f9c3e3"
+    },
+    {
+      "path": "replay_reviewed.py",
+      "bytes": 7566,
+      "sha256": "a89a03625b5c8bd3389196786743d9634a14285509b0969ab015b0ecdd6e3b6b"
+    },
+    {
+      "path": "render_board_audit.py",
+      "bytes": 6230,
+      "sha256": "da7bceb8cffae27240c2e4f88986c8fa04391f643cffce78ebb210a56479381a"
+    },
+    {
+      "path": "REAL-DIAGNOSTIC.json",
+      "bytes": 3396,
+      "sha256": "8567e10b7ea6bce07de161c8c163ea1de396b26990a6e93578b15e3629170ad8"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "scope": "Frozen V3.1 replay. Project had already used both test cohorts with other models: not a new locked heldout. Static preview images at 1280x720, not verified native captures. No continuous footage. No timing from cropped-only OCR.",
+  "model_sha256": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+  "freeze_file_sha256": "1c728204aefe8b46eaabfae2238d91fa466fa0174f0ac9a9d9c2fbc928f0b830",
+  "qualified": false,
+  "cohorts": {
+    "live-heldout": {
+      "source_count": 9,
+      "arms": {
+        "operational": {
+          "counts": {
+            "visible": 9,
+            "correct": 5,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 5,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 0,
+            "hidden": 18,
+            "hidden_false_accept": 0,
+            "abstain": 4
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 9,
+              "correct": 5,
+              "abstain": 4
+            },
+            "lobby.level": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            }
+          },
+          "warm_timing": {
+            "n": 72,
+            "p50_ms": 55.632256,
+            "p95_nearest_rank_ms": 88.990854,
+            "max_ms": 105.665237
+          },
+          "field_ocr_attempts": {
+            "phase.round_raw": 160,
+            "lobby.level": 16
+          }
+        },
+        "diagnostic_all_fields": {
+          "counts": {
+            "visible": 9,
+            "correct": 5,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 5,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 0,
+            "hidden": 18,
+            "hidden_false_accept": 0,
+            "abstain": 4
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 9,
+              "correct": 5,
+              "abstain": 4
+            },
+            "lobby.level": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "hidden": 9,
+              "hidden_false_accept": 0
+            }
+          },
+          "warm_timing": {
+            "n": 72,
+            "p50_ms": 95.666285,
+            "p95_nearest_rank_ms": 153.27199,
+            "max_ms": 176.3896
+          },
+          "field_ocr_attempts": {
+            "phase.round_raw": 216,
+            "lobby.level": 56,
+            "economy.gold": 24
+          }
+        }
+      }
+    },
+    "wave3-targeted": {
+      "source_count": 3,
+      "arms": {
+        "operational": {
+          "counts": {
+            "visible": 7,
+            "correct": 3,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 3,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 2,
+            "abstain": 4,
+            "hidden": 2,
+            "hidden_false_accept": 0
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 2,
+              "correct": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "lobby.level": {
+              "visible": 2,
+              "abstain": 1,
+              "correct": 1,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "visible": 3,
+              "abstain": 3
+            }
+          },
+          "warm_timing": {
+            "n": 24,
+            "p50_ms": 78.8273855,
+            "p95_nearest_rank_ms": 87.056626,
+            "max_ms": 89.454215
+          },
+          "field_ocr_attempts": {
+            "phase.round_raw": 48,
+            "lobby.level": 8
+          }
+        },
+        "diagnostic_all_fields": {
+          "counts": {
+            "visible": 7,
+            "correct": 3,
+            "roi_iou_ge05_vs_rater1_tight_roi_xyxy": 3,
+            "roi_iou_ge05_vs_rater2_roi_xyxy": 2,
+            "abstain": 4,
+            "hidden": 2,
+            "hidden_false_accept": 0
+          },
+          "by_field": {
+            "phase.round_raw": {
+              "visible": 2,
+              "correct": 2,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "lobby.level": {
+              "visible": 2,
+              "abstain": 1,
+              "correct": 1,
+              "hidden": 1,
+              "hidden_false_accept": 0
+            },
+            "economy.gold": {
+              "visible": 3,
+              "abstain": 3
+            }
+          },
+          "warm_timing": {
+            "n": 24,
+            "p50_ms": 78.20979249999999,
+            "p95_nearest_rank_ms": 134.524763,
+            "max_ms": 202.976265
+          },
+          "field_ocr_attempts": {
+            "phase.round_raw": 72,
+            "lobby.level": 16,
+            "economy.gold": 16
+          }
+        }
+      }
+    }
+  }
+}

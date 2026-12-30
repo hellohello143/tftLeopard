@@ -1,0 +1,20 @@
+{
+  "scope": "Pre-run lock for already-existing prior-model diagnostic sets. No tuning on these cases. Replays unchanged V3.1 on real 1280x720 public preview images, not confirmed native game captures. New Penguin 12 entirely excluded.",
+  "model": "direct v3.1 frozen",
+  "source_count_by_cohort": {
+    "live-heldout": 9,
+    "wave3-targeted": 3
+  },
+  "repeats_per_frame": 8,
+  "sha256": {
+    "direct_fast_predictor.py": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+    "native_direct_predictor.py": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+    "token_groups.py": "2624d98076c2dbb46b41b835086ef5db84eede18168a72722099ba7ceb5f20b4",
+    "geometry.py": "16e2e64ac882ca5d5de89147b6ae24b28d63d02792410b5faa714d1081d9d902",
+    "direct-profile.json": "081baec9d355f2177e4965aac4e54123f21614a579e44d0f7f15c7b81f37c270",
+    "panel-policy.json": "3809e01ac05f967a538813f2d82b333d466490f7fab7a9391767d1f0ba9c88a4",
+    "highres-live-split-freeze.json": "df327943992662f13c79c6c05205177801025525c891ecad47bf55aa55cfb136",
+    "wave3-targeted-shop-split-freeze.json": "33fe1ef849953f759d139a3710387e42e4963a873a1ceb07b75f8abf6146808d",
+    "replay_highres.py": "c27b5583aaa038e4118698e3b1ec831ebf7da4b6eacccfd846ef6e02bbd32b97"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "4 source-bound Mobalytics rendered crop previews, source originals blocked, same guide/source group, stage cropped; eight reviewed exact native glyph targets only. No full-frame/scene/match/current native claim and no training.",
+  "source_manifest_sha256": "a1aa2c3c1d15d4f5353a796233d8529252e949abf1b084436d21c4e89e090b80",
+  "predictions_sha256": "9d1cfa51e3bfd6666bea8e969e25699521936da391afd42eededfe30de8a6990",
+  "results": {
+    "tight_pp_complete": {
+      "readable": 8,
+      "correct": 7,
+      "wrong": 0,
+      "abstain": 1
+    },
+    "outer_pp_complete": {
+      "readable": 8,
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 7
+    },
+    "fast_tight_readback": {
+      "readable": 8,
+      "correct": 4,
+      "wrong": 0,
+      "abstain": 4
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "cohorts": {
+    "heldout_normal": {
+      "clutter_logistic": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.8500359408411431,
+        "top1": 242,
+        "top10": 297,
+        "top3": 278
+      },
+      "frozen_logistic": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.8760709501172094,
+        "top1": 252,
+        "top10": 301,
+        "top3": 286
+      }
+    },
+    "heldout_stress": {
+      "clutter_logistic": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.6179153161558149,
+        "top1": 158,
+        "top10": 252,
+        "top3": 210
+      },
+      "frozen_logistic": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.5805737029644966,
+        "top1": 142,
+        "top10": 246,
+        "top3": 201
+      }
+    },
+    "seen_card_associated_body": {
+      "clutter_logistic": {
+        "count": 1,
+        "mean_reciprocal_rank": 1.0,
+        "top1": 1,
+        "top10": 1,
+        "top3": 1
+      },
+      "frozen_logistic": {
+        "count": 1,
+        "mean_reciprocal_rank": 1.0,
+        "top1": 1,
+        "top10": 1,
+        "top3": 1
+      }
+    },
+    "seen_creator_context": {
+      "clutter_logistic": {
+        "count": 2,
+        "mean_reciprocal_rank": 0.023338940285954582,
+        "top1": 0,
+        "top10": 0,
+        "top3": 0
+      },
+      "frozen_logistic": {
+        "count": 2,
+        "mean_reciprocal_rank": 0.029201817001946788,
+        "top1": 0,
+        "top10": 0,
+        "top3": 0
+      }
+    },
+    "seen_staged_body": {
+      "clutter_logistic": {
+        "count": 7,
+        "mean_reciprocal_rank": 0.9285714285714286,
+        "top1": 6,
+        "top10": 7,
+        "top3": 7
+      },
+      "frozen_logistic": {
+        "count": 7,
+        "mean_reciprocal_rank": 0.8571428571428571,
+        "top1": 5,
+        "top10": 7,
+        "top3": 7
+      }
+    }
+  },
+  "distinct_gallery_renders": 1042,
+  "distinct_units": 94,
+  "experiment": "One synthetic clutter crop for each of 1042 train gallery renders + pristine counterpart, shared label and half sample weight each. Fixed seed by source key; DINO logistic C=2. No tuning/retraining from game pixels.",
+  "private_checkpoint_sha256": "f8c242c385d2956edfb3adf30f97e63219d137d2e29ffa0f233be57b042177b6",
+  "real_training_rows": 0,
+  "scope": "Rank-only; no softmax threshold inherited from baseline. Real diagnostic source boxes already seen, not an independent test. Unknown identity remains unassigned.",
+  "training_rows": 2084,
+  "training_seconds": 99.423,
+  "trusted_identity_admissions": 0
+}

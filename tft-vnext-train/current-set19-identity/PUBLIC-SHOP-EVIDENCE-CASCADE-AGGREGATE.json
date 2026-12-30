@@ -1,0 +1,92 @@
+{
+  "source_freeze_sha256": "a0947aeaa6813d8b7faba0ccf7ec746c513bb340d989bb9638fab12a272e67bc",
+  "art_threshold": {
+    "margin": 0.095,
+    "score": 0.79
+  },
+  "source_groups": {
+    "penguin_19_1c_diagnostic_dev": {
+      "slots": 20,
+      "named": 17,
+      "empty": 3,
+      "ocr_calls": 14,
+      "art": {
+        "correct_named": 6,
+        "wrong_named": 0,
+        "false_admit_empty": 0,
+        "unanswered_named": 11
+      },
+      "fused": {
+        "correct_named": 7,
+        "wrong_named": 0,
+        "false_admit_empty": 0,
+        "unanswered_named": 10
+      },
+      "art_ms": {
+        "p50": 0.8114455,
+        "p95": 1.2242034500000014
+      },
+      "full_ms": {
+        "p50": 8.4847505,
+        "p95": 23.51771335000001
+      },
+      "scope": "Warm per-slot CPU including art matching / optional OCR, excluding load, screenshot decode and localization. Output only describes shop cards."
+    },
+    "mobalytics_other_publisher_replication": {
+      "slots": 16,
+      "named": 16,
+      "empty": 0,
+      "ocr_calls": 2,
+      "art": {
+        "correct_named": 14,
+        "wrong_named": 0,
+        "false_admit_empty": 0,
+        "unanswered_named": 2
+      },
+      "fused": {
+        "correct_named": 15,
+        "wrong_named": 0,
+        "false_admit_empty": 0,
+        "unanswered_named": 1
+      },
+      "art_ms": {
+        "p50": 0.8886000000000001,
+        "p95": 1.15260425
+      },
+      "full_ms": {
+        "p50": 0.9711019999999999,
+        "p95": 9.73072775
+      },
+      "scope": "Warm per-slot CPU including art matching / optional OCR, excluding load, screenshot decode and localization. Output only describes shop cards."
+    },
+    "riot_other_publisher_staged_replication": {
+      "slots": 5,
+      "named": 5,
+      "empty": 0,
+      "ocr_calls": 1,
+      "art": {
+        "correct_named": 4,
+        "wrong_named": 0,
+        "false_admit_empty": 0,
+        "unanswered_named": 1
+      },
+      "fused": {
+        "correct_named": 5,
+        "wrong_named": 0,
+        "false_admit_empty": 0,
+        "unanswered_named": 0
+      },
+      "art_ms": {
+        "p50": 0.867728,
+        "p95": 1.1518026
+      },
+      "full_ms": {
+        "p50": 1.172722,
+        "p95": 8.323947399999998
+      },
+      "scope": "Warm per-slot CPU including art matching / optional OCR, excluding load, screenshot decode and localization. Output only describes shop cards."
+    }
+  },
+  "holdout_live_19_2_fully_verified_games": 0,
+  "promotion": false
+}

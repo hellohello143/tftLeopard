@@ -1,0 +1,70 @@
+{
+  "scope": "Synthetic-only fit/calibration; 4 source-disjoint newly manually annotated screenshots before inference, and separately 18 seen development screenshots. Body boxes only, incompletely annotated, no identities/occupancy. No use of reserved Penguin holdout. New four are not a representative current patch benchmark: only one visible 19.2 broadcast caption; exact underlying capture date not verified. New four source/creator/video distinct from 18 reviewed boards (underlying game independence unverified). Timings include source decode + proposal + optional verifier, exclude model load and all identification; alternating arm order, same hardware.",
+  "source_sha256": "5361f006b62050d11caa8df9a43893f9f51eb8e0558c8da0b60e4051e8628705",
+  "model_sha256": "9e84b51793f89db3c32822abdaf1d0384b8f080a42ad7523634185ad650b3595",
+  "predeclared_source_list_sha256": "ec547c44be6452cde0382d4718700e9653195ba2afb859ca3ebc2ea8f00e78d4",
+  "preinference_reference_sha256": "95660c4f7b954333af0dd35eb29cd6fc3a277a090b4e1c8f7072ac7aa36f76a5",
+  "keep_threshold": 0.5822341928838525,
+  "results": {
+    "new_four": {
+      "prior": {
+        "refs": 34,
+        "proposals": 23,
+        "matches": 2,
+        "frames": 4,
+        "misses": 32,
+        "unmatched": 21,
+        "label_relative_precision": 0.08695652173913043,
+        "label_relative_recall": 0.058823529411764705,
+        "label_relative_f1": 0.07017543859649122,
+        "warmed_calls": 20,
+        "p50_ms": 129.117314000041,
+        "p95_ms": 167.4583100000291
+      },
+      "cascade": {
+        "refs": 34,
+        "proposals": 17,
+        "matches": 2,
+        "frames": 4,
+        "misses": 32,
+        "unmatched": 15,
+        "label_relative_precision": 0.11764705882352941,
+        "label_relative_recall": 0.058823529411764705,
+        "label_relative_f1": 0.0784313725490196,
+        "warmed_calls": 20,
+        "p50_ms": 135.97196500006703,
+        "p95_ms": 241.55820099997527
+      }
+    },
+    "seen_18": {
+      "prior": {
+        "refs": 221,
+        "proposals": 155,
+        "matches": 30,
+        "frames": 18,
+        "misses": 191,
+        "unmatched": 125,
+        "label_relative_precision": 0.1935483870967742,
+        "label_relative_recall": 0.13574660633484162,
+        "label_relative_f1": 0.1595744680851064,
+        "warmed_calls": 90,
+        "p50_ms": 125.53587800005062,
+        "p95_ms": 240.22593800009417
+      },
+      "cascade": {
+        "refs": 221,
+        "proposals": 131,
+        "matches": 29,
+        "frames": 18,
+        "misses": 192,
+        "unmatched": 102,
+        "label_relative_precision": 0.22137404580152673,
+        "label_relative_recall": 0.13122171945701358,
+        "label_relative_f1": 0.16477272727272727,
+        "warmed_calls": 90,
+        "p50_ms": 143.31935699999576,
+        "p95_ms": 252.6828839999098
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "seen development/staged geometry regression only; no new holdout and no fitting preview pixels; complete-token component-based tight grouping",
+  "groups": {
+    "live_dev": {
+      "source_count": 9,
+      "unscored_candidate_counts": {
+        "phase.round_raw": 8,
+        "lobby.level": 2,
+        "economy.gold": 0
+      },
+      "panel_eligible": 3,
+      "predictions_sha256": "2662aec3031200701b41e191703211a8a6f899678cea9840d28ed8ede4b0279d"
+    },
+    "official_staged": {
+      "source_count": 16,
+      "unscored_candidate_counts": {
+        "phase.round_raw": 6,
+        "lobby.level": 6,
+        "economy.gold": 1
+      },
+      "panel_eligible": 6,
+      "predictions_sha256": "132207fde18e84dc00be92716442f6988f73516958036d6745ccf84c134e2073"
+    }
+  },
+  "warm_timing_live_dev": {
+    "p50_ms": 83.581283,
+    "p95_ms": 103.6648978,
+    "max_ms": 164.751246,
+    "attempt_counts": {
+      "runs": 27,
+      "phase.round_raw_attempts": 63,
+      "pp_inferences": 66,
+      "lobby.level_attempts": 6,
+      "economy.gold_attempts": 3
+    }
+  },
+  "predictor_sha256": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+  "group_code_sha256": "2624d98076c2dbb46b41b835086ef5db84eede18168a72722099ba7ceb5f20b4",
+  "profile_sha256": "081baec9d355f2177e4965aac4e54123f21614a579e44d0f7f15c7b81f37c270",
+  "panel_policy_sha256": "3809e01ac05f967a538813f2d82b333d466490f7fab7a9391767d1f0ba9c88a4"
+}
