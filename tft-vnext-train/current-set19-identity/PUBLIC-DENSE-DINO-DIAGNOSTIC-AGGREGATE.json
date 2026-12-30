@@ -1,0 +1,312 @@
+{
+  "backbone": "dino",
+  "counts": {
+    "seen_Dec_contextual": 1,
+    "seen_other_backbone_Dec_contextual": 1,
+    "seen_staged": 7
+  },
+  "frozen_dense_aggregate_sha256": "f3cd6ba026f97a85849e43053fb5a1250d414530ad36ed37c05ba38945280d6e",
+  "results": [
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 97.7391674,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 1,
+        "top3": 1,
+        "wrong_known_admitted": 0
+      },
+      "mode": "palette",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.94,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 97.7391674,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 1,
+        "top3": 4,
+        "wrong_known_admitted": 0
+      },
+      "mode": "dino",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.55,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 97.7391674,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 3,
+        "top3": 4,
+        "wrong_known_admitted": 0
+      },
+      "mode": "fusion",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.76,
+        0.005
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 97.7391674,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 5,
+        "top3": 7,
+        "wrong_known_admitted": 0
+      },
+      "mode": "logistic",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.15,
+        0.045
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 73.038296,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 1,
+        "wrong_known_admitted": 0
+      },
+      "mode": "palette",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.94,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 73.038296,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "dino",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.55,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 73.038296,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "fusion",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.76,
+        0.005
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 73.038296,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "logistic",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.15,
+        0.045
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_other_backbone_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 74.777688,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "palette",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.94,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_other_backbone_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 74.777688,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "dino",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.55,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_other_backbone_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 74.777688,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "fusion",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.76,
+        0.005
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_other_backbone_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 74.777688,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "logistic",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.15,
+        0.045
+      ],
+      "trusted_identity_assignments": 0
+    }
+  ],
+  "scope": "Post-freeze visual diagnostics. Staged seven and Dec K\u2019Sante are seen-development. Dec contextual Baron source is distinct but not direct-name or live patch truth; already scored by MobileNet; this DINO candidate was predeclared before those outcomes, but Baron is no longer a fresh source. No model tuning/selection from actual outputs. No trusted assignment."
+}

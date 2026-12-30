@@ -1,0 +1,50 @@
+{
+  "scope": "Two preselected representative source-preview development demonstrations, not heldout or independently verified game/patch. Actual full-frame model proposals and crop-first ranking; labels used only afterward. No per-source names/URLs/image/labels released. Unmatched references incomplete.",
+  "samples": [
+    {
+      "sample_index": 0,
+      "scope": "Own-HUD board",
+      "review_boxes": 14,
+      "predicted_proposals": 45,
+      "matched": 8,
+      "missed": 6,
+      "unmatched_proposals": 37,
+      "label_relative_precision": 0.17777777777777778,
+      "label_relative_recall": 0.5714285714285714,
+      "trusted_identities": 0,
+      "manual_identity_truth_slots": 0,
+      "synthetic_gate_would_admit_dino_logistic": 0,
+      "timings_ms": {
+        "marker": 185.941746,
+        "dino_patch": 2249.334116,
+        "identity_dino": 4484.245978,
+        "identity_mobilenet": 404.8889730000001,
+        "pipeline_warm_full_board": 7341.423786
+      }
+    },
+    {
+      "sample_index": 9,
+      "scope": "Crowded combat board",
+      "review_boxes": 19,
+      "predicted_proposals": 60,
+      "matched": 7,
+      "missed": 12,
+      "unmatched_proposals": 53,
+      "label_relative_precision": 0.11666666666666667,
+      "label_relative_recall": 0.3684210526315789,
+      "trusted_identities": 0,
+      "manual_identity_truth_slots": 0,
+      "synthetic_gate_would_admit_dino_logistic": 1,
+      "timings_ms": {
+        "marker": 116.223386,
+        "dino_patch": 1986.034676,
+        "identity_dino": 5518.042663000001,
+        "identity_mobilenet": 495.7057750000002,
+        "pipeline_warm_full_board": 8132.937695
+      }
+    }
+  ],
+  "oracle_identity_accuracy": null,
+  "why_no_identity_accuracy": "all body identity reference slots null; top-K candidate IDs remain untrusted",
+  "model_initialization_ms": 1353.674744
+}

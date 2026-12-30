@@ -1,0 +1,55 @@
+{
+  "scope": "manual private development diagnostics; first review all 18, separate stratified visual corroboration 6; no benchmark claim, no training or raw release",
+  "predeclared_source_video_groups": 18,
+  "creator_groups": 15,
+  "source_dimensions": [
+    1280,
+    720
+  ],
+  "board_views": {
+    "own": 1,
+    "own_possible_pbe": 1,
+    "scout_or_other": 1,
+    "scouted": 7,
+    "combat_ownership_unknown": 5,
+    "scouted_combat": 2,
+    "pve_or_opening_transition": 1
+  },
+  "own_shop_visible_scenes": 2,
+  "body_boxes": 221,
+  "body_zones": {
+    "board": 107,
+    "far_bench": 44,
+    "near_bench": 41,
+    "far_edge_board_or_bench": 29
+  },
+  "body_visibility": {
+    "visible": 161,
+    "partial": 60
+  },
+  "item_icon_candidates": 167,
+  "item_holder_adjacency_candidates": 116,
+  "item_holder_unknown": 51,
+  "neutral_geometry_candidates_excluded_from_unit_count": 1,
+  "known_unit_id_truth": 0,
+  "known_item_id_truth": 0,
+  "exhaustive_occupancy_rows": 0,
+  "training_ready_rows": 0,
+  "source_and_roi_hashes_verified": true,
+  "independent_second_review": {
+    "all_source_hashes_verified": 18,
+    "all_body_item_crop_hashes_verified": 388,
+    "stratified_boards_visually_corroborated": 6,
+    "body_candidates_in_sample": 77,
+    "item_candidates_in_sample": 55,
+    "other_boards_first_review_only": 12,
+    "method": "second reviewer inspected marked source boards, no independently redrawn boxes; no model predictions viewed; flagged overlap/VFX/occlusion; not exhaustive correctness"
+  },
+  "limits": [
+    "visible candidate boxes approximate, not complete inventory",
+    "item holder relation only adjacency candidate",
+    "pre-release/patch ambiguity, creator/source correlation",
+    "same source groups not independent matches",
+    "do not use these labels to tune a held-out score; keep development scope"
+  ]
+}

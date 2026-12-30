@@ -1,0 +1,37 @@
+{
+  "scope": "private diagnostic source-only staged acquisition; no raw media/labels/locators release; no training or native-original claims",
+  "rendered_derivatives_verified": 17,
+  "direct_originals_verified": 0,
+  "direct_http_403": 17,
+  "retry_or_bypass": false,
+  "same_creator_count": 1,
+  "distinct_author_claimed_match_contexts": 3,
+  "capture_dates_context": "Dec12, Dec18, Dec26 2026, source author primary reported date; unpublished underlying recording metadata not independently verified",
+  "patch_context": {
+    "19.1c": 5,
+    "19.2": 12
+  },
+  "roles": {
+    "holdout_unrun": 12,
+    "development": 5
+  },
+  "dimensions": {
+    "1000x563": 2,
+    "768x490": 3,
+    "710x420": 1,
+    "1000x525": 5,
+    "768x403": 6
+  },
+  "holdout_source_group_disjoint": true,
+  "holdout_creator_disjoint": false,
+  "holdout_native": false,
+  "holdout_predictions_run": 0,
+  "new_locked_1000_acquisition": 0,
+  "dev_source_only_manual_named_card_candidate": 1,
+  "limitations": [
+    "same creator and rendering system across all groups",
+    "rendered jpeg derivatives, exact original source bytes inaccessible",
+    "holdout roles frozen prior to model outputs, source-context-assisted discoverer not independent label reviewer",
+    "source-only blind manifests retained privately"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "Body-localization diagnostic only. Incomplete coarse reference; unmatched proposals are not necessarily false positives. No identity claims or authorization for deployment/training on real imagery.",
+  "table": {
+    "all": {
+      "source_count": 18,
+      "refs": 221,
+      "proposals": 155,
+      "match": 30,
+      "miss": 191,
+      "unmatched": 125,
+      "unsupported": 0,
+      "label_relative_precision": 0.1935483870967742,
+      "label_relative_recall": 0.13574660633484162,
+      "label_relative_f1": 0.15957446808510636,
+      "mean_best_iou": 0.16101813956501385,
+      "warm_timing": {
+        "calls": 54,
+        "p50_ms": 111.85068799999999,
+        "p95_ms": 262.564267
+      }
+    },
+    "root_visual_corroborated_subset": {
+      "source_count": 6,
+      "refs": 77,
+      "proposals": 58,
+      "match": 11,
+      "miss": 66,
+      "unmatched": 47,
+      "unsupported": 0,
+      "label_relative_precision": 0.1896551724137931,
+      "label_relative_recall": 0.14285714285714285,
+      "label_relative_f1": 0.16296296296296295,
+      "mean_best_iou": 0.17586642060183877,
+      "warm_timing": {
+        "calls": 18,
+        "p50_ms": 125.1775875,
+        "p95_ms": 377.602292
+      }
+    },
+    "first_review_only": {
+      "source_count": 12,
+      "refs": 144,
+      "proposals": 97,
+      "match": 19,
+      "miss": 125,
+      "unmatched": 78,
+      "unsupported": 0,
+      "label_relative_precision": 0.1958762886597938,
+      "label_relative_recall": 0.13194444444444445,
+      "label_relative_f1": 0.15767634854771787,
+      "mean_best_iou": 0.15307843373282276,
+      "warm_timing": {
+        "calls": 36,
+        "p50_ms": 105.166534,
+        "p95_ms": 147.571677
+      }
+    }
+  }
+}

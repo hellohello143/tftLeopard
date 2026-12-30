@@ -1,0 +1,24 @@
+{
+  "publication_context": "four 1600\u00d7900 exact direct publisher images on 3 Set19 guide articles dated Dec18,24,28 2026; original game capture date/patch unverified",
+  "publisher_groups": 1,
+  "publisher_article_groups": 3,
+  "source_stills_exact_bytes_verified": 4,
+  "native_full_hud_screens": 0,
+  "unit_body_count": 19,
+  "source_dimension": [
+    1600,
+    900
+  ],
+  "scope": "private diagnostic only; cropped playfields, same publisher may use correlated gameplay; no training or raw release; manual coarse geometry frozen before predictions",
+  "body_visibility": {
+    "partial": 5,
+    "visible": 14
+  },
+  "zones": {
+    "board": 14,
+    "bench": 5
+  },
+  "identity_direct_ground_truth": 0,
+  "review_status": "first manual review only; partial boundary, VFX, PvE/tactician excluded; no exhaustive occupancy; some early scene bodies uncertain",
+  "locked_1000_acquisition": 0
+}
