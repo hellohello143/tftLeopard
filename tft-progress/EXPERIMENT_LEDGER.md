@@ -1,0 +1,39 @@
+# TFT Leopard iteration ledger
+
+Purpose: retain a reproducible account of experiments, prevent benchmark cherry-picking, and use actual failures to select the next improvement. Every number must identify its dataset type and unit of evaluation. A better synthetic metric is not evidence of better current-patch gameplay recognition.
+
+## Latest verified release
+
+Commit: `4b5fd78ae1453c25f896ca28d351f7a4a1bbd95e` (2026-12-30). Public release contains original code, license notices and aggregate results. Real-image checkpoints and source-level materials remain private. See repository README for links.
+
+| Experiment | Corpus | Holdout | Baseline | Candidate | Decision |
+|---|---|---|---|---|---|
+| OCR transfer | RF100 historical client stills, 35/7/7 date group split | 21 readable fields, no hidden fields | 17 correct, 0 wrong, 4 abstain | 20 correct, 0 wrong, 1 abstain | Experimental candidate; matched prior score, no production risk guarantee |
+| Unit localization transfer | Same historical source stills | 48 original reference boxes, IoU≥.50 | TP22 FP39 FN26, F1 .404 | TP40 FP44 FN8, F1 .606 | Experimental class-agnostic candidate; incomplete labels |
+| OCR external model audit | Older historical diagnostic, seen development | 32 visible + 4 hidden opportunities | Stock Tesseract 11 correct / 0 wrong | tessdata_best 0 correct / 0 wrong | Reject as replacement under this protocol |
+| Prior temporal filter | Procedural causal sequences | Severe corruptions | Prior strict gate | 94.20% accepted precision at 23.39% coverage | Fails severe family gate, improve training and abstention |
+| Prior HUD layout | Historical client stills | 32 readable fields | Synthetic layout | 1/32 readable proposal | Failed historical transfer; train on real ROIs |
+
+## Improvement loop
+
+1. Freeze the current benchmark inputs, evaluation rules, baseline and model digests before choosing a candidate. Source-family or game split precedes any hyperparameter search.
+2. Prioritize actual error modes in descending downstream impact. Six independent lanes: labeled source acquisition; OCR/glyph robustness; localization and identity; temporal tracking; OCR/ROI adaptation research; systems verification/packing.
+3. Log training evidence: unique real examples versus procedural samples, held-out groups, checkpoints, test thresholds, timing and failure cases. Never count augmentations as independent games.
+4. Evaluate on prior diagnostic sets (regression only) and genuinely new held-out families separately; record both favorable and unfavorable results. Confidence and abstention must be considered together. Report coverage and false accepts for unknown/hidden state.
+5. Promote only experimental candidates when they improve a predeclared metric without unacceptable regressions. Production promotion requires representative match-, creator- and patch-separated video evidence, calibrated risk, end-to-end test coverage and authorization for data and weight use.
+6. Package public-safe first-party source and aggregate reports under version control; private source records and real-derived model artifacts stay in a separate authorized location. Verify release head and checksums, then refresh this ledger. A new run picks up unexplored work, not duplicate jobs.
+
+## Current priority queue
+
+- OCR: robust synthetic glyph sizes/resolution and corruptions, rare repeated digits, hidden negatives and true rejection; retain private historical transfer as candidate.
+- Localization: train and evaluate identity only for supported classes, measure unsupported-class rejection; improve body geometry and independently verify incomplete reference labels.
+- HUD: learned anchor/visibility candidates, stage location shifts, arbitrary aspect ratios, overlays and native resolution transforms. Compare against fixed ROIs; old geometry is not current PC coverage.
+- Temporal: train against burst misses, overlay/cut/scout, scene boundaries, PTS gaps; evaluate old cohorts and unseen corruption families with causal no-imputation semantics.
+- Acquisition: obtain accessible genuinely labeled modern stills and authorized native VODs; preserve provenance; distinguish thumbnails from original resolutions.
+- Integration: unified offline candidate interface, benchmark replay, no promotion; audit code tests and throughput before publishing.
+
+## Second real-image iteration (same historical research split)
+
+- HUD localizer: 21/21 IoU≥.50 exact boxes vs fixed 19/21 and old synthetic 0/21; same private reader subsequently read 20/21 correctly, zero incorrect accepts. Seen diagnostic replay: 32/32 exact crops, 4/4 hidden withheld; 29/32 correct OCR, 1 incorrect, 2 abstentions. Not a whole-system independent test. Explicit viewport resize consistency and unsupported geometry tests pass.
+- Identity: 10 supported classes (144 original gallery crops, 720 transformed training rows); known oracle-box crop top-1 14/19, top-3 17/19. Calibration set only two supported labels: operational gate abstained all 48 heldout crops, including 29 OOV. No deployable identification claim.
+- Independent QA: same heldout OCR replay reproduced 21/21 prior and tuned value/score outcomes; 11 generated contract tests passed. Warm generated 640×640 CPU medians: entity model 277.8ms, three PP-OCR tiny crops 98.3ms, three PP-OCR medium crops 1,635.5ms, three private adapted OCR crops 1.88ms. Timings exclude decoding, full VOD work, modern layout detection, review and storage; they are not production FPS.
