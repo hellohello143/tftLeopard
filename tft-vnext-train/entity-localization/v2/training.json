@@ -1,0 +1,265 @@
+{
+  "feature_version": "geometric-marker-v2",
+  "feature_names": [
+    "width",
+    "height",
+    "aspect",
+    "coverage",
+    "width_cv",
+    "height_cv",
+    "x_pos",
+    "y_pos",
+    "bar_core_mean_r",
+    "bar_core_mean_g",
+    "bar_core_mean_b",
+    "bar_core_std_luma",
+    "bar_core_dark",
+    "bar_core_saturated",
+    "bar_core_edge_x",
+    "bar_core_edge_y",
+    "above_mean_r",
+    "above_mean_g",
+    "above_mean_b",
+    "above_std_luma",
+    "above_dark",
+    "above_saturated",
+    "above_edge_x",
+    "above_edge_y",
+    "below_mean_r",
+    "below_mean_g",
+    "below_mean_b",
+    "below_std_luma",
+    "below_dark",
+    "below_saturated",
+    "below_edge_x",
+    "below_edge_y",
+    "sides_mean_r",
+    "sides_mean_g",
+    "sides_mean_b",
+    "sides_std_luma",
+    "sides_dark",
+    "sides_saturated",
+    "sides_edge_x",
+    "sides_edge_y",
+    "body_top_mean_r",
+    "body_top_mean_g",
+    "body_top_mean_b",
+    "body_top_std_luma",
+    "body_top_dark",
+    "body_top_saturated",
+    "body_top_edge_x",
+    "body_top_edge_y",
+    "body_middle_mean_r",
+    "body_middle_mean_g",
+    "body_middle_mean_b",
+    "body_middle_std_luma",
+    "body_middle_dark",
+    "body_middle_saturated",
+    "body_middle_edge_x",
+    "body_middle_edge_y",
+    "body_band0_mean_r",
+    "body_band0_mean_g",
+    "body_band0_mean_b",
+    "body_band0_std_luma",
+    "body_band0_dark",
+    "body_band0_saturated",
+    "body_band0_edge_x",
+    "body_band0_edge_y",
+    "body_band1_mean_r",
+    "body_band1_mean_g",
+    "body_band1_mean_b",
+    "body_band1_std_luma",
+    "body_band1_dark",
+    "body_band1_saturated",
+    "body_band1_edge_x",
+    "body_band1_edge_y",
+    "body_band2_mean_r",
+    "body_band2_mean_g",
+    "body_band2_mean_b",
+    "body_band2_std_luma",
+    "body_band2_dark",
+    "body_band2_saturated",
+    "body_band2_edge_x",
+    "body_band2_edge_y",
+    "body_band3_mean_r",
+    "body_band3_mean_g",
+    "body_band3_mean_b",
+    "body_band3_std_luma",
+    "body_band3_dark",
+    "body_band3_saturated",
+    "body_band3_edge_x",
+    "body_band3_edge_y",
+    "body_left_mean_r",
+    "body_left_mean_g",
+    "body_left_mean_b",
+    "body_left_std_luma",
+    "body_left_dark",
+    "body_left_saturated",
+    "body_left_edge_x",
+    "body_left_edge_y",
+    "body_right_mean_r",
+    "body_right_mean_g",
+    "body_right_mean_b",
+    "body_right_std_luma",
+    "body_right_dark",
+    "body_right_saturated",
+    "body_right_edge_x",
+    "body_right_edge_y",
+    "dark_back_left",
+    "dark_back_right",
+    "dark_top_left",
+    "dark_top_right",
+    "dark_bottom_left",
+    "dark_bottom_right"
+  ],
+  "training_frames": 720,
+  "training_seed_start": 100000,
+  "training_profile": "one-third original + two-thirds randomized domain",
+  "training_generated_units": 7405,
+  "training_proposals": 37266,
+  "positive_proposals": 4031,
+  "negative_proposals": 33235,
+  "ambiguous_proposals_discarded": true,
+  "regression_target": "relative body bounds normalized by marker core width",
+  "classifier": "ExtraTreesClassifier balanced class weights",
+  "regressor": "ExtraTreesRegressor four outputs",
+  "hyperparameters": {
+    "n_estimators": 64,
+    "max_depth": 14,
+    "min_samples_leaf": 4,
+    "n_jobs": 2,
+    "random_state": 123456
+  },
+  "calibration_frames": 140,
+  "calibration_seed_start": 200000,
+  "threshold": 0.6,
+  "threshold_rule": "maximize mean(marker and body F1@IoU.5) on mixed synthetic calibration; ties choose stricter",
+  "calibration": {
+    "0.1": {
+      "tp": 824,
+      "fp": 2198,
+      "fn": 578,
+      "f1": 0.37251356238698013
+    },
+    "0.2": {
+      "tp": 822,
+      "fp": 1160,
+      "fn": 580,
+      "f1": 0.4858156028368794
+    },
+    "0.3": {
+      "tp": 804,
+      "fp": 638,
+      "fn": 598,
+      "f1": 0.5654008438818565
+    },
+    "0.4": {
+      "tp": 790,
+      "fp": 357,
+      "fn": 612,
+      "f1": 0.6198509219301687
+    },
+    "0.5": {
+      "tp": 769,
+      "fp": 197,
+      "fn": 633,
+      "f1": 0.6494932432432432
+    },
+    "0.6": {
+      "tp": 738,
+      "fp": 99,
+      "fn": 664,
+      "f1": 0.6592228673514962
+    },
+    "0.7": {
+      "tp": 689,
+      "fp": 49,
+      "fn": 713,
+      "f1": 0.6439252336448598
+    },
+    "0.8": {
+      "tp": 589,
+      "fp": 23,
+      "fn": 813,
+      "f1": 0.5849056603773585
+    },
+    "0.9": {
+      "tp": 467,
+      "fp": 5,
+      "fn": 935,
+      "f1": 0.4983991462113127
+    }
+  },
+  "domain_seeds": {
+    "train_start": 500000,
+    "train_count": 480,
+    "cal_start": 600000,
+    "cal_count": 70
+  },
+  "body_calibration": {
+    "0.1": {
+      "tp": 746,
+      "fp": 2276,
+      "fn": 656,
+      "f1": 0.337251356238698
+    },
+    "0.2": {
+      "tp": 736,
+      "fp": 1246,
+      "fn": 666,
+      "f1": 0.43498817966903075
+    },
+    "0.3": {
+      "tp": 724,
+      "fp": 718,
+      "fn": 678,
+      "f1": 0.509142053445851
+    },
+    "0.4": {
+      "tp": 708,
+      "fp": 439,
+      "fn": 694,
+      "f1": 0.5555119654766575
+    },
+    "0.5": {
+      "tp": 690,
+      "fp": 276,
+      "fn": 712,
+      "f1": 0.5827702702702703
+    },
+    "0.6": {
+      "tp": 668,
+      "fp": 169,
+      "fn": 734,
+      "f1": 0.5966949531040643
+    },
+    "0.7": {
+      "tp": 625,
+      "fp": 113,
+      "fn": 777,
+      "f1": 0.5841121495327103
+    },
+    "0.8": {
+      "tp": 549,
+      "fp": 63,
+      "fn": 853,
+      "f1": 0.5451837140019861
+    },
+    "0.9": {
+      "tp": 449,
+      "fp": 23,
+      "fn": 953,
+      "f1": 0.4791889007470651
+    }
+  },
+  "native_export_max_abs_error": {
+    "classifier": 1.1102230246251565e-16,
+    "regressor": 1.7763568394002505e-15
+  },
+  "elapsed_s": 292.67550134658813,
+  "versions": {
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "historical_pixels_used_for_training": 0
+}

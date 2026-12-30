@@ -1,0 +1,178 @@
+{
+  "scope": "independent original generated fixed-crop stress and repeatedly seen historical development; no real labels used for policy selection",
+  "seeds": {
+    "calibration": 781280,
+    "test": 781281
+  },
+  "calibration_fonts": [
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
+  ],
+  "test_fonts": [
+    "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+    "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+    "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf"
+  ],
+  "selected_per_field_policy": {
+    "phase.round_raw": "pp90",
+    "lobby.level": "agreement",
+    "economy.gold": "agreement"
+  },
+  "calibration": {
+    "tiny": {
+      "visible": 457,
+      "hidden": 143,
+      "correct": 348,
+      "wrong": 28,
+      "abstain_visible": 81,
+      "false_accept_hidden": 3,
+      "accepted_precision": 0.9182058047493403,
+      "visible_correct_coverage": 0.7614879649890591
+    },
+    "pp90": {
+      "visible": 457,
+      "hidden": 143,
+      "correct": 212,
+      "wrong": 0,
+      "abstain_visible": 245,
+      "false_accept_hidden": 3,
+      "accepted_precision": 0.986046511627907,
+      "visible_correct_coverage": 0.4638949671772429
+    },
+    "union": {
+      "visible": 457,
+      "hidden": 143,
+      "correct": 368,
+      "wrong": 14,
+      "abstain_visible": 75,
+      "false_accept_hidden": 6,
+      "accepted_precision": 0.9484536082474226,
+      "visible_correct_coverage": 0.8052516411378556
+    },
+    "agreement": {
+      "visible": 457,
+      "hidden": 143,
+      "correct": 178,
+      "wrong": 0,
+      "abstain_visible": 279,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.38949671772428884
+    },
+    "selected": {
+      "visible": 457,
+      "hidden": 143,
+      "correct": 186,
+      "wrong": 0,
+      "abstain_visible": 271,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.40700218818380746
+    }
+  },
+  "test": {
+    "tiny": {
+      "visible": 464,
+      "hidden": 136,
+      "correct": 349,
+      "wrong": 18,
+      "abstain_visible": 97,
+      "false_accept_hidden": 7,
+      "accepted_precision": 0.9331550802139037,
+      "visible_correct_coverage": 0.7521551724137931
+    },
+    "pp90": {
+      "visible": 464,
+      "hidden": 136,
+      "correct": 179,
+      "wrong": 0,
+      "abstain_visible": 285,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.3857758620689655
+    },
+    "union": {
+      "visible": 464,
+      "hidden": 136,
+      "correct": 366,
+      "wrong": 15,
+      "abstain_visible": 83,
+      "false_accept_hidden": 7,
+      "accepted_precision": 0.9432989690721649,
+      "visible_correct_coverage": 0.7887931034482759
+    },
+    "agreement": {
+      "visible": 464,
+      "hidden": 136,
+      "correct": 159,
+      "wrong": 0,
+      "abstain_visible": 305,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.3426724137931034
+    },
+    "selected": {
+      "visible": 464,
+      "hidden": 136,
+      "correct": 161,
+      "wrong": 0,
+      "abstain_visible": 303,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.34698275862068967
+    }
+  },
+  "historical_development": {
+    "tiny": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 27,
+      "wrong": 1,
+      "abstain_visible": 4,
+      "false_accept_hidden": 0,
+      "accepted_precision": 0.9642857142857143,
+      "visible_correct_coverage": 0.84375
+    },
+    "pp90": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 11,
+      "wrong": 0,
+      "abstain_visible": 21,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.34375
+    },
+    "union": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 29,
+      "wrong": 0,
+      "abstain_visible": 3,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.90625
+    },
+    "agreement": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 8,
+      "wrong": 0,
+      "abstain_visible": 24,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.25
+    },
+    "selected": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 8,
+      "wrong": 0,
+      "abstain_visible": 24,
+      "false_accept_hidden": 0,
+      "accepted_precision": 1.0,
+      "visible_correct_coverage": 0.25
+    }
+  }
+}

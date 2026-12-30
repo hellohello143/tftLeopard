@@ -15,8 +15,7 @@ def predict(manifest,private,module,out,name,artifacts,init=None,policy="blind_r
  m=read(manifest);rows=validate_manifest(m); msha=digest(manifest)
  # Include explicit code/weights/config inputs; hash before and after. No hidden artifact download.
  files=[module,*artifacts];
- if len({p.name for p in files})!=len(files):raise ValueError('artifact basename collision')
- hashes={str(p):digest(p) for p in files}
+ hashes=artifact_hashes(files)
  mod=load_module(module);pred=getattr(mod,'predict_crop')
  if init:getattr(mod,init)()
  # Deterministic shuffled order prevents temporal inference from file order.
@@ -41,8 +40,8 @@ def predict(manifest,private,module,out,name,artifacts,init=None,policy="blind_r
     if trace.get('tight_roi_sha256_pixels_rgb')!=hashlib.sha256(crop.crop(b).tobytes()).hexdigest():raise ValueError('nested ROI trace mismatch')
    row['trace']=trace
   result.append(row)
- if any(digest(p)!=hashes[str(p)] for p in files):raise ValueError('model artifacts changed during prediction')
- p={'schema':SCHEMA,'manifest_sha256':msha,'name':name,'artifacts':{Path(k).name:v for k,v in hashes.items()},'policy':policy,'records':result}
+ if artifact_hashes(files)!=hashes:raise ValueError('model artifacts changed during prediction')
+ p={'schema':SCHEMA,'manifest_sha256':msha,'name':name,'artifacts':hashes,'policy':policy,'records':result}
  validate_predictions(p,m,msha);dump(out,p)
 if __name__=='__main__':
  here=Path(__file__).resolve().parent;ap=argparse.ArgumentParser(description=__doc__)

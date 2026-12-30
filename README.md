@@ -57,3 +57,7 @@ Examples needing omitted private or licensed input files are **not standalone** 
 * No real-time opponent scouting, gameplay automation or assumptions about information outside the recorded POV.
 
 See [PUBLIC_RELEASE.md](PUBLIC_RELEASE.md) for public packaging choices and omissions. TFT and Riot Games are third-party marks; this is an independent project, not endorsed by Riot Games.
+
+### Published synthetic model checkpoints
+
+See [CHECKPOINTS.json](CHECKPOINTS.json): nine numeric NPZ models and two synthetic layout checkpoints. Reconstruct the split base layout file with python tft-vnext-train/layout-gate/reassemble_layout.py. These weights were produced by offline training on procedural scenes/glyphs, not real-game training. PP-OCR weights are independently fetched from the pinned upstream model registry and are not shipped here.

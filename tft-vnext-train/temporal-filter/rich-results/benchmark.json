@@ -1,0 +1,3106 @@
+{
+  "status": "generated_sensor_only_not_TFT_accuracy",
+  "model_sha256": "6400ce8c8ccc88844455fec0ec349658fc74c703b37a2cb8fd7130fb71534883",
+  "holdouts": {
+    "rich_test": {
+      "episodes": 75,
+      "frames": 7200,
+      "digest": "10f37271b061e47e90005fabfe56bd8e2ffa2e605b336745d43c9e4850255398",
+      "seconds_generate_all_inference_score": 48.421,
+      "models": {
+        "raw_top1": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 31050,
+            "correct": 22879,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.7368438003220612,
+            "coverage": 1.0,
+            "correct_eligible_rate": 0.7368438003220612,
+            "risk": 0.2631561996779388,
+            "wrong_accepted": 8171,
+            "abstained": 0
+          },
+          "precision_ci_match_bootstrap": [
+            0.7258196917353134,
+            0.7479804140785468
+          ],
+          "coverage_ci_match_bootstrap": [
+            1.0,
+            1.0
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 6408,
+              "correct": 4630,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.7225343320848939,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.7225343320848939,
+              "risk": 0.27746566791510613,
+              "wrong_accepted": 1778,
+              "abstained": 0
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 6353,
+              "correct": 4707,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.7409098063906816,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.7409098063906816,
+              "risk": 0.25909019360931845,
+              "wrong_accepted": 1646,
+              "abstained": 0
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 6380,
+              "correct": 4682,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": 0.7338557993730408,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.7338557993730408,
+              "risk": 0.26614420062695926,
+              "wrong_accepted": 1698,
+              "abstained": 0
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 5541,
+              "correct": 4133,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.7458942429164411,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.7458942429164411,
+              "risk": 0.2541057570835589,
+              "wrong_accepted": 1408,
+              "abstained": 0
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 6368,
+              "correct": 4727,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.7423052763819096,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.7423052763819096,
+              "risk": 0.2576947236180904,
+              "wrong_accepted": 1641,
+              "abstained": 0
+            }
+          },
+          "events": {
+            "predicted": 1535,
+            "gold": 1903,
+            "matched": 547,
+            "typed": 269,
+            "correct_type": 197,
+            "unsupported_cause": 72,
+            "naive_typed": 1535,
+            "naive_correct_type": 172,
+            "naive_unsupported_cause": 1363,
+            "precision": 0.35635179153094465,
+            "recall": 0.28744088281660535,
+            "f1": 0.3182082606166376,
+            "typed_hypothesis_precision": 0.7323420074349443,
+            "typed_hypothesis_coverage": 0.10352075669994745,
+            "unsupported_cause_rate": 0.26765799256505574,
+            "naive_unsupported_cause_rate": 0.8879478827361563,
+            "median_matched_bracket_ms": 500.0,
+            "p95_matched_bracket_ms": 1450.0,
+            "median_matched_latency_ms": 500.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.33046574461556405,
+            0.38304017625833797
+          ]
+        },
+        "trained_frame": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 6111,
+            "correct": 5817,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9518900343642611,
+            "coverage": 0.19681159420289854,
+            "correct_eligible_rate": 0.18734299516908212,
+            "risk": 0.048109965635738834,
+            "wrong_accepted": 294,
+            "abstained": 24939
+          },
+          "precision_ci_match_bootstrap": [
+            0.9460879787207221,
+            0.9581042419602854
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.19071201648212763,
+            0.2034732678731456
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 1447,
+              "correct": 1372,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.9481686247408431,
+              "coverage": 0.2258114856429463,
+              "correct_eligible_rate": 0.21410736579275905,
+              "risk": 0.051831375259156875,
+              "wrong_accepted": 75,
+              "abstained": 4961
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 1525,
+              "correct": 1439,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.9436065573770491,
+              "coverage": 0.24004407366598457,
+              "correct_eligible_rate": 0.2265071619707225,
+              "risk": 0.05639344262295082,
+              "wrong_accepted": 86,
+              "abstained": 4828
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 906,
+              "correct": 868,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": 0.9580573951434879,
+              "coverage": 0.1420062695924765,
+              "correct_eligible_rate": 0.1360501567398119,
+              "risk": 0.04194260485651214,
+              "wrong_accepted": 38,
+              "abstained": 5474
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 1157,
+              "correct": 1102,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.9524632670700086,
+              "coverage": 0.20880707453528244,
+              "correct_eligible_rate": 0.1988810683992059,
+              "risk": 0.04753673292999136,
+              "wrong_accepted": 55,
+              "abstained": 4384
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 1076,
+              "correct": 1036,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.9628252788104089,
+              "coverage": 0.16896984924623115,
+              "correct_eligible_rate": 0.16268844221105527,
+              "risk": 0.03717472118959108,
+              "wrong_accepted": 40,
+              "abstained": 5292
+            }
+          },
+          "events": {
+            "predicted": 24,
+            "gold": 1903,
+            "matched": 21,
+            "typed": 9,
+            "correct_type": 9,
+            "unsupported_cause": 0,
+            "naive_typed": 24,
+            "naive_correct_type": 3,
+            "naive_unsupported_cause": 21,
+            "precision": 0.875,
+            "recall": 0.011035207566999475,
+            "f1": 0.021795537104307212,
+            "typed_hypothesis_precision": 1.0,
+            "typed_hypothesis_coverage": 0.004729374671571204,
+            "unsupported_cause_rate": 0.0,
+            "naive_unsupported_cause_rate": 0.875,
+            "median_matched_bracket_ms": 850.0,
+            "p95_matched_bracket_ms": 1600.0,
+            "median_matched_latency_ms": 950.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.7140756302521009,
+            1.0
+          ]
+        },
+        "trained_causal": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 20175,
+            "correct": 19031,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9432961586121438,
+            "coverage": 0.6497584541062802,
+            "correct_eligible_rate": 0.612914653784219,
+            "risk": 0.05670384138785626,
+            "wrong_accepted": 1144,
+            "abstained": 10875
+          },
+          "precision_ci_match_bootstrap": [
+            0.9379651129269023,
+            0.9484111608830129
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.6405463451676862,
+            0.6593409817611223
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 4913,
+              "correct": 4588,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.9338489721147974,
+              "coverage": 0.7666978776529338,
+              "correct_eligible_rate": 0.715980024968789,
+              "risk": 0.06615102788520252,
+              "wrong_accepted": 325,
+              "abstained": 1495
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 3832,
+              "correct": 3610,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.9420668058455115,
+              "coverage": 0.6031796001888872,
+              "correct_eligible_rate": 0.5682354793011176,
+              "risk": 0.05793319415448852,
+              "wrong_accepted": 222,
+              "abstained": 2521
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 4124,
+              "correct": 3903,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": 0.9464112512124151,
+              "coverage": 0.6463949843260188,
+              "correct_eligible_rate": 0.6117554858934169,
+              "risk": 0.05358874878758487,
+              "wrong_accepted": 221,
+              "abstained": 2256
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 2976,
+              "correct": 2834,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.9522849462365591,
+              "coverage": 0.5370871683811587,
+              "correct_eligible_rate": 0.5114600252661974,
+              "risk": 0.04771505376344086,
+              "wrong_accepted": 142,
+              "abstained": 2565
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 4330,
+              "correct": 4096,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.9459584295612009,
+              "coverage": 0.679962311557789,
+              "correct_eligible_rate": 0.6432160804020101,
+              "risk": 0.05404157043879908,
+              "wrong_accepted": 234,
+              "abstained": 2038
+            }
+          },
+          "events": {
+            "predicted": 351,
+            "gold": 1903,
+            "matched": 209,
+            "typed": 90,
+            "correct_type": 80,
+            "unsupported_cause": 10,
+            "naive_typed": 351,
+            "naive_correct_type": 71,
+            "naive_unsupported_cause": 280,
+            "precision": 0.5954415954415955,
+            "recall": 0.10982658959537572,
+            "f1": 0.18544809228039041,
+            "typed_hypothesis_precision": 0.8888888888888888,
+            "typed_hypothesis_coverage": 0.04203888596952181,
+            "unsupported_cause_rate": 0.1111111111111111,
+            "naive_unsupported_cause_rate": 0.7977207977207977,
+            "median_matched_bracket_ms": 1200.0,
+            "p95_matched_bracket_ms": 1700.0,
+            "median_matched_latency_ms": 1300.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.5425869774029695,
+            0.6535482147141579
+          ]
+        },
+        "robust_frame": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 349,
+            "correct": 340,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9742120343839542,
+            "coverage": 0.011239935587761674,
+            "correct_eligible_rate": 0.010950080515297906,
+            "risk": 0.025787965616045846,
+            "wrong_accepted": 9,
+            "abstained": 30701
+          },
+          "precision_ci_match_bootstrap": [
+            0.9546640727561666,
+            0.9908263873349743
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.00996083290038511,
+            0.012402521846477174
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 349,
+              "correct": 340,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.9742120343839542,
+              "coverage": 0.054463171036204745,
+              "correct_eligible_rate": 0.05305867665418227,
+              "risk": 0.025787965616045846,
+              "wrong_accepted": 9,
+              "abstained": 6059
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6353
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6380
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5541
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6368
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1903,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "robust_causal": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 784,
+            "correct": 784,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 1.0,
+            "coverage": 0.02524959742351047,
+            "correct_eligible_rate": 0.02524959742351047,
+            "risk": 0.0,
+            "wrong_accepted": 0,
+            "abstained": 30266
+          },
+          "precision_ci_match_bootstrap": [
+            1.0,
+            1.0
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.023187436208685356,
+            0.027417195678054958
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 327,
+              "correct": 327,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 1.0,
+              "coverage": 0.05102996254681648,
+              "correct_eligible_rate": 0.05102996254681648,
+              "risk": 0.0,
+              "wrong_accepted": 0,
+              "abstained": 6081
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6353
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6380
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5541
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 457,
+              "correct": 457,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 1.0,
+              "coverage": 0.07176507537688442,
+              "correct_eligible_rate": 0.07176507537688442,
+              "risk": 0.0,
+              "wrong_accepted": 0,
+              "abstained": 5911
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1903,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "rich_gbm_frame_strict": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 1122,
+            "correct": 1098,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9786096256684492,
+            "coverage": 0.036135265700483095,
+            "correct_eligible_rate": 0.03536231884057971,
+            "risk": 0.0213903743315508,
+            "wrong_accepted": 24,
+            "abstained": 29928
+          },
+          "precision_ci_match_bootstrap": [
+            0.9704589019241604,
+            0.9864379766740725
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.03345915588990803,
+            0.038744196686311676
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6408
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 506,
+              "correct": 493,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.974308300395257,
+              "coverage": 0.0796474106721234,
+              "correct_eligible_rate": 0.0776011333228396,
+              "risk": 0.025691699604743084,
+              "wrong_accepted": 13,
+              "abstained": 5847
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 6380
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 395,
+              "correct": 386,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.9772151898734177,
+              "coverage": 0.0712867713409132,
+              "correct_eligible_rate": 0.06966251579137339,
+              "risk": 0.02278481012658228,
+              "wrong_accepted": 9,
+              "abstained": 5146
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 221,
+              "correct": 219,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.9909502262443439,
+              "coverage": 0.034704773869346735,
+              "correct_eligible_rate": 0.03439070351758794,
+              "risk": 0.00904977375565611,
+              "wrong_accepted": 2,
+              "abstained": 6147
+            }
+          },
+          "events": {
+            "predicted": 2,
+            "gold": 1903,
+            "matched": 2,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 2,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 2,
+            "precision": 1.0,
+            "recall": 0.0010509721492380452,
+            "f1": 0.002099737532808399,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": 1.0,
+            "median_matched_bracket_ms": 1350.0,
+            "p95_matched_bracket_ms": 1530.0,
+            "median_matched_latency_ms": 1625.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "rich_gbm_frame_balanced": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 5527,
+            "correct": 5333,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9648995838610458,
+            "coverage": 0.17800322061191626,
+            "correct_eligible_rate": 0.17175523349436392,
+            "risk": 0.035100416138954225,
+            "wrong_accepted": 194,
+            "abstained": 25523
+          },
+          "precision_ci_match_bootstrap": [
+            0.9597941609007749,
+            0.9699813098206085
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.16846665478045858,
+            0.187578692943948
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 787,
+              "correct": 764,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.9707750952986023,
+              "coverage": 0.12281523096129837,
+              "correct_eligible_rate": 0.11922596754057428,
+              "risk": 0.029224904701397714,
+              "wrong_accepted": 23,
+              "abstained": 5621
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 1351,
+              "correct": 1296,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.9592894152479645,
+              "coverage": 0.2126554383755706,
+              "correct_eligible_rate": 0.20399811112860067,
+              "risk": 0.04071058475203553,
+              "wrong_accepted": 55,
+              "abstained": 5002
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 786,
+              "correct": 763,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": 0.9707379134860051,
+              "coverage": 0.1231974921630094,
+              "correct_eligible_rate": 0.11959247648902821,
+              "risk": 0.029262086513994912,
+              "wrong_accepted": 23,
+              "abstained": 5594
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 1433,
+              "correct": 1373,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.9581297976273552,
+              "coverage": 0.2586175780545028,
+              "correct_eligible_rate": 0.24778920772423751,
+              "risk": 0.0418702023726448,
+              "wrong_accepted": 60,
+              "abstained": 4108
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 1170,
+              "correct": 1137,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.9717948717948718,
+              "coverage": 0.18373115577889448,
+              "correct_eligible_rate": 0.17854899497487436,
+              "risk": 0.028205128205128206,
+              "wrong_accepted": 33,
+              "abstained": 5198
+            }
+          },
+          "events": {
+            "predicted": 22,
+            "gold": 1903,
+            "matched": 18,
+            "typed": 5,
+            "correct_type": 5,
+            "unsupported_cause": 0,
+            "naive_typed": 22,
+            "naive_correct_type": 6,
+            "naive_unsupported_cause": 16,
+            "precision": 0.8181818181818182,
+            "recall": 0.009458749343142408,
+            "f1": 0.0187012987012987,
+            "typed_hypothesis_precision": 1.0,
+            "typed_hypothesis_coverage": 0.002627430373095113,
+            "unsupported_cause_rate": 0.0,
+            "naive_unsupported_cause_rate": 0.7272727272727273,
+            "median_matched_bracket_ms": 900.0,
+            "p95_matched_bracket_ms": 1650.0,
+            "median_matched_latency_ms": 975.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.6499264705882353,
+            0.96
+          ]
+        },
+        "rich_gbm_causal_strict": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 12621,
+            "correct": 12364,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9796371127485937,
+            "coverage": 0.40647342995169083,
+            "correct_eligible_rate": 0.39819645732689213,
+            "risk": 0.020362887251406385,
+            "wrong_accepted": 257,
+            "abstained": 18429
+          },
+          "precision_ci_match_bootstrap": [
+            0.9764864750133588,
+            0.9827099420998731
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.39728392814006347,
+            0.4154127121870323
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 3547,
+              "correct": 3485,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.9825204398082887,
+              "coverage": 0.5535268414481898,
+              "correct_eligible_rate": 0.5438514357053683,
+              "risk": 0.017479560191711305,
+              "wrong_accepted": 62,
+              "abstained": 2861
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 2355,
+              "correct": 2302,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.9774946921443737,
+              "coverage": 0.3706910121202581,
+              "correct_eligible_rate": 0.36234849677317804,
+              "risk": 0.022505307855626325,
+              "wrong_accepted": 53,
+              "abstained": 3998
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 1985,
+              "correct": 1950,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": 0.982367758186398,
+              "coverage": 0.311128526645768,
+              "correct_eligible_rate": 0.3056426332288401,
+              "risk": 0.017632241813602016,
+              "wrong_accepted": 35,
+              "abstained": 4395
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 2274,
+              "correct": 2214,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.9736147757255936,
+              "coverage": 0.4103952355170547,
+              "correct_eligible_rate": 0.3995668651867894,
+              "risk": 0.026385224274406333,
+              "wrong_accepted": 60,
+              "abstained": 3267
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 2460,
+              "correct": 2413,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.9808943089430894,
+              "coverage": 0.3863065326633166,
+              "correct_eligible_rate": 0.3789258793969849,
+              "risk": 0.019105691056910568,
+              "wrong_accepted": 47,
+              "abstained": 3908
+            }
+          },
+          "events": {
+            "predicted": 69,
+            "gold": 1903,
+            "matched": 59,
+            "typed": 18,
+            "correct_type": 18,
+            "unsupported_cause": 0,
+            "naive_typed": 69,
+            "naive_correct_type": 20,
+            "naive_unsupported_cause": 49,
+            "precision": 0.855072463768116,
+            "recall": 0.031003678402522335,
+            "f1": 0.059837728194726165,
+            "typed_hypothesis_precision": 1.0,
+            "typed_hypothesis_coverage": 0.009458749343142408,
+            "unsupported_cause_rate": 0.0,
+            "naive_unsupported_cause_rate": 0.7101449275362319,
+            "median_matched_bracket_ms": 1200.0,
+            "p95_matched_bracket_ms": 1704.9999999999998,
+            "median_matched_latency_ms": 1400.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.7611782636115199,
+            0.9411935704514364
+          ]
+        },
+        "rich_gbm_causal_balanced": {
+          "overall": {
+            "eligible": 31050,
+            "accepted": 20095,
+            "correct": 19281,
+            "ineligible": 4950,
+            "unsafe_accepted": 0,
+            "precision": 0.9594924110475243,
+            "coverage": 0.6471819645732689,
+            "correct_eligible_rate": 0.6209661835748792,
+            "risk": 0.04050758895247574,
+            "wrong_accepted": 814,
+            "abstained": 10955
+          },
+          "precision_ci_match_bootstrap": [
+            0.9559004951455465,
+            0.9629944631899144
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.6377828076500707,
+            0.6566301672945396
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 6408,
+              "accepted": 4899,
+              "correct": 4698,
+              "ineligible": 792,
+              "unsafe_accepted": 0,
+              "precision": 0.9589712186160441,
+              "coverage": 0.7645131086142322,
+              "correct_eligible_rate": 0.7331460674157303,
+              "risk": 0.04102878138395591,
+              "wrong_accepted": 201,
+              "abstained": 1509
+            },
+            "gold": {
+              "eligible": 6353,
+              "accepted": 3781,
+              "correct": 3627,
+              "ineligible": 847,
+              "unsafe_accepted": 0,
+              "precision": 0.9592700343824385,
+              "coverage": 0.5951518967416969,
+              "correct_eligible_rate": 0.570911380450181,
+              "risk": 0.040729965617561495,
+              "wrong_accepted": 154,
+              "abstained": 2572
+            },
+            "level": {
+              "eligible": 6380,
+              "accepted": 3928,
+              "correct": 3775,
+              "ineligible": 820,
+              "unsafe_accepted": 0,
+              "precision": 0.9610488798370672,
+              "coverage": 0.6156739811912225,
+              "correct_eligible_rate": 0.591692789968652,
+              "risk": 0.03895112016293279,
+              "wrong_accepted": 153,
+              "abstained": 2452
+            },
+            "shop": {
+              "eligible": 5541,
+              "accepted": 3506,
+              "correct": 3332,
+              "ineligible": 1659,
+              "unsafe_accepted": 0,
+              "precision": 0.9503707929264119,
+              "coverage": 0.6327377729651688,
+              "correct_eligible_rate": 0.6013354990073994,
+              "risk": 0.04962920707358814,
+              "wrong_accepted": 174,
+              "abstained": 2035
+            },
+            "item": {
+              "eligible": 6368,
+              "accepted": 3981,
+              "correct": 3849,
+              "ineligible": 832,
+              "unsafe_accepted": 0,
+              "precision": 0.9668425018839487,
+              "coverage": 0.6251570351758794,
+              "correct_eligible_rate": 0.604428391959799,
+              "risk": 0.033157498116051246,
+              "wrong_accepted": 132,
+              "abstained": 2387
+            }
+          },
+          "events": {
+            "predicted": 331,
+            "gold": 1903,
+            "matched": 256,
+            "typed": 111,
+            "correct_type": 97,
+            "unsupported_cause": 14,
+            "naive_typed": 331,
+            "naive_correct_type": 83,
+            "naive_unsupported_cause": 248,
+            "precision": 0.7734138972809668,
+            "recall": 0.13452443510246978,
+            "f1": 0.22918531781557744,
+            "typed_hypothesis_precision": 0.8738738738738738,
+            "typed_hypothesis_coverage": 0.05097214923804519,
+            "unsupported_cause_rate": 0.12612612612612611,
+            "naive_unsupported_cause_rate": 0.7492447129909365,
+            "median_matched_bracket_ms": 950.0,
+            "p95_matched_bracket_ms": 1662.5,
+            "median_matched_latency_ms": 1000.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.7281525894551556,
+            0.8256751300031516
+          ]
+        }
+      }
+    },
+    "rich_shift_test": {
+      "episodes": 65,
+      "frames": 6240,
+      "digest": "fe99a3164750bcf59e2ae6e63f25eda4f37f364c1c08d69a48e306b4c9e7e45e",
+      "seconds_generate_all_inference_score": 41.4,
+      "models": {
+        "raw_top1": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 25120,
+            "correct": 12630,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.5027866242038217,
+            "coverage": 1.0,
+            "correct_eligible_rate": 0.5027866242038217,
+            "risk": 0.49721337579617836,
+            "wrong_accepted": 12490,
+            "abstained": 0
+          },
+          "precision_ci_match_bootstrap": [
+            0.478825911017547,
+            0.525910371752371
+          ],
+          "coverage_ci_match_bootstrap": [
+            1.0,
+            1.0
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 5097,
+              "correct": 2455,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.4816558760054934,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.4816558760054934,
+              "risk": 0.5183441239945066,
+              "wrong_accepted": 2642,
+              "abstained": 0
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 5148,
+              "correct": 2581,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.5013597513597513,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.5013597513597513,
+              "risk": 0.49864024864024864,
+              "wrong_accepted": 2567,
+              "abstained": 0
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 5154,
+              "correct": 2651,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": 0.5143577803647652,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.5143577803647652,
+              "risk": 0.4856422196352348,
+              "wrong_accepted": 2503,
+              "abstained": 0
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 4557,
+              "correct": 2438,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.5350010972130788,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.5350010972130788,
+              "risk": 0.46499890278692124,
+              "wrong_accepted": 2119,
+              "abstained": 0
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 5164,
+              "correct": 2505,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.48508907823392716,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.48508907823392716,
+              "risk": 0.5149109217660728,
+              "wrong_accepted": 2659,
+              "abstained": 0
+            }
+          },
+          "events": {
+            "predicted": 1114,
+            "gold": 1928,
+            "matched": 185,
+            "typed": 110,
+            "correct_type": 60,
+            "unsupported_cause": 50,
+            "naive_typed": 1114,
+            "naive_correct_type": 53,
+            "naive_unsupported_cause": 1061,
+            "precision": 0.16606822262118492,
+            "recall": 0.09595435684647304,
+            "f1": 0.12163050624589086,
+            "typed_hypothesis_precision": 0.5454545454545454,
+            "typed_hypothesis_coverage": 0.03112033195020747,
+            "unsupported_cause_rate": 0.45454545454545453,
+            "naive_unsupported_cause_rate": 0.952423698384201,
+            "median_matched_bracket_ms": 550.0,
+            "p95_matched_bracket_ms": 1550.0,
+            "median_matched_latency_ms": 550.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.13375019751216402,
+            0.19686454461736197
+          ]
+        },
+        "trained_frame": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 3735,
+            "correct": 3206,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.8583668005354752,
+            "coverage": 0.14868630573248406,
+            "correct_eligible_rate": 0.12762738853503186,
+            "risk": 0.14163319946452477,
+            "wrong_accepted": 529,
+            "abstained": 21385
+          },
+          "precision_ci_match_bootstrap": [
+            0.8389755912027791,
+            0.8760462289364814
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.141989189985652,
+            0.15577865782226208
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 867,
+              "correct": 740,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.8535178777393311,
+              "coverage": 0.17010005885815185,
+              "correct_eligible_rate": 0.14518344123994506,
+              "risk": 0.14648212226066898,
+              "wrong_accepted": 127,
+              "abstained": 4230
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 933,
+              "correct": 786,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.842443729903537,
+              "coverage": 0.18123543123543123,
+              "correct_eligible_rate": 0.15268065268065267,
+              "risk": 0.15755627009646303,
+              "wrong_accepted": 147,
+              "abstained": 4215
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 575,
+              "correct": 492,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": 0.8556521739130435,
+              "coverage": 0.11156383391540552,
+              "correct_eligible_rate": 0.09545983701979045,
+              "risk": 0.1443478260869565,
+              "wrong_accepted": 83,
+              "abstained": 4579
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 725,
+              "correct": 640,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.8827586206896552,
+              "coverage": 0.15909589642308536,
+              "correct_eligible_rate": 0.1404432740838271,
+              "risk": 0.11724137931034483,
+              "wrong_accepted": 85,
+              "abstained": 3832
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 635,
+              "correct": 548,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.862992125984252,
+              "coverage": 0.12296669248644462,
+              "correct_eligible_rate": 0.10611928737412858,
+              "risk": 0.13700787401574804,
+              "wrong_accepted": 87,
+              "abstained": 4529
+            }
+          },
+          "events": {
+            "predicted": 3,
+            "gold": 1928,
+            "matched": 2,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 3,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.001037344398340249,
+            "f1": 0.0020714655618850335,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": 1.0,
+            "median_matched_bracket_ms": 1550.0,
+            "p95_matched_bracket_ms": 1595.0,
+            "median_matched_latency_ms": 1250.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.5,
+            1.0
+          ]
+        },
+        "trained_causal": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 13822,
+            "correct": 10574,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.7650122992331067,
+            "coverage": 0.5502388535031847,
+            "correct_eligible_rate": 0.4209394904458599,
+            "risk": 0.23498770076689335,
+            "wrong_accepted": 3248,
+            "abstained": 11298
+          },
+          "precision_ci_match_bootstrap": [
+            0.7365883850010454,
+            0.7920375704554674
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.5412825341248027,
+            0.558682751188325
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 3396,
+              "correct": 2522,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.7426383981154299,
+              "coverage": 0.6662742789876398,
+              "correct_eligible_rate": 0.49480086325289385,
+              "risk": 0.2573616018845701,
+              "wrong_accepted": 874,
+              "abstained": 1701
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 2612,
+              "correct": 1918,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.7343032159264931,
+              "coverage": 0.5073815073815073,
+              "correct_eligible_rate": 0.3725718725718726,
+              "risk": 0.2656967840735069,
+              "wrong_accepted": 694,
+              "abstained": 2536
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 2850,
+              "correct": 2261,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": 0.7933333333333333,
+              "coverage": 0.5529685681024447,
+              "correct_eligible_rate": 0.4386883973612728,
+              "risk": 0.20666666666666667,
+              "wrong_accepted": 589,
+              "abstained": 2304
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 2088,
+              "correct": 1638,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.7844827586206896,
+              "coverage": 0.45819618169848586,
+              "correct_eligible_rate": 0.35944700460829493,
+              "risk": 0.21551724137931033,
+              "wrong_accepted": 450,
+              "abstained": 2469
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 2876,
+              "correct": 2235,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.7771210013908206,
+              "coverage": 0.5569326103795508,
+              "correct_eligible_rate": 0.4328040278853602,
+              "risk": 0.22287899860917942,
+              "wrong_accepted": 641,
+              "abstained": 2288
+            }
+          },
+          "events": {
+            "predicted": 279,
+            "gold": 1928,
+            "matched": 75,
+            "typed": 37,
+            "correct_type": 23,
+            "unsupported_cause": 14,
+            "naive_typed": 279,
+            "naive_correct_type": 22,
+            "naive_unsupported_cause": 257,
+            "precision": 0.26881720430107525,
+            "recall": 0.03890041493775934,
+            "f1": 0.06796556411418214,
+            "typed_hypothesis_precision": 0.6216216216216216,
+            "typed_hypothesis_coverage": 0.011929460580912862,
+            "unsupported_cause_rate": 0.3783783783783784,
+            "naive_unsupported_cause_rate": 0.921146953405018,
+            "median_matched_bracket_ms": 1200.0,
+            "p95_matched_bracket_ms": 1700.0,
+            "median_matched_latency_ms": 1200.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.20617798665858095,
+            0.34008234872896526
+          ]
+        },
+        "robust_frame": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 203,
+            "correct": 193,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.9507389162561576,
+            "coverage": 0.008081210191082802,
+            "correct_eligible_rate": 0.00768312101910828,
+            "risk": 0.04926108374384237,
+            "wrong_accepted": 10,
+            "abstained": 24917
+          },
+          "precision_ci_match_bootstrap": [
+            0.9219459172852599,
+            0.9787262186198357
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.006828164584457764,
+            0.009314975892795452
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 203,
+              "correct": 193,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.9507389162561576,
+              "coverage": 0.039827349421228175,
+              "correct_eligible_rate": 0.03786541102609378,
+              "risk": 0.04926108374384237,
+              "wrong_accepted": 10,
+              "abstained": 4894
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5148
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5154
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 4557
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5164
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1928,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "robust_causal": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 474,
+            "correct": 454,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.9578059071729957,
+            "coverage": 0.018869426751592356,
+            "correct_eligible_rate": 0.01807324840764331,
+            "risk": 0.04219409282700422,
+            "wrong_accepted": 20,
+            "abstained": 24646
+          },
+          "precision_ci_match_bootstrap": [
+            0.9411732596968918,
+            0.9745159908623643
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.016901967883677725,
+            0.021164182177206146
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 173,
+              "correct": 170,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.9826589595375722,
+              "coverage": 0.033941534235824994,
+              "correct_eligible_rate": 0.033352952717284674,
+              "risk": 0.017341040462427744,
+              "wrong_accepted": 3,
+              "abstained": 4924
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5148
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5154
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 4557
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 301,
+              "correct": 284,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.9435215946843853,
+              "coverage": 0.05828814872192099,
+              "correct_eligible_rate": 0.054996127033307515,
+              "risk": 0.05647840531561462,
+              "wrong_accepted": 17,
+              "abstained": 4863
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1928,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "rich_gbm_frame_strict": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 558,
+            "correct": 535,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.9587813620071685,
+            "coverage": 0.022213375796178342,
+            "correct_eligible_rate": 0.02129777070063694,
+            "risk": 0.04121863799283154,
+            "wrong_accepted": 23,
+            "abstained": 24562
+          },
+          "precision_ci_match_bootstrap": [
+            0.9389406603184219,
+            0.9748301712612212
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.019365674275556664,
+            0.02511357593042106
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5097
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 249,
+              "correct": 231,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.927710843373494,
+              "coverage": 0.04836829836829837,
+              "correct_eligible_rate": 0.04487179487179487,
+              "risk": 0.07228915662650602,
+              "wrong_accepted": 18,
+              "abstained": 4899
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 5154
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 196,
+              "correct": 193,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.9846938775510204,
+              "coverage": 0.043010752688172046,
+              "correct_eligible_rate": 0.0423524248409041,
+              "risk": 0.015306122448979591,
+              "wrong_accepted": 3,
+              "abstained": 4361
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 113,
+              "correct": 111,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.9823008849557522,
+              "coverage": 0.02188226181254841,
+              "correct_eligible_rate": 0.02149496514329977,
+              "risk": 0.017699115044247787,
+              "wrong_accepted": 2,
+              "abstained": 5051
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1928,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "rich_gbm_frame_balanced": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 3030,
+            "correct": 2734,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.9023102310231023,
+            "coverage": 0.12062101910828026,
+            "correct_eligible_rate": 0.1088375796178344,
+            "risk": 0.09768976897689768,
+            "wrong_accepted": 296,
+            "abstained": 22090
+          },
+          "precision_ci_match_bootstrap": [
+            0.8856859040045528,
+            0.915846656551347
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.11041688882620543,
+            0.13094417026338667
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 402,
+              "correct": 372,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.9253731343283582,
+              "coverage": 0.0788699234844026,
+              "correct_eligible_rate": 0.07298410829899941,
+              "risk": 0.07462686567164178,
+              "wrong_accepted": 30,
+              "abstained": 4695
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 771,
+              "correct": 690,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.8949416342412452,
+              "coverage": 0.14976689976689977,
+              "correct_eligible_rate": 0.13403263403263405,
+              "risk": 0.10505836575875487,
+              "wrong_accepted": 81,
+              "abstained": 4377
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 460,
+              "correct": 415,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": 0.9021739130434783,
+              "coverage": 0.0892510671323244,
+              "correct_eligible_rate": 0.08051998447807528,
+              "risk": 0.09782608695652174,
+              "wrong_accepted": 45,
+              "abstained": 4694
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 797,
+              "correct": 716,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.8983688833124216,
+              "coverage": 0.17489576475751592,
+              "correct_eligible_rate": 0.15712091288128155,
+              "risk": 0.10163111668757842,
+              "wrong_accepted": 81,
+              "abstained": 3760
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 600,
+              "correct": 541,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.9016666666666666,
+              "coverage": 0.11618900077459333,
+              "correct_eligible_rate": 0.10476374903175832,
+              "risk": 0.09833333333333333,
+              "wrong_accepted": 59,
+              "abstained": 4564
+            }
+          },
+          "events": {
+            "predicted": 8,
+            "gold": 1928,
+            "matched": 8,
+            "typed": 2,
+            "correct_type": 2,
+            "unsupported_cause": 0,
+            "naive_typed": 8,
+            "naive_correct_type": 1,
+            "naive_unsupported_cause": 7,
+            "precision": 1.0,
+            "recall": 0.004149377593360996,
+            "f1": 0.008264462809917356,
+            "typed_hypothesis_precision": 1.0,
+            "typed_hypothesis_coverage": 0.001037344398340249,
+            "unsupported_cause_rate": 0.0,
+            "naive_unsupported_cause_rate": 0.875,
+            "median_matched_bracket_ms": 1000.0,
+            "p95_matched_bracket_ms": 1565.0,
+            "median_matched_latency_ms": 1250.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "rich_gbm_causal_strict": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 8256,
+            "correct": 7911,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.9582122093023255,
+            "coverage": 0.3286624203821656,
+            "correct_eligible_rate": 0.31492834394904456,
+            "risk": 0.041787790697674417,
+            "wrong_accepted": 345,
+            "abstained": 16864
+          },
+          "precision_ci_match_bootstrap": [
+            0.9522583163010025,
+            0.9640268020021869
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.31460690668489605,
+            0.34206428343639983
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 2326,
+              "correct": 2232,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.9595872742906277,
+              "coverage": 0.45634687070825974,
+              "correct_eligible_rate": 0.43790464979399646,
+              "risk": 0.040412725709372314,
+              "wrong_accepted": 94,
+              "abstained": 2771
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 1419,
+              "correct": 1342,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.9457364341085271,
+              "coverage": 0.27564102564102566,
+              "correct_eligible_rate": 0.2606837606837607,
+              "risk": 0.05426356589147287,
+              "wrong_accepted": 77,
+              "abstained": 3729
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 1371,
+              "correct": 1315,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": 0.9591539022611233,
+              "coverage": 0.2660069848661234,
+              "correct_eligible_rate": 0.2551416375630578,
+              "risk": 0.040846097738876735,
+              "wrong_accepted": 56,
+              "abstained": 3783
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 1479,
+              "correct": 1414,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.9560513860716701,
+              "coverage": 0.3245556287030941,
+              "correct_eligible_rate": 0.3102918586789555,
+              "risk": 0.04394861392832995,
+              "wrong_accepted": 65,
+              "abstained": 3078
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 1661,
+              "correct": 1608,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.9680915111378687,
+              "coverage": 0.32164988381099924,
+              "correct_eligible_rate": 0.31138652207591017,
+              "risk": 0.03190848886213125,
+              "wrong_accepted": 53,
+              "abstained": 3503
+            }
+          },
+          "events": {
+            "predicted": 39,
+            "gold": 1928,
+            "matched": 25,
+            "typed": 13,
+            "correct_type": 10,
+            "unsupported_cause": 3,
+            "naive_typed": 39,
+            "naive_correct_type": 9,
+            "naive_unsupported_cause": 30,
+            "precision": 0.6410256410256411,
+            "recall": 0.012966804979253113,
+            "f1": 0.02541942043721403,
+            "typed_hypothesis_precision": 0.7692307692307693,
+            "typed_hypothesis_coverage": 0.005186721991701245,
+            "unsupported_cause_rate": 0.23076923076923078,
+            "naive_unsupported_cause_rate": 0.7692307692307693,
+            "median_matched_bracket_ms": 1500.0,
+            "p95_matched_bracket_ms": 1750.0,
+            "median_matched_latency_ms": 1450.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.48270888594164457,
+            0.7941176470588235
+          ]
+        },
+        "rich_gbm_causal_balanced": {
+          "overall": {
+            "eligible": 25120,
+            "accepted": 13590,
+            "correct": 12323,
+            "ineligible": 6080,
+            "unsafe_accepted": 0,
+            "precision": 0.9067696835908756,
+            "coverage": 0.5410031847133758,
+            "correct_eligible_rate": 0.49056528662420384,
+            "risk": 0.09323031640912435,
+            "wrong_accepted": 1267,
+            "abstained": 11530
+          },
+          "precision_ci_match_bootstrap": [
+            0.8974718394226301,
+            0.9150003476654673
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.5251507030334921,
+            0.5558598211023195
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 5097,
+              "accepted": 3352,
+              "correct": 3014,
+              "ineligible": 1143,
+              "unsafe_accepted": 0,
+              "precision": 0.899164677804296,
+              "coverage": 0.6576417500490485,
+              "correct_eligible_rate": 0.591328232293506,
+              "risk": 0.10083532219570406,
+              "wrong_accepted": 338,
+              "abstained": 1745
+            },
+            "gold": {
+              "eligible": 5148,
+              "accepted": 2441,
+              "correct": 2185,
+              "ineligible": 1092,
+              "unsafe_accepted": 0,
+              "precision": 0.8951249487914789,
+              "coverage": 0.47416472416472416,
+              "correct_eligible_rate": 0.42443667443667443,
+              "risk": 0.1048750512085211,
+              "wrong_accepted": 256,
+              "abstained": 2707
+            },
+            "level": {
+              "eligible": 5154,
+              "accepted": 2705,
+              "correct": 2476,
+              "ineligible": 1086,
+              "unsafe_accepted": 0,
+              "precision": 0.9153419593345656,
+              "coverage": 0.5248350795498642,
+              "correct_eligible_rate": 0.4804035700426853,
+              "risk": 0.08465804066543438,
+              "wrong_accepted": 229,
+              "abstained": 2449
+            },
+            "shop": {
+              "eligible": 4557,
+              "accepted": 2345,
+              "correct": 2124,
+              "ineligible": 1683,
+              "unsafe_accepted": 0,
+              "precision": 0.9057569296375266,
+              "coverage": 0.5145929339477726,
+              "correct_eligible_rate": 0.4660961158657011,
+              "risk": 0.09424307036247334,
+              "wrong_accepted": 221,
+              "abstained": 2212
+            },
+            "item": {
+              "eligible": 5164,
+              "accepted": 2747,
+              "correct": 2524,
+              "ineligible": 1076,
+              "unsafe_accepted": 0,
+              "precision": 0.918820531488897,
+              "coverage": 0.5319519752130132,
+              "correct_eligible_rate": 0.48876839659178933,
+              "risk": 0.08117946851110303,
+              "wrong_accepted": 223,
+              "abstained": 2417
+            }
+          },
+          "events": {
+            "predicted": 164,
+            "gold": 1928,
+            "matched": 100,
+            "typed": 46,
+            "correct_type": 38,
+            "unsupported_cause": 8,
+            "naive_typed": 164,
+            "naive_correct_type": 33,
+            "naive_unsupported_cause": 131,
+            "precision": 0.6097560975609756,
+            "recall": 0.05186721991701245,
+            "f1": 0.09560229445506692,
+            "typed_hypothesis_precision": 0.8260869565217391,
+            "typed_hypothesis_coverage": 0.01970954356846473,
+            "unsupported_cause_rate": 0.17391304347826086,
+            "naive_unsupported_cause_rate": 0.7987804878048781,
+            "median_matched_bracket_ms": 1025.0,
+            "p95_matched_bracket_ms": 1752.4999999999998,
+            "median_matched_latency_ms": 1000.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.525625,
+            0.6839156079854809
+          ]
+        }
+      }
+    },
+    "rich_novel_stress": {
+      "episodes": 45,
+      "frames": 4320,
+      "digest": "336fb1b1cca2cc8677dd321df5edb3c8615d0ac5eb0ffd39991e6ab3015692fc",
+      "seconds_generate_all_inference_score": 31.382,
+      "models": {
+        "raw_top1": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 16151,
+            "correct": 3274,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.20271190638350567,
+            "coverage": 1.0,
+            "correct_eligible_rate": 0.20271190638350567,
+            "risk": 0.7972880936164943,
+            "wrong_accepted": 12877,
+            "abstained": 0
+          },
+          "precision_ci_match_bootstrap": [
+            0.19212847421211748,
+            0.21274312869100304
+          ],
+          "coverage_ci_match_bootstrap": [
+            1.0,
+            1.0
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 3268,
+              "correct": 706,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.2160342717258262,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.2160342717258262,
+              "risk": 0.7839657282741738,
+              "wrong_accepted": 2562,
+              "abstained": 0
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 3347,
+              "correct": 639,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.19091723931879295,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.19091723931879295,
+              "risk": 0.8090827606812071,
+              "wrong_accepted": 2708,
+              "abstained": 0
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 3296,
+              "correct": 655,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": 0.19872572815533981,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.19872572815533981,
+              "risk": 0.8012742718446602,
+              "wrong_accepted": 2641,
+              "abstained": 0
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 2911,
+              "correct": 641,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.2201992442459636,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.2201992442459636,
+              "risk": 0.7798007557540364,
+              "wrong_accepted": 2270,
+              "abstained": 0
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 3329,
+              "correct": 633,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.19014719134875338,
+              "coverage": 1.0,
+              "correct_eligible_rate": 0.19014719134875338,
+              "risk": 0.8098528086512466,
+              "wrong_accepted": 2696,
+              "abstained": 0
+            }
+          },
+          "events": {
+            "predicted": 390,
+            "gold": 1454,
+            "matched": 8,
+            "typed": 29,
+            "correct_type": 0,
+            "unsupported_cause": 29,
+            "naive_typed": 390,
+            "naive_correct_type": 3,
+            "naive_unsupported_cause": 387,
+            "precision": 0.020512820512820513,
+            "recall": 0.005502063273727648,
+            "f1": 0.008676789587852495,
+            "typed_hypothesis_precision": 0.0,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": 1.0,
+            "naive_unsupported_cause_rate": 0.9923076923076923,
+            "median_matched_bracket_ms": 500.0,
+            "p95_matched_bracket_ms": 844.9999999999999,
+            "median_matched_latency_ms": 525.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.00767165810897874,
+            0.034400152503600775
+          ]
+        },
+        "trained_frame": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 1433,
+            "correct": 795,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.5547801814375436,
+            "coverage": 0.08872515633706891,
+            "correct_eligible_rate": 0.04922295833075351,
+            "risk": 0.4452198185624564,
+            "wrong_accepted": 638,
+            "abstained": 14718
+          },
+          "precision_ci_match_bootstrap": [
+            0.5248451859923334,
+            0.5837336186082093
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.08444681612217375,
+            0.09293492492846293
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 373,
+              "correct": 195,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.5227882037533512,
+              "coverage": 0.11413708690330478,
+              "correct_eligible_rate": 0.05966952264381885,
+              "risk": 0.4772117962466488,
+              "wrong_accepted": 178,
+              "abstained": 2895
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 337,
+              "correct": 188,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.5578635014836796,
+              "coverage": 0.10068718255153869,
+              "correct_eligible_rate": 0.056169704212727815,
+              "risk": 0.4421364985163205,
+              "wrong_accepted": 149,
+              "abstained": 3010
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 191,
+              "correct": 112,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": 0.5863874345549738,
+              "coverage": 0.057949029126213594,
+              "correct_eligible_rate": 0.03398058252427184,
+              "risk": 0.41361256544502617,
+              "wrong_accepted": 79,
+              "abstained": 3105
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 276,
+              "correct": 156,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.5652173913043478,
+              "coverage": 0.09481277911370663,
+              "correct_eligible_rate": 0.05358983167296462,
+              "risk": 0.43478260869565216,
+              "wrong_accepted": 120,
+              "abstained": 2635
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 256,
+              "correct": 144,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.5625,
+              "coverage": 0.07689996996094924,
+              "correct_eligible_rate": 0.04325623310303395,
+              "risk": 0.4375,
+              "wrong_accepted": 112,
+              "abstained": 3073
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1454,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "trained_causal": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 8525,
+            "correct": 3177,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.3726686217008798,
+            "coverage": 0.527831094049904,
+            "correct_eligible_rate": 0.19670608631044517,
+            "risk": 0.6273313782991202,
+            "wrong_accepted": 5348,
+            "abstained": 7626
+          },
+          "precision_ci_match_bootstrap": [
+            0.3567076713216186,
+            0.3890869964054163
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.5184943141083146,
+            0.5373534511167872
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 1975,
+              "correct": 781,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.39544303797468355,
+              "coverage": 0.6043451652386781,
+              "correct_eligible_rate": 0.238984088127295,
+              "risk": 0.6045569620253165,
+              "wrong_accepted": 1194,
+              "abstained": 1293
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 1786,
+              "correct": 568,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.3180291153415454,
+              "coverage": 0.5336121900209142,
+              "correct_eligible_rate": 0.16970421272781597,
+              "risk": 0.6819708846584547,
+              "wrong_accepted": 1218,
+              "abstained": 1561
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 1665,
+              "correct": 682,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": 0.4096096096096096,
+              "coverage": 0.5051577669902912,
+              "correct_eligible_rate": 0.20691747572815533,
+              "risk": 0.5903903903903904,
+              "wrong_accepted": 983,
+              "abstained": 1631
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 1301,
+              "correct": 483,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.3712528823981553,
+              "coverage": 0.44692545517004467,
+              "correct_eligible_rate": 0.16592236344898662,
+              "risk": 0.6287471176018448,
+              "wrong_accepted": 818,
+              "abstained": 1610
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 1798,
+              "correct": 663,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.36874304783092327,
+              "coverage": 0.5401021327726044,
+              "correct_eligible_rate": 0.19915890657855212,
+              "risk": 0.6312569521690767,
+              "wrong_accepted": 1135,
+              "abstained": 1531
+            }
+          },
+          "events": {
+            "predicted": 151,
+            "gold": 1454,
+            "matched": 6,
+            "typed": 8,
+            "correct_type": 0,
+            "unsupported_cause": 8,
+            "naive_typed": 151,
+            "naive_correct_type": 3,
+            "naive_unsupported_cause": 148,
+            "precision": 0.039735099337748346,
+            "recall": 0.0041265474552957355,
+            "f1": 0.007476635514018692,
+            "typed_hypothesis_precision": 0.0,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": 1.0,
+            "naive_unsupported_cause_rate": 0.9801324503311258,
+            "median_matched_bracket_ms": 1100.0,
+            "p95_matched_bracket_ms": 1262.5,
+            "median_matched_latency_ms": 1000.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.012422360248447204,
+            0.07008375545413509
+          ]
+        },
+        "robust_frame": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 74,
+            "correct": 49,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.6621621621621622,
+            "coverage": 0.004581759643365736,
+            "correct_eligible_rate": 0.0030338678719583926,
+            "risk": 0.33783783783783783,
+            "wrong_accepted": 25,
+            "abstained": 16077
+          },
+          "precision_ci_match_bootstrap": [
+            0.5180722891566265,
+            0.7924528301886793
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.0033925700625305746,
+            0.005852030723436938
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 74,
+              "correct": 49,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.6621621621621622,
+              "coverage": 0.022643818849449205,
+              "correct_eligible_rate": 0.014993880048959608,
+              "risk": 0.33783783783783783,
+              "wrong_accepted": 25,
+              "abstained": 3194
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3347
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3296
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 2911
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3329
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1454,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "robust_causal": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 312,
+            "correct": 225,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.7211538461538461,
+            "coverage": 0.019317689307163644,
+            "correct_eligible_rate": 0.013931025942666089,
+            "risk": 0.27884615384615385,
+            "wrong_accepted": 87,
+            "abstained": 15839
+          },
+          "precision_ci_match_bootstrap": [
+            0.6645205449059283,
+            0.7715773123053857
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.01635016119817627,
+            0.022182893346757656
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 119,
+              "correct": 83,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.6974789915966386,
+              "coverage": 0.036413708690330476,
+              "correct_eligible_rate": 0.02539779681762546,
+              "risk": 0.3025210084033613,
+              "wrong_accepted": 36,
+              "abstained": 3149
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3347
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3296
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 2911
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 193,
+              "correct": 142,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.7357512953367875,
+              "coverage": 0.05797536797837188,
+              "correct_eligible_rate": 0.04265545208771403,
+              "risk": 0.26424870466321243,
+              "wrong_accepted": 51,
+              "abstained": 3136
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1454,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "rich_gbm_frame_strict": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 135,
+            "correct": 118,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.8740740740740741,
+            "coverage": 0.008358615565599654,
+            "correct_eligible_rate": 0.0073060491610426595,
+            "risk": 0.1259259259259259,
+            "wrong_accepted": 17,
+            "abstained": 16016
+          },
+          "precision_ci_match_bootstrap": [
+            0.802786161412922,
+            0.932440949352714
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.006941635096100853,
+            0.009817892984257469
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3268
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 58,
+              "correct": 55,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.9482758620689655,
+              "coverage": 0.01732895129967135,
+              "correct_eligible_rate": 0.016432626232446967,
+              "risk": 0.05172413793103448,
+              "wrong_accepted": 3,
+              "abstained": 3289
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 0,
+              "correct": 0,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": null,
+              "coverage": 0.0,
+              "correct_eligible_rate": 0.0,
+              "risk": null,
+              "wrong_accepted": 0,
+              "abstained": 3296
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 47,
+              "correct": 39,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.8297872340425532,
+              "coverage": 0.01614565441429062,
+              "correct_eligible_rate": 0.013397457918241155,
+              "risk": 0.1702127659574468,
+              "wrong_accepted": 8,
+              "abstained": 2864
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 30,
+              "correct": 24,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.8,
+              "coverage": 0.009011715229798739,
+              "correct_eligible_rate": 0.00720937218383899,
+              "risk": 0.2,
+              "wrong_accepted": 6,
+              "abstained": 3299
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1454,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "rich_gbm_frame_balanced": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 810,
+            "correct": 602,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.7432098765432099,
+            "coverage": 0.05015169339359792,
+            "correct_eligible_rate": 0.03727323385548882,
+            "risk": 0.25679012345679014,
+            "wrong_accepted": 208,
+            "abstained": 15341
+          },
+          "precision_ci_match_bootstrap": [
+            0.7122192133245078,
+            0.7737358541298786
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.04572670634587064,
+            0.05508326826725148
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 117,
+              "correct": 83,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.7094017094017094,
+              "coverage": 0.03580171358629131,
+              "correct_eligible_rate": 0.02539779681762546,
+              "risk": 0.2905982905982906,
+              "wrong_accepted": 34,
+              "abstained": 3151
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 195,
+              "correct": 149,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.764102564102564,
+              "coverage": 0.058261129369584705,
+              "correct_eligible_rate": 0.044517478338810874,
+              "risk": 0.2358974358974359,
+              "wrong_accepted": 46,
+              "abstained": 3152
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 101,
+              "correct": 81,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": 0.801980198019802,
+              "coverage": 0.030643203883495146,
+              "correct_eligible_rate": 0.0245752427184466,
+              "risk": 0.19801980198019803,
+              "wrong_accepted": 20,
+              "abstained": 3195
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 224,
+              "correct": 164,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.7321428571428571,
+              "coverage": 0.0769495018893851,
+              "correct_eligible_rate": 0.056338028169014086,
+              "risk": 0.26785714285714285,
+              "wrong_accepted": 60,
+              "abstained": 2687
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 173,
+              "correct": 125,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.7225433526011561,
+              "coverage": 0.051967557825172726,
+              "correct_eligible_rate": 0.037548813457494744,
+              "risk": 0.2774566473988439,
+              "wrong_accepted": 48,
+              "abstained": 3156
+            }
+          },
+          "events": {
+            "predicted": 0,
+            "gold": 1454,
+            "matched": 0,
+            "typed": 0,
+            "correct_type": 0,
+            "unsupported_cause": 0,
+            "naive_typed": 0,
+            "naive_correct_type": 0,
+            "naive_unsupported_cause": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "typed_hypothesis_precision": null,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": null,
+            "naive_unsupported_cause_rate": null,
+            "median_matched_bracket_ms": null,
+            "p95_matched_bracket_ms": null,
+            "median_matched_latency_ms": null
+          },
+          "event_precision_ci_match_bootstrap": null
+        },
+        "rich_gbm_causal_strict": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 3777,
+            "correct": 3558,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.9420174741858618,
+            "coverage": 0.2338554888242214,
+            "correct_eligible_rate": 0.2202959569066931,
+            "risk": 0.05798252581413821,
+            "wrong_accepted": 219,
+            "abstained": 12374
+          },
+          "precision_ci_match_bootstrap": [
+            0.9343383431085044,
+            0.9502279553054044
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.22539140642206515,
+            0.24194094758941917
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 1171,
+              "correct": 1094,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.9342442356959864,
+              "coverage": 0.35832313341493266,
+              "correct_eligible_rate": 0.3347613219094247,
+              "risk": 0.06575576430401367,
+              "wrong_accepted": 77,
+              "abstained": 2097
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 628,
+              "correct": 586,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.9331210191082803,
+              "coverage": 0.18763071407230356,
+              "correct_eligible_rate": 0.17508216313116223,
+              "risk": 0.06687898089171974,
+              "wrong_accepted": 42,
+              "abstained": 2719
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 572,
+              "correct": 556,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": 0.972027972027972,
+              "coverage": 0.17354368932038836,
+              "correct_eligible_rate": 0.16868932038834952,
+              "risk": 0.027972027972027972,
+              "wrong_accepted": 16,
+              "abstained": 2724
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 657,
+              "correct": 603,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.9178082191780822,
+              "coverage": 0.22569563723806252,
+              "correct_eligible_rate": 0.20714531088972862,
+              "risk": 0.0821917808219178,
+              "wrong_accepted": 54,
+              "abstained": 2254
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 749,
+              "correct": 719,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.9599465954606141,
+              "coverage": 0.2249924902373085,
+              "correct_eligible_rate": 0.21598077500750976,
+              "risk": 0.04005340453938585,
+              "wrong_accepted": 30,
+              "abstained": 2580
+            }
+          },
+          "events": {
+            "predicted": 6,
+            "gold": 1454,
+            "matched": 3,
+            "typed": 1,
+            "correct_type": 0,
+            "unsupported_cause": 1,
+            "naive_typed": 6,
+            "naive_correct_type": 1,
+            "naive_unsupported_cause": 5,
+            "precision": 0.5,
+            "recall": 0.0020632737276478678,
+            "f1": 0.00410958904109589,
+            "typed_hypothesis_precision": 0.0,
+            "typed_hypothesis_coverage": 0.0,
+            "unsupported_cause_rate": 1.0,
+            "naive_unsupported_cause_rate": 0.8333333333333334,
+            "median_matched_bracket_ms": 1450.0,
+            "p95_matched_bracket_ms": 1675.0,
+            "median_matched_latency_ms": 1300.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.0,
+            1.0
+          ]
+        },
+        "rich_gbm_causal_balanced": {
+          "overall": {
+            "eligible": 16151,
+            "accepted": 6540,
+            "correct": 5619,
+            "ineligible": 5449,
+            "unsafe_accepted": 0,
+            "precision": 0.8591743119266055,
+            "coverage": 0.40492848740016096,
+            "correct_eligible_rate": 0.34790415454151447,
+            "risk": 0.1408256880733945,
+            "wrong_accepted": 921,
+            "abstained": 9611
+          },
+          "precision_ci_match_bootstrap": [
+            0.8496260537297449,
+            0.868671717328023
+          ],
+          "coverage_ci_match_bootstrap": [
+            0.3949451106610091,
+            0.4141477886867532
+          ],
+          "fields": {
+            "stage": {
+              "eligible": 3268,
+              "accepted": 1735,
+              "correct": 1447,
+              "ineligible": 1052,
+              "unsafe_accepted": 0,
+              "precision": 0.8340057636887608,
+              "coverage": 0.530905752753978,
+              "correct_eligible_rate": 0.4427784577723378,
+              "risk": 0.1659942363112392,
+              "wrong_accepted": 288,
+              "abstained": 1533
+            },
+            "gold": {
+              "eligible": 3347,
+              "accepted": 1160,
+              "correct": 987,
+              "ineligible": 973,
+              "unsafe_accepted": 0,
+              "precision": 0.8508620689655172,
+              "coverage": 0.34657902599342694,
+              "correct_eligible_rate": 0.294890947116821,
+              "risk": 0.14913793103448275,
+              "wrong_accepted": 173,
+              "abstained": 2187
+            },
+            "level": {
+              "eligible": 3296,
+              "accepted": 1245,
+              "correct": 1099,
+              "ineligible": 1024,
+              "unsafe_accepted": 0,
+              "precision": 0.8827309236947791,
+              "coverage": 0.37773058252427183,
+              "correct_eligible_rate": 0.33343446601941745,
+              "risk": 0.11726907630522089,
+              "wrong_accepted": 146,
+              "abstained": 2051
+            },
+            "shop": {
+              "eligible": 2911,
+              "accepted": 1067,
+              "correct": 914,
+              "ineligible": 1409,
+              "unsafe_accepted": 0,
+              "precision": 0.8566073102155577,
+              "coverage": 0.3665407076605977,
+              "correct_eligible_rate": 0.31398144967365166,
+              "risk": 0.14339268978444236,
+              "wrong_accepted": 153,
+              "abstained": 1844
+            },
+            "item": {
+              "eligible": 3329,
+              "accepted": 1333,
+              "correct": 1172,
+              "ineligible": 991,
+              "unsafe_accepted": 0,
+              "precision": 0.8792198049512379,
+              "coverage": 0.40042054671072397,
+              "correct_eligible_rate": 0.3520576749774707,
+              "risk": 0.1207801950487622,
+              "wrong_accepted": 161,
+              "abstained": 1996
+            }
+          },
+          "events": {
+            "predicted": 43,
+            "gold": 1454,
+            "matched": 26,
+            "typed": 10,
+            "correct_type": 6,
+            "unsupported_cause": 4,
+            "naive_typed": 43,
+            "naive_correct_type": 8,
+            "naive_unsupported_cause": 35,
+            "precision": 0.6046511627906976,
+            "recall": 0.017881705639614855,
+            "f1": 0.03473613894455578,
+            "typed_hypothesis_precision": 0.6,
+            "typed_hypothesis_coverage": 0.0041265474552957355,
+            "unsupported_cause_rate": 0.4,
+            "naive_unsupported_cause_rate": 0.813953488372093,
+            "median_matched_bracket_ms": 1225.0,
+            "p95_matched_bracket_ms": 1700.0,
+            "median_matched_latency_ms": 1150.0
+          },
+          "event_precision_ci_match_bootstrap": [
+            0.4443627450980392,
+            0.7857142857142857
+          ]
+        }
+      }
+    }
+  },
+  "seconds_total": 216.207
+}

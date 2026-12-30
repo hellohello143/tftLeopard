@@ -1,0 +1,23 @@
+{
+  "model_file": "layout-gate.joblib",
+  "bytes": 19805906,
+  "sha256": "98001eacaa62dd9fc8e4b9c975da2eea11c4ee9adff83e7e0efbf0305efd850a",
+  "parts": [
+    {
+      "path": "base-weight.part00.bin",
+      "bytes": 9900000,
+      "sha256": "cebcbbf92b83cc0fedbd1489ae9d054c85090c7d275d965725a7e471a029d97b"
+    },
+    {
+      "path": "base-weight.part01.bin",
+      "bytes": 9900000,
+      "sha256": "8f93df6b734cab43caf9222030a0b8fcc2006554b90c5b876417cdd0110d69f7"
+    },
+    {
+      "path": "base-weight.part02.bin",
+      "bytes": 5906,
+      "sha256": "5e6449ed1a05ca11a287c5d660aa4693fd135ff076a8518d4199aa051226917f"
+    }
+  ],
+  "scope": "original synthetic checkpoint, no game data; split for 16 MiB API transport limit"
+}

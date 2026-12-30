@@ -1,0 +1,96 @@
+{
+  "scope": "original synthetic training checkpoints; no third-party model weights, no game pixels; verify before loading; joblib serialization executable only load trusted copy",
+  "files": [
+    {
+      "path": "tft-vnext-train/glyph-model/weights.npz",
+      "bytes": 55638,
+      "sha256": "b3ebd7ad8fbb25fb8efaa869448fb0a6045f5b18b1f9868bb37d098220a0e0a1",
+      "git_blob_sha": "1ac345374e3325c9f65a9cf62d3962a5a6a78151",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/glyph-model-v2/weights.npz",
+      "bytes": 330833,
+      "sha256": "0432d795b2034b1761171f9d4724c8458da57f0bb0201d5f646230b704cfe043",
+      "git_blob_sha": "8cbd536d021844377ad45641852c0ca75edf3d2d",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/sequence-ocr/numeric-weights.npz",
+      "bytes": 963340,
+      "sha256": "6220df9f5b2fc9c6cec3dd22dff06d8f958dc57072dd553bf178a393d9cfc357",
+      "git_blob_sha": "920d4b99e73362866cbf6c83f97fa4aa72c3eeb6",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/sequence-ocr/stage-weights.npz",
+      "bytes": 963277,
+      "sha256": "92fe4f5706060ce06c75a6b17a1c84176b670dbcd64c21ced1c935835d1279f3",
+      "git_blob_sha": "0c9283486b9224f24d01395da990e131a51e40b3",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/sequence-ocr/tiny-variant/numeric-weights.npz",
+      "bytes": 968015,
+      "sha256": "31064c31dee9e7798b8300738b8cc364ab62b0cf2629f9c9abf9a1487f197b7e",
+      "git_blob_sha": "7bdd55eb9ce3e18c3c05cae42e768b671b5494a4",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/sequence-ocr/tiny-variant/stage-weights.npz",
+      "bytes": 965151,
+      "sha256": "8e56782fd8e976415326a501024b98c162f0c96159b120834189cf5e4f419354",
+      "git_blob_sha": "94570db64c5e038f05adaae1ef48420d43c02547",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/entity-localization/weights.npz",
+      "bytes": 2315757,
+      "sha256": "a9177a415eba55864bd9a88ac889a2c917389efc13858d2feba960e98f86e83e",
+      "git_blob_sha": "84b7237f591b3c87a1d732a8deb6c27e0a17f0cc",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/entity-localization/v2/weights.npz",
+      "bytes": 4853060,
+      "sha256": "139fba08a04d422c79a38c59cf0b2ff1773ab5b27120dd0687d5f41f33f08c39",
+      "git_blob_sha": "8131967b8bf54822c971f31d9b725470ca2897e9",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/sequence-ocr/gold-variant/numeric-weights.npz",
+      "bytes": 1321681,
+      "sha256": "523290f86dc18a58a0d0fa6d0cf3c04efefce0c5744b92df1003b02c72251b63",
+      "git_blob_sha": "8e7102622db92fa40cfaefa18b6c99dcf7278474",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/layout-gate/regional/regional-gate.joblib",
+      "bytes": 3771510,
+      "sha256": "f840491a1ab544d1e38cfe0e8020c3b204f3130b27ed7abc2b06bfe3b10acef5",
+      "git_blob_sha": "4787ba081a1d76a0a196dea0601e5f9be91d19ed",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/layout-gate/checkpoint-parts/base-weight.part00.bin",
+      "bytes": 9900000,
+      "sha256": "cebcbbf92b83cc0fedbd1489ae9d054c85090c7d275d965725a7e471a029d97b",
+      "git_blob_sha": "ee9a3345072a76aff3202981917a2c2da433f72d",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/layout-gate/checkpoint-parts/base-weight.part01.bin",
+      "bytes": 9900000,
+      "sha256": "8f93df6b734cab43caf9222030a0b8fcc2006554b90c5b876417cdd0110d69f7",
+      "git_blob_sha": "85a62f3666226cf2e3770fb57a5802f4d5c1637f",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    },
+    {
+      "path": "tft-vnext-train/layout-gate/checkpoint-parts/base-weight.part02.bin",
+      "bytes": 5906,
+      "sha256": "5e6449ed1a05ca11a287c5d660aa4693fd135ff076a8518d4199aa051226917f",
+      "git_blob_sha": "6d939a04b4e180ff0d10f23f657decded375dfe9",
+      "origin": "project synthetic learned weights or byte-exact transport chunk"
+    }
+  ]
+}

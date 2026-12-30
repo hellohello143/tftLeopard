@@ -24,3 +24,7 @@ Read each workstream's README and requirements. The acquisition registry explici
 If you need a large synthetic model artifact not bundled here, train it from the supplied code with the documented versions and seeds. Numeric equality across dependency/hardware changes is not guaranteed. Check pinned hashes for identical artifacts. Original models stored using Python joblib serialization must only be loaded from trusted, verified sources.
 
 All third-party trademarks and copyrights remain with their respective holders. No blanket license for Riot IP, underlying benchmark media, provider databases, service assets or fonts is asserted by this repository.
+
+## Checkpoint update
+
+This release now includes nine numeric-only synthetic model NPZ checkpoints (two glyph, five sequence OCR, two entity-localization) and both original synthetic layout checkpoints. The larger base layout checkpoint is split into three byte-exact transport parts because the connector has a 16 MiB request body limit. From the layout-gate directory, run python reassemble_layout.py to recreate layout-gate.joblib, with all part hashes and full SHA-256 checked. The regional joblib needs that reconstructed base. No raw real-media training examples are bundled. See CHECKPOINTS.json for exact uploaded file hashes. Checkpoint portability and generation instructions remain in lane documentation.

@@ -1,0 +1,222 @@
+{
+  "scope": "original procedural-font synthetic models/code and openly licensed font notices; no game image, font binary, source-specific historical prediction rows or private source manifest included",
+  "weights_license_context": "learned numeric arrays from locally licensed rendered glyphs only; see font_manifest and notices",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 14913,
+      "sha256": "ec6207a96126bcf70bf6be6230437216cbb14e39dbd4f90050d5e206f826efc1"
+    },
+    {
+      "path": "agreement_predictor.py",
+      "bytes": 3833,
+      "sha256": "0fad33c5239f49e7f4327941b0881aa3ac33131225d8eb1ab9dfe266889b1f9c"
+    },
+    {
+      "path": "audit_synthetic.py",
+      "bytes": 1560,
+      "sha256": "15a5f3e64d93e1ed927fef13c81ce7162d6f16f589d2fdf8fadfefe86a32e431"
+    },
+    {
+      "path": "dual_model_predictor.py",
+      "bytes": 864,
+      "sha256": "a44414e44d45eadf6f0cc878001a9658d9ed6a008086880f307665a3e733031a"
+    },
+    {
+      "path": "evaluate_frames.py",
+      "bytes": 3410,
+      "sha256": "ba389c245f233d917f3e3fe5e1d417d8137cfcdae2048218d163eb7d489ef06b"
+    },
+    {
+      "path": "exact-string-calibration-audit.json",
+      "bytes": 12562,
+      "sha256": "1965e1dbe79070068f93d83ce060bad502cce67608ef714549b93bd00b8c49f1"
+    },
+    {
+      "path": "exact_string_calibration_audit.py",
+      "bytes": 3093,
+      "sha256": "a011c745907e7e5db0602069bf4247e844bc7bb9e4e368e362d472bb1590d04c"
+    },
+    {
+      "path": "font-licenses/fonts-dejavu-core.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "font-licenses/fonts-liberation.txt",
+      "bytes": 5756,
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "font-licenses/fonts-noto-core.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "font-licenses/fonts-open-sans.txt",
+      "bytes": 1031,
+      "sha256": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0"
+    },
+    {
+      "path": "font_manifest.json",
+      "bytes": 5684,
+      "sha256": "5dd4aeca1ede78acbb1434ea747b345e33a6816c5a5314043fd5d932a22c011f"
+    },
+    {
+      "path": "gold-variant/gold-metrics.json",
+      "bytes": 4170,
+      "sha256": "bdd64edb400e3dac443481ab33fef479e95bb19adfb953d707b74879bba29610"
+    },
+    {
+      "path": "gold_agreement_predictor.py",
+      "bytes": 918,
+      "sha256": "18a2e62cf7b2c4665e122136887c50d259443c28c7237083e423f3d7fa7d70fa"
+    },
+    {
+      "path": "gold_predictor.py",
+      "bytes": 337,
+      "sha256": "95f41a26ea4d76370f4011975ca307a789c2f7b14bd82e9e9eed585971fc5830"
+    },
+    {
+      "path": "gold_specialist.py",
+      "bytes": 6241,
+      "sha256": "810881fdb7b16ad627fbabab841e48dcdd6c508491bde7bf13970097c0c69629"
+    },
+    {
+      "path": "integration.md",
+      "bytes": 3079,
+      "sha256": "5521ce95b8e7aea57186712e630d6170ebd91bfcebb65e7d17a1d0c3a9ed032f"
+    },
+    {
+      "path": "numeric-metrics.json",
+      "bytes": 4520,
+      "sha256": "3d87c0f84d8be4fda977a464e1c62338c4c23be6105f47ef22aac75f30bd5807"
+    },
+    {
+      "path": "numeric-synthetic-slices.json",
+      "bytes": 3080,
+      "sha256": "c89c71720fc75a450f751aebca76a78e501832f45cd42b5f158d7444a19a98f1"
+    },
+    {
+      "path": "predictor.py",
+      "bytes": 2630,
+      "sha256": "07e83f4a9c5a18ea8f16f20ccf696c7476f6670a019f452d3bdab015d9d692d4"
+    },
+    {
+      "path": "public_manifest_builder.py",
+      "bytes": 2013,
+      "sha256": "80f378e1ec2e55800471279f0e2e906a0465651894daf071c75e26858ba2c676"
+    },
+    {
+      "path": "requirements-reference.txt",
+      "bytes": 62,
+      "sha256": "451e47575fb72eb0d4c3be1abd919fa990aea7dd0fe2266111b62e60c5f94d2a"
+    },
+    {
+      "path": "stage-metrics.json",
+      "bytes": 4532,
+      "sha256": "50137ff48317d60eaddbad0a6b2363c641fa12136f51873aff40ffdf7cf4309c"
+    },
+    {
+      "path": "stage-synthetic-slices.json",
+      "bytes": 2367,
+      "sha256": "79e16838611472d5bd51b6f1dd15579bcee86700c084942b1a0239a5364e8427"
+    },
+    {
+      "path": "strict-calibration.json",
+      "bytes": 2243,
+      "sha256": "8c25927dca6a1f753565c9074db0460072c0354bb61d11714c5df594c4f9d1d6"
+    },
+    {
+      "path": "strict-tiny-calibration.json",
+      "bytes": 2236,
+      "sha256": "b319784f4b44676c1233e3f3eb54892aa92ccb71f6709cee98f72a3271578883"
+    },
+    {
+      "path": "strict_calibration.py",
+      "bytes": 1365,
+      "sha256": "3b6b744fb4fcb51e6c8b8cd8735ea83506b5d6d26786f80941dd23af9b9cac53"
+    },
+    {
+      "path": "strict_predictor.py",
+      "bytes": 390,
+      "sha256": "7101aa0c0d1b622dbf9d89e107e539a1c537abcb91c6deaa131142653b8c31bd"
+    },
+    {
+      "path": "strict_tiny_calibration.py",
+      "bytes": 1260,
+      "sha256": "09b6a983ba8a24e1688f28656caa892875ab9a27f6d00cc41ae8388974369e92"
+    },
+    {
+      "path": "strict_tiny_predictor.py",
+      "bytes": 419,
+      "sha256": "86fa3b01183c0be800698a1ae50b2e3be8dd92bc55d84af5ad78febde309b657"
+    },
+    {
+      "path": "tesseract-version.txt",
+      "bytes": 81,
+      "sha256": "b7d8251d86a5f59dca7d4360888accf725bd0a3bce81533432f21000e7983cac"
+    },
+    {
+      "path": "test_api.py",
+      "bytes": 1480,
+      "sha256": "1a9b575ff37649ccc55003cc7e03ec408091bbbdb01fdd0c02dea35c4763586d"
+    },
+    {
+      "path": "tiny-variant/numeric-metrics.json",
+      "bytes": 2173,
+      "sha256": "a9c1b788c9d1230d8bc56e95186192deba6eb5d6ddb506d09e2aa1b675844b22"
+    },
+    {
+      "path": "tiny-variant/stage-metrics.json",
+      "bytes": 2163,
+      "sha256": "139a4344c400ca97e8e05bb72e87b57ad066e2be2a5747db600191cbf4ede275"
+    },
+    {
+      "path": "tiny_predictor.py",
+      "bytes": 216,
+      "sha256": "e680a8d595bf2056f99ebe19cf665f15d53ce416c95a2cb2fe318609183dc495"
+    },
+    {
+      "path": "tiny_variant.py",
+      "bytes": 6529,
+      "sha256": "d4352402dbcc277e9aca905ce1fce72617aa12b22004c9619c55261db0557f15"
+    },
+    {
+      "path": "train_ocr.py",
+      "bytes": 13547,
+      "sha256": "db9937d1d0f9dbb9875dc26b1b0bf55dc66121300ed8e663211f2e23fecf05e3"
+    },
+    {
+      "path": "gold-variant/numeric-weights.npz",
+      "bytes": 1321681,
+      "sha256": "523290f86dc18a58a0d0fa6d0cf3c04efefce0c5744b92df1003b02c72251b63"
+    },
+    {
+      "path": "numeric-weights.npz",
+      "bytes": 963340,
+      "sha256": "6220df9f5b2fc9c6cec3dd22dff06d8f958dc57072dd553bf178a393d9cfc357"
+    },
+    {
+      "path": "stage-weights.npz",
+      "bytes": 963277,
+      "sha256": "92fe4f5706060ce06c75a6b17a1c84176b670dbcd64c21ced1c935835d1279f3"
+    },
+    {
+      "path": "tiny-variant/numeric-weights.npz",
+      "bytes": 968015,
+      "sha256": "31064c31dee9e7798b8300738b8cc364ab62b0cf2629f9c9abf9a1487f197b7e"
+    },
+    {
+      "path": "tiny-variant/stage-weights.npz",
+      "bytes": 965151,
+      "sha256": "8e56782fd8e976415326a501024b98c162f0c96159b120834189cf5e4f419354"
+    }
+  ],
+  "omitted_logs": [
+    "gold-train.log",
+    "tiny-train.log",
+    "train.log",
+    "validation-tests.log"
+  ]
+}

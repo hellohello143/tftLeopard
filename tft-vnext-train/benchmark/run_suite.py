@@ -14,7 +14,7 @@ def main():
  refreshed=[]
  def pred(name,stem,module,artifacts,policy='blind_roi_only',slow=False):
   out=HERE/f'{stem}.json'
-  current={f.name:digest(f) for f in [module,*artifacts]}
+  current=artifact_hashes([module,*artifacts])
   stale=not out.exists() or read(out).get('artifacts')!=current or read(out).get('policy')!=policy
   if a.refresh_predictions or (a.refresh_fast and not slow) or stale:
    refreshed.append(stem)
@@ -42,16 +42,31 @@ def main():
    else:cascade_module=HERE/'cascade_adapter085.py';cascade_art=[pp/'adapter_fixed085.py']
    ca_art=[HERE/'tuned_adapter.py',ROOT/'tft-cloud-test/ocr_ensemble.py',ROOT/'tft-vision-next/ocr-specialist/stage_diagnostic.py',pp/'adapter.py',pp/'probe.py',pp/'PP-OCRv6_rec_tiny.onnx',*cascade_art]
    outfiles.append(pred('posthoc-dev-cascade-PP-'+n,'cascade-'+n,cascade_module,ca_art,policy='exploratory_dev_anchored',slow=True))
+ medium=None
+ if (pp/'medium_adapter.py').exists():
+  medium=pred('pretrained-PP-OCRv6-medium-synth-gate-050','ppocr-medium-050',pp/'medium_adapter.py',[pp/'medium_probe.py',pp/'probe.py',pp/'PP-OCRv6_rec_medium.onnx',pp/'model_registry.yaml'])
+  outfiles.append(medium)
  if (s/'strict-calibration.json').exists():
   outfiles.append(pred('synthetic-sequence-strict','sequence-strict',s/'strict_predictor.py',[s/'predictor.py',s/'strict-calibration.json',*seq_art]))
  tiny=s/'tiny-variant'
  if (tiny/'stage-weights.npz').exists() and (tiny/'numeric-weights.npz').exists():
   tiny_art=[s/'predictor.py',s/'train_ocr.py',s/'tiny_variant.py',tiny/'stage-weights.npz',tiny/'numeric-weights.npz']
   tiny_pred=pred('synthetic-sequence-tiny','sequence-tiny',s/'tiny_predictor.py',tiny_art);outfiles.append(tiny_pred)
+  gold=s/'gold-variant'
+  if (gold/'numeric-weights.npz').exists():
+   gt_art=[s/'predictor.py',s/'tiny_predictor.py',s/'train_ocr.py',s/'tiny_variant.py',s/'gold_specialist.py',tiny/'stage-weights.npz',tiny/'numeric-weights.npz',gold/'numeric-weights.npz']
+   outfiles.append(pred('synthetic-sequence-gold-hybrid','sequence-gold',s/'gold_predictor.py',gt_art))
+   outfiles.append(pred('synthetic-sequence-gold-agreement','sequence-gold-agreement',s/'gold_agreement_predictor.py',[s/'gold_predictor.py',*gt_art]))
   cc=HERE/'broad-tiny-consensus.json';consensus(HERE/'manifest.json',[seq,tiny_pred],cc,'broad-tiny-model-consensus');outfiles.append(cc)
   if (s/'strict-tiny-calibration.json').exists():
    outfiles.append(pred('synthetic-sequence-tiny-strict','sequence-tiny-strict',s/'strict_tiny_predictor.py',[s/'strict-tiny-calibration.json',*tiny_art]))
+   if medium:
+    call('selective_medium.py');outfiles.append(HERE/'selective-medium.json')
   if (HERE/'ppocr-090.json').exists() and (HERE/'ppocr-085.json').exists():
+   if medium:
+    call('medium_fusions.py')
+    mf=sorted((HERE/'medium-routing').glob('*.json'));outfiles.extend(mf)
+    call('score.py','--prediction',medium,*[x for f in mf for x in ['--prediction',f]],'--out',HERE/'medium-report.json','--markdown',HERE/'medium-report.md')
    call('matrix.py')
    matrix=[p for p in (HERE/'routing-matrix').glob('*.json') if p.name!='conflicts.json']
    outfiles.extend(sorted(matrix))

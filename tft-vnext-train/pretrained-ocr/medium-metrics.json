@@ -1,0 +1,288 @@
+{
+  "model_sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+  "onnxruntime": "1.23.2",
+  "cal_seed": 826230,
+  "test_seed": 826231,
+  "synthetic_count_each": 225,
+  "threshold": 0.5,
+  "vote_count": 2,
+  "gate_status": "synthetic_calibration_only",
+  "calibration_grid": [
+    [
+      0.5,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 178,
+        "wrong": 0,
+        "abstained": 7,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.9621621621621622
+      }
+    ],
+    [
+      0.65,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 178,
+        "wrong": 0,
+        "abstained": 7,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.9621621621621622
+      }
+    ],
+    [
+      0.75,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 177,
+        "wrong": 0,
+        "abstained": 8,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.9567567567567568
+      }
+    ],
+    [
+      0.8,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 177,
+        "wrong": 0,
+        "abstained": 8,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.9567567567567568
+      }
+    ],
+    [
+      0.85,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 177,
+        "wrong": 0,
+        "abstained": 8,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.9567567567567568
+      }
+    ],
+    [
+      0.9,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 174,
+        "wrong": 0,
+        "abstained": 11,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.9405405405405406
+      }
+    ],
+    [
+      0.95,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 163,
+        "wrong": 0,
+        "abstained": 22,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.8810810810810811
+      }
+    ],
+    [
+      0.98,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 153,
+        "wrong": 0,
+        "abstained": 32,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.827027027027027
+      }
+    ],
+    [
+      0.99,
+      {
+        "visible": 185,
+        "hidden": 40,
+        "correct": 137,
+        "wrong": 0,
+        "abstained": 48,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.7405405405405405
+      }
+    ]
+  ],
+  "calibration": {
+    "phase.round_raw": {
+      "visible": 60,
+      "hidden": 15,
+      "correct": 56,
+      "wrong": 0,
+      "abstained": 4,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9333333333333333
+    },
+    "lobby.level": {
+      "visible": 60,
+      "hidden": 15,
+      "correct": 57,
+      "wrong": 0,
+      "abstained": 3,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.95
+    },
+    "economy.gold": {
+      "visible": 65,
+      "hidden": 10,
+      "correct": 65,
+      "wrong": 0,
+      "abstained": 0,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 1.0
+    },
+    "overall": {
+      "visible": 185,
+      "hidden": 40,
+      "correct": 178,
+      "wrong": 0,
+      "abstained": 7,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9621621621621622
+    }
+  },
+  "independent_generated_test": {
+    "phase.round_raw": {
+      "visible": 63,
+      "hidden": 12,
+      "correct": 55,
+      "wrong": 0,
+      "abstained": 8,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.873015873015873
+    },
+    "lobby.level": {
+      "visible": 65,
+      "hidden": 10,
+      "correct": 61,
+      "wrong": 0,
+      "abstained": 4,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9384615384615385
+    },
+    "economy.gold": {
+      "visible": 58,
+      "hidden": 17,
+      "correct": 58,
+      "wrong": 0,
+      "abstained": 0,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 1.0
+    },
+    "overall": {
+      "visible": 186,
+      "hidden": 39,
+      "correct": 174,
+      "wrong": 0,
+      "abstained": 12,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9354838709677419
+    }
+  },
+  "historical_development": {
+    "phase.round_raw": {
+      "visible": 12,
+      "hidden": 0,
+      "correct": 5,
+      "wrong": 0,
+      "abstained": 7,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.4166666666666667
+    },
+    "lobby.level": {
+      "visible": 10,
+      "hidden": 2,
+      "correct": 10,
+      "wrong": 0,
+      "abstained": 0,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 1.0
+    },
+    "economy.gold": {
+      "visible": 10,
+      "hidden": 2,
+      "correct": 9,
+      "wrong": 0,
+      "abstained": 1,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9
+    },
+    "overall": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 24,
+      "wrong": 0,
+      "abstained": 8,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.75
+    }
+  },
+  "historical_fixed_gates": {
+    "0.65": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 24,
+      "wrong": 0,
+      "abstained": 8,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.75
+    },
+    "0.85": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 24,
+      "wrong": 0,
+      "abstained": 8,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.75
+    },
+    "0.95": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 13,
+      "wrong": 0,
+      "abstained": 19,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.40625
+    }
+  },
+  "median_ms_per_crop": 507.1500295000533
+}

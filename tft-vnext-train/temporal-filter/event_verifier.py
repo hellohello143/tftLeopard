@@ -26,9 +26,9 @@ def features(e):
     x.extend(float(e["field"]==f) for f in FIELDS)
     return x
 def score(model,e):return sigmoid(model["intercept"]+sum(a*b for a,b in zip(model["coef"],features(e))))
-def collect(card,split):
+def collect(card,split,base_name="trained_causal"):
     groups=[];h=hashlib.sha256()
-    policy=card["policies"]["trained_causal"];model=card["models"]["trained_causal"]
+    policy=card["policies"][base_name];model=card["models"][base_name]
     for e in dataset(split):
         h.update(e["source_sha256"].encode());h.update(digest(e["events"]).encode())
         ob=Observer(model,{k:policy[k]["threshold"] for k in FIELDS},{k:policy[k]["margin"] for k in FIELDS})
@@ -80,21 +80,21 @@ def verify_proposal(e,card,model_name):
     return dict(e,verifier_score=round(p,8),verifier_retained=p>=threshold,
                 verifier_scope="synthetic_interval_candidate_only",action_confirmed=False)
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument("--base",type=Path,required=True);ap.add_argument("--out",type=Path,required=True);a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument("--base",type=Path,required=True);ap.add_argument("--out",type=Path,required=True);ap.add_argument("--base-model-name",default="trained_causal");ap.add_argument("--fresh-rich-cohort",action="store_true");a=ap.parse_args()
     t=time.perf_counter();card=json.loads(a.base.read_text());sets={};hashes={}
     for split in ("event_train","event_shift_train","event_cal","event_shift_cal"):
-        sets[split],hashes[split]=collect(card,split)
+        sets[split],hashes[split]=collect(card,split,a.base_model_name)
         print(split,len(sets[split]),sum(len(g["pred"]) for g in sets[split]),flush=True)
     models={"normal_event_verifier":fit(sets["event_train"]),"robust_event_verifier":fit(sets["event_train"]+sets["event_shift_train"])}
     policies={"normal_event_verifier":select([sets["event_cal"]],models["normal_event_verifier"]),
               "robust_event_verifier":select([sets["event_cal"],sets["event_shift_cal"]],models["robust_event_verifier"])}
     artifact={"status":"synthetic_interval_candidate_only","base_model_sha256":hashlib.sha256(a.base.read_bytes()).hexdigest(),
-              "target_precision":EVENT_TARGET,"min_accepted_per_domain":MIN_ACCEPTED,"models":models,"policies":policies,
+              "base_model_name":a.base_model_name,"target_precision":EVENT_TARGET,"min_accepted_per_domain":MIN_ACCEPTED,"models":models,"policies":policies,
               "train_cal_digests":hashes,"split_sizes":{s:SIZES[s] for s in hashes},"split_seeds":{s:SEEDS[s] for s in SEEDS if s.startswith("event_")}}
     a.out.mkdir(parents=True,exist_ok=True);(a.out/"event-model.json").write_text(json.dumps(artifact,indent=2)+"\n")
     report={"status":"synthetic_only_not_TFT_performance","event_model_sha256":hashlib.sha256((a.out/"event-model.json").read_bytes()).hexdigest(),"holdouts":{}}
-    for split in ("event_test","event_shift_test","event_stress_test"):
-        groups,h=collect(card,split);report["holdouts"][split]={"digest":h,"episodes":len(groups),"metrics":evaluate(groups,models,policies)}
+    for split in (("rich_event_test","rich_event_shift_test","rich_event_novel_stress") if a.fresh_rich_cohort else ("event_test","event_shift_test","event_stress_test")):
+        groups,h=collect(card,split,a.base_model_name);report["holdouts"][split]={"digest":h,"episodes":len(groups),"metrics":evaluate(groups,models,policies)}
         print(split,[(n,m["predicted"],m["matched"],m["precision"],m["recall"]) for n,m in report["holdouts"][split]["metrics"].items()],flush=True)
     report["elapsed_seconds"]=round(time.perf_counter()-t,3);(a.out/"event-benchmark.json").write_text(json.dumps(report,indent=2)+"\n")
 if __name__=="__main__":main()

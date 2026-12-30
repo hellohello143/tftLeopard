@@ -4,17 +4,18 @@
 
 ## Run / reproduce
 
-Python 3.10+, numpy, scikit-learn (measured runtime Python 3.12, sklearn 1.8.0; see model metadata). The inference consumer and generated fixture loader use the standard library; training/evaluation uses numpy/sklearn. JSON model coefficients/tree nodes are data only, no executable pickle.
+Python 3.10+, numpy, scikit-learn (measured runtime Python 3.12, sklearn 1.8.0; see model metadata). The default inference consumer and generated fixture loader use the standard library; optional interval-verifier attachment loads its training module; training/evaluation uses numpy/sklearn. JSON model coefficients/tree nodes are data only, no executable pickle.
 
 ```sh
 cd temporal-filter
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 LOKY_MAX_CPU_COUNT=1
-python -B -m unittest -v test_temporal
+python -B -m unittest -v test_temporal test_artifacts
 python -B simulate.py --out local-fixtures --n 1 --steps 38
 python -B train_robust.py --out reproduce-base
 python -B infer.py --input fixtures/test.jsonl --model final-results/model.json --out local-candidates.jsonl
 python -B event_verifier.py --base final-results/model.json --out reproduce-event
 python -B train_rich.py --base final-results/model.json --out reproduce-rich
+python -B event_verifier.py --base rich-results/model.json --base-model-name rich_gbm_causal_balanced --fresh-rich-cohort --out reproduce-rich-event
 python -B score_audit.py --model final-results/model.json --out local-risk-curves.json
 ```
 
@@ -63,6 +64,37 @@ Fresh normal temporal event proposals: 248 matches of 387 candidates, 1,793 obse
 
 Normal learned filter kept 176/204 matching candidates vs cue-only 88/99. It recovers more true changes than cue-only but misses the 90% target; robust verifier failed calibration and abstained entirely. This is valuable failure evidence. It does not establish an action model.
 
+### Stage 4 rich nonlinear causal model (frozen new split)
+
+`rich-results/model.json`, `rich-results/benchmark.json`. Fixed 85-iteration tree classifier fit independently for frame/causal on 305,262 candidate rows; 380 generated train families (130 original normal + 110 shifted + 140 mixed styles), three separate calibration cohorts (44 normal, 55 mixed, 55 shifted-mixed). Fresh 75 normal, 65 mixed-shift and 45 *novel severe* families; the severe scenario has independently seeded additional overconfidence, false recognition runs, visibility loss and tempo corruption not present in the rich training/calibration regime. Current simulated cues and exact masks are permitted inputs, not real detector results.
+
+| Policy | Fresh normal precision / coverage | Fresh shifted precision / coverage | Novel severe precision / coverage |
+|---|---:|---:|---:|
+| Raw top1 | 73.68% / 100% | 50.28% / 100% | 20.27% / 100% |
+| Original learned frame | 95.19% / 19.68% | 85.84% / 14.87% | 55.48% / 8.87% |
+| Original temporal logistic | 94.33% / 64.98% | 76.50% / 55.02% | 37.27% / 52.78% |
+| Robust temporal logistic | 100% / 2.52% | 95.78% / 1.89% | 72.12% / 1.93% |
+| Rich tree frame strict | 97.86% / 3.61% | 95.88% / 2.22% | 87.41% / 0.84% |
+| **Rich tree causal strict** | **97.96% / 40.65%** | **95.82% / 32.87%** | **94.20% / 23.39%** |
+| Rich tree causal balanced (90% cal target) | 95.95% / 64.72% | 90.68% / 54.10% | 85.92% / 40.49% |
+
+Strict causal exact counts: normal 12,364 correct / 12,621 accepted / 31,050 eligible; shifted 7,911 / 8,256 / 25,120; severe 3,558 / 3,777 / 16,151. Episode-group 95% precision bootstrap intervals: normal [97.65%,98.27%], shifted [95.23%,96.40%], novel severe [93.43%,95.02%]. All 16,479 ineligible fields in the three cohorts stayed blocked under all policies given correct simulated masks. The prior robust normal 784/784 result has degenerate bootstrap uncertainty, not proof of 100% expected accuracy.
+
+Compared with strict linear, rich strict gains substantial coverage at comparable precision on ordinary/mixed cases, and much better severe stress performance. **Novel severe still misses the prespecified 95% precision gate; the balanced policy is explicitly lower safety and fails 90% on severe.** No policy can certify real TFT. Rich strict delta proposals matched 59/69 normal (18 cue-backed types, zero unsupported), 25/39 shifted (13 typed, three unsupported), 3/6 severe (one typed, one unsupported). Rich balanced matched 256/331 normal, 100/164 shifted, 26/43 severe. Gold event denominators 1,903 / 1,928 / 1,454; event recall is still low. Stronger state recognition is not a reliable action observer.
+
+### Stage 5 interval verifier on richer causal candidates
+
+`rich-event-results/event-model.json` and `event-benchmark.json`; the base is the rich **balanced** candidate policy only. Refit verifier using the prior event training/calibration families (no test labels), then test on new 75 ordinary, 65 mixed-shift, 40 novel severe families. The standard verifier never claims confirmed causes. Same 90% point target on calibration; robust selector requires it independently in normal and shift domains.
+
+| Selector | New normal precision / recall | Mixed-shift precision / recall | Novel severe precision / recall |
+|---|---:|---:|---:|
+| All rich intervals | 74.10% / 13.02% | 64.13% / 6.08% | 58.49% / 2.32% |
+| Explicit cue only | 87.18% / 5.40% | 88.24% / 2.32% | 100% / 0.37% (5/5) |
+| Learned interval verifier | 84.77% / 10.91% | 85.44% / 4.53% | 87.50% / 1.05% (14/16) |
+| Robust interval verifier | — / 0% | — / 0% | — / 0% |
+
+Learned filter selected 206/243, 88/103, 14/16 matched candidates respectively; it materially improves shifted and novel-severe precision over unfiltered rich intervals and recovers more events than cue-only, but **still misses the 90% target** and severe count is tiny. Robust event gate does not meet calibration support/precision and refuses all. Use only for review prioritization; not a validated temporal action model. The inference CLI can attach verifier score and candidate retention flag (`--event-model rich-event-results/event-model.json --model-name rich_gbm_causal_balanced`); it checks the exact base checkpoint SHA and alias, preserves the raw candidate and never sets action-confirmed true.
+
 ### Deployment conclusion
 
 Do not promote these results to current-game labels. Keep the causal/provenance, duplicate, unknown and event-bracket consumer as tested software, stage candidates locally and use the models only as experiments. Domain shift with consistent high-confidence wrong readings can be information-theoretically ambiguous, so temporal consistency is not evidence of correctness. The real detector must retain unknowns, improve actual visual recognition, identify supported patch/layout/sensor regimes and be independently validated under correct and erroneous visibility masks. No genuine game videos, actual player identities, real game events, or copyrighted assets in this folder. Any real-media adapter must preserve registry rights and evidence gates separately.
@@ -78,4 +110,5 @@ Do not promote these results to current-game labels. Keep the causal/provenance,
 - `train_rich.py`: nonlinear experimental variant and new corruption regimes.
 - `score_audit.py`: descriptive fixed-threshold risk curves and calibration checks, not policy re-selection.
 - `fixtures/`: tiny generated sample sensor/gold pairs only; full studies regenerate independently using split seeds.
-- `test_temporal.py`, `test-results.txt`: negative controls; synthetic examples are not performance measurements.
+- `demo/`: deliberately selected generated training episode showing two candidate intervals, not a holdout. `sample-rich-candidates.jsonl`: label-free inference output from a small generated fixture.
+- `test_temporal.py`, `test_artifacts.py`, `test-results.txt`: negative controls; synthetic examples are not performance measurements.

@@ -17,7 +17,7 @@ def main():
   with Image.open(p) as im:crop=im.convert('RGB').crop(r['roi_xyxy'])
   require(pixel_digest(crop)==r['roi_rgb_sha256'],'pixel hash')
   pre.append((r['row_id'],crop,r['field']))
- files=[a.module,*a.artifact];before={p:digest(p) for p in files}
+ files=[a.module,*a.artifact];before=artifact_hashes(files)
  start=time.perf_counter_ns();module=load_module(a.module);import_ms=(time.perf_counter_ns()-start)/1e6
  run_times=[];per_calls=[];canonical={}
  for i in range(a.repeat+1):
@@ -30,6 +30,6 @@ def main():
   else:
    require(state==canonical,'candidate changed across order/repeat; no deterministic consistency')
    per_calls+=ms;run_times.append(total)
- require(before=={p:digest(p) for p in files},'artifacts changed')
- dump(a.out,dict(scope='in-memory CPU reviewed crops only; not isolated timing, video throughput or model accuracy',manifest_sha256=digest(a.manifest),artifacts={p.name:v for p,v in before.items()},import_ms=import_ms,first_pass_ms=warmup_ms,fields_per_pass=len(pre),warm_passes_ms=run_times,warm_pass_summary_ms=spans(run_times),warm_calls_summary_ms=spans(per_calls),same_candidates_each_pass=True,source_pixels_exported=False))
+ require(before==artifact_hashes(files),'artifacts changed')
+ dump(a.out,dict(scope='in-memory CPU reviewed crops only; not isolated timing, video throughput or model accuracy',manifest_sha256=digest(a.manifest),artifacts=before,import_ms=import_ms,first_pass_ms=warmup_ms,fields_per_pass=len(pre),warm_passes_ms=run_times,warm_pass_summary_ms=spans(run_times),warm_calls_summary_ms=spans(per_calls),same_candidates_each_pass=True,source_pixels_exported=False))
 if __name__=='__main__':main()

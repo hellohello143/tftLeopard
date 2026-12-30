@@ -13,3 +13,20 @@ No ablation result changes the trained model or calibration threshold. The fresh
 Run training, tests, benchmark as with V1 in this directory. From the parent directory, run `python fresh_domain_benchmark.py --model v1` and separately `python fresh_domain_benchmark.py --model v2`. Exact numeric forest weights and per-frame coordinate outputs are provided, no visual assets are bundled.
 
 **Release status:** experimental candidates only. A modern real-VOD training corpus and independent real-game annotations remain required before promotion. A synthetic or diagnostic improvement cannot create a trusted ontology observation; label-relative unmatched boxes are not complete background ground truth.
+
+## Completed results
+
+720 training layouts, 7,405 generated silhouettes, 37,266 retained proposal rows (4,031 positives), 140 calibration layouts. Learned threshold .60. Numeric-only forest weights 4,853,060 bytes; frozen export matched sklearn scores and regression to <2×10^-15 absolute error. Nine unit tests passed.
+
+Body IoU ≥ .50 F1:
+
+| Suite | Heuristic | V1 | V2 complete | V2 marker gate + heuristic body |
+|---|---:|---:|---:|---:|
+| Original independent synthetic | .157 | .680 | .804 | .238 |
+| Shifted independent synthetic | .104 | .462 | .638 | .156 |
+| Fresh wider-domain synthetic | .049 | .083 | .353 | .097 |
+| Historical RF100 diagnostics | .384 | .167 | .080 | .458 |
+
+The full V2 improves procedural tests but fails historical transfer, especially learned body bounds. The prespecified hybrid reduces unmatched historical candidates (149 to 95, with matches 49 to 46 at IoU ≥ .50). Thus the hybrid improves label-relative precision from 32.9% to 48.4% while recall drops from 46.2% to 43.4%. On these small, historical, non-independent diagnostics it is an annotation-prioritization hypothesis, not verified precision on all objects. **Do not promote any mode to automatic labels.** This result does not certify even actual healthbar recognition, since the real reference set only has unit-body boxes.
+
+Inspect all variants via `python predict_frame.py frame.jpg --mode learned-marker-heuristic-body` (or `learned`, `heuristic`, `heuristic-marker-learned-body`). Default full learned output intentionally remains marked experimental; use the hybrid option explicitly if reviewing that hypothesis. From the parent directory, `python export_review_queue.py --model v2` exports 488 candidate rows across four variants; repeated candidates across hypotheses are deliberately separate, not 488 unique entities. See ../COMPARISON.md and ../comparison.json for exact counts.

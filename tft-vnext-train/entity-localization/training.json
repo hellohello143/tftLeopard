@@ -1,0 +1,137 @@
+{
+  "feature_version": "geometric-marker-v1",
+  "feature_names": [
+    "width",
+    "height",
+    "aspect",
+    "coverage",
+    "width_cv",
+    "height_cv",
+    "x_pos",
+    "y_pos",
+    "bar_core_mean_r",
+    "bar_core_mean_g",
+    "bar_core_mean_b",
+    "bar_core_std_luma",
+    "bar_core_dark",
+    "bar_core_saturated",
+    "bar_core_edge_x",
+    "bar_core_edge_y",
+    "above_mean_r",
+    "above_mean_g",
+    "above_mean_b",
+    "above_std_luma",
+    "above_dark",
+    "above_saturated",
+    "above_edge_x",
+    "above_edge_y",
+    "below_mean_r",
+    "below_mean_g",
+    "below_mean_b",
+    "below_std_luma",
+    "below_dark",
+    "below_saturated",
+    "below_edge_x",
+    "below_edge_y",
+    "sides_mean_r",
+    "sides_mean_g",
+    "sides_mean_b",
+    "sides_std_luma",
+    "sides_dark",
+    "sides_saturated",
+    "sides_edge_x",
+    "sides_edge_y",
+    "body_top_mean_r",
+    "body_top_mean_g",
+    "body_top_mean_b",
+    "body_top_std_luma",
+    "body_top_dark",
+    "body_top_saturated",
+    "body_top_edge_x",
+    "body_top_edge_y",
+    "body_middle_mean_r",
+    "body_middle_mean_g",
+    "body_middle_mean_b",
+    "body_middle_std_luma",
+    "body_middle_dark",
+    "body_middle_saturated",
+    "body_middle_edge_x",
+    "body_middle_edge_y"
+  ],
+  "training_frames": 400,
+  "training_seed_start": 100000,
+  "training_profile": "train",
+  "training_generated_units": 3325,
+  "training_proposals": 13596,
+  "positive_proposals": 2602,
+  "negative_proposals": 10994,
+  "ambiguous_proposals_discarded": true,
+  "regression_target": "relative body bounds normalized by marker core width",
+  "classifier": "ExtraTreesClassifier balanced class weights",
+  "regressor": "ExtraTreesRegressor four outputs",
+  "hyperparameters": {
+    "n_estimators": 64,
+    "max_depth": 14,
+    "min_samples_leaf": 4,
+    "n_jobs": 2,
+    "random_state": 123456
+  },
+  "calibration_frames": 70,
+  "calibration_seed_start": 200000,
+  "threshold": 0.5,
+  "threshold_rule": "maximize marker F1@IoU.5, ties choose stricter; synthetic only",
+  "calibration": {
+    "0.3": {
+      "tp": 507,
+      "fp": 21,
+      "fn": 130,
+      "f1": 0.8703862660944206
+    },
+    "0.4": {
+      "tp": 507,
+      "fp": 8,
+      "fn": 130,
+      "f1": 0.8802083333333334
+    },
+    "0.5": {
+      "tp": 505,
+      "fp": 5,
+      "fn": 132,
+      "f1": 0.8805579773321709
+    },
+    "0.6": {
+      "tp": 503,
+      "fp": 4,
+      "fn": 134,
+      "f1": 0.8793706293706294
+    },
+    "0.7": {
+      "tp": 496,
+      "fp": 4,
+      "fn": 141,
+      "f1": 0.872471416007036
+    },
+    "0.8": {
+      "tp": 483,
+      "fp": 1,
+      "fn": 154,
+      "f1": 0.8617305976806423
+    },
+    "0.9": {
+      "tp": 454,
+      "fp": 1,
+      "fn": 183,
+      "f1": 0.8315018315018315
+    }
+  },
+  "native_export_max_abs_error": {
+    "classifier": 1.1102230246251565e-16,
+    "regressor": 8.881784197001252e-16
+  },
+  "elapsed_s": 70.21846079826355,
+  "versions": {
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "historical_pixels_used_for_training": 0
+}

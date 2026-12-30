@@ -25,12 +25,12 @@ class Artifacts(unittest.TestCase):
             report=json.loads(report_path.read_text())
             self.assertEqual(report["model_sha256"],hashlib.sha256(path.read_bytes()).hexdigest())
     def test_event_model_digest(self):
-        p=P/"event-results"/"event-model.json"
-        if not p.exists():self.skipTest("optional generated event artifact")
-        model=json.loads(p.read_text())
-        r=json.loads((p.parent/"event-benchmark.json").read_text())
-        self.assertEqual(r["event_model_sha256"],hashlib.sha256(p.read_bytes()).hexdigest())
-        self.assertEqual(model["base_model_sha256"],hashlib.sha256((P/"final-results"/"model.json").read_bytes()).hexdigest())
+        for event_dir,base_dir in (("event-results","final-results"),("rich-event-results","rich-results")):
+            p=P/event_dir/"event-model.json"
+            if not p.exists():continue
+            model=json.loads(p.read_text());r=json.loads((p.parent/"event-benchmark.json").read_text())
+            self.assertEqual(r["event_model_sha256"],hashlib.sha256(p.read_bytes()).hexdigest())
+            self.assertEqual(model["base_model_sha256"],hashlib.sha256((P/base_dir/"model.json").read_bytes()).hexdigest())
     def test_rich_feature_prefix_and_dims(self):
         frames=[f(100),f(300),f(500,"2",cue=[("income",.99)]),f(700,"2")]
         a=FeatureStream("causal_rich");b=FeatureStream("causal_rich")
@@ -53,6 +53,16 @@ class Artifacts(unittest.TestCase):
             for event in row["events"]:
                 self.assertFalse(event["action_confirmed"])
                 self.assertTrue(all(r["pts"]<=row["pts"] and r["source_sha256"]==row["source_sha256"] for r in event["evidence"]))
+    def test_verifier_attach_preserves_candidates_no_confirmed_causes(self):
+        path=P/"rich-event-results"/"event-model.json"
+        if not path.exists():self.skipTest("optional rich event artifact")
+        c=json.loads((P/"rich-results"/"model.json").read_text());ec=json.loads(path.read_text());e=json.loads((P/"demo"/"sensor.jsonl").read_text())
+        plain=list(infer(e,c,"rich_gbm_causal_balanced"));annotated=list(infer(e,c,"rich_gbm_causal_balanced",ec))
+        self.assertGreater(sum(len(r["events"]) for r in plain),0)
+        for a,b in zip(plain,annotated):
+            self.assertEqual(len(a["events"]),len(b["events"]))
+            for p,q in zip(a["events"],b["events"]):
+                self.assertFalse(q["action_confirmed"]);self.assertEqual(q["old"],p["old"]);self.assertEqual(q["new"],p["new"]);self.assertIn("verifier_retained",q)
     def test_model_tree_numeric_parity_certified(self):
         p=P/"rich-results"/"model.json"
         if not p.exists():self.skipTest("optional rich artifact")

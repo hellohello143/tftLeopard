@@ -12,6 +12,10 @@ def digest(p):
  with Path(p).open('rb') as f:
   for b in iter(lambda:f.read(1048576),b''):h.update(b)
  return h.hexdigest()
+def artifact_hashes(paths):
+ paths=[Path(p) for p in paths];names=[p.name for p in paths];keys=[p.name if names.count(p.name)==1 else p.parent.name+'/'+p.name for p in paths]
+ if len(set(keys))!=len(keys):raise ValueError('artifact key collision')
+ return {k:digest(p) for k,p in zip(keys,paths)}
 def pixel_digest(im):
  return hashlib.sha256(f'RGB:{im.width}x{im.height}:'.encode()+im.tobytes()).hexdigest()
 def require(ok,message):

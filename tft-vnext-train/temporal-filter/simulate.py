@@ -20,9 +20,9 @@ VALUES={"stage":STAGES,"gold":tuple(str(i) for i in range(0,101)),"level":LEVELS
 ACTIONS={"stage":("phase_advance","phase_skip"),"gold":("income","buy","reroll","xp","sale","mixed"),
          "level":("xp","automatic_level"),"shop":("reroll","new_round","lock_release"),"item":("equip","move","combine","temporary_grant","transform")}
 SEEDS={"train":12001,"calibration":24001,"test":36001,"ood":48001,
-       "train_shift":61001,"cal_shift":72001,"fresh_test":83001,"fresh_ood":94001,"fresh_stress":105001,"event_train":116001,"event_shift_train":127001,"event_cal":138001,"event_shift_cal":149001,"event_test":160001,"event_shift_test":171001,"event_stress_test":182001,"rich_train":193001,"rich_cal":204001,"rich_shift_cal":215001,"rich_test":226001,"rich_shift_test":237001,"rich_novel_stress":248001}
+       "train_shift":61001,"cal_shift":72001,"fresh_test":83001,"fresh_ood":94001,"fresh_stress":105001,"event_train":116001,"event_shift_train":127001,"event_cal":138001,"event_shift_cal":149001,"event_test":160001,"event_shift_test":171001,"event_stress_test":182001,"rich_train":193001,"rich_cal":204001,"rich_shift_cal":215001,"rich_test":226001,"rich_shift_test":237001,"rich_novel_stress":248001,"rich_event_test":259001,"rich_event_shift_test":270001,"rich_event_novel_stress":281001}
 SIZES={"train":130,"calibration":44,"test":60,"ood":50,
-       "train_shift":110,"cal_shift":48,"fresh_test":72,"fresh_ood":62,"fresh_stress":40,"event_train":130,"event_shift_train":110,"event_cal":60,"event_shift_cal":60,"event_test":75,"event_shift_test":65,"event_stress_test":40,"rich_train":140,"rich_cal":55,"rich_shift_cal":55,"rich_test":75,"rich_shift_test":65,"rich_novel_stress":45}
+       "train_shift":110,"cal_shift":48,"fresh_test":72,"fresh_ood":62,"fresh_stress":40,"event_train":130,"event_shift_train":110,"event_cal":60,"event_shift_cal":60,"event_test":75,"event_shift_test":65,"event_stress_test":40,"rich_train":140,"rich_cal":55,"rich_shift_cal":55,"rich_test":75,"rich_shift_test":65,"rich_novel_stress":45,"rich_event_test":75,"rich_event_shift_test":65,"rich_event_novel_stress":40}
 
 def canonical(x): return json.dumps(x,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode()
 def digest(x): return hashlib.sha256(canonical(x)).hexdigest()
@@ -52,9 +52,9 @@ def episode(split,index,steps=96):
     # synthetic sensor process but are not emitted to the algorithm.
     rich=split.startswith("rich_")
     style=(index%4 if split in ("rich_train","rich_cal","rich_shift_cal","rich_shift_test") else 0)
-    if split in ("rich_shift_cal","rich_shift_test"):style=1+index%3
+    if split in ("rich_shift_cal","rich_shift_test","rich_event_shift_test"):style=1+index%3
     if rich:ood=style in (2,3)
-    if split=="rich_novel_stress":ood=True;stress=True;style=4
+    if split in ("rich_novel_stress","rich_event_novel_stress"):ood=True;stress=True;style=4
     extra_rate=(.10 if style==1 else .04 if style==3 else .15 if style==4 else 0.)
     extra_burst=(2 if style==3 else 3 if style==4 else 0)
     extra_conf=(.06 if style==3 else .10 if style==4 else -.05 if style==1 else 0.)

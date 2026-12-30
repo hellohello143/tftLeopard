@@ -72,3 +72,20 @@ The single shared incorrect broad/tiny agreement is a gold reading of 27 as 17: 
 The exact-string calibration audit fits an isotonic correction on fresh synthetic examples, selects a threshold on a different fresh synthetic seed, then evaluates on the held-out Noto synthetic test. Ten-bin conditional ECE changed from 0.00871 to 0.00637 for stages and 0.01267 to 0.00717 for numeric. Stage Brier slightly worsened (0.00920→0.00966); numeric slightly improved (0.01356→0.01342). Raw slot probabilities and the calibrated exact-candidate score are both documented. Neither is a probability estimate for actual TFT video. See exact-string-calibration-audit.json.
 
 Only ASCII decimal digits and the legacy hyphenated one-digit stage pattern are supported. This is neither multilingual general OCR nor a unit/item detection model. Real video validation must use rights-cleared sources, separately grouped game/match/patch/creator splits, true ROI/visibility evaluation, actual calibration on those sources, and a locked confirmatory test.
+
+The corresponding stricter gate on the tiny-heavy models selected synthetic thresholds 0.71 (stage) and 0.82 (numeric), applying the same prespecified nominal 1% risk target. On the hard/mixed held-out Noto synthetic samples it yielded 99.29% stage and 99.35% numeric precision. On the frozen 32 visible historical development fields it produced **19 correct, 0 wrong, 13 abstentions** and 4/4 hidden abstentions. Zero wrong accepts on 19 related, previously examined opportunities does not establish the release precision target. This is one candidate for prospective human-reviewed evaluation; default thresholds and every experimental arm remain archived. Use strict-tiny-calibration.json, strict_tiny_predictor.py and evaluator --strict-tiny.
+
+### Final gold-only specialist experiment
+
+A fifth original trained checkpoint uses 52,000 freshly generated gold-oriented training samples (total 224,000 training observations across all five checkpoints). The wider 256/128-hidden-unit model emphasizes variable 1–3 digit strings, repeated digits and subpixel raster phase, with independent synthetic monitor/calibration/test seeds and Noto-only held-out fonts. No historical labels were used to construct or fit the model, choose the synthetic gate, or define the gold-only agreement rule. All historical checks are development-only.
+
+|Synthetic held-out Noto test|Frozen tiny numeric precision/coverage|Gold-focused precision/coverage|Fixed tiny + gold agreement precision/coverage|
+|---|---:|---:|---:|
+|Gold-focused renderer, fresh seed|95.15% / 73.31%|96.58% / 79.46%|99.48% / 71.47%|
+|Original mixed renderer, separate fresh seed|96.48% / 73.92%|95.29% / 72.26%|99.20% / 68.59%|
+
+Gold-focused training improves its intended independent renderer but does not universally beat the previous numeric model on the original mixed renderer. Both checkpoints and negative outcomes are retained.
+
+On the historic 36 fixed opportunities, hybrid gold-only specialist + tiny stage/level gives 28 correct, 1 wrong, 3 visible abstentions, and 4 hidden abstentions; gold alone is 9 correct/1 wrong across ten visible. The fixed equality gate already computed on the independent synthetic gold test, when used for gold alone and retaining tiny stage/level, gives **27 correct, 0 wrong, 5 visible abstentions, 4 hidden abstentions**: stage 11 correct/1 abstain; level 8 correct/2 abstain; gold 8 correct/2 abstain. Since these recordings have been seen repeatedly for development, these results justify only taking the candidate to a new blinded qualified evaluation, never deploying it as a certified high-precision annotator.
+
+Gold files: gold_specialist.py, gold_predictor.py, gold_agreement_predictor.py, gold-variant/numeric-weights.npz, gold-variant/gold-metrics.json, gold-train.log. Trial APIs keep old stage/level models when field is not gold. The private evaluator flags --gold and --gold-agreement produce distinct evidence-bearing records. Public synthetic-safe manifest excludes all source-specific historical labels and prediction artifacts, as well as raw source images.
