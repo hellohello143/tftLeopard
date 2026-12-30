@@ -1,0 +1,925 @@
+{
+  "schema_version": "atlas-still-evidence/1.0.0",
+  "release_id": "release_797795aa65a692abd09bd369",
+  "description": "Generated still evidence demonstration, not gameplay",
+  "scope": "generated_fixture_only",
+  "sources": [
+    {
+      "id": "src_f12acb89eb23e04621ddfa13",
+      "kind": "catalog",
+      "locator": "fixture:catalog",
+      "sha256": "e041dedd41a3fd6b74665f05fc714b37b1097472d55d22b041cfe5daef25990f",
+      "rights": "own",
+      "rights_note": "Generated original fixture; sidecar export does not grant media/training scope.",
+      "dataset_class": "synthetic"
+    },
+    {
+      "id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "fixture",
+      "locator": "fixture:still-A",
+      "sha256": "31e1fbca898f5d0d63dd780f96857d182a97b5e02cdb99169fea056ccda3a8bd",
+      "rights": "own",
+      "rights_note": "Generated original fixture; sidecar export does not grant media/training scope.",
+      "dataset_class": "synthetic"
+    },
+    {
+      "id": "src_997c9d78b774f099c1e4e0a1",
+      "kind": "fixture",
+      "locator": "fixture:still-B",
+      "sha256": "9b200d7662f8d71f29f3a380ea484d28726feca0615938bc9fadb9b9b2b9d5f7",
+      "rights": "own",
+      "rights_note": "Generated original fixture; sidecar export does not grant media/training scope.",
+      "dataset_class": "synthetic"
+    }
+  ],
+  "runs": [
+    {
+      "id": "run_1ab9a65eb44a4f2b2563b1f5",
+      "tool": "fixture-prototype",
+      "version": "version-1",
+      "config_sha256": "b3ef5aacb2b23f26633d7f3c6c5581a447c4cd6085f087f07acc08ec2d079237"
+    }
+  ],
+  "split_groups": [
+    {
+      "id": "group_17363ffdd4ce2a68234704bf",
+      "partition": "unsplit",
+      "reason": "Source family only; no match identity or chronology. Private diagnostic partitions do not authorize training."
+    }
+  ],
+  "patches": [
+    {
+      "id": "patch_4d551d5860cc57445bd8eca0",
+      "set_id": "fixture",
+      "game_version": "fixture-reference-1",
+      "queue": "reference_only",
+      "locale": "en-US"
+    }
+  ],
+  "source_policy": [
+    {
+      "id": "policy_000e207567f264e3d1fc35a8",
+      "source_id": "src_f12acb89eb23e04621ddfa13",
+      "scope": "generated_original",
+      "hash_status": "generated_verified",
+      "training_allowed": false,
+      "redistribute_allowed": false,
+      "media_embedded": false,
+      "note": "Source pointer and evidence metadata only; this release contains no source image bytes."
+    },
+    {
+      "id": "policy_b94c7bac23a116906841d285",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "scope": "generated_original",
+      "hash_status": "generated_verified",
+      "training_allowed": false,
+      "redistribute_allowed": false,
+      "media_embedded": false,
+      "note": "Source pointer and evidence metadata only; this release contains no source image bytes."
+    },
+    {
+      "id": "policy_ac8afdeaa6f2b7ca26010f75",
+      "source_id": "src_997c9d78b774f099c1e4e0a1",
+      "scope": "generated_original",
+      "hash_status": "generated_verified",
+      "training_allowed": false,
+      "redistribute_allowed": false,
+      "media_embedded": false,
+      "note": "Source pointer and evidence metadata only; this release contains no source image bytes."
+    }
+  ],
+  "group_context": [
+    {
+      "id": "groupctx_44702081d6565acc3d06930d",
+      "group_id": "group_17363ffdd4ce2a68234704bf",
+      "kind": "source_family",
+      "group_key": "fixture-source-family-1",
+      "creator_group": null,
+      "video_group": null,
+      "assertion": "Source metadata grouping; not an independent match identity."
+    }
+  ],
+  "stills": [
+    {
+      "id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "group_id": "group_17363ffdd4ce2a68234704bf",
+      "width": 640,
+      "height": 400,
+      "viewport_xyxy_px": [
+        0,
+        20,
+        640,
+        380
+      ],
+      "image_kind": "generated_fixture",
+      "view_role": "own",
+      "view_status": "verified_visible_context",
+      "publication_date": null,
+      "publication_status": "not_applicable",
+      "capture_date_start": null,
+      "capture_date_end": null,
+      "capture_status": "not_applicable",
+      "patch_id": null,
+      "patch_status": "not_applicable",
+      "temporal_scope": "still_only",
+      "access": "retrospective",
+      "note": "Toy geometric still; simulated own context only, no game."
+    },
+    {
+      "id": "still_997c9d78b774f099c1e4e0a1",
+      "source_id": "src_997c9d78b774f099c1e4e0a1",
+      "group_id": "group_17363ffdd4ce2a68234704bf",
+      "width": 640,
+      "height": 400,
+      "viewport_xyxy_px": null,
+      "image_kind": "generated_fixture",
+      "view_role": "unknown",
+      "view_status": "unknown",
+      "publication_date": null,
+      "publication_status": "not_applicable",
+      "capture_date_start": null,
+      "capture_date_end": null,
+      "capture_status": "not_applicable",
+      "patch_id": null,
+      "patch_status": "not_applicable",
+      "temporal_scope": "still_only",
+      "access": "retrospective",
+      "note": "Same synthetic source family; does not establish a match."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev_e183e965c6883662ddae4917",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "source_context",
+      "bbox_xyxy_px": null,
+      "bbox_norm": null,
+      "roi_sha256": null,
+      "hash_basis": "not_available",
+      "pointer": "fixture:still-A",
+      "note": "Opaque source group; no same-game assertion."
+    },
+    {
+      "id": "ev_556d10150d6ccece64f234f0",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "source_context",
+      "bbox_xyxy_px": null,
+      "bbox_norm": null,
+      "roi_sha256": null,
+      "hash_basis": "not_available",
+      "pointer": "fixture:still-A",
+      "note": "Recorded source raster 640x400."
+    },
+    {
+      "id": "ev_6e252707afdd4c773ba5bc23",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "geometry_reference",
+      "bbox_xyxy_px": [
+        0,
+        20,
+        640,
+        380
+      ],
+      "bbox_norm": [
+        0.0,
+        0.05,
+        1.0,
+        0.95
+      ],
+      "roi_sha256": null,
+      "hash_basis": "not_available",
+      "pointer": "fixture:still-A",
+      "note": "Reviewed/recorded active viewport, exact source pixels."
+    },
+    {
+      "id": "ev_80a64313dc6dcad5e01d8dc5",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        0,
+        20,
+        640,
+        380
+      ],
+      "bbox_norm": [
+        0.0,
+        0.05,
+        1.0,
+        0.95
+      ],
+      "roi_sha256": null,
+      "hash_basis": "not_available",
+      "pointer": "fixture:still-A",
+      "note": "View context: own"
+    },
+    {
+      "id": "ev_3a5efa6da65e41f1b11949cc",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "source_id": "src_997c9d78b774f099c1e4e0a1",
+      "kind": "source_context",
+      "bbox_xyxy_px": null,
+      "bbox_norm": null,
+      "roi_sha256": null,
+      "hash_basis": "not_available",
+      "pointer": "fixture:still-B",
+      "note": "Opaque source group; no same-game assertion."
+    },
+    {
+      "id": "ev_ec0777d7a16e1bd7ba32e880",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "source_id": "src_997c9d78b774f099c1e4e0a1",
+      "kind": "source_context",
+      "bbox_xyxy_px": null,
+      "bbox_norm": null,
+      "roi_sha256": null,
+      "hash_basis": "not_available",
+      "pointer": "fixture:still-B",
+      "note": "Recorded source raster 640x400."
+    },
+    {
+      "id": "ev_603e9f6c8bd17524888c198e",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        300,
+        360,
+        350,
+        390
+      ],
+      "bbox_norm": [
+        0.46875,
+        0.9,
+        0.546875,
+        0.975
+      ],
+      "roi_sha256": "724ffc0b849fcdda958669df0391f1c570010b54340b8df78ffb30ce3363fcde",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:gold",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_eab0ebec5ff050e8dc29aac0",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        270,
+        25,
+        340,
+        50
+      ],
+      "bbox_norm": [
+        0.421875,
+        0.0625,
+        0.53125,
+        0.125
+      ],
+      "roi_sha256": "50126178cb76490cc16ff4bf6147c593e9aafdd411d490043eb9ab6a08b5ba04",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:stage",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_19e2d05a4fbba44e1cd8f53f",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "source_id": "src_997c9d78b774f099c1e4e0a1",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        30,
+        360,
+        90,
+        390
+      ],
+      "bbox_norm": [
+        0.046875,
+        0.9,
+        0.140625,
+        0.975
+      ],
+      "roi_sha256": "885ace60c149f95cc2710f9a9397dbec8e59ee4e88c017a71f5937dac223ca83",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:level",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_bb992cabc11f9711beeb533e",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        80,
+        80,
+        560,
+        310
+      ],
+      "bbox_norm": [
+        0.125,
+        0.2,
+        0.875,
+        0.775
+      ],
+      "roi_sha256": "4561c4f886d602e59ad05c9dc9012ffbdc627776ec506c2ea6fafe9878221c17",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:board",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_807539a42791ad5b2c665a5a",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        70,
+        310,
+        570,
+        350
+      ],
+      "bbox_norm": [
+        0.109375,
+        0.775,
+        0.890625,
+        0.875
+      ],
+      "roi_sha256": "35b253e7f00aa15d1dc4773d2f50618e0ccc2c95257e89daed088952ddadc2bf",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:bench",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_85e2ed312eb2de085cb969af",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        210,
+        135,
+        248,
+        205
+      ],
+      "bbox_norm": [
+        0.328125,
+        0.3375,
+        0.3875,
+        0.5125
+      ],
+      "roi_sha256": "394dd53bd35f22a095791a3dd8829b485290db265a106570b9ec3329cd3b3994",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:unit",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_dd7ada3c4af2dbea0ada130b",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        213,
+        180,
+        224,
+        191
+      ],
+      "bbox_norm": [
+        0.3328125,
+        0.45,
+        0.35,
+        0.4775
+      ],
+      "roi_sha256": "ed65aa36772ba56f0b85d59accb60de0c1ece1bbb95fc2c8c307b6c5be9e0335",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:item",
+      "note": "Generated geometric signal; not real RGB crop."
+    },
+    {
+      "id": "ev_84c3827b29c967847244b1bb",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "source_id": "src_3a5a85a5edbbaf057afdbed9",
+      "kind": "visible_pixels",
+      "bbox_xyxy_px": [
+        110,
+        350,
+        180,
+        397
+      ],
+      "bbox_norm": [
+        0.171875,
+        0.875,
+        0.28125,
+        0.9925
+      ],
+      "roi_sha256": "a9eb088efedc7f7aa959fd142e9b41d083938faed5ad531daedda284e684a4c5",
+      "hash_basis": "generated_signal",
+      "pointer": "fixture:shop",
+      "note": "Generated geometric signal; not real RGB crop."
+    }
+  ],
+  "metadata_links": [
+    {
+      "id": "meta_acabcb1cb48f2003121c19b1",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "evidence_id": "ev_e183e965c6883662ddae4917",
+      "kind": "source_group"
+    },
+    {
+      "id": "meta_aec56b9a7dcfdca7c6380641",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "evidence_id": "ev_556d10150d6ccece64f234f0",
+      "kind": "resolution"
+    },
+    {
+      "id": "meta_1141038e25424a07652f5595",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "evidence_id": "ev_6e252707afdd4c773ba5bc23",
+      "kind": "viewport"
+    },
+    {
+      "id": "meta_e6b8266419a68068db5c97d8",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "evidence_id": "ev_80a64313dc6dcad5e01d8dc5",
+      "kind": "view_role"
+    },
+    {
+      "id": "meta_95207698d0e4cbaf4bcebb49",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "evidence_id": "ev_3a5efa6da65e41f1b11949cc",
+      "kind": "source_group"
+    },
+    {
+      "id": "meta_27f5e1e31290a2138194fbfc",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "evidence_id": "ev_ec0777d7a16e1bd7ba32e880",
+      "kind": "resolution"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub_6a33ad35a409d7e09f92bc2c",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "hud_field",
+      "parent_subject_id": null,
+      "local_label": "gold"
+    },
+    {
+      "id": "sub_4ebe0f0a8079f36436b613a4",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "hud_field",
+      "parent_subject_id": null,
+      "local_label": "stage"
+    },
+    {
+      "id": "sub_a626e9e14c1fdeb4b90ebd81",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "kind": "hud_field",
+      "parent_subject_id": null,
+      "local_label": "level"
+    },
+    {
+      "id": "sub_f32672011739a80bc59625e1",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "board_region",
+      "parent_subject_id": null,
+      "local_label": "board"
+    },
+    {
+      "id": "sub_2c3d3937ccbc4a44a3a742c8",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "bench_region",
+      "parent_subject_id": null,
+      "local_label": "bench"
+    },
+    {
+      "id": "sub_02e56614ee73e030f18393de",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "unit_body",
+      "parent_subject_id": "sub_f32672011739a80bc59625e1",
+      "local_label": "body-1"
+    },
+    {
+      "id": "sub_2c3874ffdb14f64cf48d59d8",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "item_slot",
+      "parent_subject_id": "sub_02e56614ee73e030f18393de",
+      "local_label": "item-1"
+    },
+    {
+      "id": "sub_c4863f6bf588c32a4a3f4804",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "kind": "shop_slot",
+      "parent_subject_id": null,
+      "local_label": "shop-1"
+    }
+  ],
+  "catalogs": [
+    {
+      "id": "catalog_c9da6b07190377c67ab3a3d7",
+      "patch_id": "patch_4d551d5860cc57445bd8eca0",
+      "source_id": "src_f12acb89eb23e04621ddfa13",
+      "version": "fixture-reference-1",
+      "manifest_sha256": "e041dedd41a3fd6b74665f05fc714b37b1097472d55d22b041cfe5daef25990f",
+      "metadata_only": true,
+      "note": "Pinned reference metadata only; no image, artwork or gameplay identity proof."
+    }
+  ],
+  "catalog_entries": [
+    {
+      "id": "entry_ce674a24b6613a4cf69520a4",
+      "catalog_id": "catalog_c9da6b07190377c67ab3a3d7",
+      "kind": "unit",
+      "canonical_key": "faux-unit-a",
+      "display_name": "Toy Unit A"
+    },
+    {
+      "id": "entry_7bd340dde58c9d66d3ce15b7",
+      "catalog_id": "catalog_c9da6b07190377c67ab3a3d7",
+      "kind": "unit",
+      "canonical_key": "faux-unit-b",
+      "display_name": "Toy Unit B"
+    },
+    {
+      "id": "entry_e73fbae64dd5a18fd955cc91",
+      "catalog_id": "catalog_c9da6b07190377c67ab3a3d7",
+      "kind": "item",
+      "canonical_key": "faux-item-a",
+      "display_name": "Toy Item A"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_08944ef84c7ec6f9a4841129",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_6a33ad35a409d7e09f92bc2c",
+      "field": "economy.gold",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "visible_text",
+      "value": 42,
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Generated visible number."
+    },
+    {
+      "id": "claim_ffacfeeda0ccda034d485d5e",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_6a33ad35a409d7e09f92bc2c",
+      "field": "economy.gold",
+      "origin": "machine_prediction",
+      "status": "ambiguous",
+      "basis": "machine_only",
+      "value": null,
+      "catalog_entry_id": null,
+      "reviewer_key": null,
+      "run_id": "run_1ab9a65eb44a4f2b2563b1f5",
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Unadjudicated."
+    },
+    {
+      "id": "claim_d0358ee375a1a34499646be1",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_4ebe0f0a8079f36436b613a4",
+      "field": "phase.round_raw",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "visible_text",
+      "value": "2-1",
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Toy visible stage string."
+    },
+    {
+      "id": "claim_b865d24c20e72d71bf477b52",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "subject_id": "sub_a626e9e14c1fdeb4b90ebd81",
+      "field": "lobby.level",
+      "origin": "manual_label",
+      "status": "not_visible",
+      "basis": "unknown",
+      "value": null,
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Slot covered; no value."
+    },
+    {
+      "id": "claim_ab522dee55464ee36b6ed56c",
+      "still_id": "still_997c9d78b774f099c1e4e0a1",
+      "subject_id": "sub_a626e9e14c1fdeb4b90ebd81",
+      "field": "lobby.level",
+      "origin": "machine_prediction",
+      "status": "ambiguous",
+      "basis": "machine_only",
+      "value": null,
+      "catalog_entry_id": null,
+      "reviewer_key": null,
+      "run_id": "run_1ab9a65eb44a4f2b2563b1f5",
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Designed hidden false-candidate test; never accepted."
+    },
+    {
+      "id": "claim_8eb4010fadf6e1c3fd8a595f",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_f32672011739a80bc59625e1",
+      "field": "geometry.board",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "reviewed_geometry",
+      "value": [
+        80,
+        80,
+        560,
+        310
+      ],
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Toy board region."
+    },
+    {
+      "id": "claim_45c23318b10422d6d868b722",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_2c3d3937ccbc4a44a3a742c8",
+      "field": "geometry.bench",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "reviewed_geometry",
+      "value": [
+        70,
+        310,
+        570,
+        350
+      ],
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Toy bench region."
+    },
+    {
+      "id": "claim_bcc34908024e7db9985d0699",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_02e56614ee73e030f18393de",
+      "field": "geometry.body",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "reviewed_geometry",
+      "value": [
+        210,
+        135,
+        248,
+        205
+      ],
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Toy unit body extent only."
+    },
+    {
+      "id": "claim_3102055e68b1648ee1bc66f3",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_02e56614ee73e030f18393de",
+      "field": "unit.identity",
+      "origin": "manual_label",
+      "status": "unknown",
+      "basis": "unknown",
+      "value": null,
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Body geometry cannot establish identity."
+    },
+    {
+      "id": "claim_1f06001b6babf7338b4e2f71",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_02e56614ee73e030f18393de",
+      "field": "unit.identity",
+      "origin": "machine_prediction",
+      "status": "ambiguous",
+      "basis": "machine_only",
+      "value": null,
+      "catalog_entry_id": null,
+      "reviewer_key": null,
+      "run_id": "run_1ab9a65eb44a4f2b2563b1f5",
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Unadjudicated."
+    },
+    {
+      "id": "claim_847d8423c9e4406fb23def77",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_2c3874ffdb14f64cf48d59d8",
+      "field": "geometry.item_slot",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "reviewed_geometry",
+      "value": [
+        213,
+        180,
+        224,
+        191
+      ],
+      "catalog_entry_id": null,
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Toy item icon area; holder not verified."
+    },
+    {
+      "id": "claim_06119d938725f5005fdd7c03",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_2c3874ffdb14f64cf48d59d8",
+      "field": "item.identity",
+      "origin": "machine_prediction",
+      "status": "ambiguous",
+      "basis": "machine_only",
+      "value": null,
+      "catalog_entry_id": null,
+      "reviewer_key": null,
+      "run_id": "run_1ab9a65eb44a4f2b2563b1f5",
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Unadjudicated."
+    },
+    {
+      "id": "claim_b58a70395436a332786d2fa9",
+      "still_id": "still_3a5a85a5edbbaf057afdbed9",
+      "subject_id": "sub_c4863f6bf588c32a4a3f4804",
+      "field": "shop.identity",
+      "origin": "manual_label",
+      "status": "known",
+      "basis": "visible_text",
+      "value": "faux-unit-a",
+      "catalog_entry_id": "entry_ce674a24b6613a4cf69520a4",
+      "reviewer_key": "generated-reviewer-a",
+      "run_id": null,
+      "confidence": null,
+      "access": "retrospective",
+      "note": "Toy explicitly visible shop name."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_89c0627013dbb6232da9031b",
+      "claim_id": "claim_ffacfeeda0ccda034d485d5e",
+      "rank": 1,
+      "value": 41,
+      "catalog_entry_id": null,
+      "score_kind": "raw_score",
+      "raw_score": 0.91,
+      "probability": null,
+      "note": "Unresolved candidate."
+    },
+    {
+      "id": "cand_27dd265b85eec4f97cc29180",
+      "claim_id": "claim_ffacfeeda0ccda034d485d5e",
+      "rank": 2,
+      "value": 42,
+      "catalog_entry_id": null,
+      "score_kind": "raw_score",
+      "raw_score": 0.85,
+      "probability": null,
+      "note": "Unresolved candidate."
+    },
+    {
+      "id": "cand_9c9d8a9a234b5e612f0628a6",
+      "claim_id": "claim_ab522dee55464ee36b6ed56c",
+      "rank": 1,
+      "value": 5,
+      "catalog_entry_id": null,
+      "score_kind": "rank_only",
+      "raw_score": null,
+      "probability": null,
+      "note": "Unresolved candidate."
+    },
+    {
+      "id": "cand_459c09281050a146083d427f",
+      "claim_id": "claim_1f06001b6babf7338b4e2f71",
+      "rank": 1,
+      "value": "faux-unit-a",
+      "catalog_entry_id": "entry_ce674a24b6613a4cf69520a4",
+      "score_kind": "similarity",
+      "raw_score": 0.8,
+      "probability": null,
+      "note": "Unresolved candidate."
+    },
+    {
+      "id": "cand_e4e4aa9c9f309f6cd2dd3df2",
+      "claim_id": "claim_1f06001b6babf7338b4e2f71",
+      "rank": 2,
+      "value": "faux-unit-b",
+      "catalog_entry_id": "entry_7bd340dde58c9d66d3ce15b7",
+      "score_kind": "similarity",
+      "raw_score": 0.75,
+      "probability": null,
+      "note": "Unresolved candidate."
+    },
+    {
+      "id": "cand_96f9e0ed662c8e25e3e708de",
+      "claim_id": "claim_06119d938725f5005fdd7c03",
+      "rank": 1,
+      "value": "faux-item-a",
+      "catalog_entry_id": "entry_e73fbae64dd5a18fd955cc91",
+      "score_kind": "rank_only",
+      "raw_score": null,
+      "probability": null,
+      "note": "Unresolved candidate."
+    }
+  ],
+  "claim_evidence": [
+    {
+      "id": "link_2930a24023e1bfc738700014",
+      "claim_id": "claim_08944ef84c7ec6f9a4841129",
+      "evidence_id": "ev_603e9f6c8bd17524888c198e"
+    },
+    {
+      "id": "link_2874d5542c6a881b9b904364",
+      "claim_id": "claim_ffacfeeda0ccda034d485d5e",
+      "evidence_id": "ev_603e9f6c8bd17524888c198e"
+    },
+    {
+      "id": "link_7b786aabb8257e17d0d9a758",
+      "claim_id": "claim_d0358ee375a1a34499646be1",
+      "evidence_id": "ev_eab0ebec5ff050e8dc29aac0"
+    },
+    {
+      "id": "link_6ad6f7be4e1dcd64551a41cc",
+      "claim_id": "claim_b865d24c20e72d71bf477b52",
+      "evidence_id": "ev_19e2d05a4fbba44e1cd8f53f"
+    },
+    {
+      "id": "link_02c1992e57ab3f01e62ed0db",
+      "claim_id": "claim_ab522dee55464ee36b6ed56c",
+      "evidence_id": "ev_19e2d05a4fbba44e1cd8f53f"
+    },
+    {
+      "id": "link_fe2eaf421431392d4889a94c",
+      "claim_id": "claim_8eb4010fadf6e1c3fd8a595f",
+      "evidence_id": "ev_bb992cabc11f9711beeb533e"
+    },
+    {
+      "id": "link_e16391de630d3cf83320cc39",
+      "claim_id": "claim_45c23318b10422d6d868b722",
+      "evidence_id": "ev_807539a42791ad5b2c665a5a"
+    },
+    {
+      "id": "link_3e7557f915615f58c241cda9",
+      "claim_id": "claim_bcc34908024e7db9985d0699",
+      "evidence_id": "ev_85e2ed312eb2de085cb969af"
+    },
+    {
+      "id": "link_34b69931a240e94285ba0f50",
+      "claim_id": "claim_3102055e68b1648ee1bc66f3",
+      "evidence_id": "ev_85e2ed312eb2de085cb969af"
+    },
+    {
+      "id": "link_f6638f966e6d8dfb0de78019",
+      "claim_id": "claim_1f06001b6babf7338b4e2f71",
+      "evidence_id": "ev_85e2ed312eb2de085cb969af"
+    },
+    {
+      "id": "link_8a0777e0892bb924be94ef82",
+      "claim_id": "claim_847d8423c9e4406fb23def77",
+      "evidence_id": "ev_dd7ada3c4af2dbea0ada130b"
+    },
+    {
+      "id": "link_f8d592748cb1ba4d1ffa70d1",
+      "claim_id": "claim_06119d938725f5005fdd7c03",
+      "evidence_id": "ev_dd7ada3c4af2dbea0ada130b"
+    },
+    {
+      "id": "link_4bb2b6daf2e058a956ff37b9",
+      "claim_id": "claim_b58a70395436a332786d2fa9",
+      "evidence_id": "ev_84c3827b29c967847244b1bb"
+    }
+  ],
+  "claim_relations": [
+    {
+      "id": "rel_49987cbdc5ec1b31999cbd81",
+      "left_claim_id": "claim_ffacfeeda0ccda034d485d5e",
+      "right_claim_id": "claim_08944ef84c7ec6f9a4841129",
+      "relation": "conflicts",
+      "reason": "Candidate top differs from manual figure; preserve both."
+    }
+  ]
+}

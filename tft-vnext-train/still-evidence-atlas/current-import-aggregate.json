@@ -1,0 +1,135 @@
+{
+  "scope": "Private local diagnostic metadata import aggregate only; no source rows/media exported.",
+  "import_counts": {
+    "catalog_entries": 94,
+    "stills_added": 38,
+    "body_boxes": 46,
+    "context_identity_candidates": 1,
+    "hud_manual_known": 28,
+    "hud_manual_not_visible": 83,
+    "hud_machine_candidates": 4,
+    "hud_machine_abstentions": 50
+  },
+  "blocked_or_conflicting": {
+    "same_sha_alternate_group_requires_adjudication": 3,
+    "item_no_exact_source_descriptor": 14
+  },
+  "release": {
+    "release_id": "release_8163a1fb7a4b1d19af17c1e3",
+    "release_sha256": "0905bd42969d1ce59029a637d20bac2f8d2c77d03ba8a035401fe55cc9d62c18",
+    "scope": "private_diagnostic_only",
+    "source_stills": 38,
+    "distinct_image_sha256": 38,
+    "source_family_groups": 17,
+    "verified_capture_dates": 0,
+    "verified_capture_patches": 0,
+    "reviewed_known_labels": 74,
+    "known_machine_facts": 0,
+    "unpromoted_machine_candidates": 4,
+    "machine_claims_with_candidate_on_manual_hidden": 0,
+    "candidate_records": 5,
+    "claim_counts": [
+      {
+        "field": "economy.gold",
+        "origin": "machine_prediction",
+        "status": "unknown",
+        "count": 18
+      },
+      {
+        "field": "economy.gold",
+        "origin": "manual_label",
+        "status": "known",
+        "count": 5
+      },
+      {
+        "field": "economy.gold",
+        "origin": "manual_label",
+        "status": "not_visible",
+        "count": 32
+      },
+      {
+        "field": "geometry.body",
+        "origin": "manual_label",
+        "status": "known",
+        "count": 46
+      },
+      {
+        "field": "lobby.level",
+        "origin": "machine_prediction",
+        "status": "unknown",
+        "count": 18
+      },
+      {
+        "field": "lobby.level",
+        "origin": "manual_label",
+        "status": "known",
+        "count": 4
+      },
+      {
+        "field": "lobby.level",
+        "origin": "manual_label",
+        "status": "not_visible",
+        "count": 33
+      },
+      {
+        "field": "phase.round_raw",
+        "origin": "machine_prediction",
+        "status": "ambiguous",
+        "count": 4
+      },
+      {
+        "field": "phase.round_raw",
+        "origin": "machine_prediction",
+        "status": "unknown",
+        "count": 14
+      },
+      {
+        "field": "phase.round_raw",
+        "origin": "manual_label",
+        "status": "known",
+        "count": 19
+      },
+      {
+        "field": "phase.round_raw",
+        "origin": "manual_label",
+        "status": "not_visible",
+        "count": 18
+      },
+      {
+        "field": "unit.identity",
+        "origin": "manual_label",
+        "status": "unknown",
+        "count": 46
+      },
+      {
+        "field": "unit.identity",
+        "origin": "source_context",
+        "status": "ambiguous",
+        "count": 1
+      }
+    ],
+    "prediction_run_counts": [
+      {
+        "run_id": "run_7913c0bd07b0bc29d548ff12",
+        "count": 27
+      },
+      {
+        "run_id": "run_bd50f661af05688368f6fd0a",
+        "count": 27
+      }
+    ],
+    "catalog_entries": 94,
+    "scope_note": "Counts are still-local assertions, not independent match counts, timelines or accuracy. Context and predictions are not manual gold."
+  },
+  "database_sha256": "21915f090cc23742cf38a030fc9355c7878d6b1e1d36c6fe28409b278c068aab",
+  "verification": {
+    "generated_fixture_regression_tests_passed": 8,
+    "generated_claims_roundtripped": 13,
+    "private_claims_roundtripped": 258,
+    "json_schema_validated": true,
+    "sqlite_integrity_and_foreign_keys_validated": true,
+    "record_evidence_lookup_validated": true,
+    "private_scope_opt_in_validated": true,
+    "not_an_accuracy_benchmark": true
+  }
+}

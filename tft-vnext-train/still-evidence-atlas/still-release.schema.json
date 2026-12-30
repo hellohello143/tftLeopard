@@ -1,0 +1,1135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Atlas source-local screenshot evidence (no temporal model)",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "atlas-still-evidence/1.0.0"
+    },
+    "release_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "enum": [
+        "generated_fixture_only",
+        "private_diagnostic_only"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sources"
+      }
+    },
+    "runs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/runs"
+      }
+    },
+    "split_groups": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/split_groups"
+      }
+    },
+    "patches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/patches"
+      }
+    },
+    "source_policy": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source_policy"
+      }
+    },
+    "group_context": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/group_context"
+      }
+    },
+    "stills": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stills"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "metadata_links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metadata_links"
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/subjects"
+      }
+    },
+    "catalogs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/catalogs"
+      }
+    },
+    "catalog_entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/catalog_entries"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claims"
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/candidates"
+      }
+    },
+    "claim_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim_evidence"
+      }
+    },
+    "claim_relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim_relations"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_id",
+    "description",
+    "scope",
+    "sources",
+    "runs",
+    "split_groups",
+    "patches",
+    "source_policy",
+    "group_context",
+    "stills",
+    "evidence",
+    "metadata_links",
+    "subjects",
+    "catalogs",
+    "catalog_entries",
+    "claims",
+    "candidates",
+    "claim_evidence",
+    "claim_relations"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "sources": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "vod",
+            "image",
+            "api",
+            "manual",
+            "catalog",
+            "fixture"
+          ]
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "rights": {
+          "type": "string",
+          "enum": [
+            "own",
+            "permission",
+            "licensed",
+            "metadata_only",
+            "unknown"
+          ]
+        },
+        "rights_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataset_class": {
+          "type": "string",
+          "enum": [
+            "synthetic",
+            "real"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "locator",
+        "sha256",
+        "rights",
+        "rights_note",
+        "dataset_class"
+      ],
+      "additionalProperties": false
+    },
+    "runs": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "tool": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "tool",
+        "version",
+        "config_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "split_groups": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "partition": {
+          "type": "string",
+          "enum": [
+            "train",
+            "validation",
+            "test",
+            "unsplit"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "partition",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "patches": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "set_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "game_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "queue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "set_id",
+        "game_version",
+        "queue",
+        "locale"
+      ],
+      "additionalProperties": false
+    },
+    "source_policy": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "generated_original",
+            "private_diagnostic_metadata_only",
+            "private_local_analysis"
+          ]
+        },
+        "hash_status": {
+          "type": "string",
+          "enum": [
+            "generated_verified",
+            "recorded_not_rechecked",
+            "verified_local_bytes"
+          ]
+        },
+        "training_allowed": {
+          "type": "boolean"
+        },
+        "redistribute_allowed": {
+          "type": "boolean"
+        },
+        "media_embedded": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "scope",
+        "hash_status",
+        "training_allowed",
+        "redistribute_allowed",
+        "media_embedded",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "group_context": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "group_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "creator_group",
+            "video_group",
+            "source_family",
+            "staged_demo_group",
+            "duplicate_or_resize_group",
+            "unknown_group"
+          ]
+        },
+        "group_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "creator_group": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "video_group": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assertion": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "group_id",
+        "kind",
+        "group_key",
+        "creator_group",
+        "video_group",
+        "assertion"
+      ],
+      "additionalProperties": false
+    },
+    "stills": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "group_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "viewport_xyxy_px": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "image_kind": {
+          "type": "string",
+          "enum": [
+            "generated_fixture",
+            "static_preview",
+            "upgraded_same_source",
+            "native_capture_verified",
+            "unknown"
+          ]
+        },
+        "view_role": {
+          "type": "string",
+          "enum": [
+            "own",
+            "scout",
+            "observer",
+            "staged",
+            "unknown"
+          ]
+        },
+        "view_status": {
+          "type": "string",
+          "enum": [
+            "verified_visible_context",
+            "source_asserted",
+            "unknown"
+          ]
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publication_status": {
+          "type": "string",
+          "enum": [
+            "verified_publication",
+            "source_claim",
+            "listing_recency_only",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "capture_date_start": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capture_date_end": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capture_status": {
+          "type": "string",
+          "enum": [
+            "verified_exact_date",
+            "bounded_estimate",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "patch_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "patch_status": {
+          "type": "string",
+          "enum": [
+            "verified_exact_capture",
+            "source_claim_only",
+            "context_compatible",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "temporal_scope": {
+          "type": "string",
+          "enum": [
+            "still_only"
+          ]
+        },
+        "access": {
+          "type": "string",
+          "enum": [
+            "retrospective"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "group_id",
+        "width",
+        "height",
+        "viewport_xyxy_px",
+        "image_kind",
+        "view_role",
+        "view_status",
+        "publication_date",
+        "publication_status",
+        "capture_date_start",
+        "capture_date_end",
+        "capture_status",
+        "patch_id",
+        "patch_status",
+        "temporal_scope",
+        "access",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "still_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "visible_pixels",
+            "source_context",
+            "review_note",
+            "geometry_reference"
+          ]
+        },
+        "bbox_xyxy_px": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bbox_norm": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "roi_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hash_basis": {
+          "type": "string",
+          "enum": [
+            "raw_rgb",
+            "dimension_prefixed_rgb",
+            "recorded_unspecified",
+            "generated_signal",
+            "not_available"
+          ]
+        },
+        "pointer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "still_id",
+        "source_id",
+        "kind",
+        "bbox_xyxy_px",
+        "bbox_norm",
+        "roi_sha256",
+        "hash_basis",
+        "pointer",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "metadata_links": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "still_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "publication_date",
+            "capture_date",
+            "patch_context",
+            "view_role",
+            "viewport",
+            "resolution",
+            "source_group"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "still_id",
+        "evidence_id",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "subjects": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "still_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "screen",
+            "hud_field",
+            "board_region",
+            "bench_region",
+            "unit_body",
+            "item_slot",
+            "shop_slot",
+            "overlay",
+            "other"
+          ]
+        },
+        "parent_subject_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "local_label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "still_id",
+        "kind",
+        "parent_subject_id",
+        "local_label"
+      ],
+      "additionalProperties": false
+    },
+    "catalogs": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "patch_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "manifest_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "metadata_only": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "patch_id",
+        "source_id",
+        "version",
+        "manifest_sha256",
+        "metadata_only",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "catalog_entries": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "catalog_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "unit",
+            "item"
+          ]
+        },
+        "canonical_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "catalog_id",
+        "kind",
+        "canonical_key",
+        "display_name"
+      ],
+      "additionalProperties": false
+    },
+    "claims": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "still_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "subject_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "field": {
+          "type": "string",
+          "enum": [
+            "economy.gold",
+            "geometry.bench",
+            "geometry.board",
+            "geometry.body",
+            "geometry.item_slot",
+            "geometry.shop_slot",
+            "geometry.viewport",
+            "hud.text_raw",
+            "item.holder_relation",
+            "item.identity",
+            "lobby.level",
+            "phase.round_raw",
+            "shop.identity",
+            "slot.occupied",
+            "slot.visibility",
+            "unit.identity"
+          ]
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "manual_label",
+            "machine_prediction",
+            "source_context",
+            "adjudicated_label"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "known",
+            "unknown",
+            "not_visible",
+            "not_applicable",
+            "redacted",
+            "ambiguous"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "visible_pixels",
+            "visible_text",
+            "reviewed_geometry",
+            "reviewed_icon",
+            "source_context",
+            "machine_only",
+            "unknown"
+          ]
+        },
+        "value": {},
+        "catalog_entry_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewer_key": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "run_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "access": {
+          "type": "string",
+          "enum": [
+            "retrospective"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "still_id",
+        "subject_id",
+        "field",
+        "origin",
+        "status",
+        "basis",
+        "value",
+        "catalog_entry_id",
+        "reviewer_key",
+        "run_id",
+        "confidence",
+        "access",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "candidates": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "value": {},
+        "catalog_entry_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score_kind": {
+          "type": "string",
+          "enum": [
+            "raw_score",
+            "similarity",
+            "distance",
+            "rank_only"
+          ]
+        },
+        "raw_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "probability": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "claim_id",
+        "rank",
+        "value",
+        "catalog_entry_id",
+        "score_kind",
+        "raw_score",
+        "probability",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "claim_evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        }
+      },
+      "required": [
+        "id",
+        "claim_id",
+        "evidence_id"
+      ],
+      "additionalProperties": false
+    },
+    "claim_relations": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "left_claim_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "right_claim_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "conflicts",
+            "corroborates",
+            "supersedes"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "left_claim_id",
+        "right_claim_id",
+        "relation",
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
