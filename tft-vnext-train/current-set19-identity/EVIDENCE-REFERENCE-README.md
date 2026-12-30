@@ -11,10 +11,18 @@ This module supplements the failed raw 3D visual identity matcher without preten
 - Whole-team trait counts are not target-unit traits. Only verified exact distinct-unit counts on a fully established board without modifiers can provide soft residual candidates; hidden/partial boards, active trait thresholds, star counts, unknown modifiers, variable traits and contradictory counts remain untrusted. Never infer opponent information unavailable in the source.
 - All candidate-only rows retain canonical_id null. No automation, scouting or live-match decision support.
 
-Run:
+## Try the public example
 
-    python build_trait_catalog.py
-    python test_candidate_evidence.py
-    python candidate_evidence.py observation.json
+Run these commands from this directory with Python 3.10 or newer. The three static catalogs are included. No downloads or catalog rebuilds are required.
+
+```bash
+python candidate_evidence.py example-akali.json
+python test_evidence_boundaries.py
+python test_candidate_evidence.py
+```
+
+The synthetic panel says Akali. Two roster entries share the name, so the output keeps both candidates and leaves `canonical_id` null. A verified trace with an unmapped name also prevents a direct assignment. For team counts, supply `other_verified_canonical_ids` explicitly. An empty array records a verified single-unit board. An omitted or malformed roster disables team deductions.
+
+The last command regenerates the published aggregate. Run `build_trait_catalog.py` only when intentionally rebuilding reference data from its upstream inputs.
 
 See EVIDENCE-INPUT-SCHEMA.json for the input contract. 1,057 deterministic simulated cases passed, including hidden/ambiguous/modified traits, name conflicts, missing provenance and explicit unknown. In 150 artificial complete-board residual simulations constructed from the same factual trait membership, the candidate pool contained the target in 146; the separate context-only top-three included 145 and top-ten included 146. The combined visual top-three deliberately remains unmodified in a simulation with all three visual distractors wrong; no actual body-recognition accuracy or real-game trait-counter accuracy is claimed. No source screenshots or private observation rows are included.

@@ -1,4 +1,10 @@
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
 import unittest
+
 from evaluate_gate import assess
 class TestGate(unittest.TestCase):
     def baseline(self):
@@ -25,4 +31,40 @@ class TestGate(unittest.TestCase):
     def test_bad_counts(self):self.assertFalse(assess(self.baseline()|dict(correct_fields=1001))["qualified"])
     def test_high_latency(self):self.assertFalse(assess(self.baseline()|dict(p95_warm_full_frame_hud_ms=100.01))["qualified"])
     def test_missing_input(self):self.assertFalse(assess({})["qualified"])
-if __name__=="__main__":unittest.main()
+
+    def test_precision_includes_hidden_false_accepts(self):
+        report = self.baseline() | {"hidden_false_accepts": 1}
+        result = assess(report)
+        self.assertEqual(result["selective_precision"], 950 / 951)
+        self.assertEqual(result["readable_field_coverage"], 0.95)
+        self.assertFalse(result["qualified"])
+
+    def test_invalid_counts_do_not_emit_impossible_ratios(self):
+        result = assess(self.baseline() | {"correct_fields": 1001})
+        self.assertIsNone(result["readable_field_correctness"])
+        self.assertIsNone(result["selective_precision"])
+
+    def test_all_withheld(self):
+        result = assess(self.baseline() | {"correct_fields": 0, "abstained_readable_fields": 1000})
+        self.assertIsNone(result["selective_precision"])
+        self.assertEqual(result["readable_field_coverage"], 0)
+        self.assertEqual(result["readable_field_correctness"], 0)
+
+    def test_cli_exit_status_and_duplicate_input(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "report.json"
+            cmd = [sys.executable, str(Path(__file__).with_name("evaluate_gate.py")), str(path)]
+            path.write_text(json.dumps(self.baseline()))
+            self.assertEqual(subprocess.run(cmd + ["--require-qualified"], capture_output=True).returncode, 0)
+            path.write_text(json.dumps(self.baseline() | {"hidden_false_accepts": 1}))
+            self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
+            run = subprocess.run(cmd + ["--require-qualified"], capture_output=True)
+            self.assertEqual(run.returncode, 1)
+            self.assertFalse(json.loads(run.stdout)["qualified"])
+            for bad in ('{"correct_fields": 1, "correct_fields": 2}', '[]', '{'):
+                path.write_text(bad)
+                self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,346 @@
+{
+  "plan_version": "1.0",
+  "mode": "prospective; no enrollments, spend, or new labels",
+  "marginals_not_cartesian": true,
+  "units": "decimal GB, Mbps, USD; cumulative distinct completed matches",
+  "assumptions": {
+    "minutes_per_game": 35,
+    "raw_mbps": 8,
+    "proxy_mbps": 2,
+    "standard_label_minutes": 90,
+    "rich_label_minutes": 240,
+    "standard_double_adjudication_minutes": 25,
+    "rich_double_adjudication_minutes": 60,
+    "intake_qc_minutes_per_game": 15,
+    "capture_hours_not_labor": true,
+    "costs_exclude": "recruitment, legal review, annotation tooling, storage service charges, training, QA rework, overhead"
+  },
+  "stages": {
+    "50": {
+      "status": "uncollected_targets",
+      "marginal_game_quotas": {
+        "role": {
+          "train": 30,
+          "dev": 8,
+          "sealed_iid": 7,
+          "sealed_forward": 5
+        },
+        "patch": {
+          "anchor_A": 35,
+          "immediately_before_A": 10,
+          "before_A_minus_1_same_set": 0,
+          "other_named_patch_same_set": 0,
+          "prior_set_challenge": 0,
+          "sealed_unseen_forward_builds": 5
+        },
+        "self_report_skill": {
+          "iron_to_gold": 15,
+          "platinum_to_diamond": 17,
+          "master_plus": 8,
+          "unranked_or_undisclosed": 10
+        },
+        "ui_locale": {
+          "en": 24,
+          "ko": 6,
+          "zh_Hans": 6,
+          "fr": 4,
+          "de": 3,
+          "es": 4,
+          "ja": 2,
+          "other_specified": 1
+        },
+        "capture_device": {
+          "windows_desktop": 36,
+          "macOS_desktop": 4,
+          "iOS_iPadOS": 5,
+          "Android": 5
+        },
+        "source_short_edge_px": {
+          "below_900": 6,
+          "900_to_1079": 6,
+          "1080_to_1439": 28,
+          "at_least_1440": 10
+        },
+        "primary_layout": {
+          "desktop_default_clean": 28,
+          "desktop_altered_HUD_or_aspect": 8,
+          "desktop_permitted_overlay": 4,
+          "mobile_phone": 7,
+          "mobile_tablet": 3
+        },
+        "arena_theme": {
+          "base_default": 20,
+          "cosmetic_low_effects": 17,
+          "cosmetic_heavy_or_reactive": 10,
+          "unresolved": 3
+        },
+        "entry_sampling": {
+          "consecutive_games": 35,
+          "coverage_targeted": 15
+        },
+        "annotation_depth": {
+          "standard": 35,
+          "rich": 15
+        }
+      },
+      "new_games_this_stage": 50,
+      "min_creator_groups": 15,
+      "minimum_creator_groups_by_role": {
+        "train": 7,
+        "dev": 3,
+        "sealed_iid": 3,
+        "sealed_forward": 2
+      },
+      "max_games_per_creator": 6,
+      "double_coded": {
+        "standard": 17,
+        "rich": 8
+      },
+      "budget_assumptions_and_results": {
+        "source_hours": 29.17,
+        "hours": {
+          "primary": 112.5,
+          "independent": 57.5,
+          "adjudication": 15.08,
+          "ingest_and_qc": 12.5,
+          "total": 197.58
+        },
+        "staff_weeks_at_30_productive_hours": 6.59,
+        "cost_at_30_USD_per_person_hour": 5927.5,
+        "primary_raw_GB_8Mbps": 105.0,
+        "proxy_GB_2Mbps": 26.25,
+        "derived_crops_and_labels_allowance_GB": 15.0,
+        "one_working_copy_GB": 146.25,
+        "working_plus_one_full_backup_GB": 292.5,
+        "working_plus_backup_GB_if_raw_4_or_16Mbps": [
+          187.5,
+          502.5
+        ]
+      }
+    },
+    "250": {
+      "status": "uncollected_targets",
+      "marginal_game_quotas": {
+        "role": {
+          "train": 175,
+          "dev": 25,
+          "sealed_iid": 25,
+          "sealed_forward": 25
+        },
+        "patch": {
+          "anchor_A": 100,
+          "immediately_before_A": 50,
+          "before_A_minus_1_same_set": 40,
+          "other_named_patch_same_set": 35,
+          "prior_set_challenge": 0,
+          "sealed_unseen_forward_builds": 25
+        },
+        "self_report_skill": {
+          "iron_to_gold": 70,
+          "platinum_to_diamond": 85,
+          "master_plus": 45,
+          "unranked_or_undisclosed": 50
+        },
+        "ui_locale": {
+          "en": 100,
+          "ko": 35,
+          "zh_Hans": 35,
+          "fr": 20,
+          "de": 15,
+          "es": 20,
+          "ja": 15,
+          "other_specified": 10
+        },
+        "capture_device": {
+          "windows_desktop": 166,
+          "macOS_desktop": 24,
+          "iOS_iPadOS": 30,
+          "Android": 30
+        },
+        "source_short_edge_px": {
+          "below_900": 30,
+          "900_to_1079": 30,
+          "1080_to_1439": 130,
+          "at_least_1440": 60
+        },
+        "primary_layout": {
+          "desktop_default_clean": 125,
+          "desktop_altered_HUD_or_aspect": 40,
+          "desktop_permitted_overlay": 25,
+          "mobile_phone": 44,
+          "mobile_tablet": 16
+        },
+        "arena_theme": {
+          "base_default": 85,
+          "cosmetic_low_effects": 90,
+          "cosmetic_heavy_or_reactive": 60,
+          "unresolved": 15
+        },
+        "entry_sampling": {
+          "consecutive_games": 175,
+          "coverage_targeted": 75
+        },
+        "annotation_depth": {
+          "standard": 190,
+          "rich": 60
+        }
+      },
+      "new_games_this_stage": 200,
+      "min_creator_groups": 50,
+      "minimum_creator_groups_by_role": {
+        "train": 30,
+        "dev": 7,
+        "sealed_iid": 7,
+        "sealed_forward": 6
+      },
+      "max_games_per_creator": 12,
+      "double_coded": {
+        "standard": 69,
+        "rich": 26
+      },
+      "budget_assumptions_and_results": {
+        "source_hours": 145.83,
+        "hours": {
+          "primary": 525.0,
+          "independent": 207.5,
+          "adjudication": 54.75,
+          "ingest_and_qc": 62.5,
+          "total": 849.75
+        },
+        "staff_weeks_at_30_productive_hours": 28.32,
+        "cost_at_30_USD_per_person_hour": 25492.5,
+        "primary_raw_GB_8Mbps": 525.0,
+        "proxy_GB_2Mbps": 131.25,
+        "derived_crops_and_labels_allowance_GB": 75.0,
+        "one_working_copy_GB": 731.25,
+        "working_plus_one_full_backup_GB": 1462.5,
+        "working_plus_backup_GB_if_raw_4_or_16Mbps": [
+          937.5,
+          2512.5
+        ]
+      }
+    },
+    "1000": {
+      "status": "uncollected_targets",
+      "marginal_game_quotas": {
+        "role": {
+          "train": 700,
+          "dev": 100,
+          "sealed_iid": 100,
+          "sealed_forward": 100
+        },
+        "patch": {
+          "anchor_A": 300,
+          "immediately_before_A": 150,
+          "before_A_minus_1_same_set": 150,
+          "other_named_patch_same_set": 180,
+          "prior_set_challenge": 120,
+          "sealed_unseen_forward_builds": 100
+        },
+        "self_report_skill": {
+          "iron_to_gold": 280,
+          "platinum_to_diamond": 340,
+          "master_plus": 180,
+          "unranked_or_undisclosed": 200
+        },
+        "ui_locale": {
+          "en": 350,
+          "ko": 150,
+          "zh_Hans": 150,
+          "fr": 80,
+          "de": 70,
+          "es": 90,
+          "ja": 70,
+          "other_specified": 40
+        },
+        "capture_device": {
+          "windows_desktop": 640,
+          "macOS_desktop": 100,
+          "iOS_iPadOS": 130,
+          "Android": 130
+        },
+        "source_short_edge_px": {
+          "below_900": 100,
+          "900_to_1079": 120,
+          "1080_to_1439": 530,
+          "at_least_1440": 250
+        },
+        "primary_layout": {
+          "desktop_default_clean": 480,
+          "desktop_altered_HUD_or_aspect": 170,
+          "desktop_permitted_overlay": 90,
+          "mobile_phone": 195,
+          "mobile_tablet": 65
+        },
+        "arena_theme": {
+          "base_default": 300,
+          "cosmetic_low_effects": 350,
+          "cosmetic_heavy_or_reactive": 280,
+          "unresolved": 70
+        },
+        "entry_sampling": {
+          "consecutive_games": 700,
+          "coverage_targeted": 300
+        },
+        "annotation_depth": {
+          "standard": 780,
+          "rich": 220
+        }
+      },
+      "new_games_this_stage": 750,
+      "min_creator_groups": 150,
+      "minimum_creator_groups_by_role": {
+        "train": 90,
+        "dev": 20,
+        "sealed_iid": 20,
+        "sealed_forward": 20
+      },
+      "max_games_per_creator": 20,
+      "double_coded": {
+        "standard": 275,
+        "rich": 85
+      },
+      "budget_assumptions_and_results": {
+        "source_hours": 583.33,
+        "hours": {
+          "primary": 2050.0,
+          "independent": 752.5,
+          "adjudication": 199.58,
+          "ingest_and_qc": 250.0,
+          "total": 3252.08
+        },
+        "staff_weeks_at_30_productive_hours": 108.4,
+        "cost_at_30_USD_per_person_hour": 97562.5,
+        "primary_raw_GB_8Mbps": 2100.0,
+        "proxy_GB_2Mbps": 525.0,
+        "derived_crops_and_labels_allowance_GB": 300.0,
+        "one_working_copy_GB": 2925.0,
+        "working_plus_one_full_backup_GB": 5850.0,
+        "working_plus_backup_GB_if_raw_4_or_16Mbps": [
+          3750.0,
+          10050.0
+        ]
+      }
+    }
+  },
+  "train_window_allocation_per_100": {
+    "uniform_in_time": 25,
+    "high_action_items": 20,
+    "shop_or_economy": 12,
+    "unit_or_hex_change": 10,
+    "visibility_loss_or_POV": 10,
+    "hard_negative": 10,
+    "rare_patch_mechanic": 8,
+    "uncertainty_or_disagreement": 5
+  },
+  "after_1000": {
+    "increment_size_games": 250,
+    "split": {
+      "train": 175,
+      "dev": 25,
+      "sealed_iid": 25,
+      "sealed_forward": 25
+    },
+    "planning_rule": "retain frozen families; recompute deficit marginals relative to target population; publish deficits before changing targets; do not train on sealed patch builds; continue event acquisition until power and slice gates pass"
+  }
+}

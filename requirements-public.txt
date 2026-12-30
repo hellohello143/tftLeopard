@@ -1,0 +1,6 @@
+# Public smoke tests and the synthetic OCR demo on Python 3.12.
+# For historical experiments use the corresponding module's version manifest.
+numpy==2.3.5
+Pillow==13.0.0
+scipy==1.17.0
+scikit-learn==1.8.0

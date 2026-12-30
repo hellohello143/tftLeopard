@@ -1,0 +1,13 @@
+{
+  "patch": "19.2",
+  "patch_verified": true,
+  "patch_evidence_id": "synthetic:patch",
+  "unit_panel": {
+    "visible": true,
+    "printed_name": "Akali",
+    "printed_name_verified": true,
+    "name_evidence_id": "synthetic:panel-name",
+    "association_verified": true,
+    "association_evidence_id": "synthetic:panel-link"
+  }
+}

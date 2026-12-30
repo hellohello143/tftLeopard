@@ -25,16 +25,25 @@ def validate_and_score(split,reference,prediction,*,split_sha,model_sha,profile_
     ensure(d.get("source_split_sha256")==split_sha,"prediction bound to wrong source split")
     ensure(d.get("predictor_sha256")==model_sha and d.get("profile_sha256")==profile_sha,"prediction bound to wrong model/profile")
     ensure(d.get("raw_media_exported") is False,"unexpected raw media export flag")
-    rows=[r for r in split["rows"] if role is None or r["partition"]==role]
+    # Check before filtering. A repeated source across train and heldout
+    # partitions would otherwise look unique to each individual evaluation.
+    partitions = {}
+    for row in split["rows"]:
+        source = row["source_sha256"]
+        ensure(valid_sha(source) and source not in partitions, "bad/duplicate source hash")
+        partitions[source] = row.get("partition")
+    rows = [r for r in split["rows"] if role is None or r["partition"] == role]
     indexed={}
     for r in rows:
-        h=r["source_sha256"];ensure(valid_sha(h) and h not in indexed,"bad/duplicate source hash")
+        h = r["source_sha256"]
         wh=r.get("dimensions",[1280,720]);ensure(len(wh)==2 and all(type(i) is int and i>0 for i in wh),"invalid dimensions");indexed[h]=wh
-    ensure(d.get("source_count")==len(indexed) and indexed,"source count mismatch")
+    ensure(type(d.get("source_count")) is int and d["source_count"] == len(indexed) and indexed, "source count mismatch")
     refs={}
     for r in reference["rows"]:
         if role is not None and r["partition"]!=role:continue
         k=(r["source_sha256"],r["field"]);ensure(k[0] in indexed and k[1] in FIELDS and k not in refs,"bad/duplicate reference slot")
+        if r.get("partition") is not None and partitions[k[0]] is not None:
+            ensure(r["partition"] == partitions[k[0]], "reference partition mismatch")
         s=r["status"];v=r["reference_value"];ensure(isinstance(s,str) and s,"missing reference status")
         ensure(value_valid(k[1],v),"invalid reference value")
         ensure((s=="agreed_readable")==(v is not None),"reference availability contradiction")
@@ -45,7 +54,9 @@ def validate_and_score(split,reference,prediction,*,split_sha,model_sha,profile_
     for arm in ARMS:
         a=d["runs"][arm];pred=a["predictions"];ensure(set(pred)==set(indexed),"missing/unexpected source prediction")
         expected_repeats=d["repeats"];ensure(type(expected_repeats) is int and expected_repeats>0,"invalid repeats")
-        t=a["timing"];ensure(t["n"]==len(indexed)*expected_repeats,"timing denominator mismatch")
+        t = a["timing"]
+        ensure(type(t["n"]) is int and t["n"] == len(indexed) * expected_repeats,
+               "timing denominator mismatch")
         for metric in ("p50_ms","p95_nearest_rank_ms","max_ms"):
             v=t[metric];ensure(type(v) in (float,int) and math.isfinite(v) and v>=0,"invalid timing")
         ensure(t["p50_ms"]<=t["p95_nearest_rank_ms"]<=t["max_ms"],"impossible timing ordering")
