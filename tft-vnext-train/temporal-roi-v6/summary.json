@@ -1,0 +1,2330 @@
+{
+  "status": "synthetic_roi_budget_only",
+  "actual_game_video_frames_processed": 0,
+  "training_candidate_rows": 222874,
+  "recommendation": "Fixed5 default for actual data; per-ROI synthetic aggregate gain promising but trades unit/stage/level evidence and fails novel precision; no real deployment",
+  "measured_crop_costs_ms": {
+    "stage": 0.8852228333333333,
+    "level": 0.8852228333333333,
+    "gold": 0.8852228333333333,
+    "item": 17.97690800003693,
+    "unit": 33.53923450004004,
+    "shop": 1.1
+  },
+  "holdouts": {
+    "mixed_test": {
+      "episodes": 50,
+      "source_digest": "06dd0e9f992d276eb0561bb81d7d0749c4ade32aee986fcae2cb6e149104416e",
+      "dense_visible_by_group": {
+        "stage": 13036,
+        "level": 13074,
+        "gold": 13035,
+        "shop": 34546,
+        "item": 39348,
+        "unit": 41923
+      },
+      "gold_events_by_group": {
+        "shop": 530,
+        "gold": 428,
+        "item": 278,
+        "level": 78,
+        "stage": 83,
+        "unit": 182
+      },
+      "policies": {
+        "fixed5": {
+          "schedule": {
+            "measured_proxy_ms": 1098997.648783905,
+            "fixed5_budget_ms": 1098997.648783905,
+            "attempts": 77866,
+            "unused_budget_ms": 0.0,
+            "budget_blocked_rois": 0,
+            "source_seconds": 1581.2999999999995,
+            "cpu_seconds": 14.244728091000525,
+            "measured_proxy_ms_per_source_second": 694.9962997431893,
+            "budget_fraction": 1.0,
+            "attempts_by_group": {
+              "stage": 6545,
+              "level": 6564,
+              "gold": 6545,
+              "shop": 17364,
+              "item": 19760,
+              "unit": 21088
+            }
+          },
+          "field_models": {
+            "strict": {
+              "overall": {
+                "dense_visible": 154962,
+                "selected_visible": 77866,
+                "accepted": 57692,
+                "correct": 54774,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.9494210635790058,
+                "selected_coverage": 0.740913877687309,
+                "correct_dense_fraction": 0.3534673016610524,
+                "wrong_accepted": 2918,
+                "correct_per_proxy_cpu_second": 49.83996104141818
+              },
+              "precision_ci": [
+                0.9465807535735956,
+                0.952233661986372
+              ],
+              "dense_yield_ci": [
+                0.35025576650378926,
+                0.35641149541418554
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 13036,
+                  "selected_visible": 6545,
+                  "accepted": 5306,
+                  "correct": 5004,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.943083301922352,
+                  "selected_coverage": 0.8106951871657754,
+                  "correct_dense_fraction": 0.3838600797790733,
+                  "wrong_accepted": 302
+                },
+                "level": {
+                  "dense_visible": 13074,
+                  "selected_visible": 6564,
+                  "accepted": 5075,
+                  "correct": 4838,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9533004926108375,
+                  "selected_coverage": 0.7731566118220597,
+                  "correct_dense_fraction": 0.3700474223649992,
+                  "wrong_accepted": 237
+                },
+                "gold": {
+                  "dense_visible": 13035,
+                  "selected_visible": 6545,
+                  "accepted": 4296,
+                  "correct": 4100,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9543761638733705,
+                  "selected_coverage": 0.6563789152024446,
+                  "correct_dense_fraction": 0.3145377828922133,
+                  "wrong_accepted": 196
+                },
+                "shop": {
+                  "dense_visible": 34546,
+                  "selected_visible": 17364,
+                  "accepted": 13306,
+                  "correct": 12529,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9416052908462348,
+                  "selected_coverage": 0.7662980879981571,
+                  "correct_dense_fraction": 0.36267585248653966,
+                  "wrong_accepted": 777
+                },
+                "item": {
+                  "dense_visible": 39348,
+                  "selected_visible": 19760,
+                  "accepted": 13748,
+                  "correct": 13164,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9575210939773058,
+                  "selected_coverage": 0.695748987854251,
+                  "correct_dense_fraction": 0.3345532174443428,
+                  "wrong_accepted": 584
+                },
+                "unit": {
+                  "dense_visible": 41923,
+                  "selected_visible": 21088,
+                  "accepted": 15961,
+                  "correct": 15139,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.948499467451914,
+                  "selected_coverage": 0.7568759484066768,
+                  "correct_dense_fraction": 0.3611144240631634,
+                  "wrong_accepted": 822
+                }
+              }
+            },
+            "high": {
+              "overall": {
+                "dense_visible": 154962,
+                "selected_visible": 77866,
+                "accepted": 49287,
+                "correct": 48087,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.975652809057155,
+                "selected_coverage": 0.6329720288701102,
+                "correct_dense_fraction": 0.3103147868509699,
+                "wrong_accepted": 1200,
+                "correct_per_proxy_cpu_second": 43.755325639877974
+              },
+              "precision_ci": [
+                0.9738583374522123,
+                0.977438377220618
+              ],
+              "dense_yield_ci": [
+                0.30651527360058767,
+                0.31385410726700275
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 13036,
+                  "selected_visible": 6545,
+                  "accepted": 4816,
+                  "correct": 4664,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.96843853820598,
+                  "selected_coverage": 0.7358288770053476,
+                  "correct_dense_fraction": 0.35777845965019944,
+                  "wrong_accepted": 152
+                },
+                "level": {
+                  "dense_visible": 13074,
+                  "selected_visible": 6564,
+                  "accepted": 4346,
+                  "correct": 4252,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9783709157846295,
+                  "selected_coverage": 0.662096282754418,
+                  "correct_dense_fraction": 0.3252256386721738,
+                  "wrong_accepted": 94
+                },
+                "gold": {
+                  "dense_visible": 13035,
+                  "selected_visible": 6545,
+                  "accepted": 3239,
+                  "correct": 3165,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9771534424205002,
+                  "selected_coverage": 0.49488158899923607,
+                  "correct_dense_fraction": 0.2428078250863061,
+                  "wrong_accepted": 74
+                },
+                "shop": {
+                  "dense_visible": 34546,
+                  "selected_visible": 17364,
+                  "accepted": 11174,
+                  "correct": 10903,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9757472704492572,
+                  "selected_coverage": 0.64351531905091,
+                  "correct_dense_fraction": 0.31560817460776935,
+                  "wrong_accepted": 271
+                },
+                "item": {
+                  "dense_visible": 39348,
+                  "selected_visible": 19760,
+                  "accepted": 11704,
+                  "correct": 11426,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9762474367737526,
+                  "selected_coverage": 0.5923076923076923,
+                  "correct_dense_fraction": 0.2903832469248755,
+                  "wrong_accepted": 278
+                },
+                "unit": {
+                  "dense_visible": 41923,
+                  "selected_visible": 21088,
+                  "accepted": 14008,
+                  "correct": 13677,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9763706453455169,
+                  "selected_coverage": 0.6642640364188164,
+                  "correct_dense_fraction": 0.32624096557975335,
+                  "wrong_accepted": 331
+                }
+              }
+            }
+          },
+          "events": {
+            "strict": {
+              "overall": {
+                "gold": 1579,
+                "sensor_supported_gold": 509,
+                "predicted": 552,
+                "confirmed": 0,
+                "matched": 286,
+                "sensor_supported_matched": 219,
+                "precision": 0.5181159420289855,
+                "recall": 0.1811272957568081,
+                "sensor_supported_recall": 0.4302554027504912,
+                "median_latency_ms": 700.0,
+                "p95_latency_ms": 1300.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 83,
+                  "sensor_supported_gold": 23,
+                  "predicted": 42,
+                  "confirmed": 0,
+                  "matched": 22,
+                  "sensor_supported_matched": 15,
+                  "precision": 0.5238095238095238,
+                  "recall": 0.26506024096385544,
+                  "sensor_supported_recall": 0.6521739130434783
+                },
+                "level": {
+                  "gold": 78,
+                  "predicted": 35,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 27,
+                  "matched": 17,
+                  "sensor_supported_matched": 15,
+                  "precision": 0.4857142857142857,
+                  "recall": 0.21794871794871795,
+                  "sensor_supported_recall": 0.5555555555555556
+                },
+                "gold": {
+                  "gold": 428,
+                  "sensor_supported_gold": 138,
+                  "predicted": 83,
+                  "confirmed": 0,
+                  "matched": 41,
+                  "sensor_supported_matched": 37,
+                  "precision": 0.4939759036144578,
+                  "recall": 0.09579439252336448,
+                  "sensor_supported_recall": 0.26811594202898553
+                },
+                "shop": {
+                  "gold": 530,
+                  "sensor_supported_gold": 171,
+                  "predicted": 195,
+                  "confirmed": 0,
+                  "matched": 112,
+                  "sensor_supported_matched": 84,
+                  "precision": 0.5743589743589743,
+                  "recall": 0.21132075471698114,
+                  "sensor_supported_recall": 0.49122807017543857
+                },
+                "item": {
+                  "gold": 278,
+                  "sensor_supported_gold": 100,
+                  "predicted": 112,
+                  "confirmed": 0,
+                  "matched": 60,
+                  "sensor_supported_matched": 47,
+                  "precision": 0.5357142857142857,
+                  "recall": 0.2158273381294964,
+                  "sensor_supported_recall": 0.47
+                },
+                "unit": {
+                  "gold": 182,
+                  "sensor_supported_gold": 50,
+                  "predicted": 85,
+                  "confirmed": 0,
+                  "matched": 34,
+                  "sensor_supported_matched": 21,
+                  "precision": 0.4,
+                  "recall": 0.18681318681318682,
+                  "sensor_supported_recall": 0.42
+                }
+              }
+            },
+            "permissive": {
+              "overall": {
+                "gold": 1579,
+                "sensor_supported_gold": 509,
+                "predicted": 648,
+                "confirmed": 0,
+                "matched": 313,
+                "sensor_supported_matched": 243,
+                "precision": 0.48302469135802467,
+                "recall": 0.19822672577580747,
+                "sensor_supported_recall": 0.4774066797642436,
+                "median_latency_ms": 600.0,
+                "p95_latency_ms": 1300.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 83,
+                  "sensor_supported_gold": 23,
+                  "predicted": 38,
+                  "confirmed": 0,
+                  "matched": 20,
+                  "sensor_supported_matched": 14,
+                  "precision": 0.5263157894736842,
+                  "recall": 0.24096385542168675,
+                  "sensor_supported_recall": 0.6086956521739131
+                },
+                "level": {
+                  "gold": 78,
+                  "predicted": 37,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 27,
+                  "matched": 18,
+                  "sensor_supported_matched": 15,
+                  "precision": 0.4864864864864865,
+                  "recall": 0.23076923076923078,
+                  "sensor_supported_recall": 0.5555555555555556
+                },
+                "gold": {
+                  "gold": 428,
+                  "sensor_supported_gold": 138,
+                  "predicted": 112,
+                  "confirmed": 0,
+                  "matched": 61,
+                  "sensor_supported_matched": 55,
+                  "precision": 0.5446428571428571,
+                  "recall": 0.1425233644859813,
+                  "sensor_supported_recall": 0.39855072463768115
+                },
+                "shop": {
+                  "gold": 530,
+                  "sensor_supported_gold": 171,
+                  "predicted": 206,
+                  "confirmed": 0,
+                  "matched": 114,
+                  "sensor_supported_matched": 87,
+                  "precision": 0.5533980582524272,
+                  "recall": 0.21509433962264152,
+                  "sensor_supported_recall": 0.5087719298245614
+                },
+                "item": {
+                  "gold": 278,
+                  "sensor_supported_gold": 100,
+                  "predicted": 155,
+                  "confirmed": 0,
+                  "matched": 65,
+                  "sensor_supported_matched": 50,
+                  "precision": 0.41935483870967744,
+                  "recall": 0.23381294964028776,
+                  "sensor_supported_recall": 0.5
+                },
+                "unit": {
+                  "gold": 182,
+                  "sensor_supported_gold": 50,
+                  "predicted": 100,
+                  "confirmed": 0,
+                  "matched": 35,
+                  "sensor_supported_matched": 22,
+                  "precision": 0.35,
+                  "recall": 0.19230769230769232,
+                  "sensor_supported_recall": 0.44
+                }
+              }
+            }
+          }
+        },
+        "static_field_rates": {
+          "schedule": {
+            "measured_proxy_ms": 1089044.7163556274,
+            "fixed5_budget_ms": 1098997.648783905,
+            "attempts": 94951,
+            "unused_budget_ms": 9952.932428277974,
+            "budget_blocked_rois": 8415,
+            "source_seconds": 1581.2999999999995,
+            "cpu_seconds": 18.26623421300019,
+            "measured_proxy_ms_per_source_second": 688.7021541488824,
+            "budget_fraction": 0.9909436271867451,
+            "attempts_by_group": {
+              "stage": 2993,
+              "level": 2994,
+              "gold": 12799,
+              "shop": 33555,
+              "item": 25292,
+              "unit": 17318
+            }
+          },
+          "field_models": {
+            "strict": {
+              "overall": {
+                "dense_visible": 154962,
+                "selected_visible": 94951,
+                "accepted": 70837,
+                "correct": 67376,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.95114135268292,
+                "selected_coverage": 0.7460374298322292,
+                "correct_dense_fraction": 0.4347904647591022,
+                "wrong_accepted": 3461,
+                "correct_per_proxy_cpu_second": 61.86706476614353
+              },
+              "precision_ci": [
+                0.9484848726060748,
+                0.9537370501787383
+              ],
+              "dense_yield_ci": [
+                0.4295860687071106,
+                0.4391877516184451
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 13036,
+                  "selected_visible": 2993,
+                  "accepted": 2451,
+                  "correct": 2207,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9004487964096287,
+                  "selected_coverage": 0.8189107918476445,
+                  "correct_dense_fraction": 0.1693003988953667,
+                  "wrong_accepted": 244
+                },
+                "level": {
+                  "dense_visible": 13074,
+                  "selected_visible": 2994,
+                  "accepted": 2339,
+                  "correct": 2118,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9055151774262505,
+                  "selected_coverage": 0.7812291249164997,
+                  "correct_dense_fraction": 0.16200091785222578,
+                  "wrong_accepted": 221
+                },
+                "gold": {
+                  "dense_visible": 13035,
+                  "selected_visible": 12799,
+                  "accepted": 8967,
+                  "correct": 8567,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9553919928627188,
+                  "selected_coverage": 0.7006016095007422,
+                  "correct_dense_fraction": 0.6572305331799003,
+                  "wrong_accepted": 400
+                },
+                "shop": {
+                  "dense_visible": 34546,
+                  "selected_visible": 33555,
+                  "accepted": 26116,
+                  "correct": 24935,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9547786797365599,
+                  "selected_coverage": 0.7783042765608702,
+                  "correct_dense_fraction": 0.7217912348752388,
+                  "wrong_accepted": 1181
+                },
+                "item": {
+                  "dense_visible": 39348,
+                  "selected_visible": 25292,
+                  "accepted": 18023,
+                  "correct": 17387,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9647117571991345,
+                  "selected_coverage": 0.7125968685750435,
+                  "correct_dense_fraction": 0.44187760496086204,
+                  "wrong_accepted": 636
+                },
+                "unit": {
+                  "dense_visible": 41923,
+                  "selected_visible": 17318,
+                  "accepted": 12941,
+                  "correct": 12162,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9398037245962445,
+                  "selected_coverage": 0.7472571890518536,
+                  "correct_dense_fraction": 0.29010328459318274,
+                  "wrong_accepted": 779
+                }
+              }
+            },
+            "high": {
+              "overall": {
+                "dense_visible": 154962,
+                "selected_visible": 94951,
+                "accepted": 61124,
+                "correct": 59707,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.9768176166481252,
+                "selected_coverage": 0.6437425619530074,
+                "correct_dense_fraction": 0.38530091248176973,
+                "wrong_accepted": 1417,
+                "correct_per_proxy_cpu_second": 54.82511333400812
+              },
+              "precision_ci": [
+                0.9751911979468353,
+                0.9783923065323166
+              ],
+              "dense_yield_ci": [
+                0.37943310500033506,
+                0.39064077908244776
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 13036,
+                  "selected_visible": 2993,
+                  "accepted": 2047,
+                  "correct": 1939,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9472398632144602,
+                  "selected_coverage": 0.6839291680588039,
+                  "correct_dense_fraction": 0.14874194538201901,
+                  "wrong_accepted": 108
+                },
+                "level": {
+                  "dense_visible": 13074,
+                  "selected_visible": 2994,
+                  "accepted": 1701,
+                  "correct": 1638,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9629629629629629,
+                  "selected_coverage": 0.5681362725450901,
+                  "correct_dense_fraction": 0.1252868288205599,
+                  "wrong_accepted": 63
+                },
+                "gold": {
+                  "dense_visible": 13035,
+                  "selected_visible": 12799,
+                  "accepted": 7369,
+                  "correct": 7213,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9788302347672683,
+                  "selected_coverage": 0.5757481053207282,
+                  "correct_dense_fraction": 0.5533563482930571,
+                  "wrong_accepted": 156
+                },
+                "shop": {
+                  "dense_visible": 34546,
+                  "selected_visible": 33555,
+                  "accepted": 23206,
+                  "correct": 22755,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.980565371024735,
+                  "selected_coverage": 0.6915809864401729,
+                  "correct_dense_fraction": 0.6586869681005036,
+                  "wrong_accepted": 451
+                },
+                "item": {
+                  "dense_visible": 39348,
+                  "selected_visible": 25292,
+                  "accepted": 15772,
+                  "correct": 15472,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9809789500380421,
+                  "selected_coverage": 0.6235963941167167,
+                  "correct_dense_fraction": 0.3932093117820474,
+                  "wrong_accepted": 300
+                },
+                "unit": {
+                  "dense_visible": 41923,
+                  "selected_visible": 17318,
+                  "accepted": 11029,
+                  "correct": 10690,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9692628524798259,
+                  "selected_coverage": 0.6368518304654117,
+                  "correct_dense_fraction": 0.25499129356200656,
+                  "wrong_accepted": 339
+                }
+              }
+            }
+          },
+          "events": {
+            "strict": {
+              "overall": {
+                "gold": 1579,
+                "sensor_supported_gold": 460,
+                "predicted": 557,
+                "confirmed": 0,
+                "matched": 324,
+                "sensor_supported_matched": 216,
+                "precision": 0.5816876122082585,
+                "recall": 0.2051931602279924,
+                "sensor_supported_recall": 0.46956521739130436,
+                "median_latency_ms": 600.0,
+                "p95_latency_ms": 1400.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 83,
+                  "sensor_supported_gold": 17,
+                  "predicted": 25,
+                  "confirmed": 0,
+                  "matched": 10,
+                  "sensor_supported_matched": 9,
+                  "precision": 0.4,
+                  "recall": 0.12048192771084337,
+                  "sensor_supported_recall": 0.5294117647058824
+                },
+                "level": {
+                  "gold": 78,
+                  "predicted": 18,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 19,
+                  "matched": 8,
+                  "sensor_supported_matched": 8,
+                  "precision": 0.4444444444444444,
+                  "recall": 0.10256410256410256,
+                  "sensor_supported_recall": 0.42105263157894735
+                },
+                "gold": {
+                  "gold": 428,
+                  "sensor_supported_gold": 127,
+                  "predicted": 120,
+                  "confirmed": 0,
+                  "matched": 67,
+                  "sensor_supported_matched": 47,
+                  "precision": 0.5583333333333333,
+                  "recall": 0.15654205607476634,
+                  "sensor_supported_recall": 0.3700787401574803
+                },
+                "shop": {
+                  "gold": 530,
+                  "sensor_supported_gold": 153,
+                  "predicted": 218,
+                  "confirmed": 0,
+                  "matched": 151,
+                  "sensor_supported_matched": 93,
+                  "precision": 0.6926605504587156,
+                  "recall": 0.2849056603773585,
+                  "sensor_supported_recall": 0.6078431372549019
+                },
+                "item": {
+                  "gold": 278,
+                  "sensor_supported_gold": 99,
+                  "predicted": 108,
+                  "confirmed": 0,
+                  "matched": 60,
+                  "sensor_supported_matched": 41,
+                  "precision": 0.5555555555555556,
+                  "recall": 0.2158273381294964,
+                  "sensor_supported_recall": 0.41414141414141414
+                },
+                "unit": {
+                  "gold": 182,
+                  "sensor_supported_gold": 45,
+                  "predicted": 68,
+                  "confirmed": 0,
+                  "matched": 28,
+                  "sensor_supported_matched": 18,
+                  "precision": 0.4117647058823529,
+                  "recall": 0.15384615384615385,
+                  "sensor_supported_recall": 0.4
+                }
+              }
+            },
+            "permissive": {
+              "overall": {
+                "gold": 1579,
+                "sensor_supported_gold": 460,
+                "predicted": 642,
+                "confirmed": 0,
+                "matched": 347,
+                "sensor_supported_matched": 235,
+                "precision": 0.5404984423676013,
+                "recall": 0.21975934135528816,
+                "sensor_supported_recall": 0.5108695652173914,
+                "median_latency_ms": 500.0,
+                "p95_latency_ms": 1300.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 83,
+                  "sensor_supported_gold": 17,
+                  "predicted": 24,
+                  "confirmed": 0,
+                  "matched": 10,
+                  "sensor_supported_matched": 9,
+                  "precision": 0.4166666666666667,
+                  "recall": 0.12048192771084337,
+                  "sensor_supported_recall": 0.5294117647058824
+                },
+                "level": {
+                  "gold": 78,
+                  "predicted": 21,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 19,
+                  "matched": 8,
+                  "sensor_supported_matched": 8,
+                  "precision": 0.38095238095238093,
+                  "recall": 0.10256410256410256,
+                  "sensor_supported_recall": 0.42105263157894735
+                },
+                "gold": {
+                  "gold": 428,
+                  "sensor_supported_gold": 127,
+                  "predicted": 146,
+                  "confirmed": 0,
+                  "matched": 79,
+                  "sensor_supported_matched": 57,
+                  "precision": 0.541095890410959,
+                  "recall": 0.18457943925233644,
+                  "sensor_supported_recall": 0.44881889763779526
+                },
+                "shop": {
+                  "gold": 530,
+                  "sensor_supported_gold": 153,
+                  "predicted": 226,
+                  "confirmed": 0,
+                  "matched": 150,
+                  "sensor_supported_matched": 94,
+                  "precision": 0.6637168141592921,
+                  "recall": 0.2830188679245283,
+                  "sensor_supported_recall": 0.6143790849673203
+                },
+                "item": {
+                  "gold": 278,
+                  "sensor_supported_gold": 99,
+                  "predicted": 147,
+                  "confirmed": 0,
+                  "matched": 73,
+                  "sensor_supported_matched": 50,
+                  "precision": 0.4965986394557823,
+                  "recall": 0.26258992805755393,
+                  "sensor_supported_recall": 0.5050505050505051
+                },
+                "unit": {
+                  "gold": 182,
+                  "sensor_supported_gold": 45,
+                  "predicted": 78,
+                  "confirmed": 0,
+                  "matched": 27,
+                  "sensor_supported_matched": 17,
+                  "precision": 0.34615384615384615,
+                  "recall": 0.14835164835164835,
+                  "sensor_supported_recall": 0.37777777777777777
+                }
+              }
+            }
+          }
+        },
+        "adaptive_priority": {
+          "schedule": {
+            "measured_proxy_ms": 1092386.69531328,
+            "fixed5_budget_ms": 1098997.648783905,
+            "attempts": 93143,
+            "unused_budget_ms": 6610.953470625071,
+            "budget_blocked_rois": 9543,
+            "source_seconds": 1581.2999999999995,
+            "cpu_seconds": 20.039658296000653,
+            "measured_proxy_ms_per_source_second": 690.8155917999622,
+            "budget_fraction": 0.9939845608605803,
+            "attempts_by_group": {
+              "stage": 3402,
+              "level": 3399,
+              "gold": 12260,
+              "shop": 31906,
+              "item": 24041,
+              "unit": 18135
+            }
+          },
+          "field_models": {
+            "strict": {
+              "overall": {
+                "dense_visible": 154962,
+                "selected_visible": 93143,
+                "accepted": 71584,
+                "correct": 68139,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.9518747206079571,
+                "selected_coverage": 0.7685386985602782,
+                "correct_dense_fraction": 0.4397142525264258,
+                "wrong_accepted": 3445,
+                "correct_per_proxy_cpu_second": 62.376263178909156
+              },
+              "precision_ci": [
+                0.9490828149760436,
+                0.9546988883745199
+              ],
+              "dense_yield_ci": [
+                0.434621454794134,
+                0.44426522474335356
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 13036,
+                  "selected_visible": 3402,
+                  "accepted": 2725,
+                  "correct": 2461,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9031192660550459,
+                  "selected_coverage": 0.8009994121105232,
+                  "correct_dense_fraction": 0.18878490334458423,
+                  "wrong_accepted": 264
+                },
+                "level": {
+                  "dense_visible": 13074,
+                  "selected_visible": 3399,
+                  "accepted": 2561,
+                  "correct": 2337,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9125341663412729,
+                  "selected_coverage": 0.7534568990879671,
+                  "correct_dense_fraction": 0.17875172097292336,
+                  "wrong_accepted": 224
+                },
+                "gold": {
+                  "dense_visible": 13035,
+                  "selected_visible": 12260,
+                  "accepted": 8920,
+                  "correct": 8520,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9551569506726457,
+                  "selected_coverage": 0.7275693311582382,
+                  "correct_dense_fraction": 0.6536248561565017,
+                  "wrong_accepted": 400
+                },
+                "shop": {
+                  "dense_visible": 34546,
+                  "selected_visible": 31906,
+                  "accepted": 25811,
+                  "correct": 24660,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9554066095850606,
+                  "selected_coverage": 0.8089700996677741,
+                  "correct_dense_fraction": 0.7138308342499855,
+                  "wrong_accepted": 1151
+                },
+                "item": {
+                  "dense_visible": 39348,
+                  "selected_visible": 24041,
+                  "accepted": 17618,
+                  "correct": 16976,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9635599954591895,
+                  "selected_coverage": 0.7328314130027869,
+                  "correct_dense_fraction": 0.4314323472603436,
+                  "wrong_accepted": 642
+                },
+                "unit": {
+                  "dense_visible": 41923,
+                  "selected_visible": 18135,
+                  "accepted": 13949,
+                  "correct": 13185,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9452290486773245,
+                  "selected_coverage": 0.7691756272401433,
+                  "correct_dense_fraction": 0.31450516422965913,
+                  "wrong_accepted": 764
+                }
+              }
+            },
+            "high": {
+              "overall": {
+                "dense_visible": 154962,
+                "selected_visible": 93143,
+                "accepted": 61995,
+                "correct": 60572,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.9770465360109686,
+                "selected_coverage": 0.6655894699548007,
+                "correct_dense_fraction": 0.3908829261367303,
+                "wrong_accepted": 1423,
+                "correct_per_proxy_cpu_second": 55.449228977133295
+              },
+              "precision_ci": [
+                0.975467546134424,
+                0.9786606402099358
+              ],
+              "dense_yield_ci": [
+                0.38521687306832725,
+                0.39610382269805317
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 13036,
+                  "selected_visible": 3402,
+                  "accepted": 2307,
+                  "correct": 2180,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9449501517121803,
+                  "selected_coverage": 0.6781305114638448,
+                  "correct_dense_fraction": 0.16722921141454433,
+                  "wrong_accepted": 127
+                },
+                "level": {
+                  "dense_visible": 13074,
+                  "selected_visible": 3399,
+                  "accepted": 1891,
+                  "correct": 1822,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9635113696456901,
+                  "selected_coverage": 0.5563401000294205,
+                  "correct_dense_fraction": 0.13936056294936516,
+                  "wrong_accepted": 69
+                },
+                "gold": {
+                  "dense_visible": 13035,
+                  "selected_visible": 12260,
+                  "accepted": 7322,
+                  "correct": 7165,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9785577711007921,
+                  "selected_coverage": 0.5972267536704731,
+                  "correct_dense_fraction": 0.5496739547372459,
+                  "wrong_accepted": 157
+                },
+                "shop": {
+                  "dense_visible": 34546,
+                  "selected_visible": 31906,
+                  "accepted": 22953,
+                  "correct": 22504,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9804382869341698,
+                  "selected_coverage": 0.7193944712593243,
+                  "correct_dense_fraction": 0.6514212933479998,
+                  "wrong_accepted": 449
+                },
+                "item": {
+                  "dense_visible": 39348,
+                  "selected_visible": 24041,
+                  "accepted": 15465,
+                  "correct": 15161,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9803427093436793,
+                  "selected_coverage": 0.643276070047003,
+                  "correct_dense_fraction": 0.3853054793127986,
+                  "wrong_accepted": 304
+                },
+                "unit": {
+                  "dense_visible": 41923,
+                  "selected_visible": 18135,
+                  "accepted": 12057,
+                  "correct": 11740,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.9737082192916978,
+                  "selected_coverage": 0.6648469809760132,
+                  "correct_dense_fraction": 0.2800372110774515,
+                  "wrong_accepted": 317
+                }
+              }
+            }
+          },
+          "events": {
+            "strict": {
+              "overall": {
+                "gold": 1579,
+                "sensor_supported_gold": 459,
+                "predicted": 558,
+                "confirmed": 0,
+                "matched": 333,
+                "sensor_supported_matched": 222,
+                "precision": 0.5967741935483871,
+                "recall": 0.21089297023432552,
+                "sensor_supported_recall": 0.48366013071895425,
+                "median_latency_ms": 600.0,
+                "p95_latency_ms": 1400.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 83,
+                  "sensor_supported_gold": 20,
+                  "predicted": 28,
+                  "confirmed": 0,
+                  "matched": 13,
+                  "sensor_supported_matched": 10,
+                  "precision": 0.4642857142857143,
+                  "recall": 0.1566265060240964,
+                  "sensor_supported_recall": 0.5
+                },
+                "level": {
+                  "gold": 78,
+                  "predicted": 22,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 19,
+                  "matched": 13,
+                  "sensor_supported_matched": 12,
+                  "precision": 0.5909090909090909,
+                  "recall": 0.16666666666666666,
+                  "sensor_supported_recall": 0.631578947368421
+                },
+                "gold": {
+                  "gold": 428,
+                  "sensor_supported_gold": 126,
+                  "predicted": 120,
+                  "confirmed": 0,
+                  "matched": 65,
+                  "sensor_supported_matched": 45,
+                  "precision": 0.5416666666666666,
+                  "recall": 0.15186915887850466,
+                  "sensor_supported_recall": 0.35714285714285715
+                },
+                "shop": {
+                  "gold": 530,
+                  "sensor_supported_gold": 151,
+                  "predicted": 215,
+                  "confirmed": 0,
+                  "matched": 153,
+                  "sensor_supported_matched": 92,
+                  "precision": 0.7116279069767442,
+                  "recall": 0.28867924528301886,
+                  "sensor_supported_recall": 0.609271523178808
+                },
+                "item": {
+                  "gold": 278,
+                  "sensor_supported_gold": 99,
+                  "predicted": 107,
+                  "confirmed": 0,
+                  "matched": 61,
+                  "sensor_supported_matched": 45,
+                  "precision": 0.5700934579439252,
+                  "recall": 0.21942446043165467,
+                  "sensor_supported_recall": 0.45454545454545453
+                },
+                "unit": {
+                  "gold": 182,
+                  "sensor_supported_gold": 44,
+                  "predicted": 66,
+                  "confirmed": 0,
+                  "matched": 28,
+                  "sensor_supported_matched": 18,
+                  "precision": 0.42424242424242425,
+                  "recall": 0.15384615384615385,
+                  "sensor_supported_recall": 0.4090909090909091
+                }
+              }
+            },
+            "permissive": {
+              "overall": {
+                "gold": 1579,
+                "sensor_supported_gold": 459,
+                "predicted": 651,
+                "confirmed": 0,
+                "matched": 353,
+                "sensor_supported_matched": 237,
+                "precision": 0.5422427035330261,
+                "recall": 0.22355921469284357,
+                "sensor_supported_recall": 0.5163398692810458,
+                "median_latency_ms": 500.0,
+                "p95_latency_ms": 1300.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 83,
+                  "sensor_supported_gold": 20,
+                  "predicted": 26,
+                  "confirmed": 0,
+                  "matched": 13,
+                  "sensor_supported_matched": 10,
+                  "precision": 0.5,
+                  "recall": 0.1566265060240964,
+                  "sensor_supported_recall": 0.5
+                },
+                "level": {
+                  "gold": 78,
+                  "predicted": 25,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 19,
+                  "matched": 14,
+                  "sensor_supported_matched": 13,
+                  "precision": 0.56,
+                  "recall": 0.1794871794871795,
+                  "sensor_supported_recall": 0.6842105263157895
+                },
+                "gold": {
+                  "gold": 428,
+                  "sensor_supported_gold": 126,
+                  "predicted": 145,
+                  "confirmed": 0,
+                  "matched": 79,
+                  "sensor_supported_matched": 57,
+                  "precision": 0.5448275862068965,
+                  "recall": 0.18457943925233644,
+                  "sensor_supported_recall": 0.4523809523809524
+                },
+                "shop": {
+                  "gold": 530,
+                  "sensor_supported_gold": 151,
+                  "predicted": 223,
+                  "confirmed": 0,
+                  "matched": 154,
+                  "sensor_supported_matched": 94,
+                  "precision": 0.6905829596412556,
+                  "recall": 0.29056603773584905,
+                  "sensor_supported_recall": 0.6225165562913907
+                },
+                "item": {
+                  "gold": 278,
+                  "sensor_supported_gold": 99,
+                  "predicted": 150,
+                  "confirmed": 0,
+                  "matched": 66,
+                  "sensor_supported_matched": 46,
+                  "precision": 0.44,
+                  "recall": 0.23741007194244604,
+                  "sensor_supported_recall": 0.46464646464646464
+                },
+                "unit": {
+                  "gold": 182,
+                  "sensor_supported_gold": 44,
+                  "predicted": 82,
+                  "confirmed": 0,
+                  "matched": 27,
+                  "sensor_supported_matched": 17,
+                  "precision": 0.32926829268292684,
+                  "recall": 0.14835164835164835,
+                  "sensor_supported_recall": 0.38636363636363635
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "novel_field_dropout": {
+      "episodes": 45,
+      "source_digest": "8de794858ca7de706c23479e5cffd8de7f5594c08508a0fe902972021a8f9985",
+      "dense_visible_by_group": {
+        "stage": 7944,
+        "level": 7927,
+        "gold": 7898,
+        "shop": 20619,
+        "item": 23502,
+        "unit": 25121
+      },
+      "gold_events_by_group": {
+        "shop": 412,
+        "gold": 239,
+        "item": 143,
+        "unit": 79,
+        "level": 23,
+        "stage": 38
+      },
+      "policies": {
+        "fixed5": {
+          "schedule": {
+            "measured_proxy_ms": 660947.9577637783,
+            "fixed5_budget_ms": 660947.9577637783,
+            "attempts": 46990,
+            "unused_budget_ms": 0.0,
+            "budget_blocked_rois": 0,
+            "source_seconds": 1530.6999999999998,
+            "cpu_seconds": 6.867110674000287,
+            "measured_proxy_ms_per_source_second": 431.7945761833007,
+            "budget_fraction": 1.0,
+            "attempts_by_group": {
+              "stage": 4029,
+              "level": 4017,
+              "gold": 3982,
+              "shop": 10426,
+              "item": 11829,
+              "unit": 12707
+            }
+          },
+          "field_models": {
+            "strict": {
+              "overall": {
+                "dense_visible": 93011,
+                "selected_visible": 46990,
+                "accepted": 22716,
+                "correct": 14235,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.6266508188061278,
+                "selected_coverage": 0.4834220046818472,
+                "correct_dense_fraction": 0.1530464138650267,
+                "wrong_accepted": 8481,
+                "correct_per_proxy_cpu_second": 21.537247876764855
+              },
+              "precision_ci": [
+                0.6171385372311157,
+                0.6357330698686638
+              ],
+              "dense_yield_ci": [
+                0.14864282115567148,
+                0.15786460478633238
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 7944,
+                  "selected_visible": 4029,
+                  "accepted": 2687,
+                  "correct": 1677,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6241161146259769,
+                  "selected_coverage": 0.6669148672127079,
+                  "correct_dense_fraction": 0.21110271903323263,
+                  "wrong_accepted": 1010
+                },
+                "level": {
+                  "dense_visible": 7927,
+                  "selected_visible": 4017,
+                  "accepted": 2436,
+                  "correct": 1595,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6547619047619048,
+                  "selected_coverage": 0.6064227035100822,
+                  "correct_dense_fraction": 0.201211050838905,
+                  "wrong_accepted": 841
+                },
+                "gold": {
+                  "dense_visible": 7898,
+                  "selected_visible": 3982,
+                  "accepted": 1921,
+                  "correct": 1302,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6777719937532535,
+                  "selected_coverage": 0.48242089402310395,
+                  "correct_dense_fraction": 0.16485186123069132,
+                  "wrong_accepted": 619
+                },
+                "shop": {
+                  "dense_visible": 20619,
+                  "selected_visible": 10426,
+                  "accepted": 5303,
+                  "correct": 3267,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6160663775221573,
+                  "selected_coverage": 0.5086322654901209,
+                  "correct_dense_fraction": 0.1584460934089917,
+                  "wrong_accepted": 2036
+                },
+                "item": {
+                  "dense_visible": 23502,
+                  "selected_visible": 11829,
+                  "accepted": 4540,
+                  "correct": 2854,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6286343612334802,
+                  "selected_coverage": 0.38380251923239495,
+                  "correct_dense_fraction": 0.12143647349161774,
+                  "wrong_accepted": 1686
+                },
+                "unit": {
+                  "dense_visible": 25121,
+                  "selected_visible": 12707,
+                  "accepted": 5829,
+                  "correct": 3540,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6073082861554298,
+                  "selected_coverage": 0.45872353820728734,
+                  "correct_dense_fraction": 0.14091795708769556,
+                  "wrong_accepted": 2289
+                }
+              }
+            },
+            "high": {
+              "overall": {
+                "dense_visible": 93011,
+                "selected_visible": 46990,
+                "accepted": 16130,
+                "correct": 11263,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.6982641041537507,
+                "selected_coverage": 0.3432645243668866,
+                "correct_dense_fraction": 0.1210932040296309,
+                "wrong_accepted": 4867,
+                "correct_per_proxy_cpu_second": 17.040675998314192
+              },
+              "precision_ci": [
+                0.6879136804444684,
+                0.7080426495972382
+              ],
+              "dense_yield_ci": [
+                0.11708715353465106,
+                0.1252874406521048
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 7944,
+                  "selected_visible": 4029,
+                  "accepted": 2119,
+                  "correct": 1459,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6885323265691364,
+                  "selected_coverage": 0.5259369570613055,
+                  "correct_dense_fraction": 0.18366062437059416,
+                  "wrong_accepted": 660
+                },
+                "level": {
+                  "dense_visible": 7927,
+                  "selected_visible": 4017,
+                  "accepted": 1716,
+                  "correct": 1239,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.722027972027972,
+                  "selected_coverage": 0.42718446601941745,
+                  "correct_dense_fraction": 0.1563012488961776,
+                  "wrong_accepted": 477
+                },
+                "gold": {
+                  "dense_visible": 7898,
+                  "selected_visible": 3982,
+                  "accepted": 1142,
+                  "correct": 867,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7591943957968477,
+                  "selected_coverage": 0.28679055750878957,
+                  "correct_dense_fraction": 0.10977462648771841,
+                  "wrong_accepted": 275
+                },
+                "shop": {
+                  "dense_visible": 20619,
+                  "selected_visible": 10426,
+                  "accepted": 3645,
+                  "correct": 2566,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7039780521262002,
+                  "selected_coverage": 0.34960675234989447,
+                  "correct_dense_fraction": 0.12444832436102624,
+                  "wrong_accepted": 1079
+                },
+                "item": {
+                  "dense_visible": 23502,
+                  "selected_visible": 11829,
+                  "accepted": 3264,
+                  "correct": 2277,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6976102941176471,
+                  "selected_coverage": 0.27593203144813594,
+                  "correct_dense_fraction": 0.09688537145774828,
+                  "wrong_accepted": 987
+                },
+                "unit": {
+                  "dense_visible": 25121,
+                  "selected_visible": 12707,
+                  "accepted": 4244,
+                  "correct": 2855,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6727144203581527,
+                  "selected_coverage": 0.3339891398441804,
+                  "correct_dense_fraction": 0.11364993431790135,
+                  "wrong_accepted": 1389
+                }
+              }
+            }
+          },
+          "events": {
+            "strict": {
+              "overall": {
+                "predicted": 365,
+                "confirmed": 0,
+                "gold": 934,
+                "sensor_supported_gold": 30,
+                "matched": 12,
+                "sensor_supported_matched": 8,
+                "precision": 0.03287671232876712,
+                "recall": 0.01284796573875803,
+                "sensor_supported_recall": 0.26666666666666666,
+                "median_latency_ms": 650.0,
+                "p95_latency_ms": 1089.9999999999998
+              },
+              "groups": {
+                "stage": {
+                  "predicted": 60,
+                  "confirmed": 0,
+                  "gold": 38,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "level": {
+                  "gold": 23,
+                  "predicted": 48,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 1,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": 0.0
+                },
+                "gold": {
+                  "gold": 239,
+                  "predicted": 33,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 9,
+                  "matched": 4,
+                  "sensor_supported_matched": 2,
+                  "precision": 0.12121212121212122,
+                  "recall": 0.016736401673640166,
+                  "sensor_supported_recall": 0.2222222222222222
+                },
+                "shop": {
+                  "gold": 412,
+                  "predicted": 69,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 15,
+                  "matched": 6,
+                  "sensor_supported_matched": 5,
+                  "precision": 0.08695652173913043,
+                  "recall": 0.014563106796116505,
+                  "sensor_supported_recall": 0.3333333333333333
+                },
+                "item": {
+                  "gold": 143,
+                  "predicted": 57,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 4,
+                  "matched": 1,
+                  "sensor_supported_matched": 1,
+                  "precision": 0.017543859649122806,
+                  "recall": 0.006993006993006993,
+                  "sensor_supported_recall": 0.25
+                },
+                "unit": {
+                  "gold": 79,
+                  "predicted": 98,
+                  "confirmed": 0,
+                  "matched": 1,
+                  "sensor_supported_matched": 0,
+                  "sensor_supported_gold": 1,
+                  "precision": 0.01020408163265306,
+                  "recall": 0.012658227848101266,
+                  "sensor_supported_recall": 0.0
+                }
+              }
+            },
+            "permissive": {
+              "overall": {
+                "predicted": 480,
+                "confirmed": 0,
+                "gold": 934,
+                "sensor_supported_gold": 30,
+                "matched": 19,
+                "sensor_supported_matched": 15,
+                "precision": 0.03958333333333333,
+                "recall": 0.020342612419700215,
+                "sensor_supported_recall": 0.5,
+                "median_latency_ms": 400.0,
+                "p95_latency_ms": 1019.9999999999995
+              },
+              "groups": {
+                "stage": {
+                  "predicted": 50,
+                  "confirmed": 0,
+                  "gold": 38,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "level": {
+                  "predicted": 55,
+                  "confirmed": 0,
+                  "gold": 23,
+                  "sensor_supported_gold": 1,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": 0.0
+                },
+                "gold": {
+                  "gold": 239,
+                  "predicted": 60,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 9,
+                  "matched": 8,
+                  "sensor_supported_matched": 6,
+                  "precision": 0.13333333333333333,
+                  "recall": 0.03347280334728033,
+                  "sensor_supported_recall": 0.6666666666666666
+                },
+                "shop": {
+                  "gold": 412,
+                  "predicted": 89,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 15,
+                  "matched": 8,
+                  "sensor_supported_matched": 7,
+                  "precision": 0.0898876404494382,
+                  "recall": 0.019417475728155338,
+                  "sensor_supported_recall": 0.4666666666666667
+                },
+                "item": {
+                  "gold": 143,
+                  "predicted": 112,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 4,
+                  "matched": 2,
+                  "sensor_supported_matched": 2,
+                  "precision": 0.017857142857142856,
+                  "recall": 0.013986013986013986,
+                  "sensor_supported_recall": 0.5
+                },
+                "unit": {
+                  "gold": 79,
+                  "predicted": 114,
+                  "confirmed": 0,
+                  "matched": 1,
+                  "sensor_supported_matched": 0,
+                  "sensor_supported_gold": 1,
+                  "precision": 0.008771929824561403,
+                  "recall": 0.012658227848101266,
+                  "sensor_supported_recall": 0.0
+                }
+              }
+            }
+          }
+        },
+        "static_field_rates": {
+          "schedule": {
+            "measured_proxy_ms": 655730.7109713024,
+            "fixed5_budget_ms": 660947.9577637783,
+            "attempts": 56190,
+            "unused_budget_ms": 5217.2467924758475,
+            "budget_blocked_rois": 8071,
+            "source_seconds": 1530.6999999999998,
+            "cpu_seconds": 7.848913322998214,
+            "measured_proxy_ms_per_source_second": 428.3861703608169,
+            "budget_fraction": 0.9921064181662234,
+            "attempts_by_group": {
+              "stage": 2188,
+              "level": 2172,
+              "gold": 7515,
+              "shop": 18958,
+              "item": 14528,
+              "unit": 10829
+            }
+          },
+          "field_models": {
+            "strict": {
+              "overall": {
+                "dense_visible": 93011,
+                "selected_visible": 56190,
+                "accepted": 26508,
+                "correct": 17280,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.6518786781349026,
+                "selected_coverage": 0.47175654030966363,
+                "correct_dense_fraction": 0.18578447710485857,
+                "wrong_accepted": 9228,
+                "correct_per_proxy_cpu_second": 26.352281067336268
+              },
+              "precision_ci": [
+                0.6408613679173242,
+                0.6621649946846777
+              ],
+              "dense_yield_ci": [
+                0.17928619204978857,
+                0.19194460824315543
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 7944,
+                  "selected_visible": 2188,
+                  "accepted": 1571,
+                  "correct": 933,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.5938892425206874,
+                  "selected_coverage": 0.7180073126142597,
+                  "correct_dense_fraction": 0.11744712990936555,
+                  "wrong_accepted": 638
+                },
+                "level": {
+                  "dense_visible": 7927,
+                  "selected_visible": 2172,
+                  "accepted": 1407,
+                  "correct": 901,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6403695806680881,
+                  "selected_coverage": 0.6477900552486188,
+                  "correct_dense_fraction": 0.11366216727639712,
+                  "wrong_accepted": 506
+                },
+                "gold": {
+                  "dense_visible": 7898,
+                  "selected_visible": 7515,
+                  "accepted": 3624,
+                  "correct": 2669,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7364790286975718,
+                  "selected_coverage": 0.48223552894211574,
+                  "correct_dense_fraction": 0.33793365408964293,
+                  "wrong_accepted": 955
+                },
+                "shop": {
+                  "dense_visible": 20619,
+                  "selected_visible": 18958,
+                  "accepted": 9294,
+                  "correct": 6156,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6623628147191737,
+                  "selected_coverage": 0.4902415866652601,
+                  "correct_dense_fraction": 0.29855958096900914,
+                  "wrong_accepted": 3138
+                },
+                "item": {
+                  "dense_visible": 23502,
+                  "selected_visible": 14528,
+                  "accepted": 5595,
+                  "correct": 3614,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6459338695263628,
+                  "selected_coverage": 0.3851183920704846,
+                  "correct_dense_fraction": 0.1537741468811165,
+                  "wrong_accepted": 1981
+                },
+                "unit": {
+                  "dense_visible": 25121,
+                  "selected_visible": 10829,
+                  "accepted": 5017,
+                  "correct": 3007,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.5993621686266694,
+                  "selected_coverage": 0.46329300951149693,
+                  "correct_dense_fraction": 0.11970064885951992,
+                  "wrong_accepted": 2010
+                }
+              }
+            },
+            "high": {
+              "overall": {
+                "dense_visible": 93011,
+                "selected_visible": 56190,
+                "accepted": 18813,
+                "correct": 13666,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.726412587040876,
+                "selected_coverage": 0.3348104644954618,
+                "correct_dense_fraction": 0.1469288578770253,
+                "wrong_accepted": 5147,
+                "correct_per_proxy_cpu_second": 20.84087228392462
+              },
+              "precision_ci": [
+                0.7155664354879594,
+                0.7361420759018574
+              ],
+              "dense_yield_ci": [
+                0.14113398108652944,
+                0.1524148486271282
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 7944,
+                  "selected_visible": 2188,
+                  "accepted": 1162,
+                  "correct": 774,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6660929432013769,
+                  "selected_coverage": 0.5310786106032906,
+                  "correct_dense_fraction": 0.09743202416918428,
+                  "wrong_accepted": 388
+                },
+                "level": {
+                  "dense_visible": 7927,
+                  "selected_visible": 2172,
+                  "accepted": 878,
+                  "correct": 622,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7084282460136674,
+                  "selected_coverage": 0.40423572744014735,
+                  "correct_dense_fraction": 0.07846600227072033,
+                  "wrong_accepted": 256
+                },
+                "gold": {
+                  "dense_visible": 7898,
+                  "selected_visible": 7515,
+                  "accepted": 2394,
+                  "correct": 1952,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.8153717627401837,
+                  "selected_coverage": 0.318562874251497,
+                  "correct_dense_fraction": 0.24715117751329452,
+                  "wrong_accepted": 442
+                },
+                "shop": {
+                  "dense_visible": 20619,
+                  "selected_visible": 18958,
+                  "accepted": 6708,
+                  "correct": 5036,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7507453786523554,
+                  "selected_coverage": 0.35383479269965185,
+                  "correct_dense_fraction": 0.2442407488239003,
+                  "wrong_accepted": 1672
+                },
+                "item": {
+                  "dense_visible": 23502,
+                  "selected_visible": 14528,
+                  "accepted": 4099,
+                  "correct": 2927,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7140766040497682,
+                  "selected_coverage": 0.2821448237885463,
+                  "correct_dense_fraction": 0.12454259211981959,
+                  "wrong_accepted": 1172
+                },
+                "unit": {
+                  "dense_visible": 25121,
+                  "selected_visible": 10829,
+                  "accepted": 3572,
+                  "correct": 2355,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6592945128779395,
+                  "selected_coverage": 0.32985501893064917,
+                  "correct_dense_fraction": 0.09374626806257713,
+                  "wrong_accepted": 1217
+                }
+              }
+            }
+          },
+          "events": {
+            "strict": {
+              "overall": {
+                "gold": 934,
+                "predicted": 252,
+                "confirmed": 0,
+                "sensor_supported_gold": 27,
+                "matched": 15,
+                "sensor_supported_matched": 10,
+                "precision": 0.05952380952380952,
+                "recall": 0.016059957173447537,
+                "sensor_supported_recall": 0.37037037037037035,
+                "median_latency_ms": 600.0,
+                "p95_latency_ms": 1130.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 38,
+                  "predicted": 9,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "level": {
+                  "gold": 23,
+                  "predicted": 10,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "gold": {
+                  "gold": 239,
+                  "predicted": 37,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 8,
+                  "matched": 4,
+                  "sensor_supported_matched": 1,
+                  "precision": 0.10810810810810811,
+                  "recall": 0.016736401673640166,
+                  "sensor_supported_recall": 0.125
+                },
+                "shop": {
+                  "gold": 412,
+                  "sensor_supported_gold": 15,
+                  "predicted": 74,
+                  "confirmed": 0,
+                  "matched": 10,
+                  "sensor_supported_matched": 8,
+                  "precision": 0.13513513513513514,
+                  "recall": 0.024271844660194174,
+                  "sensor_supported_recall": 0.5333333333333333
+                },
+                "item": {
+                  "gold": 143,
+                  "predicted": 69,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 4,
+                  "matched": 1,
+                  "sensor_supported_matched": 1,
+                  "precision": 0.014492753623188406,
+                  "recall": 0.006993006993006993,
+                  "sensor_supported_recall": 0.25
+                },
+                "unit": {
+                  "gold": 79,
+                  "predicted": 53,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                }
+              }
+            },
+            "permissive": {
+              "overall": {
+                "gold": 934,
+                "predicted": 356,
+                "confirmed": 0,
+                "sensor_supported_gold": 27,
+                "matched": 17,
+                "sensor_supported_matched": 13,
+                "precision": 0.047752808988764044,
+                "recall": 0.018201284796573874,
+                "sensor_supported_recall": 0.48148148148148145,
+                "median_latency_ms": 400.0,
+                "p95_latency_ms": 1120.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 38,
+                  "predicted": 8,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "level": {
+                  "gold": 23,
+                  "predicted": 11,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "gold": {
+                  "gold": 239,
+                  "predicted": 53,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 8,
+                  "matched": 4,
+                  "sensor_supported_matched": 2,
+                  "precision": 0.07547169811320754,
+                  "recall": 0.016736401673640166,
+                  "sensor_supported_recall": 0.25
+                },
+                "shop": {
+                  "gold": 412,
+                  "predicted": 89,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 15,
+                  "matched": 10,
+                  "sensor_supported_matched": 8,
+                  "precision": 0.11235955056179775,
+                  "recall": 0.024271844660194174,
+                  "sensor_supported_recall": 0.5333333333333333
+                },
+                "item": {
+                  "gold": 143,
+                  "predicted": 124,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 4,
+                  "matched": 3,
+                  "sensor_supported_matched": 3,
+                  "precision": 0.024193548387096774,
+                  "recall": 0.02097902097902098,
+                  "sensor_supported_recall": 0.75
+                },
+                "unit": {
+                  "gold": 79,
+                  "predicted": 71,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                }
+              }
+            }
+          }
+        },
+        "adaptive_priority": {
+          "schedule": {
+            "measured_proxy_ms": 634471.674405604,
+            "fixed5_budget_ms": 660947.9577637783,
+            "attempts": 53172,
+            "unused_budget_ms": 26476.283358174063,
+            "budget_blocked_rois": 4554,
+            "source_seconds": 1530.6999999999998,
+            "cpu_seconds": 8.59569474800037,
+            "measured_proxy_ms_per_source_second": 414.4977294085086,
+            "budget_fraction": 0.9599419545106805,
+            "attempts_by_group": {
+              "stage": 2403,
+              "level": 2366,
+              "gold": 6993,
+              "shop": 16897,
+              "item": 13923,
+              "unit": 10590
+            }
+          },
+          "field_models": {
+            "strict": {
+              "overall": {
+                "dense_visible": 93011,
+                "selected_visible": 53172,
+                "accepted": 26914,
+                "correct": 17712,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.6580961581333136,
+                "selected_coverage": 0.5061686601970962,
+                "correct_dense_fraction": 0.19042908903248004,
+                "wrong_accepted": 9202,
+                "correct_per_proxy_cpu_second": 27.916139860133615
+              },
+              "precision_ci": [
+                0.6479328323266678,
+                0.6675494022116006
+              ],
+              "dense_yield_ci": [
+                0.1838497996813196,
+                0.19728911271827435
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 7944,
+                  "selected_visible": 2403,
+                  "accepted": 1688,
+                  "correct": 1014,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6007109004739336,
+                  "selected_coverage": 0.7024552642530171,
+                  "correct_dense_fraction": 0.12764350453172205,
+                  "wrong_accepted": 674
+                },
+                "level": {
+                  "dense_visible": 7927,
+                  "selected_visible": 2366,
+                  "accepted": 1483,
+                  "correct": 959,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6466621712744437,
+                  "selected_coverage": 0.6267962806424345,
+                  "correct_dense_fraction": 0.12097893276144822,
+                  "wrong_accepted": 524
+                },
+                "gold": {
+                  "dense_visible": 7898,
+                  "selected_visible": 6993,
+                  "accepted": 3670,
+                  "correct": 2710,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7384196185286104,
+                  "selected_coverage": 0.5248105248105248,
+                  "correct_dense_fraction": 0.3431248417320841,
+                  "wrong_accepted": 960
+                },
+                "shop": {
+                  "dense_visible": 20619,
+                  "selected_visible": 16897,
+                  "accepted": 9180,
+                  "correct": 6098,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6642701525054466,
+                  "selected_coverage": 0.5432917085873232,
+                  "correct_dense_fraction": 0.29574664144720886,
+                  "wrong_accepted": 3082
+                },
+                "item": {
+                  "dense_visible": 23502,
+                  "selected_visible": 13923,
+                  "accepted": 5705,
+                  "correct": 3757,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6585451358457494,
+                  "selected_coverage": 0.4097536450477627,
+                  "correct_dense_fraction": 0.1598587354267722,
+                  "wrong_accepted": 1948
+                },
+                "unit": {
+                  "dense_visible": 25121,
+                  "selected_visible": 10590,
+                  "accepted": 5188,
+                  "correct": 3174,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6117964533538937,
+                  "selected_coverage": 0.4898961284230406,
+                  "correct_dense_fraction": 0.1263484733887982,
+                  "wrong_accepted": 2014
+                }
+              }
+            },
+            "high": {
+              "overall": {
+                "dense_visible": 93011,
+                "selected_visible": 53172,
+                "accepted": 19185,
+                "correct": 14068,
+                "unsafe_accepted": 0,
+                "unsafe_missing": 0,
+                "precision": 0.7332812092780818,
+                "selected_coverage": 0.36081020085759424,
+                "correct_dense_fraction": 0.15125092730967304,
+                "wrong_accepted": 5117,
+                "correct_per_proxy_cpu_second": 22.172778655846866
+              },
+              "precision_ci": [
+                0.7226292377706464,
+                0.7433635341676922
+              ],
+              "dense_yield_ci": [
+                0.14536499129118197,
+                0.15709858204482152
+              ],
+              "groups": {
+                "stage": {
+                  "dense_visible": 7944,
+                  "selected_visible": 2403,
+                  "accepted": 1249,
+                  "correct": 839,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6717373899119295,
+                  "selected_coverage": 0.5197669579692051,
+                  "correct_dense_fraction": 0.10561430010070494,
+                  "wrong_accepted": 410
+                },
+                "level": {
+                  "dense_visible": 7927,
+                  "selected_visible": 2366,
+                  "accepted": 941,
+                  "correct": 683,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7258235919234857,
+                  "selected_coverage": 0.3977176669484362,
+                  "correct_dense_fraction": 0.08616122114292923,
+                  "wrong_accepted": 258
+                },
+                "gold": {
+                  "dense_visible": 7898,
+                  "selected_visible": 6993,
+                  "accepted": 2429,
+                  "correct": 1983,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.8163853437628654,
+                  "selected_coverage": 0.34734734734734735,
+                  "correct_dense_fraction": 0.25107622182831096,
+                  "wrong_accepted": 446
+                },
+                "shop": {
+                  "dense_visible": 20619,
+                  "selected_visible": 16897,
+                  "accepted": 6604,
+                  "correct": 4975,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7533313143549364,
+                  "selected_coverage": 0.39083861040421375,
+                  "correct_dense_fraction": 0.24128231243028275,
+                  "wrong_accepted": 1629
+                },
+                "item": {
+                  "dense_visible": 23502,
+                  "selected_visible": 13923,
+                  "accepted": 4211,
+                  "correct": 3063,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.7273806696746616,
+                  "selected_coverage": 0.30244918480212596,
+                  "correct_dense_fraction": 0.1303293336737299,
+                  "wrong_accepted": 1148
+                },
+                "unit": {
+                  "dense_visible": 25121,
+                  "selected_visible": 10590,
+                  "accepted": 3751,
+                  "correct": 2525,
+                  "unsafe_accepted": 0,
+                  "unsafe_missing": 0,
+                  "precision": 0.6731538256464943,
+                  "selected_coverage": 0.3542020774315392,
+                  "correct_dense_fraction": 0.10051351458938737,
+                  "wrong_accepted": 1226
+                }
+              }
+            }
+          },
+          "events": {
+            "strict": {
+              "overall": {
+                "gold": 934,
+                "predicted": 293,
+                "confirmed": 0,
+                "sensor_supported_gold": 26,
+                "matched": 17,
+                "sensor_supported_matched": 11,
+                "precision": 0.05802047781569966,
+                "recall": 0.018201284796573874,
+                "sensor_supported_recall": 0.4230769230769231,
+                "median_latency_ms": 500.0,
+                "p95_latency_ms": 1120.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 38,
+                  "predicted": 19,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 1,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": 0.0
+                },
+                "level": {
+                  "gold": 23,
+                  "predicted": 12,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "gold": {
+                  "gold": 239,
+                  "predicted": 34,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 7,
+                  "matched": 5,
+                  "sensor_supported_matched": 2,
+                  "precision": 0.14705882352941177,
+                  "recall": 0.02092050209205021,
+                  "sensor_supported_recall": 0.2857142857142857
+                },
+                "shop": {
+                  "gold": 412,
+                  "predicted": 78,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 15,
+                  "matched": 10,
+                  "sensor_supported_matched": 7,
+                  "precision": 0.1282051282051282,
+                  "recall": 0.024271844660194174,
+                  "sensor_supported_recall": 0.4666666666666667
+                },
+                "item": {
+                  "gold": 143,
+                  "predicted": 83,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 3,
+                  "matched": 2,
+                  "sensor_supported_matched": 2,
+                  "precision": 0.024096385542168676,
+                  "recall": 0.013986013986013986,
+                  "sensor_supported_recall": 0.6666666666666666
+                },
+                "unit": {
+                  "gold": 79,
+                  "predicted": 67,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                }
+              }
+            },
+            "permissive": {
+              "overall": {
+                "gold": 934,
+                "predicted": 376,
+                "confirmed": 0,
+                "sensor_supported_gold": 26,
+                "matched": 17,
+                "sensor_supported_matched": 12,
+                "precision": 0.04521276595744681,
+                "recall": 0.018201284796573874,
+                "sensor_supported_recall": 0.46153846153846156,
+                "median_latency_ms": 400.0,
+                "p95_latency_ms": 1120.0
+              },
+              "groups": {
+                "stage": {
+                  "gold": 38,
+                  "predicted": 18,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 1,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": 0.0
+                },
+                "level": {
+                  "gold": 23,
+                  "predicted": 13,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                },
+                "gold": {
+                  "gold": 239,
+                  "predicted": 51,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 7,
+                  "matched": 4,
+                  "sensor_supported_matched": 2,
+                  "precision": 0.0784313725490196,
+                  "recall": 0.016736401673640166,
+                  "sensor_supported_recall": 0.2857142857142857
+                },
+                "shop": {
+                  "gold": 412,
+                  "predicted": 83,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 15,
+                  "matched": 10,
+                  "sensor_supported_matched": 7,
+                  "precision": 0.12048192771084337,
+                  "recall": 0.024271844660194174,
+                  "sensor_supported_recall": 0.4666666666666667
+                },
+                "item": {
+                  "gold": 143,
+                  "predicted": 129,
+                  "confirmed": 0,
+                  "sensor_supported_gold": 3,
+                  "matched": 3,
+                  "sensor_supported_matched": 3,
+                  "precision": 0.023255813953488372,
+                  "recall": 0.02097902097902098,
+                  "sensor_supported_recall": 1.0
+                },
+                "unit": {
+                  "gold": 79,
+                  "predicted": 82,
+                  "confirmed": 0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "sensor_supported_recall": null
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "model_sha256": "2856ff945dcd8ebad7077af7c23663a4e90f7af935b90d22e8a12fcd3f284c94",
+  "benchmark_sha256": "621243156b00874b81883252243a2d9af84a4686af7056dccd5d272e04efb08f",
+  "source_only_real_plan": "SET19_SOURCE_BATCH.md",
+  "release": false
+}

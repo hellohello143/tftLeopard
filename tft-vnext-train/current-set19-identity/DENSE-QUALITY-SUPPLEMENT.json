@@ -1,0 +1,23 @@
+{
+  "scope": "Quality-only supplement before any dense classifier or actual screen scores. Four base models have <10 usable dense gallery views due absent animation or low alpha. Add two new robust-bound bind angles per model, gallery only; held-out camera families remain untouched. No choice based on identity outputs.",
+  "canonical_ids": [
+    "DA_Kobuko19",
+    "DA_Draven19",
+    "DA_Kennen19",
+    "DA_Ashe19"
+  ],
+  "additional_gallery_angles": [
+    {
+      "pose": "bind",
+      "elevation": 55,
+      "azimuth": 20,
+      "frame": 0
+    },
+    {
+      "pose": "bind",
+      "elevation": 55,
+      "azimuth": 200,
+      "frame": 0
+    }
+  ]
+}

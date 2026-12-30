@@ -1,0 +1,30 @@
+{
+  "all_passed": true,
+  "current_unit_ids": 94,
+  "scenarios": {
+    "conflicting_exact_counts_ignored": 1,
+    "conflicting_visible_name_and_trace": 1,
+    "duplicate_traits_do_not_amplify": 1,
+    "duplicate_visible_name_variant_ambiguity": 1,
+    "hidden_panel_ignored": 150,
+    "incomplete_or_modified_counts_ignored": 300,
+    "noncurrent_visual_id_preserved_but_not_promoted": 1,
+    "patch_unknown_disables_static_resolution": 150,
+    "source_trace_only_never_identity": 150,
+    "synthetic_complete_board_soft_residual": 150,
+    "variable_trait_ignored": 1,
+    "verified_direct_panel_name": 150,
+    "verified_flags_without_provenance_fail_closed": 1
+  },
+  "scope": "Deterministic synthetic evidence-contract tests using factual static patch roster, NOT vision accuracy. Synthetic team counts constructed from known identities and do not verify actual in-client count semantics. Candidate reranking is advisory, not automatic identity.",
+  "synthetic_candidate_coverage_only": {
+    "synthetic_target_combined_top3": 0,
+    "synthetic_target_context_only_top10": 146,
+    "synthetic_target_context_only_top3": 145,
+    "synthetic_target_in_candidate_pool": 146
+  },
+  "synthetic_team_scenarios": 150,
+  "total_assertion_cases": 1057,
+  "trait_catalog_rows": 50,
+  "trusted_visual_identity_assertions": 0
+}

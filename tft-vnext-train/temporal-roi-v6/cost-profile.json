@@ -1,0 +1,43 @@
+{
+  "scope": "prelocalized synthetic crop/hint recognition proxies; ignores decode, visibility, full-board discovery, actual catalog identity and hardware variation",
+  "thread_limit": 1,
+  "unit_slot": {
+    "n": 60,
+    "median_ms": 33.53923450004004,
+    "p95_ms": 57.844061700325256,
+    "weight_sha256": "139fba08a04d422c79a38c59cf0b2ff1773ab5b27120dd0687d5f41f33f08c39",
+    "scope": "160x160 synthetic geometric marker crop candidate localizer, learned gate/body box; no real champion identity"
+  },
+  "item_slot": {
+    "n": 60,
+    "median_ms": 17.97690800003693,
+    "p95_ms": 27.674950150208133,
+    "weight_sha256": "690ed099a54469cd1183cf06f4db86a0bbce4822d3a68d5bd74681001f5f5e5c",
+    "scope": "one generated known geometry hint, learned state candidate; not item catalog identity or full discovery"
+  },
+  "hud": {
+    "p50_ms_three_native_crops": 2.6556685,
+    "p95_ms_three_native_crops": 5.004138149999998,
+    "source_sha256": "a6adb03049c4a568fd1f6ff5a8605b105058a9e8608ec1d0e6c0c1a1da932da2",
+    "per_roi_proxy_ms": 0.8852228333333333,
+    "scope": "existing warmed predecoded native 1920x1080 manual ROI three OCR candidates, two threads, mean allocation not independently measured fields"
+  },
+  "shop_slot": {
+    "proxy_ms": 1.1,
+    "source_sha256": "ba9386063cd3295d39c6b4ac706162f73db877bd59e74709f1be14dd94ca483b",
+    "scope": "existing documented synthetic official-art pre-cropped Set19 retrieval p95 approximately 1.1ms, not actual unit detection"
+  },
+  "alternative_full_discovery": {
+    "item_group_full_frame_p50_ms": 262.2233074998803,
+    "unit_group_full_frame_synthetic_shift_median_ms": 215.367770499995,
+    "scope": "existing candidate full-frame pipelines, cannot divide these into independent slot costs without profiling. Do not treat prelocalized budget as end-to-end."
+  },
+  "cost_ms": {
+    "stage": 0.8852228333333333,
+    "level": 0.8852228333333333,
+    "gold": 0.8852228333333333,
+    "item": 17.97690800003693,
+    "unit": 33.53923450004004,
+    "shop": 1.1
+  }
+}

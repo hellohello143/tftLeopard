@@ -1,0 +1,23 @@
+{
+  "scope": "Predeclared extra low-latency dense reference feature backbone before any dense metric or actual predictions. Identical dense pose/source/OOV cohorts, same logistic/fusion/nearest alternatives, no real screenshot training.",
+  "original_plan_sha256": "ef3b5845bcaa53e3d0f6fb84a3765970742418ba2ac2db8105b89149ba022bc8",
+  "model_source": {
+    "repo": "t9749/mobilenetv3-small-features-onnx",
+    "revision": "044b5f56cbeaad1be711b9b49d8dc6e62ca6a1d6",
+    "source_url": "https://huggingface.co/t9749/mobilenetv3-small-features-onnx/resolve/044b5f56cbeaad1be711b9b49d8dc6e62ca6a1d6/mnv3s_feat_fp16.onnx",
+    "file": "mnv3s_feat_fp16.onnx",
+    "bytes": 3064598,
+    "sha256": "6808afe3c911792569f84cd40e958ab2d2e4f2c87cbd0bbefd0315a410c2ea8e",
+    "license": "Apache-2.0 (both converted model and upstream timm base)",
+    "base_model": "timm/mobilenetv3_small_100.lamb_in1k",
+    "base_revision": "76b303ec28c466e9df37f4745dfb7aef20ab87ae",
+    "model_card": "https://huggingface.co/t9749/mobilenetv3-small-features-onnx",
+    "scope": "Private offline pretrained image embeddings; no derived TFT features publicly distributed."
+  },
+  "variants": [
+    "MobileNetV3 frozen feature nearest",
+    "0.8 MobileNetV3 + 0.2 palette fusion",
+    "private L2 logistic reference classifier"
+  ],
+  "note": "CPU smoke 3.0\u20134.6 ms single image, not validated full actual board throughput."
+}

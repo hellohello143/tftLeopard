@@ -1,0 +1,312 @@
+{
+  "backbone": "mobilenet",
+  "counts": {
+    "fresh_Dec_contextual": 1,
+    "seen_Dec_contextual": 1,
+    "seen_staged": 7
+  },
+  "frozen_dense_aggregate_sha256": "e563a4ba7976730023030ef065cb6634151615b3ceb62eec8485edeb49a7b313",
+  "results": [
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 9.597495199999997,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 1,
+        "top3": 1,
+        "wrong_known_admitted": 0
+      },
+      "mode": "palette",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.94,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 9.597495199999997,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 2,
+        "wrong_known_admitted": 0
+      },
+      "mode": "mobilenet",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.805,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 9.597495199999997,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 1,
+        "top3": 2,
+        "wrong_known_admitted": 0
+      },
+      "mode": "fusion",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.85,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_staged",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 7,
+        "known_exact_recall": 0.0,
+        "known_withheld": 7,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 9.597495199999997,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 1,
+        "top3": 2,
+        "wrong_known_admitted": 0
+      },
+      "mode": "logistic",
+      "source_groups": 6,
+      "threshold_frozen": [
+        0.15,
+        0.005
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.816609,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 1,
+        "wrong_known_admitted": 0
+      },
+      "mode": "palette",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.94,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.816609,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "mobilenet",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.805,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.816609,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 1,
+        "wrong_known_admitted": 0
+      },
+      "mode": "fusion",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.85,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "seen_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.816609,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "logistic",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.15,
+        0.005
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "fresh_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.898501,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "palette",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.94,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "fresh_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.898501,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "mobilenet",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.805,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "fresh_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.898501,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "fusion",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.85,
+        0.025
+      ],
+      "trusted_identity_assignments": 0
+    },
+    {
+      "cohort": "fresh_Dec_contextual",
+      "diagnostic_agreement": {
+        "admission_precision": null,
+        "correct_admitted": 0,
+        "known": 1,
+        "known_exact_recall": 0.0,
+        "known_withheld": 1,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 5.898501,
+        "procedural_oov": 0,
+        "procedural_oov_admitted": 0,
+        "top1": 0,
+        "top3": 0,
+        "wrong_known_admitted": 0
+      },
+      "mode": "logistic",
+      "source_groups": 1,
+      "threshold_frozen": [
+        0.15,
+        0.005
+      ],
+      "trusted_identity_assignments": 0
+    }
+  ],
+  "scope": "Post-freeze visual diagnostics. Staged seven and Dec K\u2019Sante are repeated seen-development only; fresh Dec contextual creator source is distinct but not direct-name or live patch truth. No model tuning or selection from these outputs. No trusted assignment."
+}

@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Offline post-game Set19 candidate evidence",
+  "type":"object",
+  "description":"All observation flags are externally validated claims, not validated by this reranking module. Evidence IDs refer to source-visible reviewed records. Missing/uncertain fields leave identity unknown. No live game inputs.",
+  "properties":{
+    "patch":{"type":"string"},
+    "patch_verified":{"type":"boolean"},
+    "patch_evidence_id":{"type":"string","minLength":1},
+    "visual_candidates":{"type":"array","maxItems":100,"items":{"type":"object","required":["canonical_id"],"properties":{"canonical_id":{"type":"string"},"similarity":{"type":["number","null"]}}}},
+    "unit_panel":{"type":"object","properties":{"visible":{"type":"boolean"},"association_verified":{"type":"boolean"},"association_evidence_id":{"type":"string","minLength":1},"printed_name":{"type":"string"},"printed_name_verified":{"type":"boolean"},"name_evidence_id":{"type":"string","minLength":1},"observed_traits":{"type":"array","items":{"type":"object","properties":{"trait_key":{"type":"string"},"verified":{"type":"boolean"},"source_evidence_id":{"type":"string","minLength":1}}}}}},
+    "shop_bench_trace":{"type":"object","description":"Corroboration only, cannot produce unique body identity.","properties":{"printed_name":{"type":"string"},"printed_name_verified":{"type":"boolean"},"event_continuity_verified":{"type":"boolean"},"body_association_verified":{"type":"boolean"},"trace_evidence_id":{"type":"string","minLength":1}}},
+    "team_trait_counts":{"type":"object","description":"All flags must refer to actually observed evidence with verified distinct-unit count semantics and no modifiers; missing flags disable these soft constraints.","properties":{"visible":{"type":"boolean"},"count_basis_verified":{"enum":["unique_units","unknown"]},"other_units_complete_verified":{"type":"boolean"},"no_trait_modifiers_verified":{"type":"boolean"},"team_context_evidence_id":{"type":"string","minLength":1},"other_verified_canonical_ids":{"type":"array","items":{"type":"string"}},"observations":{"type":"array","items":{"type":"object","properties":{"trait_key":{"type":"string"},"exact_count":{"type":"integer","minimum":0},"verified":{"type":"boolean"},"source_evidence_id":{"type":"string","minLength":1}}}}}}
+  },
+  "additionalProperties":false
+}

@@ -1,0 +1,21 @@
+test_cost_profile (test_roi.Tests.test_cost_profile) ... ok
+test_duplicate_no_double_history (test_roi.Tests.test_duplicate_no_double_history) ... ok
+test_fixed_budget_causal (test_roi.Tests.test_fixed_budget_causal) ... ok
+test_generator_scope_and_source_digest (test_roi.Tests.test_generator_scope_and_source_digest) ... ok
+test_hidden_clears_history_even_unsampled (test_roi.Tests.test_hidden_clears_history_even_unsampled) ... ok
+test_intervals_two_independent_spaced (test_roi.Tests.test_intervals_two_independent_spaced) ... ok
+test_no_forward_values_on_visible_missing (test_roi.Tests.test_no_forward_values_on_visible_missing) ... ok
+test_prefix_feature_invariance (test_roi.Tests.test_prefix_feature_invariance) ... ok
+test_roi_hash_mismatch_rejects (test_roi.Tests.test_roi_hash_mismatch_rejects) ... ok
+test_schedule_does_not_need_gold (test_roi.Tests.test_schedule_does_not_need_gold) ... ok
+test_unsampled_hidden_breaks_interval (test_roi.Tests.test_unsampled_hidden_breaks_interval) ... ok
+test_unsampled_no_value_or_output (test_roi.Tests.test_unsampled_no_value_or_output) ... ok
+test_unselected_roi_mutation_does_not_change_schedule (test_roi.Tests.test_unselected_roi_mutation_does_not_change_schedule) ... ok
+test_frozen_hashes (test_roi_artifacts.ArtifactTests.test_frozen_hashes) ... ok
+test_matched_cost_no_unsafe (test_roi_artifacts.ArtifactTests.test_matched_cost_no_unsafe) ... ok
+test_profile_scope (test_roi_artifacts.ArtifactTests.test_profile_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.336s
+
+OK

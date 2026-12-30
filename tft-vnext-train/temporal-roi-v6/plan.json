@@ -1,0 +1,43 @@
+{
+  "status": "preregistered_generated_roi_budget_only",
+  "cohorts": {
+    "train": {
+      "n": 80,
+      "seed": 810001
+    },
+    "calibration": {
+      "n": 40,
+      "seed": 820001
+    },
+    "mixed_test": {
+      "n": 50,
+      "seed": 830001
+    },
+    "novel_field_dropout": {
+      "n": 45,
+      "seed": 840001
+    }
+  },
+  "source": "300 actual generated 10fps PTS samples per episode with occasional source discontinuities. Three scalar HUD ROIs, five shop slots, three item slots, six placement/bench unit slots; independent field rates and correlated shop/placement changes.",
+  "costs": "frozen local measured crop proxies in cost-profile.json; native three HUD crops divided by3, existing Set19 pre-cropped shop diagnostic p95, generated item single-hint median and unit 160x160 marker crop median. Not real catalog or end-to-end. Full discovery costs separate.",
+  "training": "one portable current candidate classifier fitted on independent generated families sampled with randomized per-ROI attempt frequency .25/.5/.75, prefix-safe only. Calibrate group thresholds 95% and high97.5% on held calibration with minimum100 accepted. If unsupported refuse.",
+  "schedule_baseline": "fixed5 recognizes all currently eligible visible ROIs on actual PTS at >=200ms; its actual current mask-aware cost is deposited at each baseline tick to every alternative scheduler, strict cumulative cap, no borrowing or future cost oracle.",
+  "alternatives": [
+    "static_field_rates",
+    "adaptive_priority"
+  ],
+  "target_ms": {
+    "stage": 500,
+    "level": 500,
+    "gold": 100,
+    "shop": 100,
+    "item": 135,
+    "unit": 250
+  },
+  "adaptive_priority": "same target cadence urgency + observed previous selected score/margin/missing feedback and credible selected delta, bounded retry/backoff, cost-aware ranking; no current expensive candidates or gold before choosing. No cheap scout charge or synthetic threshold fitting on tests.",
+  "event": "ROI state-difference candidates only, two distinct currently selected old/new packet supports separated >=200ms, visible/hard-reset continuity, maximum bracket1800ms; report strict and permissive .45 margin.06 proposal paths separately; zero action-confirmed outputs, no verified claim",
+  "goal": "same/lower modeled recognition cost than current fixed5, compare correct/all dense eligible opportunities, per-group utility and match event precision/recall/latency; no loss of causality, zero unsafe or absent-current emissions; report negative results honestly",
+  "novel_shift": "longer independent field-specific and correlated item/unit/shop detector-outage runs, stronger false-cache/overlays and short scene/POV/phase cuts; no novel test tuning",
+  "holdout_offset": 100,
+  "note": "Holdout generator source indices start at100; contract smoke used index0 outside final tests."
+}

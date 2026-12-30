@@ -1,0 +1,655 @@
+{
+  "assigned_trait_keys": 47,
+  "canonical_units": 94,
+  "official_trait_count": 50,
+  "official_trait_source": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-trait.json",
+  "official_trait_source_sha256": "0f8886fd2209eb1219e67df793f7fcb8fa585b41e8d85433fe2ba6d3ccf3e439",
+  "patch": "19.2",
+  "riot_data_dragon": "16.24.1",
+  "rows": [
+    {
+      "canonically_associated_ids": [
+        "DA_Akali_TrueDamage19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Freestyle",
+      "official_trait_id": "DA_Akali_TrueDamage19_UniqueTrait",
+      "trait_key": "akali_truedamage_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Alistar19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Country",
+      "official_trait_id": "DA_Alistar19_UniqueTrait",
+      "trait_key": "alistar_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Amumu19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Emo",
+      "official_trait_id": "DA_Amumu19_UniqueTrait",
+      "trait_key": "amumu_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Annie19",
+        "DA_Karthus19",
+        "DA_Mel19",
+        "DA_Swain19",
+        "DA_Vladimir19",
+        "DA_Ziggs19",
+        "DA_Zoe19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Arcanist",
+      "official_trait_id": "DA_Arcanist19",
+      "trait_key": "arcanist"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_BaronNashor19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "One Monster Band",
+      "official_trait_id": "DA_BaronNashor19_UniqueTrait",
+      "trait_key": "baronnashor_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Jax19",
+        "DA_KSante19",
+        "DA_Kennen19",
+        "DA_Leona19",
+        "DA_Lillia19",
+        "DA_Nasus19",
+        "DA_Tibbers19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Bodyguard",
+      "official_trait_id": "DA_Bodyguard19",
+      "trait_key": "bodyguard"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_19_Ahri",
+        "DA_Garen19",
+        "DA_Lulu19",
+        "DA_Nidalee19",
+        "DA_Rakan19",
+        "DA_RenataGlasc19",
+        "DA_Syndra19",
+        "DA_Viego19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Choreographer",
+      "official_trait_id": "DA_Choreographer19",
+      "trait_key": "choreographer"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Sona19"
+      ],
+      "context_variable_or_progression": true,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Collab",
+      "official_trait_id": "DA_Collab19",
+      "trait_key": "collab"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Camille19",
+        "DA_Locke19",
+        "DA_Olaf19",
+        "DA_Pyke19",
+        "DA_Swain19",
+        "DA_Varus19",
+        "DA_Vayne19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Rock",
+      "official_trait_id": "DA_DemonVision19",
+      "trait_key": "demonvision"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_DrMundo19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Record Mogul",
+      "official_trait_id": "DA_DrMundo19_UniqueTrait",
+      "trait_key": "drmundo_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Jax19",
+        "DA_Vi19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "EDM",
+      "official_trait_id": "DA_EDM19",
+      "trait_key": "edm"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Ezreal19",
+        "DA_Jhin19",
+        "DA_Lucian19",
+        "DA_Neeko19",
+        "DA_Taliyah19",
+        "DA_Varus19",
+        "DA_Yuumi19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Encore",
+      "official_trait_id": "DA_Encore19",
+      "trait_key": "encore"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Elise19",
+        "DA_Galio19",
+        "DA_Illaoi19",
+        "DA_Kobuko19",
+        "DA_Nunu19",
+        "DA_Renekton19",
+        "DA_Sett19",
+        "DA_Shyvana19",
+        "DA_Swain19",
+        "DA_Thresh19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Frontman",
+      "official_trait_id": "DA_Frontman19",
+      "trait_key": "frontman"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Garen19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Synthwave",
+      "official_trait_id": "DA_Garen19_UniqueTrait",
+      "trait_key": "garen_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Kobuko19",
+        "DA_Lulu19",
+        "DA_Teemo19",
+        "DA_Tristana19",
+        "DA_Ziggs19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Hyperpop",
+      "official_trait_id": "DA_GlitterBomb19",
+      "trait_key": "glitterbomb"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Gwen19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Melodic Heart",
+      "official_trait_id": "DA_Gwen19_UniqueTrait",
+      "trait_key": "gwen_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Alune19",
+        "DA_Aphelios19",
+        "DA_Ezreal19",
+        "DA_KSante19",
+        "DA_Kayn19",
+        "DA_Sett19",
+        "DA_Yone19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Heartsteel",
+      "official_trait_id": "DA_Heartsteel19",
+      "trait_key": "heartsteel"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Janna19",
+        "DA_LeeSin19",
+        "DA_Wukong19",
+        "DA_Xayah19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Gu Feng",
+      "official_trait_id": "DA_Heavenscale19",
+      "trait_key": "heavenscale"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Jinx19",
+        "DA_Lucian19",
+        "DA_MissFortune19",
+        "DA_Senna19",
+        "DA_Tristana19",
+        "DA_Xayah19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Hitmaker",
+      "official_trait_id": "DA_Hitmaker19",
+      "trait_key": "hitmaker"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Braum19",
+        "DA_Draven19",
+        "DA_Illaoi19",
+        "DA_Yuumi19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Illbeats",
+      "official_trait_id": "DA_Illbeats19",
+      "trait_key": "illbeats"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Annie19",
+        "DA_Aurora19",
+        "DA_Briar19",
+        "DA_Elise19",
+        "DA_Gwen19",
+        "DA_Jinx19",
+        "DA_Lux19",
+        "DA_Shyvana19",
+        "DA_Tibbers19",
+        "DA_Yunara19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Ionic Spark",
+      "official_trait_id": "DA_IonicSpark19",
+      "trait_key": "ionicspark"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Janna19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Windblessed",
+      "official_trait_id": "DA_Janna19_UniqueTrait",
+      "trait_key": "janna_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Bard19",
+        "DA_Galio19",
+        "DA_Lucian19",
+        "DA_Smeech19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Jazz",
+      "official_trait_id": "DA_Jazz19",
+      "trait_key": "jazz"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Annie19",
+        "DA_Braum19",
+        "DA_Ekko19",
+        "DA_Gragas19",
+        "DA_Olaf19",
+        "DA_Taric19",
+        "DA_Vi19",
+        "DA_Yorick19",
+        "DA_Zac19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Juggernaut",
+      "official_trait_id": "DA_Juggernaut19",
+      "trait_key": "juggernaut"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_19_Ahri",
+        "DA_AkaliKDA19",
+        "DA_Evelynn19",
+        "DA_Gragas19",
+        "DA_Kaisa19",
+        "DA_Leona19",
+        "DA_Lillia19",
+        "DA_Neeko19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "K/DA",
+      "official_trait_id": "DA_KDA19",
+      "trait_key": "kda"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Malzahar19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Composer",
+      "official_trait_id": "DA_Malzahar19_UniqueTrait",
+      "trait_key": "malzahar_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Alune19",
+        "DA_DrMundo19",
+        "DA_Leona19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Manager",
+      "official_trait_id": "DA_Manager19",
+      "trait_key": "manager"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_MissFortune19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "8-Bit",
+      "official_trait_id": "DA_MissFortune19_UniqueTrait",
+      "trait_key": "missfortune_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Briar19",
+        "DA_Camille19",
+        "DA_Katarina19",
+        "DA_Kayn19",
+        "DA_Smeech19",
+        "DA_Viego19",
+        "DA_Yasuo19",
+        "DA_Yone19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Slayer",
+      "official_trait_id": "DA_Mosher19",
+      "trait_key": "mosher"
+    },
+    {
+      "canonically_associated_ids": [],
+      "context_variable_or_progression": true,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Mystical Instrument",
+      "official_trait_id": "DA_MysticInstrument19",
+      "trait_key": "mysticinstrument"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Nidalee19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Mariachi",
+      "official_trait_id": "DA_Nidalee19_UniqueTrait",
+      "trait_key": "nidalee_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Nunu19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Disco",
+      "official_trait_id": "DA_Nunu19_UniqueTrait",
+      "trait_key": "nunu_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Ashe19",
+        "DA_Graves19",
+        "DA_Renekton19",
+        "DA_Syndra19",
+        "DA_Taliyah19",
+        "DA_Taric19",
+        "DA_Zac19",
+        "DA_Zoe19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Beach Pop",
+      "official_trait_id": "DA_OceanSong19",
+      "trait_key": "oceansong"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Gnar19",
+        "DA_Karthus19",
+        "DA_Kayle19",
+        "DA_Mordekaiser19",
+        "DA_Olaf19",
+        "DA_Viego19",
+        "DA_Yorick19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Pentakill",
+      "official_trait_id": "DA_Pentakill19",
+      "trait_key": "pentakill"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Alune19",
+        "DA_Ekko19",
+        "DA_Janna19",
+        "DA_Lux19",
+        "DA_Malzahar19",
+        "DA_Neeko19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Prodigy",
+      "official_trait_id": "DA_Prodigy19",
+      "trait_key": "prodigy"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Rakan19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Boy Band",
+      "official_trait_id": "DA_Rakan19_UniqueTrait",
+      "trait_key": "rakan_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Rell19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Beat Master",
+      "official_trait_id": "DA_Rell19_UniqueTrait",
+      "trait_key": "rell_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Aurora19",
+        "DA_Evelynn19",
+        "DA_Graves19",
+        "DA_Pyke19",
+        "DA_Qiyana19",
+        "DA_Samira19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Renegade",
+      "official_trait_id": "DA_Renegade19",
+      "trait_key": "renegade"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Mel19",
+        "DA_Rell19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "R&B",
+      "official_trait_id": "DA_RnB19",
+      "trait_key": "rnb"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Seraphine19_Indie"
+      ],
+      "context_variable_or_progression": true,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Indie",
+      "official_trait_id": "DA_Seraphine19_IndieTrait",
+      "trait_key": "seraphine_indietrait"
+    },
+    {
+      "canonically_associated_ids": [],
+      "context_variable_or_progression": true,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Rising Star",
+      "official_trait_id": "DA_Seraphine19_RisingStarTrait",
+      "trait_key": "seraphine_risingstartrait"
+    },
+    {
+      "canonically_associated_ids": [],
+      "context_variable_or_progression": true,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Superstar",
+      "official_trait_id": "DA_Seraphine19_SuperstarTrait",
+      "trait_key": "seraphine_superstartrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Sona19"
+      ],
+      "context_variable_or_progression": true,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Producer",
+      "official_trait_id": "DA_Sona19_UniqueTrait",
+      "trait_key": "sona_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Ashe19",
+        "DA_Bard19",
+        "DA_Jax19",
+        "DA_Kayle19",
+        "DA_Locke19",
+        "DA_Yunara19",
+        "DA_Zeri19",
+        "DA_Ziggs19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Swiftstriker",
+      "official_trait_id": "DA_Swiftstriker19",
+      "trait_key": "swiftstriker"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Teemo19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Hype Man",
+      "official_trait_id": "DA_Teemo19_UniqueTrait",
+      "trait_key": "teemo_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Draven19",
+        "DA_Gnar19",
+        "DA_Kaisa19",
+        "DA_Samira19",
+        "DA_TwistedFate19",
+        "DA_Vayne19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Trickshot",
+      "official_trait_id": "DA_Trickshot19",
+      "trait_key": "trickshot"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Akali_TrueDamage19",
+        "DA_Ekko19",
+        "DA_Kennen19",
+        "DA_Qiyana19",
+        "DA_Senna19",
+        "DA_Yasuo19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "True Damage",
+      "official_trait_id": "DA_TrueDamage19",
+      "trait_key": "truedamage"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_TwistedFate19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Tango",
+      "official_trait_id": "DA_TwistedFate19_UniqueTrait",
+      "trait_key": "twistedfate_uniquetrait"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Jhin19",
+        "DA_Katarina19",
+        "DA_Nasus19",
+        "DA_RenataGlasc19",
+        "DA_Samira19",
+        "DA_Thresh19",
+        "DA_Vladimir19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Classical",
+      "official_trait_id": "DA_Virtuosos19",
+      "trait_key": "virtuosos"
+    },
+    {
+      "canonically_associated_ids": [
+        "DA_Zeri19"
+      ],
+      "context_variable_or_progression": false,
+      "count_semantics": "not_verified_by_this_catalog; caller must establish exact unit-count evidence, not breakpoint/stars",
+      "display_name_en_US": "Goth",
+      "official_trait_id": "DA_Zeri19_UniqueTrait",
+      "trait_key": "zeri_uniquetrait"
+    }
+  ],
+  "scope": "Factual static membership and localized trait names only; no hidden trait state, emblems, augments or game observations inferred. Dynamic Collab/progression and producer forms may change traits.",
+  "unit_trait_mapping_source": {
+    "sha256": "aeede087ddc58e9fe2ebf6162a0cbd36fdc39d7416f6ae0e253c89d524dd006b",
+    "url": "https://static.communitydragon.org/tft/19.2/cdragon/champions/en_us.json"
+  }
+}
