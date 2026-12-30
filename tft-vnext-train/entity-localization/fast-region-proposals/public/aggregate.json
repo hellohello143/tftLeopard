@@ -1,0 +1,139 @@
+{
+  "protocol": "Frozen algorithm, no fitted parameters, source-hash checked; 24 standalone body proposals per image, and union with prior marker. IoU >= .5 one-to-one. Runtime measured separately for each arm, includes image decode, RGB preprocessing, and proposals only; no identity scoring. Three source cohorts are not pooled. Disjoint stills, not guaranteed independent captures; no locked Penguin sources accessed. Incomplete manual agent references: unmatched is not necessarily false positive. No identity, occupancy, cell, item facts or training on these images.",
+  "source_sha256": "72f1f8b7ca9afeddb25158bde7d3eb0076fdd8b219a6d4c73b529e61ea0d1342",
+  "repeat": 3,
+  "results": {
+    "development_full": {
+      "prior_marker": {
+        "refs": 221,
+        "proposals": 155,
+        "matches": 30,
+        "frames": 18,
+        "misses": 191,
+        "unmatched": 125,
+        "precision_relative_to_reference": 0.1935483870967742,
+        "recall_relative_to_reference": 0.13574660633484162,
+        "f1_relative_to_reference": 0.1595744680851064,
+        "warmed_calls": 54,
+        "p50_ms": 143.00085399997897,
+        "p95_ms": 225.60915799999748
+      },
+      "fast24": {
+        "refs": 221,
+        "proposals": 432,
+        "matches": 35,
+        "frames": 18,
+        "misses": 186,
+        "unmatched": 397,
+        "precision_relative_to_reference": 0.08101851851851852,
+        "recall_relative_to_reference": 0.1583710407239819,
+        "f1_relative_to_reference": 0.10719754977029096,
+        "warmed_calls": 54,
+        "p50_ms": 38.56254900006206,
+        "p95_ms": 85.99732599998333
+      },
+      "union": {
+        "refs": 221,
+        "proposals": 537,
+        "matches": 49,
+        "frames": 18,
+        "misses": 172,
+        "unmatched": 488,
+        "precision_relative_to_reference": 0.09124767225325885,
+        "recall_relative_to_reference": 0.22171945701357465,
+        "f1_relative_to_reference": 0.12928759894459102,
+        "warmed_calls": 54,
+        "p50_ms": 177.27383399994778,
+        "p95_ms": 294.1671429999815
+      }
+    },
+    "penguin_dev_geometry_only": {
+      "prior_marker": {
+        "refs": 55,
+        "proposals": 38,
+        "matches": 12,
+        "frames": 5,
+        "misses": 43,
+        "unmatched": 26,
+        "precision_relative_to_reference": 0.3157894736842105,
+        "recall_relative_to_reference": 0.21818181818181817,
+        "f1_relative_to_reference": 0.25806451612903225,
+        "warmed_calls": 15,
+        "p50_ms": 63.57400100000632,
+        "p95_ms": 90.46221699998114
+      },
+      "fast24": {
+        "refs": 55,
+        "proposals": 120,
+        "matches": 7,
+        "frames": 5,
+        "misses": 48,
+        "unmatched": 113,
+        "precision_relative_to_reference": 0.058333333333333334,
+        "recall_relative_to_reference": 0.12727272727272726,
+        "f1_relative_to_reference": 0.08,
+        "warmed_calls": 15,
+        "p50_ms": 37.38022599998203,
+        "p95_ms": 56.31075600001623
+      },
+      "union": {
+        "refs": 55,
+        "proposals": 153,
+        "matches": 15,
+        "frames": 5,
+        "misses": 40,
+        "unmatched": 138,
+        "precision_relative_to_reference": 0.09803921568627451,
+        "recall_relative_to_reference": 0.2727272727272727,
+        "f1_relative_to_reference": 0.14423076923076922,
+        "warmed_calls": 15,
+        "p50_ms": 98.16926400003467,
+        "p95_ms": 175.30499800000143
+      }
+    },
+    "ggfactory_context_crops": {
+      "prior_marker": {
+        "refs": 19,
+        "proposals": 14,
+        "matches": 11,
+        "frames": 4,
+        "misses": 8,
+        "unmatched": 3,
+        "precision_relative_to_reference": 0.7857142857142857,
+        "recall_relative_to_reference": 0.5789473684210527,
+        "f1_relative_to_reference": 0.6666666666666666,
+        "warmed_calls": 12,
+        "p50_ms": 216.5048649999335,
+        "p95_ms": 252.67970499999137
+      },
+      "fast24": {
+        "refs": 19,
+        "proposals": 96,
+        "matches": 4,
+        "frames": 4,
+        "misses": 15,
+        "unmatched": 92,
+        "precision_relative_to_reference": 0.041666666666666664,
+        "recall_relative_to_reference": 0.21052631578947367,
+        "f1_relative_to_reference": 0.06956521739130435,
+        "warmed_calls": 12,
+        "p50_ms": 51.48223100002269,
+        "p95_ms": 54.47788000003584
+      },
+      "union": {
+        "refs": 19,
+        "proposals": 105,
+        "matches": 11,
+        "frames": 4,
+        "misses": 8,
+        "unmatched": 94,
+        "precision_relative_to_reference": 0.10476190476190476,
+        "recall_relative_to_reference": 0.5789473684210527,
+        "f1_relative_to_reference": 0.1774193548387097,
+        "warmed_calls": 12,
+        "p50_ms": 234.9150270000564,
+        "p95_ms": 276.4906009999777
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "Five previously seen 1000x525 rendered development derivatives from one creator-group. Same-source development only; 12 holdout screenshots unrun. No hidden targets in this suite; no independent generalization, gate or native performance claim.",
+  "domain": "creator source reports Set19 patch 19.1c; raster derivatives, not verified native captured frames",
+  "source_count": 5,
+  "readable_fields": 15,
+  "prediction_code_sha256": "33182fdb0bad31a03a4ca42ebd6e9f9c8a202212acfe0a2561adc132905670e7",
+  "dev_source_manifest_sha256": "5af111851847502e5d8ca6811904b37d673931d49b0bbbb1b4074fb7c43fc60e",
+  "policy": "R2 reviewed on this development set. A level confirmation window expands on right (next digit direction) but not toward HUD icon. Two complete-token spatial readings required. Shop panel evidence gates numeric fields independently of digits. Preserves abstention. No timing-based gate changes.",
+  "metrics": {
+    "frozen_r1": {
+      "phase.round_raw": {
+        "readable": 5,
+        "correct": 5
+      },
+      "lobby.level": {
+        "readable": 5,
+        "withheld": 5
+      },
+      "economy.gold": {
+        "readable": 5,
+        "correct": 4,
+        "withheld": 1
+      }
+    },
+    "candidate_r2": {
+      "phase.round_raw": {
+        "readable": 5,
+        "correct": 5
+      },
+      "lobby.level": {
+        "readable": 5,
+        "correct": 4,
+        "withheld": 1
+      },
+      "economy.gold": {
+        "readable": 5,
+        "correct": 4,
+        "withheld": 1
+      }
+    }
+  },
+  "timing_ms": {
+    "frozen_r1": {
+      "samples": 40,
+      "p50": 106.412,
+      "p95": 121.043,
+      "max": 130.408
+    },
+    "candidate_r2": {
+      "samples": 40,
+      "p50": 81.565,
+      "p95": 95.19,
+      "max": 112.586
+    }
+  },
+  "timing_scope": "40 warm full-frame calls per model; two branches alternated by frame and cycle, decoded in-memory, 5 development images; not 40 independent images or a live-throughput measurement"
+}

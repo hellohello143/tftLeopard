@@ -1,0 +1,98 @@
+{
+  "cohorts": {
+    "december_context": {
+      "frozen_logistic": {
+        "count": 2,
+        "mean_reciprocal_rank": 0.029201817001946788,
+        "top1": 0,
+        "top10": 0,
+        "top3": 0
+      },
+      "render_discriminant": {
+        "count": 2,
+        "mean_reciprocal_rank": 0.025617977528089888,
+        "top1": 0,
+        "top10": 0,
+        "top3": 0
+      },
+      "scope": "Two separate contextual bodies, not on-screen confirmed identities."
+    },
+    "december_named_card": {
+      "frozen_logistic": {
+        "count": 1,
+        "mean_reciprocal_rank": 1.0,
+        "top1": 1,
+        "top10": 1,
+        "top3": 1
+      },
+      "render_discriminant": {
+        "count": 1,
+        "mean_reciprocal_rank": 1.0,
+        "top1": 1,
+        "top10": 1,
+        "top3": 1
+      },
+      "scope": "One previously reviewed dev board body, associated selected printed card; cross-patch 19.1c vs 19.2."
+    },
+    "heldout_normal": {
+      "frozen_logistic": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.8760709501172094,
+        "top1": 252,
+        "top10": 301,
+        "top3": 286
+      },
+      "render_discriminant": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.9523767446097543,
+        "top1": 287,
+        "top10": 307,
+        "top3": 300
+      },
+      "scope": "Known render labels only; no OOV decisions."
+    },
+    "heldout_stress": {
+      "frozen_logistic": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.5805737029644966,
+        "top1": 142,
+        "top10": 246,
+        "top3": 201
+      },
+      "render_discriminant": {
+        "count": 309,
+        "mean_reciprocal_rank": 0.6231956590827266,
+        "top1": 158,
+        "top10": 261,
+        "top3": 212
+      },
+      "scope": "Known render labels only; no OOV decisions."
+    },
+    "staged_body": {
+      "frozen_logistic": {
+        "count": 7,
+        "mean_reciprocal_rank": 0.8571428571428571,
+        "top1": 5,
+        "top10": 7,
+        "top3": 7
+      },
+      "render_discriminant": {
+        "count": 7,
+        "mean_reciprocal_rank": 0.38061751461147836,
+        "top1": 2,
+        "top10": 4,
+        "top3": 3
+      },
+      "scope": "Seven previous diagnostic boxes, including staged focal-source identifications."
+    }
+  },
+  "experiment": "render-only DINO within-class shrinkage discriminant vs frozen DINO logistic; rank-only",
+  "fitted_covariance_shrinkage": 0.07791006954785967,
+  "gallery_size": 1042,
+  "logistic_weight_sha256": "6dd30a78920b6a7011c502eb3adb2febcb4932bb446f5ddb75842540899a26f5",
+  "n_classes": 94,
+  "private_gameplay_training_rows": 0,
+  "reference_feature_sha256": "33ce8c8f6c239dcd9caa005c699405fda9549e947d6276c41e55b2fd71c05d18",
+  "scope": "Generated heldout poses share mesh identifiers with gallery. Real crops are already-seen diagnostics, not independent test data. Source-context examples separate from named board evidence. No threshold, posterior or real acceptance. No locked holdout input. No private weights, source rows or media exported.",
+  "trusted_machine_identities": 0
+}

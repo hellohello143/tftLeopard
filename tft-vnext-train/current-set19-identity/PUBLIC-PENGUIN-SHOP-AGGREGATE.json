@@ -1,0 +1,40 @@
+{
+  "private_manifest_sha256": "44d5b7921685cdcd43a40fd7e279d6aa0de958f461409c996b9c17af0c26ea6c",
+  "results": {
+    "correct_admitted": 6,
+    "known": 17,
+    "known_coverage": 0.35294117647058826,
+    "known_exact_recall": 0.35294117647058826,
+    "p50_ms": 0.563912,
+    "p95_ms": 1.0756363,
+    "per_kind": {
+      "card_art": {
+        "correct": 6,
+        "known": 17,
+        "top1": 17,
+        "top3": 17,
+        "withheld": 11,
+        "wrong": 0
+      },
+      "empty_art": {
+        "false_admit": 0,
+        "unknown": 3
+      }
+    },
+    "precision_all_admits": 1.0,
+    "top1": 17,
+    "top3": 17,
+    "unknown": 3,
+    "unknown_false_admitted": 0,
+    "withheld_known": 11,
+    "wrong_admitted": 0
+  },
+  "scope": "Four development frames of one creator-reported Dec 12 19.1c match, derivative static screenshots vs 19.2 catalog. Source-bound pre-reviewed art crop and printed-name truth. Score excludes image decoding, finding rectangles and OCR. Not board-body identity, not full-frame, not independent matches. No later heldout game used or thresholds tuned. Private images and individual predictions not exported.",
+  "source_groups": 1,
+  "source_images": 4,
+  "threshold": {
+    "margin": 0.095,
+    "score": 0.79
+  },
+  "unique_named_ids": 16
+}

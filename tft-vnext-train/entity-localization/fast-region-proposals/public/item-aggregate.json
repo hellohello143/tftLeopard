@@ -1,0 +1,40 @@
+{
+  "scope": "Development-only, incomplete reviewed item-like region geometry, no identity/holder/occupancy; no fitting to source images. Each item region gets at most one match, IoU >= .5. Full source decode and proposal-only time. Do not conflate unmatched with confirmed false positives or item-like boxes with equipped items.",
+  "source_sha256": "bd3e68035d8008ee863839713b7e94e7dfb912f880de28874040ed2ac359f0e1",
+  "source_count": 18,
+  "warm_repeats": 3,
+  "p50_ms": 120.302909,
+  "p95_ms": 168.422925,
+  "caps": {
+    "16": {
+      "matches": 16,
+      "proposals": 288,
+      "refs": 167,
+      "misses": 151,
+      "unmatched": 272,
+      "label_relative_precision": 0.05555555555555555,
+      "label_relative_recall": 0.09580838323353294,
+      "label_relative_f1": 0.07032967032967033
+    },
+    "32": {
+      "matches": 21,
+      "proposals": 576,
+      "refs": 167,
+      "misses": 146,
+      "unmatched": 555,
+      "label_relative_precision": 0.036458333333333336,
+      "label_relative_recall": 0.12574850299401197,
+      "label_relative_f1": 0.05652759084791386
+    },
+    "64": {
+      "matches": 34,
+      "proposals": 1152,
+      "refs": 167,
+      "misses": 133,
+      "unmatched": 1118,
+      "label_relative_precision": 0.029513888888888888,
+      "label_relative_recall": 0.20359281437125748,
+      "label_relative_f1": 0.05155420773313116
+    }
+  }
+}

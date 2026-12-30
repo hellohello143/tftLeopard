@@ -1,0 +1,26 @@
+{
+  "scope": "Five source-bound development stills, separate generated image variants share underlying frames. Correlated diagnostics only; not real hidden examples or independent accuracy.",
+  "model_sha256": "33182fdb0bad31a03a4ca42ebd6e9f9c8a202212acfe0a2561adc132905670e7",
+  "results": {
+    "unaltered": {
+      "correct": 13,
+      "abstain": 2
+    },
+    "jpeg_q55": {
+      "abstain": 5,
+      "correct": 10
+    },
+    "brightness_80pct": {
+      "correct": 10,
+      "abstain": 5
+    },
+    "mild_blur_0p5px": {
+      "correct": 13,
+      "abstain": 2
+    },
+    "field_erasure_generated_control": {
+      "withheld": 15
+    },
+    "unsupported_size_frames_withheld": 5
+  }
+}
