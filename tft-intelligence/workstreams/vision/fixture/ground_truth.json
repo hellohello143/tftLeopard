@@ -1,0 +1,44 @@
+[
+  {
+    "elapsed_us": 0,
+    "counter_text": "42",
+    "shape_id": "shape_triangle",
+    "view": "synthetic_test_panel"
+  },
+  {
+    "elapsed_us": 120000,
+    "counter_text": "42",
+    "shape_id": "shape_triangle",
+    "view": "synthetic_test_panel"
+  },
+  {
+    "elapsed_us": 400000,
+    "counter_text": null,
+    "shape_id": null,
+    "view": "unknown"
+  },
+  {
+    "elapsed_us": 600000,
+    "counter_text": null,
+    "shape_id": null,
+    "view": "unknown"
+  },
+  {
+    "elapsed_us": 760000,
+    "counter_text": null,
+    "shape_id": "shape_square",
+    "view": "synthetic_test_panel"
+  },
+  {
+    "elapsed_us": 1160000,
+    "counter_text": "57",
+    "shape_id": "shape_square",
+    "view": "synthetic_test_panel"
+  },
+  {
+    "elapsed_us": 1360000,
+    "counter_text": "57",
+    "shape_id": "shape_square",
+    "view": "synthetic_test_panel"
+  }
+]

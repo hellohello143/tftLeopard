@@ -1,0 +1,384 @@
+{
+  "format": "tft-eval/1",
+  "origin": "synthetic",
+  "notice": "Hand-authored regression cases; NOT model outputs, player data, gameplay, or ground-truth performance.",
+  "units": [
+    {
+      "id": "syn:hud",
+      "group": "synthetic-match-A",
+      "source_family": "synthetic-upload-A",
+      "content_cluster": "synthetic-cluster-A",
+      "split": "dev",
+      "task": "ocr",
+      "gold": "42",
+      "prediction": "42",
+      "visibility": "observable",
+      "strata": {
+        "pov": "player",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "syn:round",
+      "group": "synthetic-match-B",
+      "source_family": "synthetic-upload-B",
+      "content_cluster": "synthetic-cluster-B",
+      "split": "test",
+      "task": "ocr",
+      "gold": "3-2",
+      "prediction": "3-7",
+      "visibility": "observable",
+      "strata": {
+        "pov": "broadcast",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      },
+      "confidence": 0.72
+    },
+    {
+      "id": "syn:gold",
+      "group": "synthetic-match-C",
+      "source_family": "synthetic-upload-C",
+      "content_cluster": "synthetic-cluster-C",
+      "split": "holdout",
+      "task": "ocr",
+      "gold": "18",
+      "prediction": null,
+      "visibility": "observable",
+      "strata": {
+        "pov": "spectator",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:blur",
+      "group": "synthetic-match-A",
+      "source_family": "synthetic-upload-A",
+      "content_cluster": "synthetic-cluster-A",
+      "split": "dev",
+      "task": "ocr",
+      "gold": null,
+      "prediction": null,
+      "visibility": "unreadable",
+      "strata": {
+        "pov": "player",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:fakegold",
+      "group": "synthetic-match-B",
+      "source_family": "synthetic-upload-B",
+      "content_cluster": "synthetic-cluster-B",
+      "split": "test",
+      "task": "ocr",
+      "gold": null,
+      "prediction": "32",
+      "visibility": "off_screen",
+      "strata": {
+        "pov": "broadcast",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "syn:box",
+      "group": "synthetic-match-A",
+      "source_family": "synthetic-upload-A",
+      "content_cluster": "synthetic-cluster-A",
+      "split": "dev",
+      "task": "detection",
+      "gold": [
+        {
+          "label": "component",
+          "box": [
+            0.1,
+            0.1,
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "label": "artifact",
+          "box": [
+            0.4,
+            0.4,
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "prediction": [
+        {
+          "label": "component",
+          "box": [
+            0.1,
+            0.1,
+            0.2,
+            0.2
+          ],
+          "score": 0.99
+        },
+        {
+          "label": "component",
+          "box": [
+            0.1,
+            0.1,
+            0.2,
+            0.2
+          ],
+          "score": 0.92
+        },
+        {
+          "label": "wrong_tier",
+          "box": [
+            0.4,
+            0.4,
+            0.5,
+            0.5
+          ],
+          "score": 0.85
+        }
+      ],
+      "visibility": "observable",
+      "strata": {
+        "pov": "player",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:box2",
+      "group": "synthetic-match-C",
+      "source_family": "synthetic-upload-C",
+      "content_cluster": "synthetic-cluster-C",
+      "split": "holdout",
+      "task": "detection",
+      "gold": [],
+      "prediction": [
+        {
+          "label": "artifact",
+          "box": [
+            0.4,
+            0.4,
+            0.5,
+            0.5
+          ],
+          "score": 0.2
+        }
+      ],
+      "visibility": "observable",
+      "strata": {
+        "pov": "spectator",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:box3",
+      "group": "synthetic-match-B",
+      "source_family": "synthetic-upload-B",
+      "content_cluster": "synthetic-cluster-B",
+      "split": "test",
+      "task": "detection",
+      "gold": null,
+      "prediction": [
+        {
+          "label": "artifact",
+          "box": [
+            0.4,
+            0.4,
+            0.5,
+            0.5
+          ],
+          "score": 0.9
+        }
+      ],
+      "visibility": "occluded",
+      "strata": {
+        "pov": "broadcast",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:evt",
+      "group": "synthetic-match-A",
+      "source_family": "synthetic-upload-A",
+      "content_cluster": "synthetic-cluster-A",
+      "split": "dev",
+      "task": "event",
+      "gold": [
+        {
+          "label": "equip",
+          "subject": "syn:u1",
+          "time_ms": 1000
+        },
+        {
+          "label": "unequip",
+          "subject": "syn:u1",
+          "time_ms": 2000
+        }
+      ],
+      "prediction": [
+        {
+          "label": "equip",
+          "subject": "syn:u1",
+          "time_ms": 1200,
+          "score": 0.99
+        },
+        {
+          "label": "equip",
+          "subject": "syn:u1",
+          "time_ms": 1050,
+          "score": 0.9
+        },
+        {
+          "label": "unequip",
+          "subject": "syn:u1",
+          "time_ms": 2700,
+          "score": 0.9
+        }
+      ],
+      "visibility": "observable",
+      "strata": {
+        "pov": "player",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:evt2",
+      "group": "synthetic-match-B",
+      "source_family": "synthetic-upload-B",
+      "content_cluster": "synthetic-cluster-B",
+      "split": "test",
+      "task": "event",
+      "gold": [
+        {
+          "label": "equip",
+          "subject": "syn:u2",
+          "time_ms": 1000
+        }
+      ],
+      "prediction": [
+        {
+          "label": "equip",
+          "subject": "syn:u1",
+          "time_ms": 1000,
+          "score": 0.99
+        }
+      ],
+      "visibility": "observable",
+      "strata": {
+        "pov": "broadcast",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:evt3",
+      "group": "synthetic-match-C",
+      "source_family": "synthetic-upload-C",
+      "content_cluster": "synthetic-cluster-C",
+      "split": "holdout",
+      "task": "event",
+      "gold": null,
+      "prediction": [],
+      "visibility": "ambiguous",
+      "strata": {
+        "pov": "spectator",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:a1",
+      "group": "synthetic-match-A",
+      "source_family": "synthetic-upload-A",
+      "content_cluster": "synthetic-cluster-A",
+      "split": "dev",
+      "task": "answer",
+      "gold": "syn:component_a",
+      "prediction": "syn:component_a",
+      "visibility": "observable",
+      "strata": {
+        "pov": "player",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "syn:a2",
+      "group": "synthetic-match-B",
+      "source_family": "synthetic-upload-B",
+      "content_cluster": "synthetic-cluster-B",
+      "split": "test",
+      "task": "answer",
+      "gold": "syn:special_b",
+      "prediction": "syn:base_b",
+      "visibility": "observable",
+      "strata": {
+        "pov": "broadcast",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "syn:a3",
+      "group": "synthetic-match-C",
+      "source_family": "synthetic-upload-C",
+      "content_cluster": "synthetic-cluster-C",
+      "split": "holdout",
+      "task": "answer",
+      "gold": "syn:base_c",
+      "prediction": null,
+      "visibility": "observable",
+      "strata": {
+        "pov": "spectator",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:a4",
+      "group": "synthetic-match-B",
+      "source_family": "synthetic-upload-B",
+      "content_cluster": "synthetic-cluster-B",
+      "split": "test",
+      "task": "answer",
+      "gold": null,
+      "prediction": null,
+      "visibility": "not_applicable",
+      "strata": {
+        "pov": "broadcast",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      }
+    },
+    {
+      "id": "syn:a5",
+      "group": "synthetic-match-C",
+      "source_family": "synthetic-upload-C",
+      "content_cluster": "synthetic-cluster-C",
+      "split": "holdout",
+      "task": "answer",
+      "gold": null,
+      "prediction": "syn:made_up",
+      "visibility": "ambiguous",
+      "strata": {
+        "pov": "spectator",
+        "patch": "SYNTHETIC",
+        "language": "en"
+      },
+      "confidence": 0.9
+    }
+  ]
+}

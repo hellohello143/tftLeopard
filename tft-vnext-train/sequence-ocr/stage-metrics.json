@@ -1,0 +1,171 @@
+{
+  "kind": "stage",
+  "counts": {
+    "train": 38000,
+    "monitor": 2000,
+    "calibration": 5000,
+    "test_heldout_font": 5000
+  },
+  "seeds": {
+    "train": 63041,
+    "monitor": 71209,
+    "calibration": 86659,
+    "test_heldout_font": 95617,
+    "weight_init": 50113
+  },
+  "epochs": 28,
+  "temperature": 1.2627848049372226,
+  "threshold_selection": {
+    "threshold": 0.2,
+    "cal_accepted": 4186,
+    "cal_errors": 64,
+    "nominal_unadjusted_upper_error": 0.018792464494974844
+  },
+  "threshold_scope": "synthetic only; product of slot probabilities is an unvalidated exact-string score, not actual TFT probability",
+  "calibration": {
+    "samples": 5000,
+    "visible": 4199,
+    "negative": 801,
+    "abstained_visible": 15,
+    "abstained_negative": 799,
+    "accepted_correct": 4122,
+    "accepted_wrong": 62,
+    "false_assertion_negative": 2,
+    "accepted": 4186,
+    "precision": 0.9847109412326803,
+    "visible_correct_coverage": 0.9816623005477495
+  },
+  "heldout_font_test": {
+    "samples": 5000,
+    "visible": 4179,
+    "negative": 821,
+    "abstained_visible": 21,
+    "abstained_negative": 817,
+    "accepted_correct": 4086,
+    "accepted_wrong": 72,
+    "false_assertion_negative": 4,
+    "accepted": 4162,
+    "precision": 0.9817395482940894,
+    "visible_correct_coverage": 0.9777458722182341
+  },
+  "heldout_risk_coverage": [
+    {
+      "threshold": 0.2,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 21,
+      "abstained_negative": 817,
+      "accepted_correct": 4086,
+      "accepted_wrong": 72,
+      "false_assertion_negative": 4,
+      "accepted": 4162,
+      "precision": 0.9817395482940894,
+      "visible_correct_coverage": 0.9777458722182341
+    },
+    {
+      "threshold": 0.5,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 86,
+      "abstained_negative": 821,
+      "accepted_correct": 4068,
+      "accepted_wrong": 25,
+      "false_assertion_negative": 0,
+      "accepted": 4093,
+      "precision": 0.9938920107500611,
+      "visible_correct_coverage": 0.9734386216798278
+    },
+    {
+      "threshold": 0.7,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 134,
+      "abstained_negative": 821,
+      "accepted_correct": 4034,
+      "accepted_wrong": 11,
+      "false_assertion_negative": 0,
+      "accepted": 4045,
+      "precision": 0.9972805933250927,
+      "visible_correct_coverage": 0.9653027039961714
+    },
+    {
+      "threshold": 0.9,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 228,
+      "abstained_negative": 821,
+      "accepted_correct": 3949,
+      "accepted_wrong": 2,
+      "false_assertion_negative": 0,
+      "accepted": 3951,
+      "precision": 0.9994937990382182,
+      "visible_correct_coverage": 0.9449629097870303
+    },
+    {
+      "threshold": 0.95,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 298,
+      "abstained_negative": 821,
+      "accepted_correct": 3880,
+      "accepted_wrong": 1,
+      "false_assertion_negative": 0,
+      "accepted": 3881,
+      "precision": 0.999742334449884,
+      "visible_correct_coverage": 0.9284517827231396
+    },
+    {
+      "threshold": 0.98,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 421,
+      "abstained_negative": 821,
+      "accepted_correct": 3758,
+      "accepted_wrong": 0,
+      "false_assertion_negative": 0,
+      "accepted": 3758,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.8992581957406078
+    },
+    {
+      "threshold": 0.99,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 534,
+      "abstained_negative": 821,
+      "accepted_correct": 3645,
+      "accepted_wrong": 0,
+      "false_assertion_negative": 0,
+      "accepted": 3645,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.8722182340272793
+    },
+    {
+      "threshold": 0.2,
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 21,
+      "abstained_negative": 817,
+      "accepted_correct": 4086,
+      "accepted_wrong": 72,
+      "false_assertion_negative": 4,
+      "accepted": 4162,
+      "precision": 0.9817395482940894,
+      "visible_correct_coverage": 0.9777458722182341
+    }
+  ],
+  "software": {
+    "Python": "3.12.16",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5"
+  },
+  "elapsed_seconds": 78.15224804799999
+}

@@ -1,0 +1,148 @@
+[
+  {
+    "task_id": "economy_before_roll",
+    "question": "What could the player afford immediately before the first roll on this stage?",
+    "feature_catalog_ids": [
+      "economy.gold",
+      "economy.reroll_price",
+      "economy.free_rerolls",
+      "shop.displayed_cost",
+      "shop.slot_occupied",
+      "phase.stage_idx",
+      "phase.round_in_stage"
+    ],
+    "label_catalog_ids": [
+      "action.verb",
+      "action.earliest_latest_ms"
+    ],
+    "guard": "At last frame strictly before action window; owner HUD only. Require visibility of all compared slots. Unsupported free-vs-paid status stays unknown.",
+    "output": "State displayed cash and observed offers; do not claim player's intent or optimal move."
+  },
+  {
+    "task_id": "item_from_origin",
+    "question": "How did this carry obtain its second completed item?",
+    "feature_catalog_ids": [
+      "item_view.instance_id",
+      "item_view.holder_unit_id",
+      "item_view.catalog_id",
+      "item_view.component_input_ids",
+      "item_view.lifecycle_event",
+      "draftloot.receipt_event_id",
+      "unit.item_track_ids"
+    ],
+    "label_catalog_ids": [
+      "action.verb",
+      "action.operand_ids"
+    ],
+    "guard": "Trace item instance through acquisition, equip and crafting; restrict to continuous admissible segments. Two matching final items are not proof of a craft.",
+    "output": "Show evidence for each edge. If only final inventory is visible, report held item and unresolved origin."
+  },
+  {
+    "task_id": "carry_reposition",
+    "question": "Which observed move changed the carry's distance to the frontline?",
+    "feature_catalog_ids": [
+      "board.geometry_id",
+      "board.orientation",
+      "unit.track_id",
+      "unit.hex_row",
+      "unit.hex_col",
+      "board.phase_scoped",
+      "features.pairwise_hex_distances"
+    ],
+    "label_catalog_ids": [
+      "action.from_ref",
+      "action.to_ref",
+      "action.status"
+    ],
+    "guard": "Same owner-relative geometry and track; use last precombat positions, exclude autonomous combat motion and home/away camera mirroring.",
+    "output": "Give before and after cells, timestamps, hex-distance and coverage. Do not infer a positioning win or combat causality."
+  },
+  {
+    "task_id": "choice_revisions",
+    "question": "Which options were available before the player selected an augment?",
+    "feature_catalog_ids": [
+      "choices.offer_set_id",
+      "choices.offer_revision",
+      "choices.option_slot",
+      "choices.option_entity_id",
+      "choices.rerolls_left",
+      "choices.option_group_id"
+    ],
+    "label_catalog_ids": [
+      "choices.selected_option_id",
+      "action.earliest_latest_ms"
+    ],
+    "guard": "Order by observed revision, not screen-reading order; latest offer only where continuity supports it. Require same player.",
+    "output": "List visible options per revision separately, leave unreadable slots unknown; don't rank augments by outcome."
+  },
+  {
+    "task_id": "gold_at_elimination",
+    "question": "Does the final API record agree with the last visible gold counter?",
+    "feature_catalog_ids": [
+      "economy.gold",
+      "lobby.alive",
+      "capture.source_id",
+      "evidence.subject_id"
+    ],
+    "label_catalog_ids": [
+      "summary.gold_left",
+      "summary.time_eliminated_s",
+      "summary.match_id"
+    ],
+    "guard": "Postgame QA only; match linkage verified; align clocks with uncertainty. Never assume last visible frame precedes a gap-free elimination.",
+    "output": "Report value pair, observation gap and plausible unobserved interval; discrepancy is not automatically extractor error."
+  },
+  {
+    "task_id": "scouting_visibility",
+    "question": "What was the last verifiable position of the opponent’s frontliner?",
+    "feature_catalog_ids": [
+      "lobby.pov_owner_id",
+      "lobby.viewed_board_owner_id",
+      "board.owner_slot_id",
+      "board.orientation",
+      "unit.track_id",
+      "unit.hex_row",
+      "unit.hex_col",
+      "features.last_seen_age_ms"
+    ],
+    "label_catalog_ids": [],
+    "guard": "Completed-game review of owner's recorded POV only. A caster camera or alternate POV is not evidence the player saw it.",
+    "output": "Report when/where it was last seen and age. Never say this is current after a camera cut."
+  },
+  {
+    "task_id": "shop_gaps",
+    "question": "Was a champion purchase directly observed between two shop revisions?",
+    "feature_catalog_ids": [
+      "shop.revision_id",
+      "shop.slot_index",
+      "shop.offer_entity_id",
+      "shop.slot_occupied",
+      "economy.gold",
+      "unit.zone",
+      "unit.track_id"
+    ],
+    "label_catalog_ids": [
+      "action.verb",
+      "action.status",
+      "action.intervening_gap"
+    ],
+    "guard": "Require matched source and continuity, no intervening shop refresh or visible auto-mechanic. Absence alone does not confirm a buy.",
+    "output": "Return confirmed, attempted, plausible or unknown with frame/evidence references. Never invent a click."
+  },
+  {
+    "task_id": "patch_transfer",
+    "question": "Can a model trained on this patch interpret the same unlock in another patch?",
+    "feature_catalog_ids": [
+      "ruleset.ruleset_id",
+      "ruleset.hotfix_label",
+      "ruleset.asset_release",
+      "ruleset.asset_digest",
+      "rules_event.mechanic_id",
+      "rules_event.progress_key",
+      "rules_event.threshold_value"
+    ],
+    "label_catalog_ids": [],
+    "guard": "Use documented exact old/new ruleset, mode, and mapping confidence. If rules differ, do not compare raw thresholds or silently transplant an ID.",
+    "output": "Return a versioned equivalence claim or abstention with the source IDs and patch boundaries."
+  }
+]

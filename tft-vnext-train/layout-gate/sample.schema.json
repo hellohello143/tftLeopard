@@ -1,0 +1,27 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Original geometry synthetic layout record",
+  "type":"object","additionalProperties":false,
+  "required":["sample_id","split","rng_seed","style_family","dimensions","layout","viewport_xyxy","scene","quality","states","boxes_xyxy","shop_slot_occupied","overlay_boxes_xyxy","dataset_class","contained_assets","rights_scope","parent_capture_id","raw_rgb_sha256"],
+  "properties":{
+    "sample_id":{"type":"string","pattern":"^synthetic-[0-9]+$"},
+    "split":{"enum":["train","val","test"]},
+    "rng_seed":{"type":"integer","minimum":1},
+    "style_family":{"type":"integer","minimum":0},
+    "dimensions":{"type":"array","prefixItems":[{"type":"integer","minimum":1},{"type":"integer","minimum":1}],"minItems":2,"maxItems":2},
+    "layout":{"enum":["desktop","shifted","mobile","letterbox","tall"]},
+    "viewport_xyxy":{"$ref":"#/$defs/box"},
+    "scene":{"enum":["game_ui","game_no_shop","non_game","partial_ui"]},
+    "quality":{"enum":["native","compressed","blurred","dim"]},
+    "states":{"type":"object","additionalProperties":false,"required":["round","level","gold","shop"],"properties":{"round":{"$ref":"#/$defs/field"},"level":{"$ref":"#/$defs/field"},"gold":{"$ref":"#/$defs/field"},"shop":{"enum":["empty","partial","occupied","absent","obscured"]}}},
+    "boxes_xyxy":{"type":"object","additionalProperties":false,"required":["round","level","gold","shop"],"properties":{"round":{"$ref":"#/$defs/nullableBox"},"level":{"$ref":"#/$defs/nullableBox"},"gold":{"$ref":"#/$defs/nullableBox"},"shop":{"$ref":"#/$defs/nullableBox"}}},
+    "shop_slot_occupied":{"oneOf":[{"type":"null"},{"type":"array","minItems":5,"maxItems":5,"items":{"type":"boolean"}}]},
+    "overlay_boxes_xyxy":{"type":"array","items":{"$ref":"#/$defs/box"}},
+    "dataset_class":{"const":"synthetic"},
+    "contained_assets":{"const":"original_geometry_and_builtin_font"},
+    "rights_scope":{"const":"project-generated-research-fixture"},
+    "parent_capture_id":{"type":"null"},
+    "raw_rgb_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}
+  },
+  "$defs":{"field":{"enum":["visible","absent","obscured"]},"box":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"number","minimum":0,"maximum":1}},"nullableBox":{"oneOf":[{"$ref":"#/$defs/box"},{"type":"null"}]}}
+}

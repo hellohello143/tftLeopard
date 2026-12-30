@@ -1,0 +1,2233 @@
+{
+  "status": "fresh original synthetic-only benchmark, no real-data calibration",
+  "weight_sha256": "f840491a1ab544d1e38cfe0e8020c3b204f3130b27ed7abc2b06bfe3b10acef5",
+  "base_weight_sha256": "98001eacaa62dd9fc8e4b9c975da2eea11c4ee9adff83e7e0efbf0305efd850a",
+  "summary": {
+    "regional_val": {
+      "round": {
+        "global_original": {
+          "all": {
+            "n": 400,
+            "true_visible": 308,
+            "accepted_visible": 193,
+            "correctly_accepted_visible": 193,
+            "hidden_false_accept": 0,
+            "hidden_truth": 92,
+            "visible_withheld": 115,
+            "raw_visibility_correct": 375,
+            "iou_accepted_ge_05": 182,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 121,
+              "accepted_visible": 86,
+              "correctly_accepted_visible": 86,
+              "hidden_false_accept": 0,
+              "hidden_truth": 31,
+              "visible_withheld": 35,
+              "raw_visibility_correct": 145,
+              "iou_accepted_ge_05": 84,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 30,
+              "accepted_visible": 10,
+              "correctly_accepted_visible": 10,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 20,
+              "raw_visibility_correct": 37,
+              "iou_accepted_ge_05": 7,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 67,
+              "accepted_visible": 41,
+              "correctly_accepted_visible": 41,
+              "hidden_false_accept": 0,
+              "hidden_truth": 15,
+              "visible_withheld": 26,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 39,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 66,
+              "accepted_visible": 45,
+              "correctly_accepted_visible": 45,
+              "hidden_false_accept": 0,
+              "hidden_truth": 23,
+              "visible_withheld": 21,
+              "raw_visibility_correct": 83,
+              "iou_accepted_ge_05": 41,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 24,
+              "accepted_visible": 11,
+              "correctly_accepted_visible": 11,
+              "hidden_false_accept": 0,
+              "hidden_truth": 9,
+              "visible_withheld": 13,
+              "raw_visibility_correct": 32,
+              "iou_accepted_ge_05": 11,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 43,
+              "accepted_visible": 30,
+              "correctly_accepted_visible": 30,
+              "hidden_false_accept": 0,
+              "hidden_truth": 8,
+              "visible_withheld": 13,
+              "raw_visibility_correct": 50,
+              "iou_accepted_ge_05": 29,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 80,
+              "accepted_visible": 49,
+              "correctly_accepted_visible": 49,
+              "hidden_false_accept": 0,
+              "hidden_truth": 30,
+              "visible_withheld": 31,
+              "raw_visibility_correct": 103,
+              "iou_accepted_ge_05": 44,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 41,
+              "accepted_visible": 18,
+              "correctly_accepted_visible": 18,
+              "hidden_false_accept": 0,
+              "hidden_truth": 7,
+              "visible_withheld": 23,
+              "raw_visibility_correct": 47,
+              "iou_accepted_ge_05": 18,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 144,
+              "accepted_visible": 96,
+              "correctly_accepted_visible": 96,
+              "hidden_false_accept": 0,
+              "hidden_truth": 47,
+              "visible_withheld": 48,
+              "raw_visibility_correct": 175,
+              "iou_accepted_ge_05": 91,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 400,
+            "true_visible": 308,
+            "accepted_visible": 304,
+            "correctly_accepted_visible": 304,
+            "hidden_false_accept": 0,
+            "hidden_truth": 92,
+            "visible_withheld": 4,
+            "raw_visibility_correct": 396,
+            "iou_accepted_ge_05": 274,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 121,
+              "accepted_visible": 121,
+              "correctly_accepted_visible": 121,
+              "hidden_false_accept": 0,
+              "hidden_truth": 31,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 152,
+              "iou_accepted_ge_05": 114,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 30,
+              "accepted_visible": 28,
+              "correctly_accepted_visible": 28,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 42,
+              "iou_accepted_ge_05": 19,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 67,
+              "accepted_visible": 67,
+              "correctly_accepted_visible": 67,
+              "hidden_false_accept": 0,
+              "hidden_truth": 15,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 82,
+              "iou_accepted_ge_05": 62,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 66,
+              "accepted_visible": 65,
+              "correctly_accepted_visible": 65,
+              "hidden_false_accept": 0,
+              "hidden_truth": 23,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 87,
+              "iou_accepted_ge_05": 57,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 24,
+              "accepted_visible": 23,
+              "correctly_accepted_visible": 23,
+              "hidden_false_accept": 0,
+              "hidden_truth": 9,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 33,
+              "iou_accepted_ge_05": 22,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 43,
+              "accepted_visible": 42,
+              "correctly_accepted_visible": 42,
+              "hidden_false_accept": 0,
+              "hidden_truth": 8,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 50,
+              "iou_accepted_ge_05": 39,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 80,
+              "accepted_visible": 78,
+              "correctly_accepted_visible": 78,
+              "hidden_false_accept": 0,
+              "hidden_truth": 30,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 110,
+              "iou_accepted_ge_05": 68,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 41,
+              "accepted_visible": 41,
+              "correctly_accepted_visible": 41,
+              "hidden_false_accept": 0,
+              "hidden_truth": 7,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 48,
+              "iou_accepted_ge_05": 35,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 144,
+              "accepted_visible": 143,
+              "correctly_accepted_visible": 143,
+              "hidden_false_accept": 0,
+              "hidden_truth": 47,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 188,
+              "iou_accepted_ge_05": 132,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        }
+      },
+      "level": {
+        "global_original": {
+          "all": {
+            "n": 400,
+            "true_visible": 301,
+            "accepted_visible": 37,
+            "correctly_accepted_visible": 36,
+            "hidden_false_accept": 1,
+            "hidden_truth": 99,
+            "visible_withheld": 265,
+            "raw_visibility_correct": 361,
+            "iou_accepted_ge_05": 30,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 114,
+              "accepted_visible": 19,
+              "correctly_accepted_visible": 18,
+              "hidden_false_accept": 1,
+              "hidden_truth": 38,
+              "visible_withheld": 96,
+              "raw_visibility_correct": 134,
+              "iou_accepted_ge_05": 17,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 34,
+              "accepted_visible": 3,
+              "correctly_accepted_visible": 3,
+              "hidden_false_accept": 0,
+              "hidden_truth": 10,
+              "visible_withheld": 31,
+              "raw_visibility_correct": 42,
+              "iou_accepted_ge_05": 1,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 64,
+              "accepted_visible": 3,
+              "correctly_accepted_visible": 3,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 61,
+              "raw_visibility_correct": 73,
+              "iou_accepted_ge_05": 2,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 66,
+              "accepted_visible": 9,
+              "correctly_accepted_visible": 9,
+              "hidden_false_accept": 0,
+              "hidden_truth": 23,
+              "visible_withheld": 57,
+              "raw_visibility_correct": 83,
+              "iou_accepted_ge_05": 7,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 23,
+              "accepted_visible": 3,
+              "correctly_accepted_visible": 3,
+              "hidden_false_accept": 0,
+              "hidden_truth": 10,
+              "visible_withheld": 20,
+              "raw_visibility_correct": 29,
+              "iou_accepted_ge_05": 3,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 40,
+              "accepted_visible": 5,
+              "correctly_accepted_visible": 5,
+              "hidden_false_accept": 0,
+              "hidden_truth": 11,
+              "visible_withheld": 35,
+              "raw_visibility_correct": 46,
+              "iou_accepted_ge_05": 4,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 75,
+              "accepted_visible": 11,
+              "correctly_accepted_visible": 11,
+              "hidden_false_accept": 0,
+              "hidden_truth": 35,
+              "visible_withheld": 64,
+              "raw_visibility_correct": 98,
+              "iou_accepted_ge_05": 9,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 42,
+              "accepted_visible": 4,
+              "correctly_accepted_visible": 4,
+              "hidden_false_accept": 0,
+              "hidden_truth": 6,
+              "visible_withheld": 38,
+              "raw_visibility_correct": 47,
+              "iou_accepted_ge_05": 3,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 144,
+              "accepted_visible": 17,
+              "correctly_accepted_visible": 16,
+              "hidden_false_accept": 1,
+              "hidden_truth": 47,
+              "visible_withheld": 128,
+              "raw_visibility_correct": 170,
+              "iou_accepted_ge_05": 14,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 400,
+            "true_visible": 301,
+            "accepted_visible": 256,
+            "correctly_accepted_visible": 256,
+            "hidden_false_accept": 0,
+            "hidden_truth": 99,
+            "visible_withheld": 45,
+            "raw_visibility_correct": 387,
+            "iou_accepted_ge_05": 222,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 114,
+              "accepted_visible": 101,
+              "correctly_accepted_visible": 101,
+              "hidden_false_accept": 0,
+              "hidden_truth": 38,
+              "visible_withheld": 13,
+              "raw_visibility_correct": 148,
+              "iou_accepted_ge_05": 94,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 34,
+              "accepted_visible": 20,
+              "correctly_accepted_visible": 20,
+              "hidden_false_accept": 0,
+              "hidden_truth": 10,
+              "visible_withheld": 14,
+              "raw_visibility_correct": 43,
+              "iou_accepted_ge_05": 15,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 64,
+              "accepted_visible": 60,
+              "correctly_accepted_visible": 60,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 80,
+              "iou_accepted_ge_05": 48,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 66,
+              "accepted_visible": 56,
+              "correctly_accepted_visible": 56,
+              "hidden_false_accept": 0,
+              "hidden_truth": 23,
+              "visible_withheld": 10,
+              "raw_visibility_correct": 86,
+              "iou_accepted_ge_05": 49,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 23,
+              "accepted_visible": 19,
+              "correctly_accepted_visible": 19,
+              "hidden_false_accept": 0,
+              "hidden_truth": 10,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 30,
+              "iou_accepted_ge_05": 16,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 40,
+              "accepted_visible": 33,
+              "correctly_accepted_visible": 33,
+              "hidden_false_accept": 0,
+              "hidden_truth": 11,
+              "visible_withheld": 7,
+              "raw_visibility_correct": 49,
+              "iou_accepted_ge_05": 29,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 75,
+              "accepted_visible": 67,
+              "correctly_accepted_visible": 67,
+              "hidden_false_accept": 0,
+              "hidden_truth": 35,
+              "visible_withheld": 8,
+              "raw_visibility_correct": 106,
+              "iou_accepted_ge_05": 61,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 42,
+              "accepted_visible": 36,
+              "correctly_accepted_visible": 36,
+              "hidden_false_accept": 0,
+              "hidden_truth": 6,
+              "visible_withheld": 6,
+              "raw_visibility_correct": 46,
+              "iou_accepted_ge_05": 29,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 144,
+              "accepted_visible": 120,
+              "correctly_accepted_visible": 120,
+              "hidden_false_accept": 0,
+              "hidden_truth": 47,
+              "visible_withheld": 24,
+              "raw_visibility_correct": 186,
+              "iou_accepted_ge_05": 103,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        }
+      },
+      "gold": {
+        "global_original": {
+          "all": {
+            "n": 400,
+            "true_visible": 275,
+            "accepted_visible": 0,
+            "correctly_accepted_visible": 0,
+            "hidden_false_accept": 0,
+            "hidden_truth": 125,
+            "visible_withheld": 275,
+            "raw_visibility_correct": 339,
+            "iou_accepted_ge_05": 0,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 108,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 44,
+              "visible_withheld": 108,
+              "raw_visibility_correct": 130,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 30,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 30,
+              "raw_visibility_correct": 37,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 54,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 28,
+              "visible_withheld": 54,
+              "raw_visibility_correct": 67,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 59,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 30,
+              "visible_withheld": 59,
+              "raw_visibility_correct": 75,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 24,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 9,
+              "visible_withheld": 24,
+              "raw_visibility_correct": 30,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 33,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 33,
+              "raw_visibility_correct": 41,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 70,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 40,
+              "visible_withheld": 70,
+              "raw_visibility_correct": 94,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 34,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 34,
+              "raw_visibility_correct": 39,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 138,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 53,
+              "visible_withheld": 138,
+              "raw_visibility_correct": 165,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 400,
+            "true_visible": 275,
+            "accepted_visible": 265,
+            "correctly_accepted_visible": 264,
+            "hidden_false_accept": 1,
+            "hidden_truth": 125,
+            "visible_withheld": 11,
+            "raw_visibility_correct": 387,
+            "iou_accepted_ge_05": 205,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 108,
+              "accepted_visible": 104,
+              "correctly_accepted_visible": 104,
+              "hidden_false_accept": 0,
+              "hidden_truth": 44,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 147,
+              "iou_accepted_ge_05": 95,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 30,
+              "accepted_visible": 28,
+              "correctly_accepted_visible": 28,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 43,
+              "iou_accepted_ge_05": 19,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 54,
+              "accepted_visible": 50,
+              "correctly_accepted_visible": 50,
+              "hidden_false_accept": 0,
+              "hidden_truth": 28,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 30,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 59,
+              "accepted_visible": 59,
+              "correctly_accepted_visible": 58,
+              "hidden_false_accept": 1,
+              "hidden_truth": 30,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 87,
+              "iou_accepted_ge_05": 48,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 24,
+              "accepted_visible": 24,
+              "correctly_accepted_visible": 24,
+              "hidden_false_accept": 0,
+              "hidden_truth": 9,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 32,
+              "iou_accepted_ge_05": 13,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 33,
+              "accepted_visible": 34,
+              "correctly_accepted_visible": 33,
+              "hidden_false_accept": 1,
+              "hidden_truth": 18,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 46,
+              "iou_accepted_ge_05": 29,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 70,
+              "accepted_visible": 68,
+              "correctly_accepted_visible": 68,
+              "hidden_false_accept": 0,
+              "hidden_truth": 40,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 108,
+              "iou_accepted_ge_05": 54,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 34,
+              "accepted_visible": 29,
+              "correctly_accepted_visible": 29,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 5,
+              "raw_visibility_correct": 46,
+              "iou_accepted_ge_05": 20,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 138,
+              "accepted_visible": 134,
+              "correctly_accepted_visible": 134,
+              "hidden_false_accept": 0,
+              "hidden_truth": 53,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 187,
+              "iou_accepted_ge_05": 102,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        }
+      },
+      "shop": {
+        "global_original": {
+          "all": {
+            "n": 400,
+            "true_visible": 245,
+            "accepted_visible": 161,
+            "correctly_accepted_visible": 159,
+            "hidden_false_accept": 2,
+            "hidden_truth": 155,
+            "visible_withheld": 86,
+            "raw_visibility_correct": 385,
+            "iou_accepted_ge_05": 159,
+            "occupancy_candidates": 152,
+            "occupancy_correct": 147
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 96,
+              "accepted_visible": 80,
+              "correctly_accepted_visible": 79,
+              "hidden_false_accept": 1,
+              "hidden_truth": 56,
+              "visible_withheld": 17,
+              "raw_visibility_correct": 147,
+              "iou_accepted_ge_05": 79,
+              "occupancy_candidates": 76,
+              "occupancy_correct": 74
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 27,
+              "accepted_visible": 10,
+              "correctly_accepted_visible": 10,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 17,
+              "raw_visibility_correct": 41,
+              "iou_accepted_ge_05": 10,
+              "occupancy_candidates": 8,
+              "occupancy_correct": 7
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 45,
+              "accepted_visible": 18,
+              "correctly_accepted_visible": 17,
+              "hidden_false_accept": 1,
+              "hidden_truth": 37,
+              "visible_withheld": 28,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 17,
+              "occupancy_candidates": 16,
+              "occupancy_correct": 14
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 60,
+              "accepted_visible": 45,
+              "correctly_accepted_visible": 45,
+              "hidden_false_accept": 0,
+              "hidden_truth": 29,
+              "visible_withheld": 15,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 45,
+              "occupancy_candidates": 44,
+              "occupancy_correct": 44
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 17,
+              "accepted_visible": 8,
+              "correctly_accepted_visible": 8,
+              "hidden_false_accept": 0,
+              "hidden_truth": 16,
+              "visible_withheld": 9,
+              "raw_visibility_correct": 30,
+              "iou_accepted_ge_05": 8,
+              "occupancy_candidates": 8,
+              "occupancy_correct": 8
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 30,
+              "accepted_visible": 19,
+              "correctly_accepted_visible": 19,
+              "hidden_false_accept": 0,
+              "hidden_truth": 21,
+              "visible_withheld": 11,
+              "raw_visibility_correct": 49,
+              "iou_accepted_ge_05": 19,
+              "occupancy_candidates": 19,
+              "occupancy_correct": 19
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 66,
+              "accepted_visible": 49,
+              "correctly_accepted_visible": 47,
+              "hidden_false_accept": 2,
+              "hidden_truth": 44,
+              "visible_withheld": 19,
+              "raw_visibility_correct": 105,
+              "iou_accepted_ge_05": 47,
+              "occupancy_candidates": 46,
+              "occupancy_correct": 41
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 31,
+              "accepted_visible": 13,
+              "correctly_accepted_visible": 13,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 18,
+              "raw_visibility_correct": 45,
+              "iou_accepted_ge_05": 13,
+              "occupancy_candidates": 11,
+              "occupancy_correct": 11
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 118,
+              "accepted_visible": 80,
+              "correctly_accepted_visible": 80,
+              "hidden_false_accept": 0,
+              "hidden_truth": 73,
+              "visible_withheld": 38,
+              "raw_visibility_correct": 186,
+              "iou_accepted_ge_05": 80,
+              "occupancy_candidates": 76,
+              "occupancy_correct": 76
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 400,
+            "true_visible": 245,
+            "accepted_visible": 200,
+            "correctly_accepted_visible": 200,
+            "hidden_false_accept": 0,
+            "hidden_truth": 155,
+            "visible_withheld": 45,
+            "raw_visibility_correct": 386,
+            "iou_accepted_ge_05": 200,
+            "occupancy_candidates": 200,
+            "occupancy_correct": 200
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 152,
+              "true_visible": 96,
+              "accepted_visible": 82,
+              "correctly_accepted_visible": 82,
+              "hidden_false_accept": 0,
+              "hidden_truth": 56,
+              "visible_withheld": 14,
+              "raw_visibility_correct": 147,
+              "iou_accepted_ge_05": 82,
+              "occupancy_candidates": 82,
+              "occupancy_correct": 82
+            },
+            "letterbox": {
+              "n": 44,
+              "true_visible": 27,
+              "accepted_visible": 19,
+              "correctly_accepted_visible": 19,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 8,
+              "raw_visibility_correct": 42,
+              "iou_accepted_ge_05": 19,
+              "occupancy_candidates": 19,
+              "occupancy_correct": 19
+            },
+            "mobile": {
+              "n": 82,
+              "true_visible": 45,
+              "accepted_visible": 32,
+              "correctly_accepted_visible": 32,
+              "hidden_false_accept": 0,
+              "hidden_truth": 37,
+              "visible_withheld": 13,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 32,
+              "occupancy_candidates": 32,
+              "occupancy_correct": 32
+            },
+            "shifted": {
+              "n": 89,
+              "true_visible": 60,
+              "accepted_visible": 54,
+              "correctly_accepted_visible": 54,
+              "hidden_false_accept": 0,
+              "hidden_truth": 29,
+              "visible_withheld": 6,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 54,
+              "occupancy_candidates": 54,
+              "occupancy_correct": 54
+            },
+            "tall": {
+              "n": 33,
+              "true_visible": 17,
+              "accepted_visible": 13,
+              "correctly_accepted_visible": 13,
+              "hidden_false_accept": 0,
+              "hidden_truth": 16,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 30,
+              "iou_accepted_ge_05": 13,
+              "occupancy_candidates": 13,
+              "occupancy_correct": 13
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 51,
+              "true_visible": 30,
+              "accepted_visible": 23,
+              "correctly_accepted_visible": 23,
+              "hidden_false_accept": 0,
+              "hidden_truth": 21,
+              "visible_withheld": 7,
+              "raw_visibility_correct": 49,
+              "iou_accepted_ge_05": 23,
+              "occupancy_candidates": 23,
+              "occupancy_correct": 23
+            },
+            "compressed": {
+              "n": 110,
+              "true_visible": 66,
+              "accepted_visible": 59,
+              "correctly_accepted_visible": 59,
+              "hidden_false_accept": 0,
+              "hidden_truth": 44,
+              "visible_withheld": 7,
+              "raw_visibility_correct": 105,
+              "iou_accepted_ge_05": 59,
+              "occupancy_candidates": 59,
+              "occupancy_correct": 59
+            },
+            "dim": {
+              "n": 48,
+              "true_visible": 31,
+              "accepted_visible": 22,
+              "correctly_accepted_visible": 22,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 9,
+              "raw_visibility_correct": 46,
+              "iou_accepted_ge_05": 22,
+              "occupancy_candidates": 22,
+              "occupancy_correct": 22
+            },
+            "native": {
+              "n": 191,
+              "true_visible": 118,
+              "accepted_visible": 96,
+              "correctly_accepted_visible": 96,
+              "hidden_false_accept": 0,
+              "hidden_truth": 73,
+              "visible_withheld": 22,
+              "raw_visibility_correct": 186,
+              "iou_accepted_ge_05": 96,
+              "occupancy_candidates": 96,
+              "occupancy_correct": 96
+            }
+          }
+        }
+      }
+    },
+    "regional_test": {
+      "round": {
+        "global_original": {
+          "all": {
+            "n": 500,
+            "true_visible": 396,
+            "accepted_visible": 225,
+            "correctly_accepted_visible": 223,
+            "hidden_false_accept": 2,
+            "hidden_truth": 104,
+            "visible_withheld": 173,
+            "raw_visibility_correct": 468,
+            "iou_accepted_ge_05": 204,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 148,
+              "accepted_visible": 97,
+              "correctly_accepted_visible": 96,
+              "hidden_false_accept": 1,
+              "hidden_truth": 38,
+              "visible_withheld": 52,
+              "raw_visibility_correct": 177,
+              "iou_accepted_ge_05": 88,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 57,
+              "accepted_visible": 16,
+              "correctly_accepted_visible": 16,
+              "hidden_false_accept": 0,
+              "hidden_truth": 9,
+              "visible_withheld": 41,
+              "raw_visibility_correct": 62,
+              "iou_accepted_ge_05": 12,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 71,
+              "accepted_visible": 45,
+              "correctly_accepted_visible": 45,
+              "hidden_false_accept": 0,
+              "hidden_truth": 23,
+              "visible_withheld": 26,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 43,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 71,
+              "accepted_visible": 42,
+              "correctly_accepted_visible": 41,
+              "hidden_false_accept": 1,
+              "hidden_truth": 20,
+              "visible_withheld": 30,
+              "raw_visibility_correct": 81,
+              "iou_accepted_ge_05": 37,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 49,
+              "accepted_visible": 25,
+              "correctly_accepted_visible": 25,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 24,
+              "raw_visibility_correct": 59,
+              "iou_accepted_ge_05": 24,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 66,
+              "accepted_visible": 40,
+              "correctly_accepted_visible": 40,
+              "hidden_false_accept": 0,
+              "hidden_truth": 15,
+              "visible_withheld": 26,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 37,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 103,
+              "accepted_visible": 61,
+              "correctly_accepted_visible": 61,
+              "hidden_false_accept": 0,
+              "hidden_truth": 26,
+              "visible_withheld": 42,
+              "raw_visibility_correct": 122,
+              "iou_accepted_ge_05": 58,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 40,
+              "accepted_visible": 14,
+              "correctly_accepted_visible": 13,
+              "hidden_false_accept": 1,
+              "hidden_truth": 17,
+              "visible_withheld": 27,
+              "raw_visibility_correct": 50,
+              "iou_accepted_ge_05": 10,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 187,
+              "accepted_visible": 110,
+              "correctly_accepted_visible": 109,
+              "hidden_false_accept": 1,
+              "hidden_truth": 46,
+              "visible_withheld": 78,
+              "raw_visibility_correct": 218,
+              "iou_accepted_ge_05": 99,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 500,
+            "true_visible": 396,
+            "accepted_visible": 384,
+            "correctly_accepted_visible": 384,
+            "hidden_false_accept": 0,
+            "hidden_truth": 104,
+            "visible_withheld": 12,
+            "raw_visibility_correct": 500,
+            "iou_accepted_ge_05": 343,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 148,
+              "accepted_visible": 147,
+              "correctly_accepted_visible": 147,
+              "hidden_false_accept": 0,
+              "hidden_truth": 38,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 186,
+              "iou_accepted_ge_05": 135,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 57,
+              "accepted_visible": 50,
+              "correctly_accepted_visible": 50,
+              "hidden_false_accept": 0,
+              "hidden_truth": 9,
+              "visible_withheld": 7,
+              "raw_visibility_correct": 66,
+              "iou_accepted_ge_05": 36,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 71,
+              "accepted_visible": 71,
+              "correctly_accepted_visible": 71,
+              "hidden_false_accept": 0,
+              "hidden_truth": 23,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 94,
+              "iou_accepted_ge_05": 68,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 71,
+              "accepted_visible": 68,
+              "correctly_accepted_visible": 68,
+              "hidden_false_accept": 0,
+              "hidden_truth": 20,
+              "visible_withheld": 3,
+              "raw_visibility_correct": 91,
+              "iou_accepted_ge_05": 58,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 49,
+              "accepted_visible": 48,
+              "correctly_accepted_visible": 48,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 1,
+              "raw_visibility_correct": 63,
+              "iou_accepted_ge_05": 46,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 66,
+              "accepted_visible": 62,
+              "correctly_accepted_visible": 62,
+              "hidden_false_accept": 0,
+              "hidden_truth": 15,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 81,
+              "iou_accepted_ge_05": 53,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 103,
+              "accepted_visible": 101,
+              "correctly_accepted_visible": 101,
+              "hidden_false_accept": 0,
+              "hidden_truth": 26,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 129,
+              "iou_accepted_ge_05": 89,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 40,
+              "accepted_visible": 36,
+              "correctly_accepted_visible": 36,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 57,
+              "iou_accepted_ge_05": 31,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 187,
+              "accepted_visible": 185,
+              "correctly_accepted_visible": 185,
+              "hidden_false_accept": 0,
+              "hidden_truth": 46,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 233,
+              "iou_accepted_ge_05": 170,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        }
+      },
+      "level": {
+        "global_original": {
+          "all": {
+            "n": 500,
+            "true_visible": 378,
+            "accepted_visible": 23,
+            "correctly_accepted_visible": 23,
+            "hidden_false_accept": 0,
+            "hidden_truth": 122,
+            "visible_withheld": 355,
+            "raw_visibility_correct": 439,
+            "iou_accepted_ge_05": 21,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 138,
+              "accepted_visible": 11,
+              "correctly_accepted_visible": 11,
+              "hidden_false_accept": 0,
+              "hidden_truth": 48,
+              "visible_withheld": 127,
+              "raw_visibility_correct": 165,
+              "iou_accepted_ge_05": 11,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 48,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 48,
+              "raw_visibility_correct": 54,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 64,
+              "accepted_visible": 5,
+              "correctly_accepted_visible": 5,
+              "hidden_false_accept": 0,
+              "hidden_truth": 30,
+              "visible_withheld": 59,
+              "raw_visibility_correct": 80,
+              "iou_accepted_ge_05": 3,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 77,
+              "accepted_visible": 3,
+              "correctly_accepted_visible": 3,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 74,
+              "raw_visibility_correct": 83,
+              "iou_accepted_ge_05": 3,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 51,
+              "accepted_visible": 4,
+              "correctly_accepted_visible": 4,
+              "hidden_false_accept": 0,
+              "hidden_truth": 12,
+              "visible_withheld": 47,
+              "raw_visibility_correct": 57,
+              "iou_accepted_ge_05": 4,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 61,
+              "accepted_visible": 1,
+              "correctly_accepted_visible": 1,
+              "hidden_false_accept": 0,
+              "hidden_truth": 20,
+              "visible_withheld": 60,
+              "raw_visibility_correct": 72,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 96,
+              "accepted_visible": 2,
+              "correctly_accepted_visible": 2,
+              "hidden_false_accept": 0,
+              "hidden_truth": 33,
+              "visible_withheld": 94,
+              "raw_visibility_correct": 111,
+              "iou_accepted_ge_05": 2,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 39,
+              "accepted_visible": 6,
+              "correctly_accepted_visible": 6,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 33,
+              "raw_visibility_correct": 49,
+              "iou_accepted_ge_05": 6,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 182,
+              "accepted_visible": 14,
+              "correctly_accepted_visible": 14,
+              "hidden_false_accept": 0,
+              "hidden_truth": 51,
+              "visible_withheld": 168,
+              "raw_visibility_correct": 207,
+              "iou_accepted_ge_05": 13,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 500,
+            "true_visible": 378,
+            "accepted_visible": 302,
+            "correctly_accepted_visible": 302,
+            "hidden_false_accept": 0,
+            "hidden_truth": 122,
+            "visible_withheld": 76,
+            "raw_visibility_correct": 482,
+            "iou_accepted_ge_05": 274,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 138,
+              "accepted_visible": 120,
+              "correctly_accepted_visible": 120,
+              "hidden_false_accept": 0,
+              "hidden_truth": 48,
+              "visible_withheld": 18,
+              "raw_visibility_correct": 182,
+              "iou_accepted_ge_05": 111,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 48,
+              "accepted_visible": 29,
+              "correctly_accepted_visible": 29,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 19,
+              "raw_visibility_correct": 61,
+              "iou_accepted_ge_05": 25,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 64,
+              "accepted_visible": 55,
+              "correctly_accepted_visible": 55,
+              "hidden_false_accept": 0,
+              "hidden_truth": 30,
+              "visible_withheld": 9,
+              "raw_visibility_correct": 91,
+              "iou_accepted_ge_05": 47,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 77,
+              "accepted_visible": 54,
+              "correctly_accepted_visible": 54,
+              "hidden_false_accept": 0,
+              "hidden_truth": 14,
+              "visible_withheld": 23,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 50,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 51,
+              "accepted_visible": 44,
+              "correctly_accepted_visible": 44,
+              "hidden_false_accept": 0,
+              "hidden_truth": 12,
+              "visible_withheld": 7,
+              "raw_visibility_correct": 59,
+              "iou_accepted_ge_05": 41,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 61,
+              "accepted_visible": 50,
+              "correctly_accepted_visible": 50,
+              "hidden_false_accept": 0,
+              "hidden_truth": 20,
+              "visible_withheld": 11,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 45,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 96,
+              "accepted_visible": 78,
+              "correctly_accepted_visible": 78,
+              "hidden_false_accept": 0,
+              "hidden_truth": 33,
+              "visible_withheld": 18,
+              "raw_visibility_correct": 119,
+              "iou_accepted_ge_05": 71,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 39,
+              "accepted_visible": 29,
+              "correctly_accepted_visible": 29,
+              "hidden_false_accept": 0,
+              "hidden_truth": 18,
+              "visible_withheld": 10,
+              "raw_visibility_correct": 55,
+              "iou_accepted_ge_05": 27,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 182,
+              "accepted_visible": 145,
+              "correctly_accepted_visible": 145,
+              "hidden_false_accept": 0,
+              "hidden_truth": 51,
+              "visible_withheld": 37,
+              "raw_visibility_correct": 230,
+              "iou_accepted_ge_05": 131,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        }
+      },
+      "gold": {
+        "global_original": {
+          "all": {
+            "n": 500,
+            "true_visible": 358,
+            "accepted_visible": 0,
+            "correctly_accepted_visible": 0,
+            "hidden_false_accept": 0,
+            "hidden_truth": 142,
+            "visible_withheld": 358,
+            "raw_visibility_correct": 432,
+            "iou_accepted_ge_05": 0,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 135,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 51,
+              "visible_withheld": 135,
+              "raw_visibility_correct": 165,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 50,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 16,
+              "visible_withheld": 50,
+              "raw_visibility_correct": 58,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 56,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 38,
+              "visible_withheld": 56,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 74,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 74,
+              "raw_visibility_correct": 82,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 43,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 20,
+              "visible_withheld": 43,
+              "raw_visibility_correct": 49,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 60,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 21,
+              "visible_withheld": 60,
+              "raw_visibility_correct": 72,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 88,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 41,
+              "visible_withheld": 88,
+              "raw_visibility_correct": 109,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 38,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 19,
+              "visible_withheld": 38,
+              "raw_visibility_correct": 51,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 172,
+              "accepted_visible": 0,
+              "correctly_accepted_visible": 0,
+              "hidden_false_accept": 0,
+              "hidden_truth": 61,
+              "visible_withheld": 172,
+              "raw_visibility_correct": 200,
+              "iou_accepted_ge_05": 0,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 500,
+            "true_visible": 358,
+            "accepted_visible": 348,
+            "correctly_accepted_visible": 341,
+            "hidden_false_accept": 7,
+            "hidden_truth": 142,
+            "visible_withheld": 17,
+            "raw_visibility_correct": 475,
+            "iou_accepted_ge_05": 262,
+            "occupancy_candidates": 0,
+            "occupancy_correct": 0
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 135,
+              "accepted_visible": 133,
+              "correctly_accepted_visible": 131,
+              "hidden_false_accept": 2,
+              "hidden_truth": 51,
+              "visible_withheld": 4,
+              "raw_visibility_correct": 179,
+              "iou_accepted_ge_05": 117,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 50,
+              "accepted_visible": 48,
+              "correctly_accepted_visible": 47,
+              "hidden_false_accept": 1,
+              "hidden_truth": 16,
+              "visible_withheld": 3,
+              "raw_visibility_correct": 62,
+              "iou_accepted_ge_05": 31,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 56,
+              "accepted_visible": 53,
+              "correctly_accepted_visible": 51,
+              "hidden_false_accept": 2,
+              "hidden_truth": 38,
+              "visible_withheld": 5,
+              "raw_visibility_correct": 88,
+              "iou_accepted_ge_05": 29,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 74,
+              "accepted_visible": 72,
+              "correctly_accepted_visible": 72,
+              "hidden_false_accept": 0,
+              "hidden_truth": 17,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 62,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 43,
+              "accepted_visible": 42,
+              "correctly_accepted_visible": 40,
+              "hidden_false_accept": 2,
+              "hidden_truth": 20,
+              "visible_withheld": 3,
+              "raw_visibility_correct": 57,
+              "iou_accepted_ge_05": 23,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 60,
+              "accepted_visible": 58,
+              "correctly_accepted_visible": 58,
+              "hidden_false_accept": 0,
+              "hidden_truth": 21,
+              "visible_withheld": 2,
+              "raw_visibility_correct": 78,
+              "iou_accepted_ge_05": 43,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 88,
+              "accepted_visible": 86,
+              "correctly_accepted_visible": 83,
+              "hidden_false_accept": 3,
+              "hidden_truth": 41,
+              "visible_withheld": 5,
+              "raw_visibility_correct": 119,
+              "iou_accepted_ge_05": 63,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 38,
+              "accepted_visible": 38,
+              "correctly_accepted_visible": 38,
+              "hidden_false_accept": 0,
+              "hidden_truth": 19,
+              "visible_withheld": 0,
+              "raw_visibility_correct": 56,
+              "iou_accepted_ge_05": 26,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 172,
+              "accepted_visible": 166,
+              "correctly_accepted_visible": 162,
+              "hidden_false_accept": 4,
+              "hidden_truth": 61,
+              "visible_withheld": 10,
+              "raw_visibility_correct": 222,
+              "iou_accepted_ge_05": 130,
+              "occupancy_candidates": 0,
+              "occupancy_correct": 0
+            }
+          }
+        }
+      },
+      "shop": {
+        "global_original": {
+          "all": {
+            "n": 500,
+            "true_visible": 298,
+            "accepted_visible": 195,
+            "correctly_accepted_visible": 194,
+            "hidden_false_accept": 1,
+            "hidden_truth": 202,
+            "visible_withheld": 104,
+            "raw_visibility_correct": 488,
+            "iou_accepted_ge_05": 194,
+            "occupancy_candidates": 185,
+            "occupancy_correct": 175
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 113,
+              "accepted_visible": 97,
+              "correctly_accepted_visible": 96,
+              "hidden_false_accept": 1,
+              "hidden_truth": 73,
+              "visible_withheld": 17,
+              "raw_visibility_correct": 185,
+              "iou_accepted_ge_05": 96,
+              "occupancy_candidates": 89,
+              "occupancy_correct": 85
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 40,
+              "accepted_visible": 12,
+              "correctly_accepted_visible": 12,
+              "hidden_false_accept": 0,
+              "hidden_truth": 26,
+              "visible_withheld": 28,
+              "raw_visibility_correct": 64,
+              "iou_accepted_ge_05": 12,
+              "occupancy_candidates": 12,
+              "occupancy_correct": 12
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 47,
+              "accepted_visible": 26,
+              "correctly_accepted_visible": 26,
+              "hidden_false_accept": 0,
+              "hidden_truth": 47,
+              "visible_withheld": 21,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 26,
+              "occupancy_candidates": 25,
+              "occupancy_correct": 22
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 56,
+              "accepted_visible": 37,
+              "correctly_accepted_visible": 37,
+              "hidden_false_accept": 0,
+              "hidden_truth": 35,
+              "visible_withheld": 19,
+              "raw_visibility_correct": 89,
+              "iou_accepted_ge_05": 37,
+              "occupancy_candidates": 36,
+              "occupancy_correct": 34
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 42,
+              "accepted_visible": 23,
+              "correctly_accepted_visible": 23,
+              "hidden_false_accept": 0,
+              "hidden_truth": 21,
+              "visible_withheld": 19,
+              "raw_visibility_correct": 61,
+              "iou_accepted_ge_05": 23,
+              "occupancy_candidates": 23,
+              "occupancy_correct": 22
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 49,
+              "accepted_visible": 28,
+              "correctly_accepted_visible": 28,
+              "hidden_false_accept": 0,
+              "hidden_truth": 32,
+              "visible_withheld": 21,
+              "raw_visibility_correct": 79,
+              "iou_accepted_ge_05": 28,
+              "occupancy_candidates": 28,
+              "occupancy_correct": 26
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 73,
+              "accepted_visible": 50,
+              "correctly_accepted_visible": 50,
+              "hidden_false_accept": 0,
+              "hidden_truth": 56,
+              "visible_withheld": 23,
+              "raw_visibility_correct": 125,
+              "iou_accepted_ge_05": 50,
+              "occupancy_candidates": 47,
+              "occupancy_correct": 45
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 33,
+              "accepted_visible": 15,
+              "correctly_accepted_visible": 15,
+              "hidden_false_accept": 0,
+              "hidden_truth": 24,
+              "visible_withheld": 18,
+              "raw_visibility_correct": 56,
+              "iou_accepted_ge_05": 15,
+              "occupancy_candidates": 12,
+              "occupancy_correct": 12
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 143,
+              "accepted_visible": 102,
+              "correctly_accepted_visible": 101,
+              "hidden_false_accept": 1,
+              "hidden_truth": 90,
+              "visible_withheld": 42,
+              "raw_visibility_correct": 228,
+              "iou_accepted_ge_05": 101,
+              "occupancy_candidates": 98,
+              "occupancy_correct": 92
+            }
+          }
+        },
+        "regional": {
+          "all": {
+            "n": 500,
+            "true_visible": 298,
+            "accepted_visible": 245,
+            "correctly_accepted_visible": 245,
+            "hidden_false_accept": 0,
+            "hidden_truth": 202,
+            "visible_withheld": 53,
+            "raw_visibility_correct": 491,
+            "iou_accepted_ge_05": 245,
+            "occupancy_candidates": 244,
+            "occupancy_correct": 244
+          },
+          "by_layout": {
+            "desktop": {
+              "n": 186,
+              "true_visible": 113,
+              "accepted_visible": 101,
+              "correctly_accepted_visible": 101,
+              "hidden_false_accept": 0,
+              "hidden_truth": 73,
+              "visible_withheld": 12,
+              "raw_visibility_correct": 185,
+              "iou_accepted_ge_05": 101,
+              "occupancy_candidates": 100,
+              "occupancy_correct": 100
+            },
+            "letterbox": {
+              "n": 66,
+              "true_visible": 40,
+              "accepted_visible": 27,
+              "correctly_accepted_visible": 27,
+              "hidden_false_accept": 0,
+              "hidden_truth": 26,
+              "visible_withheld": 13,
+              "raw_visibility_correct": 64,
+              "iou_accepted_ge_05": 27,
+              "occupancy_candidates": 27,
+              "occupancy_correct": 27
+            },
+            "mobile": {
+              "n": 94,
+              "true_visible": 47,
+              "accepted_visible": 36,
+              "correctly_accepted_visible": 36,
+              "hidden_false_accept": 0,
+              "hidden_truth": 47,
+              "visible_withheld": 11,
+              "raw_visibility_correct": 91,
+              "iou_accepted_ge_05": 36,
+              "occupancy_candidates": 36,
+              "occupancy_correct": 36
+            },
+            "shifted": {
+              "n": 91,
+              "true_visible": 56,
+              "accepted_visible": 46,
+              "correctly_accepted_visible": 46,
+              "hidden_false_accept": 0,
+              "hidden_truth": 35,
+              "visible_withheld": 10,
+              "raw_visibility_correct": 90,
+              "iou_accepted_ge_05": 46,
+              "occupancy_candidates": 46,
+              "occupancy_correct": 46
+            },
+            "tall": {
+              "n": 63,
+              "true_visible": 42,
+              "accepted_visible": 35,
+              "correctly_accepted_visible": 35,
+              "hidden_false_accept": 0,
+              "hidden_truth": 21,
+              "visible_withheld": 7,
+              "raw_visibility_correct": 61,
+              "iou_accepted_ge_05": 35,
+              "occupancy_candidates": 35,
+              "occupancy_correct": 35
+            }
+          },
+          "by_quality": {
+            "blurred": {
+              "n": 81,
+              "true_visible": 49,
+              "accepted_visible": 36,
+              "correctly_accepted_visible": 36,
+              "hidden_false_accept": 0,
+              "hidden_truth": 32,
+              "visible_withheld": 13,
+              "raw_visibility_correct": 79,
+              "iou_accepted_ge_05": 36,
+              "occupancy_candidates": 36,
+              "occupancy_correct": 36
+            },
+            "compressed": {
+              "n": 129,
+              "true_visible": 73,
+              "accepted_visible": 65,
+              "correctly_accepted_visible": 65,
+              "hidden_false_accept": 0,
+              "hidden_truth": 56,
+              "visible_withheld": 8,
+              "raw_visibility_correct": 126,
+              "iou_accepted_ge_05": 65,
+              "occupancy_candidates": 65,
+              "occupancy_correct": 65
+            },
+            "dim": {
+              "n": 57,
+              "true_visible": 33,
+              "accepted_visible": 18,
+              "correctly_accepted_visible": 18,
+              "hidden_false_accept": 0,
+              "hidden_truth": 24,
+              "visible_withheld": 15,
+              "raw_visibility_correct": 57,
+              "iou_accepted_ge_05": 18,
+              "occupancy_candidates": 18,
+              "occupancy_correct": 18
+            },
+            "native": {
+              "n": 233,
+              "true_visible": 143,
+              "accepted_visible": 126,
+              "correctly_accepted_visible": 126,
+              "hidden_false_accept": 0,
+              "hidden_truth": 90,
+              "visible_withheld": 17,
+              "raw_visibility_correct": 229,
+              "iou_accepted_ge_05": 126,
+              "occupancy_candidates": 125,
+              "occupancy_correct": 125
+            }
+          }
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "round": {
+      "visibility": 0.74,
+      "occupancy": 1.01,
+      "calibration_accepts": 304,
+      "calibration_hidden_false_accepts": 0,
+      "calibration_hidden_total": 92
+    },
+    "level": {
+      "visibility": 0.9,
+      "occupancy": 1.01,
+      "calibration_accepts": 256,
+      "calibration_hidden_false_accepts": 0,
+      "calibration_hidden_total": 99
+    },
+    "gold": {
+      "visibility": 0.61,
+      "occupancy": 1.01,
+      "calibration_accepts": 265,
+      "calibration_hidden_false_accepts": 1,
+      "calibration_hidden_total": 125
+    },
+    "shop": {
+      "visibility": 0.9,
+      "occupancy": 0.5,
+      "calibration_accepts": 200,
+      "calibration_hidden_false_accepts": 0,
+      "calibration_hidden_total": 155
+    }
+  }
+}

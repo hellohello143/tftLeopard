@@ -1,0 +1,448 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "tft-synthetic-v1",
+  "description": "Synthetic interoperability example, not footage or evaluation evidence.",
+  "patches": [
+    {
+      "id": "demo",
+      "set_id": "synthetic-set",
+      "game_version": "fixture.1",
+      "queue": "fixture",
+      "locale": "en_US"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-frames",
+      "kind": "fixture",
+      "locator": "mock-pov.json",
+      "sha256": "43eb7c16d406fa87edf8a1efba52ff606722a129e9cff4a800511f5469ec5880",
+      "rights": "own",
+      "rights_note": "Original fictional fixture authored for local testing.",
+      "dataset_class": "synthetic"
+    },
+    {
+      "id": "src-final",
+      "kind": "api",
+      "locator": "mock-api.json",
+      "sha256": "3682bbda9bb66c5ade8536433fe51d157f743faac8013a80f60e87fa7b2d4217",
+      "rights": "own",
+      "rights_note": "Original fictional fixture authored for local testing.",
+      "dataset_class": "synthetic"
+    }
+  ],
+  "runs": [
+    {
+      "id": "run-v1",
+      "tool": "human-authored-fixture",
+      "version": "1",
+      "config_sha256": "6e7bafa492555052769b6c83179eff3c09d3c99ece613cb9324f9a5e3990a3cc"
+    }
+  ],
+  "split_groups": [
+    {
+      "id": "group-A",
+      "partition": "unsplit",
+      "reason": "Synthetic fixtures are excluded from model evaluation."
+    }
+  ],
+  "games": [
+    {
+      "id": "game-A",
+      "patch_id": "demo",
+      "canonical_key": "demo:game-A",
+      "group_id": "group-A",
+      "dataset_class": "synthetic",
+      "clock_definition": "Integer milliseconds from first fictional gameplay frame."
+    }
+  ],
+  "participants": [
+    {
+      "id": "pA",
+      "game_id": "game-A",
+      "seat": 0,
+      "role": "player"
+    },
+    {
+      "id": "pB",
+      "game_id": "game-A",
+      "seat": 1,
+      "role": "player"
+    }
+  ],
+  "rounds": [
+    {
+      "id": "r1",
+      "game_id": "game-A",
+      "stage": 2,
+      "round": 1,
+      "start_ms": 0,
+      "end_ms": 1000
+    }
+  ],
+  "entities": [
+    {
+      "id": "player-a",
+      "game_id": "game-A",
+      "kind": "player",
+      "catalog_key": null,
+      "owner_id": "pA"
+    },
+    {
+      "id": "player-b",
+      "game_id": "game-A",
+      "kind": "player",
+      "catalog_key": null,
+      "owner_id": "pB"
+    },
+    {
+      "id": "unit-a",
+      "game_id": "game-A",
+      "kind": "unit",
+      "catalog_key": "demo:unit_a",
+      "owner_id": "pA"
+    },
+    {
+      "id": "item-a",
+      "game_id": "game-A",
+      "kind": "item",
+      "catalog_key": "demo:sword",
+      "owner_id": "pA"
+    },
+    {
+      "id": "shop-a",
+      "game_id": "game-A",
+      "kind": "shop_slot",
+      "catalog_key": null,
+      "owner_id": "pA"
+    }
+  ],
+  "segments": [
+    {
+      "id": "sa",
+      "game_id": "game-A",
+      "source_id": "src-frames",
+      "pov_id": "pA",
+      "src_start_ms": 0,
+      "src_end_ms": 250,
+      "game_start_ms": 0,
+      "game_end_ms": 250,
+      "alignment": "confirmed",
+      "view": "player"
+    },
+    {
+      "id": "sb",
+      "game_id": "game-A",
+      "source_id": "src-frames",
+      "pov_id": "pB",
+      "src_start_ms": 250,
+      "src_end_ms": 500,
+      "game_start_ms": 250,
+      "game_end_ms": 500,
+      "alignment": "confirmed",
+      "view": "player"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "frame-100",
+      "game_id": "game-A",
+      "source_id": "src-frames",
+      "segment_id": "sa",
+      "src_start_ms": 100,
+      "src_end_ms": 100,
+      "bbox": null,
+      "pointer": "/frames/0"
+    },
+    {
+      "id": "frame-150",
+      "game_id": "game-A",
+      "source_id": "src-frames",
+      "segment_id": "sa",
+      "src_start_ms": 150,
+      "src_end_ms": 150,
+      "bbox": null,
+      "pointer": "/frames/1"
+    },
+    {
+      "id": "frame-200",
+      "game_id": "game-A",
+      "source_id": "src-frames",
+      "segment_id": "sa",
+      "src_start_ms": 200,
+      "src_end_ms": 200,
+      "bbox": null,
+      "pointer": "/frames/2"
+    },
+    {
+      "id": "frame-300",
+      "game_id": "game-A",
+      "source_id": "src-frames",
+      "segment_id": "sb",
+      "src_start_ms": 300,
+      "src_end_ms": 300,
+      "bbox": null,
+      "pointer": "/frames/3"
+    },
+    {
+      "id": "api-final",
+      "game_id": "game-A",
+      "source_id": "src-final",
+      "segment_id": null,
+      "src_start_ms": null,
+      "src_end_ms": null,
+      "bbox": null,
+      "pointer": "/placement"
+    }
+  ],
+  "facts": [
+    {
+      "id": "gold-ocr",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "player-a",
+      "field": "economy.gold",
+      "pov_id": "pA",
+      "start_ms": 100,
+      "end_ms": 115,
+      "available_ms": 100,
+      "mode": "observed",
+      "status": "known",
+      "value": 1,
+      "confidence": 0.55,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": "Mock OCR misread 1O as 1."
+    },
+    {
+      "id": "gold-review",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "player-a",
+      "field": "economy.gold",
+      "pov_id": "pA",
+      "start_ms": 100,
+      "end_ms": 115,
+      "available_ms": 100,
+      "mode": "annotated",
+      "status": "known",
+      "value": 10,
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": "Independent reading of the same mock frame."
+    },
+    {
+      "id": "gold-b",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "player-b",
+      "field": "economy.gold",
+      "pov_id": "pB",
+      "start_ms": 300,
+      "end_ms": 301,
+      "available_ms": 300,
+      "mode": "observed",
+      "status": "known",
+      "value": 42,
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": null
+    },
+    {
+      "id": "shop-hidden",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "shop-a",
+      "field": "shop.slot.champion",
+      "pov_id": "pA",
+      "start_ms": 150,
+      "end_ms": 151,
+      "available_ms": 150,
+      "mode": "observed",
+      "status": "not_visible",
+      "value": null,
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": "Mock overlay obscures shop."
+    },
+    {
+      "id": "item-loose",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "item-a",
+      "field": "item.location",
+      "pov_id": "pA",
+      "start_ms": 100,
+      "end_ms": 101,
+      "available_ms": 100,
+      "mode": "observed",
+      "status": "known",
+      "value": {
+        "zone": "bench"
+      },
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": null
+    },
+    {
+      "id": "item-equip",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "item-a",
+      "field": "item.location",
+      "pov_id": "pA",
+      "start_ms": 200,
+      "end_ms": 201,
+      "available_ms": 200,
+      "mode": "annotated",
+      "status": "known",
+      "value": {
+        "zone": "equipped",
+        "holder": "unit-a"
+      },
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": null
+    },
+    {
+      "id": "item-transition",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "item-a",
+      "field": "item.transfer_observed",
+      "pov_id": "pA",
+      "start_ms": 200,
+      "end_ms": 201,
+      "available_ms": 200,
+      "mode": "derived",
+      "status": "known",
+      "value": true,
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov",
+      "note": null
+    },
+    {
+      "id": "place",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "subject_id": "player-a",
+      "field": "outcome.placement",
+      "pov_id": null,
+      "start_ms": 900,
+      "end_ms": 1000,
+      "available_ms": null,
+      "mode": "api_reported",
+      "status": "known",
+      "value": 2,
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "retrospective",
+      "note": null
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-equip",
+      "game_id": "game-A",
+      "round_id": "r1",
+      "pov_id": "pA",
+      "kind": "item.equip",
+      "actor_id": "player-a",
+      "target_id": "unit-a",
+      "item_id": "item-a",
+      "earliest_ms": 101,
+      "latest_ms": 200,
+      "available_ms": 200,
+      "mode": "inferred",
+      "confidence": null,
+      "run_id": "run-v1",
+      "access": "pov"
+    }
+  ],
+  "fact_evidence": [
+    {
+      "id": "fe-gold-ocr",
+      "fact_id": "gold-ocr",
+      "evidence_id": "frame-100"
+    },
+    {
+      "id": "fe-gold-review",
+      "fact_id": "gold-review",
+      "evidence_id": "frame-100"
+    },
+    {
+      "id": "fe-gold-b",
+      "fact_id": "gold-b",
+      "evidence_id": "frame-300"
+    },
+    {
+      "id": "fe-shop-hidden",
+      "fact_id": "shop-hidden",
+      "evidence_id": "frame-150"
+    },
+    {
+      "id": "fe-item-loose",
+      "fact_id": "item-loose",
+      "evidence_id": "frame-100"
+    },
+    {
+      "id": "fe-item-equip",
+      "fact_id": "item-equip",
+      "evidence_id": "frame-200"
+    },
+    {
+      "id": "fe-place",
+      "fact_id": "place",
+      "evidence_id": "api-final"
+    }
+  ],
+  "event_evidence": [
+    {
+      "id": "ee-1",
+      "event_id": "evt-equip",
+      "evidence_id": "frame-200"
+    }
+  ],
+  "lineage": [
+    {
+      "id": "line-0",
+      "parent_fact_id": "item-loose",
+      "child_fact_id": "item-transition",
+      "operation": "Compare independently evidenced locations."
+    },
+    {
+      "id": "line-1",
+      "parent_fact_id": "item-equip",
+      "child_fact_id": "item-transition",
+      "operation": "Compare independently evidenced locations."
+    }
+  ],
+  "event_inputs": [
+    {
+      "id": "ei-0",
+      "event_id": "evt-equip",
+      "fact_id": "item-loose"
+    },
+    {
+      "id": "ei-1",
+      "event_id": "evt-equip",
+      "fact_id": "item-equip"
+    }
+  ],
+  "relations": [
+    {
+      "id": "gold-conflict",
+      "left_fact_id": "gold-ocr",
+      "right_fact_id": "gold-review",
+      "relation": "conflicts",
+      "reason": "Different readings of the same frame. Preserve both; do not average."
+    }
+  ],
+  "equivalences": []
+}

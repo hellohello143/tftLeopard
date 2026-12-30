@@ -1,0 +1,364 @@
+{
+  "status": "synthetic_only_not_TFT_performance",
+  "event_model_sha256": "16f799e7ebe55e1b1d8d9ba90e4cf7939d5412a803c3ba10c52807943cfc0380",
+  "holdouts": {
+    "event_test": {
+      "digest": "6b652ec8ffcac0af6c5c9bf5a09d7fecc84607e87be0d536fe1766a499494444",
+      "episodes": 75,
+      "metrics": {
+        "unfiltered": {
+          "predicted": 388,
+          "gold": 1895,
+          "matched": 244,
+          "typed": 99,
+          "correct_type": 88,
+          "unsupported_cause": 11,
+          "naive_typed": 388,
+          "naive_correct_type": 78,
+          "naive_unsupported_cause": 310,
+          "precision": 0.6288659793814433,
+          "recall": 0.1287598944591029,
+          "f1": 0.2137538326763031,
+          "typed_hypothesis_precision": 0.8888888888888888,
+          "typed_hypothesis_coverage": 0.04643799472295514,
+          "unsupported_cause_rate": 0.1111111111111111,
+          "naive_unsupported_cause_rate": 0.7989690721649485,
+          "median_matched_bracket_ms": 1150.0,
+          "p95_matched_bracket_ms": 1692.4999999999998,
+          "median_matched_latency_ms": 1200.0,
+          "precision_ci_match_bootstrap": [
+            0.5738885972704515,
+            0.6829285864904759
+          ],
+          "recall_ci_match_bootstrap": [
+            0.11282051594529371,
+            0.14522384293246127
+          ]
+        },
+        "explicit_cue_only": {
+          "predicted": 99,
+          "gold": 1895,
+          "matched": 88,
+          "typed": 99,
+          "correct_type": 88,
+          "unsupported_cause": 11,
+          "naive_typed": 99,
+          "naive_correct_type": 32,
+          "naive_unsupported_cause": 67,
+          "precision": 0.8888888888888888,
+          "recall": 0.04643799472295514,
+          "f1": 0.08826479438314945,
+          "typed_hypothesis_precision": 0.8888888888888888,
+          "typed_hypothesis_coverage": 0.04643799472295514,
+          "unsupported_cause_rate": 0.1111111111111111,
+          "naive_unsupported_cause_rate": 0.6767676767676768,
+          "median_matched_bracket_ms": 1125.0,
+          "p95_matched_bracket_ms": 1650.0,
+          "median_matched_latency_ms": 1200.0,
+          "precision_ci_match_bootstrap": [
+            0.8269230769230769,
+            0.946236559139785
+          ],
+          "recall_ci_match_bootstrap": [
+            0.03727335988445884,
+            0.05627948346760256
+          ]
+        },
+        "normal_event_verifier": {
+          "predicted": 204,
+          "gold": 1895,
+          "matched": 176,
+          "typed": 97,
+          "correct_type": 87,
+          "unsupported_cause": 10,
+          "naive_typed": 204,
+          "naive_correct_type": 54,
+          "naive_unsupported_cause": 150,
+          "precision": 0.8627450980392157,
+          "recall": 0.09287598944591029,
+          "f1": 0.16769890424011433,
+          "typed_hypothesis_precision": 0.8969072164948454,
+          "typed_hypothesis_coverage": 0.04591029023746702,
+          "unsupported_cause_rate": 0.10309278350515463,
+          "naive_unsupported_cause_rate": 0.7352941176470589,
+          "median_matched_bracket_ms": 1200.0,
+          "p95_matched_bracket_ms": 1662.5,
+          "median_matched_latency_ms": 1250.0,
+          "precision_ci_match_bootstrap": [
+            0.8146140373637778,
+            0.904317612212349
+          ],
+          "recall_ci_match_bootstrap": [
+            0.07923740806019726,
+            0.1066085823884874
+          ]
+        },
+        "robust_event_verifier": {
+          "predicted": 0,
+          "gold": 1895,
+          "matched": 0,
+          "typed": 0,
+          "correct_type": 0,
+          "unsupported_cause": 0,
+          "naive_typed": 0,
+          "naive_correct_type": 0,
+          "naive_unsupported_cause": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "typed_hypothesis_precision": null,
+          "typed_hypothesis_coverage": 0.0,
+          "unsupported_cause_rate": null,
+          "naive_unsupported_cause_rate": null,
+          "median_matched_bracket_ms": null,
+          "p95_matched_bracket_ms": null,
+          "median_matched_latency_ms": null,
+          "precision_ci_match_bootstrap": null,
+          "recall_ci_match_bootstrap": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "event_shift_test": {
+      "digest": "0916c73ee4c841c0801f6598d208bc1b44af2a9d02611ffe37398716af43fbb1",
+      "episodes": 65,
+      "metrics": {
+        "unfiltered": {
+          "predicted": 391,
+          "gold": 1906,
+          "matched": 69,
+          "typed": 29,
+          "correct_type": 12,
+          "unsupported_cause": 17,
+          "naive_typed": 391,
+          "naive_correct_type": 25,
+          "naive_unsupported_cause": 366,
+          "precision": 0.17647058823529413,
+          "recall": 0.03620146904512067,
+          "f1": 0.06007836308228123,
+          "typed_hypothesis_precision": 0.41379310344827586,
+          "typed_hypothesis_coverage": 0.0062959076600209865,
+          "unsupported_cause_rate": 0.5862068965517241,
+          "naive_unsupported_cause_rate": 0.9360613810741688,
+          "median_matched_bracket_ms": 1350.0,
+          "p95_matched_bracket_ms": 1700.0,
+          "median_matched_latency_ms": 1350.0,
+          "precision_ci_match_bootstrap": [
+            0.13903371954842544,
+            0.21092685143116763
+          ],
+          "recall_ci_match_bootstrap": [
+            0.027209164666398757,
+            0.045838328001675324
+          ]
+        },
+        "explicit_cue_only": {
+          "predicted": 29,
+          "gold": 1906,
+          "matched": 14,
+          "typed": 29,
+          "correct_type": 12,
+          "unsupported_cause": 17,
+          "naive_typed": 29,
+          "naive_correct_type": 4,
+          "naive_unsupported_cause": 25,
+          "precision": 0.4827586206896552,
+          "recall": 0.007345225603357817,
+          "f1": 0.014470284237726097,
+          "typed_hypothesis_precision": 0.41379310344827586,
+          "typed_hypothesis_coverage": 0.0062959076600209865,
+          "unsupported_cause_rate": 0.5862068965517241,
+          "naive_unsupported_cause_rate": 0.8620689655172413,
+          "median_matched_bracket_ms": 1325.0,
+          "p95_matched_bracket_ms": 1667.5,
+          "median_matched_latency_ms": 1425.0,
+          "precision_ci_match_bootstrap": [
+            0.34994565217391305,
+            0.6364545454545454
+          ],
+          "recall_ci_match_bootstrap": [
+            0.0041968878096461555,
+            0.010910086264100862
+          ]
+        },
+        "normal_event_verifier": {
+          "predicted": 66,
+          "gold": 1906,
+          "matched": 36,
+          "typed": 24,
+          "correct_type": 12,
+          "unsupported_cause": 12,
+          "naive_typed": 66,
+          "naive_correct_type": 13,
+          "naive_unsupported_cause": 53,
+          "precision": 0.5454545454545454,
+          "recall": 0.01888772298006296,
+          "f1": 0.036511156186612576,
+          "typed_hypothesis_precision": 0.5,
+          "typed_hypothesis_coverage": 0.0062959076600209865,
+          "unsupported_cause_rate": 0.5,
+          "naive_unsupported_cause_rate": 0.803030303030303,
+          "median_matched_bracket_ms": 1475.0,
+          "p95_matched_bracket_ms": 1700.0,
+          "median_matched_latency_ms": 1450.0,
+          "precision_ci_match_bootstrap": [
+            0.440645865434001,
+            0.6515467171717171
+          ],
+          "recall_ci_match_bootstrap": [
+            0.013455147361539677,
+            0.02422167162437621
+          ]
+        },
+        "robust_event_verifier": {
+          "predicted": 0,
+          "gold": 1906,
+          "matched": 0,
+          "typed": 0,
+          "correct_type": 0,
+          "unsupported_cause": 0,
+          "naive_typed": 0,
+          "naive_correct_type": 0,
+          "naive_unsupported_cause": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "typed_hypothesis_precision": null,
+          "typed_hypothesis_coverage": 0.0,
+          "unsupported_cause_rate": null,
+          "naive_unsupported_cause_rate": null,
+          "median_matched_bracket_ms": null,
+          "p95_matched_bracket_ms": null,
+          "median_matched_latency_ms": null,
+          "precision_ci_match_bootstrap": null,
+          "recall_ci_match_bootstrap": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "event_stress_test": {
+      "digest": "5f062634d3f6e00cd14615fa7783a0c999ae257245b8d1e769dc45ed4552b127",
+      "episodes": 40,
+      "metrics": {
+        "unfiltered": {
+          "predicted": 234,
+          "gold": 1122,
+          "matched": 15,
+          "typed": 12,
+          "correct_type": 1,
+          "unsupported_cause": 11,
+          "naive_typed": 234,
+          "naive_correct_type": 5,
+          "naive_unsupported_cause": 229,
+          "precision": 0.0641025641025641,
+          "recall": 0.013368983957219251,
+          "f1": 0.022123893805309734,
+          "typed_hypothesis_precision": 0.08333333333333333,
+          "typed_hypothesis_coverage": 0.00089126559714795,
+          "unsupported_cause_rate": 0.9166666666666666,
+          "naive_unsupported_cause_rate": 0.9786324786324786,
+          "median_matched_bracket_ms": 850.0,
+          "p95_matched_bracket_ms": 1500.0,
+          "median_matched_latency_ms": 950.0,
+          "precision_ci_match_bootstrap": [
+            0.034476202963157204,
+            0.09434164709693094
+          ],
+          "recall_ci_match_bootstrap": [
+            0.007406384284837324,
+            0.018685475447269013
+          ]
+        },
+        "explicit_cue_only": {
+          "predicted": 12,
+          "gold": 1122,
+          "matched": 3,
+          "typed": 12,
+          "correct_type": 1,
+          "unsupported_cause": 11,
+          "naive_typed": 12,
+          "naive_correct_type": 0,
+          "naive_unsupported_cause": 12,
+          "precision": 0.25,
+          "recall": 0.00267379679144385,
+          "f1": 0.005291005291005291,
+          "typed_hypothesis_precision": 0.08333333333333333,
+          "typed_hypothesis_coverage": 0.00089126559714795,
+          "unsupported_cause_rate": 0.9166666666666666,
+          "naive_unsupported_cause_rate": 1.0,
+          "median_matched_bracket_ms": 950.0,
+          "p95_matched_bracket_ms": 1130.0,
+          "median_matched_latency_ms": 1150.0,
+          "precision_ci_match_bootstrap": [
+            0.0,
+            0.5555555555555556
+          ],
+          "recall_ci_match_bootstrap": [
+            0.0,
+            0.005540422456892023
+          ]
+        },
+        "normal_event_verifier": {
+          "predicted": 21,
+          "gold": 1122,
+          "matched": 4,
+          "typed": 12,
+          "correct_type": 1,
+          "unsupported_cause": 11,
+          "naive_typed": 21,
+          "naive_correct_type": 1,
+          "naive_unsupported_cause": 20,
+          "precision": 0.19047619047619047,
+          "recall": 0.0035650623885918,
+          "f1": 0.00699912510936133,
+          "typed_hypothesis_precision": 0.08333333333333333,
+          "typed_hypothesis_coverage": 0.00089126559714795,
+          "unsupported_cause_rate": 0.9166666666666666,
+          "naive_unsupported_cause_rate": 0.9523809523809523,
+          "median_matched_bracket_ms": 750.0,
+          "p95_matched_bracket_ms": 1120.0,
+          "median_matched_latency_ms": 1050.0,
+          "precision_ci_match_bootstrap": [
+            0.038461538461538464,
+            0.3888888888888889
+          ],
+          "recall_ci_match_bootstrap": [
+            0.0008657821417336988,
+            0.006993313166693201
+          ]
+        },
+        "robust_event_verifier": {
+          "predicted": 0,
+          "gold": 1122,
+          "matched": 0,
+          "typed": 0,
+          "correct_type": 0,
+          "unsupported_cause": 0,
+          "naive_typed": 0,
+          "naive_correct_type": 0,
+          "naive_unsupported_cause": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "typed_hypothesis_precision": null,
+          "typed_hypothesis_coverage": 0.0,
+          "unsupported_cause_rate": null,
+          "naive_unsupported_cause_rate": null,
+          "median_matched_bracket_ms": null,
+          "p95_matched_bracket_ms": null,
+          "median_matched_latency_ms": null,
+          "precision_ci_match_bootstrap": null,
+          "recall_ci_match_bootstrap": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 35.051
+}

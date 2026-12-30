@@ -1,0 +1,8 @@
+{
+  "checked_synthetic_rows": 51,
+  "status": "same typed predictions and reasons, raw scores within 2e-5",
+  "npz_bytes": 55638,
+  "npz_sha256": "b3ebd7ad8fbb25fb8efaa869448fb0a6045f5b18b1f9868bb37d098220a0e0a1",
+  "source_joblib_sha256": "763f50db581a36106e3737df48fef9eab6a130e81a1ac940d909fbfb184804fb",
+  "secure_load": "numpy.load(allow_pickle=False)"
+}

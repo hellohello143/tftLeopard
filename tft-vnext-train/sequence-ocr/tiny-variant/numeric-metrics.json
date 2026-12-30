@@ -1,0 +1,78 @@
+{
+  "kind": "numeric",
+  "training": "72% tiny/heavy random generator, 28% broad generator; negative clipping/object shapes; generated from local licensed fonts only",
+  "seeds": {
+    "train": 172019,
+    "monitor": 290037,
+    "calibration": 397019,
+    "heldout_test": 477897,
+    "weight_init": 519953
+  },
+  "counts": {
+    "train": 48000,
+    "monitor": 2000,
+    "calibration": 6500,
+    "heldout_test": 6000
+  },
+  "epochs": 28,
+  "temperature": 1.1864547243358432,
+  "threshold_selection": {
+    "threshold": 0.5000000000000002,
+    "cal_accepted": 3999,
+    "cal_errors": 136,
+    "nominal_unadjusted_upper_error": 0.039108147914044676
+  },
+  "calibration": {
+    "samples": 6500,
+    "visible": 5054,
+    "negative": 1446,
+    "abstained_visible": 1085,
+    "abstained_negative": 1416,
+    "accepted_correct": 3863,
+    "accepted_wrong": 106,
+    "false_assertion_negative": 30,
+    "accepted": 3999,
+    "precision": 0.9659914978744686,
+    "visible_correct_coverage": 0.7643450732093391
+  },
+  "heldout_mixed_noto_font_test": {
+    "samples": 6000,
+    "visible": 4683,
+    "negative": 1317,
+    "abstained_visible": 1051,
+    "abstained_negative": 1287,
+    "accepted_correct": 3534,
+    "accepted_wrong": 98,
+    "false_assertion_negative": 30,
+    "accepted": 3662,
+    "precision": 0.9650464227198252,
+    "visible_correct_coverage": 0.7546444586803331
+  },
+  "frozen_broad_model_same_untouched_test": {
+    "samples": 6000,
+    "visible": 4683,
+    "negative": 1317,
+    "abstained_visible": 494,
+    "abstained_negative": 1047,
+    "accepted_correct": 3511,
+    "accepted_wrong": 678,
+    "false_assertion_negative": 270,
+    "accepted": 4459,
+    "precision": 0.7873962771921955,
+    "visible_correct_coverage": 0.7497330770873372
+  },
+  "fixed_model_agreement_same_holdout": {
+    "samples": 6000,
+    "visible": 4683,
+    "negative": 1317,
+    "abstained_visible": 1344,
+    "abstained_negative": 1299,
+    "accepted_correct": 3305,
+    "accepted_wrong": 34,
+    "false_assertion_negative": 18,
+    "accepted": 3357,
+    "precision": 0.9845099791480488,
+    "visible_correct_coverage": 0.705744181080504
+  },
+  "elapsed_seconds": 115.33077346800007
+}

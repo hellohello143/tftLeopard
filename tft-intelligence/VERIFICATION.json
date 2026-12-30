@@ -1,0 +1,61 @@
+{
+  "all_passed": true,
+  "regression_test_count": 114,
+  "scope": "software regression checks; not real-game extraction accuracy",
+  "suites": {
+    "ontology": {
+      "passed": true,
+      "tests": 19,
+      "log": "test_cannot_antidate_receipt (test_ontology.TestOntology.test_cannot_antidate_receipt) ... ok\ntest_catalog (test_ontology.TestOntology.test_catalog) ... ok\ntest_confidence_is_not_unsourced (test_ontology.TestOntology.test_confidence_is_not_unsourced) ... ok\ntest_cutoff (test_ontology.TestOntology.test_cutoff) ... ok\ntest_duplicate_id (test_ontology.TestOntology.test_duplicate_id) ... ok\ntest_empty_vs_occluded (test_ontology.TestOntology.test_empty_vs_occluded) ... ok\ntest_forbidden (test_ontology.TestOntology.test_forbidden) ... ok\ntest_illtyped (test_ontology.TestOntology.test_illtyped) ... ok\ntest_known_evidence_required (test_ontology.TestOntology.test_known_evidence_required) ... ok\ntest_missing_no_sentinel (test_ontology.TestOntology.test_missing_no_sentinel) ... ok\ntest_never_synthetic_default (test_ontology.TestOntology.test_never_synthetic_default) ... ok\ntest_no_adjudicated_future_input (test_ontology.TestOntology.test_no_adjudicated_future_input) ... ok\ntest_no_cross_pov (test_ontology.TestOntology.test_no_cross_pov) ... ok\ntest_no_cycles (test_ontology.TestOntology.test_no_cycles) ... ok\ntest_no_missing_parent (test_ontology.TestOntology.test_no_missing_parent) ... ok\ntest_positive (test_ontology.TestOntology.test_positive) ... ok\ntest_stale_is_history_only (test_ontology.TestOntology.test_stale_is_history_only) ... ok\ntest_summary_wall_clock (test_ontology.TestOntology.test_summary_wall_clock) ... ok\ntest_zero_is_known (test_ontology.TestOntology.test_zero_is_known) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.012s\n\nOK\n"
+    },
+    "items": {
+      "passed": true,
+      "tests": 7,
+      "log": "test_evidence_and_uncertainty (test_items.ItemTests.test_evidence_and_uncertainty) ... ok\ntest_hashes_and_rows (test_items.ItemTests.test_hashes_and_rows) ... ok\ntest_keys_and_coverage (test_items.ItemTests.test_keys_and_coverage) ... ok\ntest_namespace (test_items.ItemTests.test_namespace) ... ok\ntest_ontology (test_items.ItemTests.test_ontology) ... ok\ntest_recipe_integrity (test_items.ItemTests.test_recipe_integrity) ... ok\ntest_temporal_quarantine (test_items.ItemTests.test_temporal_quarantine) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.373s\n\nOK\n"
+    },
+    "acquisition": {
+      "passed": true,
+      "tests": 10,
+      "log": "test_twitch_public_archive_only (test_acquisition.TestDiscover.test_twitch_public_archive_only) ... ok\ntest_youtube_metadata_only_pagination (test_acquisition.TestDiscover.test_youtube_metadata_only_pagination) ... ok\ntest_denominators_and_validation (test_acquisition.TestExternalScoring.test_denominators_and_validation) ... ok\ntest_batch_idempotence (test_acquisition.TestIngest.test_batch_idempotence) ... ok\ntest_external_training_quarantine (test_acquisition.TestIngest.test_external_training_quarantine) ... ok\ntest_flow (test_acquisition.TestIngest.test_flow) ... ok\ntest_no_media_file_for_url (test_acquisition.TestIngest.test_no_media_file_for_url) ... ok\ntest_nonvideo_and_grant_conflict (test_acquisition.TestIngest.test_nonvideo_and_grant_conflict) ... ok\ntest_rejects_stream_and_missing_permission (test_acquisition.TestIngest.test_rejects_stream_and_missing_permission) ... ok\ntest_source_binding_and_expiry (test_acquisition.TestIngest.test_source_binding_and_expiry) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 6.813s\n\nOK\n"
+    },
+    "schema": {
+      "passed": true,
+      "tests": 47,
+      "log": "test_asof_is_minimally_projected (test_tftdb.CLI.test_asof_is_minimally_projected) ... ok\ntest_event_cutoff (test_tftdb.CLI.test_event_cutoff) ... ok\ntest_hash_roundtrip (test_tftdb.CLI.test_hash_roundtrip) ... ok\ntest_immutable_no_clobber (test_tftdb.CLI.test_immutable_no_clobber) ... ok\ntest_import_no_identity_leak_and_no_fake_timeline (test_tftdb.CLI.test_import_no_identity_leak_and_no_fake_timeline) ... ok\ntest_incorrect_json_duplicates (test_tftdb.CLI.test_incorrect_json_duplicates) ... ok\ntest_jsonl_export (test_tftdb.CLI.test_jsonl_export) ... ok\ntest_legacy_restriction (test_tftdb.CLI.test_legacy_restriction) ... ok\ntest_no_stale_carry (test_tftdb.CLI.test_no_stale_carry) ... ok\ntest_opponent_not_in_pov (test_tftdb.CLI.test_opponent_not_in_pov) ... ok\ntest_payload_hash_handles_integer_confidence (test_tftdb.CLI.test_payload_hash_handles_integer_confidence) ... ok\ntest_pre_observation (test_tftdb.CLI.test_pre_observation) ... ok\ntest_state_conflict_is_not_silently_resolved (test_tftdb.CLI.test_state_conflict_is_not_silently_resolved) ... ok\ntest_synthetic_not_scorable (test_tftdb.CLI.test_synthetic_not_scorable) ... ok\ntest_transitive_evidence (test_tftdb.CLI.test_transitive_evidence) ... ok\ntest_verify_files (test_tftdb.CLI.test_verify_files) ... ok\ntest_alias_equivalence_guard (test_tftdb.Contract.test_alias_equivalence_guard) ... ok\ntest_ambiguous_derivation_cannot_shed_provenance (test_tftdb.Contract.test_ambiguous_derivation_cannot_shed_provenance) ... ok\ntest_api_never_decision_input (test_tftdb.Contract.test_api_never_decision_input) ... ok\ntest_api_uses_api (test_tftdb.Contract.test_api_uses_api) ... ok\ntest_bbox_order (test_tftdb.Contract.test_bbox_order) ... ok\ntest_bool_not_numeric_confidence (test_tftdb.Contract.test_bool_not_numeric_confidence) ... ok\ntest_broken_fk (test_tftdb.Contract.test_broken_fk) ... ok\ntest_canonical_match_cross_group (test_tftdb.Contract.test_canonical_match_cross_group) ... ok\ntest_cross_pov (test_tftdb.Contract.test_cross_pov) ... ok\ntest_derived_leaks (test_tftdb.Contract.test_derived_leaks) ... ok\ntest_dimensions (test_tftdb.Contract.test_dimensions) ... ok\ntest_duplicate_sha_cross_split (test_tftdb.Contract.test_duplicate_sha_cross_split) ... ok\ntest_foreign_game_rejected (test_tftdb.Contract.test_foreign_game_rejected) ... ok\ntest_future_evidence (test_tftdb.Contract.test_future_evidence) ... ok\ntest_generated_contract (test_tftdb.Contract.test_generated_contract) ... ok\ntest_ingress_rights (test_tftdb.Contract.test_ingress_rights) ... ok\ntest_known_zero_is_valid (test_tftdb.Contract.test_known_zero_is_valid) ... ok\ntest_no_unversioned_extra_column (test_tftdb.Contract.test_no_unversioned_extra_column) ... ok\ntest_overconfident_unknown (test_tftdb.Contract.test_overconfident_unknown) ... ok\ntest_provenance_cycle (test_tftdb.Contract.test_provenance_cycle) ... ok\ntest_range_round (test_tftdb.Contract.test_range_round) ... ok\ntest_unknown_is_not_zero (test_tftdb.Contract.test_unknown_is_not_zero) ... ok\ntest_untimed_pov_denied (test_tftdb.Contract.test_untimed_pov_denied) ... ok\ntest_untimed_retrospective (test_tftdb.Contract.test_untimed_retrospective) ... ok\ntest_backtest (test_agent.AgentQueries.test_backtest) ... ok\ntest_no_future (test_agent.AgentQueries.test_no_future) ... ok\ntest_no_hindsight_ops (test_agent.AgentQueries.test_no_hindsight_ops) ... ok\ntest_no_pov_override (test_agent.AgentQueries.test_no_pov_override) ... ok\ntest_registry (test_agent.AgentQueries.test_registry) ... ok\ntest_research_authorized (test_agent.AgentQueries.test_research_authorized) ... ok\ntest_unknown_operation (test_agent.AgentQueries.test_unknown_operation) ... ok\n\n----------------------------------------------------------------------\nRan 47 tests in 22.581s\n\nOK\n"
+    },
+    "vision": {
+      "passed": true,
+      "tests": 16,
+      "log": "test_board_projection (test_vision.PipelineTests.test_board_projection) ... ok\ntest_camera_cut_not_game_boundary (test_vision.PipelineTests.test_camera_cut_not_game_boundary) ... ok\ntest_downsample_not_constant_fps (test_vision.PipelineTests.test_downsample_not_constant_fps) ... ok\ntest_evidence_boxes_in_source_space (test_vision.PipelineTests.test_evidence_boxes_in_source_space) ... ok\ntest_invalid_region (test_vision.PipelineTests.test_invalid_region) ... ok\ntest_negative_time_and_nonlocal (test_vision.PipelineTests.test_negative_time_and_nonlocal) ... ok\ntest_no_calibration_no_game_label (test_vision.PipelineTests.test_no_calibration_no_game_label) ... ok\ntest_ocr_template_abstention (test_vision.PipelineTests.test_ocr_template_abstention) ... ok\ntest_reproducible (test_vision.PipelineTests.test_reproducible) ... ok\ntest_source_identity_guard (test_vision.PipelineTests.test_source_identity_guard) ... ok\ntest_source_pts_exact (test_vision.PipelineTests.test_source_pts_exact) ... ok\ntest_tracklets_do_not_bridge_hidden_frames (test_vision.PipelineTests.test_tracklets_do_not_bridge_hidden_frames) ... ok\ntest_excluded_training_and_no_phantom_positives (test_integration.Integration.test_excluded_training_and_no_phantom_positives) ... ok\ntest_missing_mapping_or_rights_fails (test_integration.Integration.test_missing_mapping_or_rights_fails) ... ok\ntest_release_to_agent_query (test_integration.Integration.test_release_to_agent_query) ... ok\ntest_lifecycle (test_grant_pipeline.GrantTest.test_lifecycle) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 6.604s\n\nOK\n"
+    },
+    "quality": {
+      "passed": true,
+      "tests": 15,
+      "log": "test_calibration (test_quality.Test.test_calibration) ... ok\ntest_character_edit (test_quality.Test.test_character_edit) ... ok\ntest_duplicate_id (test_quality.Test.test_duplicate_id) ... ok\ntest_duplicates_wrongclass_not_tp (test_quality.Test.test_duplicates_wrongclass_not_tp) ... ok\ntest_fixture_counts (test_quality.Test.test_fixture_counts) ... ok\ntest_group_leakage (test_quality.Test.test_group_leakage) ... ok\ntest_invalid_box (test_quality.Test.test_invalid_box) ... ok\ntest_iou (test_quality.Test.test_iou) ... ok\ntest_nan_confidence (test_quality.Test.test_nan_confidence) ... ok\ntest_nulls (test_quality.Test.test_nulls) ... ok\ntest_obscured_no_gold (test_quality.Test.test_obscured_no_gold) ... ok\ntest_ocr (test_quality.Test.test_ocr) ... ok\ntest_strata (test_quality.Test.test_strata) ... ok\ntest_threshold_boundaries (test_quality.Test.test_threshold_boundaries) ... ok\ntest_time_and_subject_gates (test_quality.Test.test_time_and_subject_gates) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.009s\n\nOK\n"
+    }
+  },
+  "reference_db": {
+    "reference.sqlite": {
+      "image_reference": 1581,
+      "detection_reference": 3038,
+      "legacy_match_group": 617,
+      "legacy_participant": 4858,
+      "legacy_trait": 40751
+    },
+    "catalog.sqlite": {
+      "records": 5647,
+      "by_corpus": {
+        "balance_change": 10,
+        "community_item": 2548,
+        "external_question": 500,
+        "external_video": 51,
+        "field": 359,
+        "item_event": 32,
+        "mutator": 57,
+        "recipe": 337,
+        "riot_item": 510,
+        "static_entity": 1243
+      }
+    }
+  }
+}

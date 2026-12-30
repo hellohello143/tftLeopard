@@ -1,0 +1,102 @@
+{
+  "source_docs": "https://developer.riotgames.com/docs/tft",
+  "rights": "Riot Games provider metadata, factual derived rows and URL links; subject to legal and developer policies; not CC licensed by this project",
+  "row_count": 1243,
+  "sources": [
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-champion.json",
+      "sha256": "66c547d619290d5306d767fdf8c266873d1359fea9ec6c01c337aa313f29bf4f",
+      "bytes": 14926,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "champion",
+      "rows": 94
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-trait.json",
+      "sha256": "0f8886fd2209eb1219e67df793f7fcb8fa585b41e8d85433fe2ba6d3ccf3e439",
+      "bytes": 6516,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "trait",
+      "rows": 50
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-augments.json",
+      "sha256": "b8abe63eccececcb9160289f4e43ebf0102d75ec339917fe115e18831d9ece35",
+      "bytes": 87342,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "augments",
+      "rows": 346
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-encounters.json",
+      "sha256": "dc83c8220571ce87ec043e7bcc75e365a96123f0f7c10bfd1811f4fbc09f7ae6",
+      "bytes": 1295,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "encounters",
+      "rows": 25
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-queues.json",
+      "sha256": "9c668a2e1dda04b2d72af22461f086284a105c86e8b662e34645d9924db28a99",
+      "bytes": 802,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "queues",
+      "rows": 6
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-unlockable.json",
+      "sha256": "407bd303d40f78991858a0a29ac5d015763559b12d27581a4b7207d0379b28e6",
+      "bytes": 8248,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "unlockable",
+      "rows": 32
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-stage-round-data.json",
+      "sha256": "194d1459d8046f907e2079550ebff76c85205bc223e3eb3f338368c7ec607561",
+      "bytes": 8637,
+      "cdn_version": "16.24.1",
+      "provider_reported_version": "16.24.1",
+      "kind": "stage-round-data",
+      "rows": 53
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/14.24.1/data/en_US/tft-champion.json",
+      "sha256": "e345fc753e2dcd48d85ce5e2a53da9a85fedfe6ede726dbde48d2365edb5cdd7",
+      "bytes": 36687,
+      "cdn_version": "14.24.1",
+      "provider_reported_version": "14.24.1",
+      "kind": "champion",
+      "rows": 159
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/14.24.1/data/en_US/tft-trait.json",
+      "sha256": "33b6dea025419a744bdceb2355854011eb16795091aa7c4d7b42739316787b88",
+      "bytes": 16085,
+      "cdn_version": "14.24.1",
+      "provider_reported_version": "14.24.1",
+      "kind": "trait",
+      "rows": 85
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/14.24.1/data/en_US/tft-augments.json",
+      "sha256": "eff289af7f47b4ae740ac30887a8e8c8f4ea45e859e4ee633900b42fa76c884c",
+      "bytes": 84446,
+      "cdn_version": "14.24.1",
+      "provider_reported_version": "14.24.1",
+      "kind": "augments",
+      "rows": 393
+    }
+  ],
+  "notes": [
+    "CDN version is not the TFT public marketing patch number.",
+    "Provider catalogs may include inactive, tutorial, or earlier-generation IDs. Do not infer active availability without patch/rules/queue proof.",
+    "Only explicit provider fields are copied, no images fetched."
+  ]
+}

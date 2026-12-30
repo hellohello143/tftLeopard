@@ -1,0 +1,75 @@
+{
+  "policy": "1% nominal unadjusted 95% calibration upper error bound, minimum 100 accepted; target from pretraining research plan. Synthetic task only; not guarantee on TFT.",
+  "stage": {
+    "selection": {
+      "threshold": 0.48000000000000026,
+      "cal_accepted": 4135,
+      "cal_errors": 28,
+      "nominal_unadjusted_upper_error": 0.009272222654028875
+    },
+    "strict_threshold": 0.48000000000000026,
+    "baseline_threshold": 0.2,
+    "calibration": {
+      "samples": 5000,
+      "visible": 4199,
+      "negative": 801,
+      "abstained_visible": 66,
+      "abstained_negative": 799,
+      "accepted_correct": 4107,
+      "accepted_wrong": 26,
+      "false_assertion_negative": 2,
+      "accepted": 4135,
+      "precision": 0.9932285368802902,
+      "visible_correct_coverage": 0.9780900214336747
+    },
+    "heldout_font_comparison": {
+      "samples": 5000,
+      "visible": 4179,
+      "negative": 821,
+      "abstained_visible": 74,
+      "abstained_negative": 821,
+      "accepted_correct": 4072,
+      "accepted_wrong": 33,
+      "false_assertion_negative": 0,
+      "accepted": 4105,
+      "precision": 0.9919610231425091,
+      "visible_correct_coverage": 0.9743957884661403
+    }
+  },
+  "numeric": {
+    "selection": {
+      "threshold": 0.5300000000000002,
+      "cal_accepted": 4092,
+      "cal_errors": 29,
+      "nominal_unadjusted_upper_error": 0.00965053826575397
+    },
+    "strict_threshold": 0.5300000000000002,
+    "baseline_threshold": 0.2,
+    "calibration": {
+      "samples": 5000,
+      "visible": 4212,
+      "negative": 788,
+      "abstained_visible": 124,
+      "abstained_negative": 784,
+      "accepted_correct": 4063,
+      "accepted_wrong": 25,
+      "false_assertion_negative": 4,
+      "accepted": 4092,
+      "precision": 0.9929130009775171,
+      "visible_correct_coverage": 0.964624881291548
+    },
+    "heldout_font_comparison": {
+      "samples": 5000,
+      "visible": 4229,
+      "negative": 771,
+      "abstained_visible": 145,
+      "abstained_negative": 768,
+      "accepted_correct": 4060,
+      "accepted_wrong": 24,
+      "false_assertion_negative": 3,
+      "accepted": 4087,
+      "precision": 0.9933936873011989,
+      "visible_correct_coverage": 0.9600378340033104
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "systems-microbench-v1",
+  "synthetic_only": true,
+  "fixture_sha256": "1d50f406363acb5d1548f4940e1b3b81daea42c863bec2cf30eacab852378816",
+  "code_sha256": {
+    "pipeline.py": "d748a3510bad57652382a54f371e7dcec7d48320d9733c8b9ea71663752bf375",
+    "vision.py": "4f3972bdc3c134ac351d01d3d85bb287d25a8e2a7104934f83e7847f292199ac",
+    "normalize.py": "e21bacb568f689556fa42c7fd386faf45c17277e0ec49baf46553505165d4a2a"
+  },
+  "python": "3.12.16",
+  "platform": "Linux x86_64",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "tesseract": "tesseract 5.5.0",
+  "environment": {
+    "OMP_THREAD_LIMIT": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "results": {
+    "decode_ppm": {
+      "first_run_seconds": 0.710038986000086,
+      "repeat_seconds": [
+        0.6819888920000494,
+        0.7346964380000145,
+        0.8424350679999861,
+        0.36585683900000276,
+        0.8077293410000266
+      ],
+      "repeat_summary_seconds": {
+        "median": 0.7346964380000145,
+        "max": 0.8424350679999861,
+        "min": 0.36585683900000276,
+        "n": 5,
+        "p95_nearest_rank": 0.8424350679999861
+      },
+      "samples_per_run": 7
+    },
+    "grant_gated_end_to_end": {
+      "first_run_seconds": 6.584926205999977,
+      "repeat_seconds": [
+        3.4464739879999797,
+        5.7729159849999405,
+        4.275321931000008,
+        5.533310472000039,
+        3.125877664999962
+      ],
+      "repeat_summary_seconds": {
+        "median": 4.275321931000008,
+        "max": 5.7729159849999405,
+        "min": 3.125877664999962,
+        "n": 5,
+        "p95_nearest_rank": 5.7729159849999405
+      },
+      "samples_per_run": 7
+    }
+  },
+  "notes": "Low-n smoke timing; first run not cold-cache; warm process, spawned ffmpeg/ocr; no hardware/production throughput inference."
+}

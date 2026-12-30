@@ -1,0 +1,51 @@
+[
+  {
+    "id": "P1",
+    "ruleset": "generic",
+    "source": "R01",
+    "scope": "9.19 data_version 1",
+    "assertion": "Only last_round/level/placement/puuid guaranteed by publisher. Do not impute reliable item rows for earlier versions, and do not publish raw PUUID."
+  },
+  {
+    "id": "P2",
+    "ruleset": "arcane_14_23",
+    "source": "R08",
+    "scope": "14.23 (2024), Into the Arcane launch",
+    "assertion": "Missing end-of-game augment list must not become empty selection or labels for unshown offers."
+  },
+  {
+    "id": "P3",
+    "ruleset": "cyber14",
+    "source": "R03",
+    "scope": "14.1 (2025), Cyber City launch",
+    "assertion": "When an encounter advances augment rounds, infer no unshown standard-stage offer; record on-screen phase."
+  },
+  {
+    "id": "P4",
+    "ruleset": "cyber14",
+    "source": "R04",
+    "scope": "Cyber City event window only",
+    "assertion": "A hacked augment slot can have distinct reroll allowance; do not enforce one shared pool."
+  },
+  {
+    "id": "P5",
+    "ruleset": "lore16",
+    "source": "R11",
+    "scope": "16.6 vs 16.1",
+    "assertion": "Same set but different unlock requirements: resolving eligibility needs the specific rule revision."
+  },
+  {
+    "id": "P6",
+    "ruleset": "prismatic19",
+    "source": "R01",
+    "scope": "19.1 export boundary",
+    "assertion": "Encode semantic mapping with an independently pinned Data Dragon release. Do not require spritesheet coordinates, earlier portals or unchanged filenames."
+  },
+  {
+    "id": "P7",
+    "ruleset": "doubleup",
+    "source": "R07",
+    "scope": "19.2 vs 11.23/14.1",
+    "assertion": "Do not reuse old gift tables or economy parameters. Keep shared-team health distinct from a solo label."
+  }
+]

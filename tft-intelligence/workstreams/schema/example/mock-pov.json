@@ -1,0 +1,32 @@
+{
+  "notice": "Synthetic timeline; not footage, API content, or genuine player data.",
+  "frames": [
+    {
+      "t": 100,
+      "p": "A",
+      "gold_raw": "1O",
+      "gold_human": 10,
+      "items": [
+        "demo:sword"
+      ],
+      "bench_unit": "demo:unit_a"
+    },
+    {
+      "t": 150,
+      "p": "A",
+      "shop": "covered by mock overlay"
+    },
+    {
+      "t": 200,
+      "p": "A",
+      "events": [
+        "equipped demo:sword on demo:unit_a"
+      ]
+    },
+    {
+      "t": 300,
+      "p": "B",
+      "gold_human": 42
+    }
+  ]
+}

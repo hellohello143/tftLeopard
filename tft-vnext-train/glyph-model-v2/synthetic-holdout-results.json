@@ -1,0 +1,6722 @@
+[
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-8",
+    "score": 0.843599681341966,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": null,
+    "score": 0.52783516407024,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-2",
+    "candidate": "7-3",
+    "score": 0.624832223845598,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-5",
+    "candidate": "3-5",
+    "score": 0.6787292992500753,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-1",
+    "candidate": null,
+    "score": 0.39493995189313236,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-9",
+    "candidate": "3-9",
+    "score": 0.7375918282238769,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": "1-2",
+    "score": 0.5938698275935783,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-3",
+    "candidate": "5-5",
+    "score": 0.9335753355857334,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-2",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-5",
+    "candidate": "8-5",
+    "score": 0.7164418492736414,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-1",
+    "candidate": "6-1",
+    "score": 0.9773720832851057,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-8",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-6",
+    "candidate": "7-6",
+    "score": 0.5086259342473849,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.8486593668107912,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-5",
+    "candidate": null,
+    "score": 0.43327973952395044,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-9",
+    "candidate": "3-9",
+    "score": 0.9065973913733829,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-3",
+    "candidate": null,
+    "score": 0.6465804902132412,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": "1-1",
+    "score": 0.9127973997437963,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-8",
+    "score": 0.9206069551644257,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-2",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.5203689482067899,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-9",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-6",
+    "score": 0.7017091533529294,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-6",
+    "score": 0.53718717220993,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.8556223689656995,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-8",
+    "score": 0.8507577216509034,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.9188643523385004,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": "6-4",
+    "score": 0.5898182742491782,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-9",
+    "candidate": "1-9",
+    "score": 0.8542610557324388,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-6",
+    "score": 0.9232472111344401,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-8",
+    "candidate": "4-8",
+    "score": 0.9951605586808441,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": null,
+    "score": 0.4480710642593286,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": "4-5",
+    "score": 0.9737037878190754,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-2",
+    "candidate": null,
+    "score": 0.45172391513143784,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": null,
+    "score": 0.5669669307712778,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-8",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-3",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.8931512620355385,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-8",
+    "score": 0.8521747401787773,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-8",
+    "candidate": "6-8",
+    "score": 0.9026614270639577,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-9",
+    "candidate": null,
+    "score": 0.6366747091153344,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-4",
+    "candidate": "5-4",
+    "score": 0.7357043034825907,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-6",
+    "candidate": "7-6",
+    "score": 0.6242137836209607,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-6",
+    "score": 0.923778910948658,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-1",
+    "candidate": "7-1",
+    "score": 0.776458814318747,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-8",
+    "candidate": "7-8",
+    "score": 0.8740651075952766,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": null,
+    "score": 0.30669771331682855,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-4",
+    "candidate": "3-4",
+    "score": 0.9109046569245487,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": null,
+    "score": 0.7180519505495765,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-8",
+    "candidate": "6-8",
+    "score": 0.9238982220760574,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-1",
+    "candidate": "6-1",
+    "score": 0.80276271055974,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-3",
+    "candidate": "5-5",
+    "score": 0.5617876689081331,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": "1-1",
+    "score": 0.8964907132703411,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.9207578207668566,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "5-9",
+    "score": 0.8515016675353929,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-8",
+    "candidate": null,
+    "score": 0.7131826778167037,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.45185793642190963,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-4",
+    "candidate": null,
+    "score": 0.68860634948813,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-2",
+    "candidate": "8-2",
+    "score": 0.7071408971187143,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-3",
+    "score": 0.8855301500562234,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-2",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-4",
+    "candidate": "4-4",
+    "score": 0.9010085969633782,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.7024766747002033,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-5",
+    "candidate": null,
+    "score": 0.3691276517957268,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.7610776600775071,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-2",
+    "candidate": null,
+    "score": 0.6780227293814197,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-4",
+    "candidate": null,
+    "score": 0.2447080762684481,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": 0.3281000136007294,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-9",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": "7-7",
+    "score": 0.8462381433156122,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-6",
+    "score": 0.9192981130636589,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": null,
+    "score": 0.4093887409441898,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-8",
+    "candidate": null,
+    "score": 0.19467704922684412,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": 0.46656047930957256,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-3",
+    "score": 0.80755167952966,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": "4-6",
+    "score": 0.8094993455426502,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": "5-1",
+    "score": 0.7310337367333796,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-2",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-9",
+    "candidate": "6-9",
+    "score": 0.8403759969417841,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-4",
+    "candidate": null,
+    "score": 0.49370135690002637,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": null,
+    "score": 0.44403698008229586,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-3",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-2",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.7852282299874729,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-1",
+    "candidate": "7-1",
+    "score": 0.8115704186713879,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": "2-4",
+    "score": 0.924079884299379,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": "4-6",
+    "score": 0.9105473019803731,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-6",
+    "score": 0.7032670900154275,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-2",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": null,
+    "score": 0.6371392568687387,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-8",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.9931540483832182,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": "2-4",
+    "score": 0.8463618447265444,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "5-9",
+    "score": 0.9934474761283169,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-6",
+    "candidate": "9-6",
+    "score": 0.4177360442943532,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": null,
+    "score": 0.5905663982133417,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": "7-9",
+    "score": 0.7716086406303987,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": "1-2",
+    "score": 0.3550165293984853,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.9198886519550684,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-5",
+    "candidate": "9-5",
+    "score": 0.6457494232502151,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-3",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-8",
+    "score": 0.7564388118652976,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-3",
+    "score": 0.7958070553670027,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": "6-4",
+    "score": 0.8435539844966905,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-9",
+    "candidate": null,
+    "score": 0.4636400822205832,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-9",
+    "candidate": "3-9",
+    "score": 0.7684972609048134,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": "4-3",
+    "score": 0.7568241428144836,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-4",
+    "candidate": "1-4",
+    "score": 0.8790779494433631,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-2",
+    "candidate": "6-2",
+    "score": 0.9166045708007549,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-2",
+    "candidate": null,
+    "score": 0.3524658333363354,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": "4-5",
+    "score": 0.9800286154745335,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-4",
+    "candidate": "7-4",
+    "score": 0.8470358263595779,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-2",
+    "candidate": null,
+    "score": 0.3657444955214419,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": "4-5",
+    "score": 0.8038174308945376,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-7",
+    "candidate": null,
+    "score": 0.3864130760594757,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-3",
+    "candidate": null,
+    "score": 0.3890951658580375,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": null,
+    "score": 0.6165894380657878,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": "5-1",
+    "score": 0.3959507019549333,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.9243033329092326,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-8",
+    "candidate": "1-8",
+    "score": 0.7455312373838427,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-1",
+    "candidate": "9-1",
+    "score": 0.9888744729928938,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": "6-3",
+    "score": 0.8463557341973577,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-9",
+    "candidate": "2-9",
+    "score": 0.9194178674833579,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-5",
+    "candidate": "1-5",
+    "score": 0.769710624624624,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-9",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.8450348900027026,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": null,
+    "score": 0.5063260234579731,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": null,
+    "score": 0.5416892510292447,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-4",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-8",
+    "candidate": "6-8",
+    "score": 0.8504867886606409,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-1",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": "4-5",
+    "score": 0.8158200287963369,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.744084778340732,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-7",
+    "candidate": "4-7",
+    "score": 0.41815799683504895,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-8",
+    "score": 0.9850983047189782,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": null,
+    "score": 0.5508743065235672,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": "7-7",
+    "score": 0.8141214316838858,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-4",
+    "candidate": "4-4",
+    "score": 0.778754748132255,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": "3-8",
+    "score": 0.8526932766003207,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-9",
+    "candidate": "9-9",
+    "score": 0.8448977012754102,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": "5-5",
+    "score": 0.5625573999915511,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-4",
+    "candidate": "8-4",
+    "score": 0.9220884897048436,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-7",
+    "candidate": "1-7",
+    "score": 0.5116717759183222,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-1",
+    "candidate": "3-1",
+    "score": 0.9124841054311736,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": "6-3",
+    "score": 0.9008139115615399,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "5-9",
+    "score": 0.8338311936578333,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.8505916747908548,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.8918433739141503,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": "2-4",
+    "score": 0.5582417972810269,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.8848919024972205,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-6",
+    "score": 0.7373091983654787,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-7",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-5",
+    "candidate": null,
+    "score": 0.39156040728587577,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-3",
+    "candidate": "7-2",
+    "score": 0.4757457382718532,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.9109074454472725,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.9504070445365163,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.9341950053413555,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.7821999322764687,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-1",
+    "candidate": "9-1",
+    "score": 0.8421172751322659,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-4",
+    "candidate": null,
+    "score": 0.5048565533067975,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-3",
+    "candidate": "8-3",
+    "score": 0.8515731900235047,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-2",
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-5",
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.4630982730746782,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9003751999928036,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 8,
+    "score": 0.7717679088941356,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": 0.4576628500991671,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.5691334050018906,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 5,
+    "score": 0.7320250366648684,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9953224405926704,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.8746286450180168,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.7410894982163919,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9923903898829246,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9972136733337587,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9445230808595674,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.694877743744008,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9064688765540917,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": 0.40089616619161994,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9284143898111843,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.3350848543098622,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8094835672769678,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9641449790729042,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 5,
+    "score": 0.9234626501724043,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.7696905357679521,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8057367751601308,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.6616402042966409,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9975223363526715,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.9983423949688376,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": 0.2592275338148446,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.7168856898699325,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.8444792244256262,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 8,
+    "score": 0.30646749527093614,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9700898804757715,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.5152861437132086,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.8600376114692131,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9515552163033132,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.346144096678322,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.4081486428446943,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9945243094626044,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.857239528087026,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": 0.47662790992449605,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9929629912106,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.9266632467647912,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 2,
+    "score": 0.6047525436068493,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.6972237520498799,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9161871262934757,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.8957330355318821,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.881416322320296,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9939387395728736,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.17185584348602154,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9954605559524142,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9829187462219828,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9833736991083871,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.791683052832906,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": 0.6623552647601635,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": 0.34585858708552236,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9759019223474468,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.820535522182043,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9167158314119181,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.33457190089124,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": 0.8451940571753326,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9905646520609953,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8188160629252385,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.932608241022538,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 3,
+    "score": 0.7880905707761622,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.6574291035474611,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.8374802712303364,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.6552254725681315,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.22754383600021816,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9945453718687955,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.822754145420774,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.7135980155856462,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9922434692543765,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9584441912017847,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.3548933721915542,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.7117713099132251,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9576131765131204,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8544357427472452,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9685835564609189,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.6355847360987893,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.7672336104902983,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": 0.6882435648015575,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9825547800563845,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": 0.4524682937465864,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.7518479960581723,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9250175680867448,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9943761056514047,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.9304571436426641,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": 0.5925878261987043,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8139900866373329,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.8394928912243483,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.7480778280527405,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.6158853519467904,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8661536643405576,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.8243801180640608,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.994680751832673,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.7547591308821339,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9778957208356489,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 2,
+    "score": 0.8482866888399063,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.7616264661530123,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.8560182150092911,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.31771600805904066,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8548009549298857,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": 0.6590088430460536,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8935727840688741,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.7779270762475836,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.5962447916997232,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9883311335555994,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.7416314455559705,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.6258762113485765,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9637430506237954,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.40353844369113967,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": 0.29734023794754944,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9936306656689153,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.996943062102302,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.6242556214351438,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.7017466743471941,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.8868906321916271,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": 0.40809430609748565,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": 0.19779397386704262,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": 0.6156769964874179,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 2,
+    "score": 0.7081165872324012,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9880989864679881,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9157523137584501,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 7,
+    "score": 0.3177640160574046,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9932123326839766,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 3,
+    "score": 0.8985441579683323,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9958177271572304,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.8323754500639637,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9970790190787131,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": 0.5748593702435507,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.668140879789148,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8888087534368834,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.8927958813835133,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.7322688733007002,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.6202847332710112,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 3,
+    "score": 0.41234136438999686,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9923736821026573,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": 0.6776701986392734,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": 0.37589137368278636,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9706930733495477,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.5770423227145632,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9786884269917998,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9379127053875712,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.408153143931952,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.7324386580940838,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": 0.7423585046252597,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.5818357163043957,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.7592943028464699,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.4748834783214985,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": 0.6089547227229556,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.5558898844457126,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9528200150556858,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 9,
+    "score": 0.44713780563031774,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.8736009402104585,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9985631861672627,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": 0.7581762995197521,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9400344185987459,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": 0.4932208729745135,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.23924929633881856,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9912495302190346,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.5745826717490409,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": 0.7086747528693554,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 6,
+    "score": 0.7002718662886332,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.4251286757268053,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.977657885999131,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.38374022719716366,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8714333149898893,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9969548304052246,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.6027663121805062,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.7564527837768625,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9619901555883297,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8287650816662943,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9549204541546417,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.31127324684292895,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9706408764267099,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": 0.5745274976399875,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9934337929307119,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.6611332184489707,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 5,
+    "score": 0.6160425567885428,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.7660563756489303,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.40335221382548997,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9570796163127053,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 9,
+    "score": 0.4728678874939262,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9044679623706325,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.42705380505129054,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.5826999354788815,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9825880427278607,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": 0.38991260822309404,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": 0.3369241290812617,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": 0.42506321090668786,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.7166130547896142,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.7940569415680128,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": 0.3352961085661991,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9966538927203846,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9676310602835738,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": 0.6165473732627125,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9983338063094629,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 3,
+    "score": 0.7838674204653545,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.7243021389958368,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9861484721787457,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9987353479173929,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 423,
+    "candidate": 423,
+    "score": 0.880749410109601,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 546,
+    "candidate": null,
+    "score": 0.5270716705370918,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 764,
+    "candidate": 764,
+    "score": 0.6864768221612442,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 459,
+    "candidate": 459,
+    "score": 0.9844545033853341,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 30,
+    "candidate": null,
+    "score": 0.4236276013081469,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 82,
+    "candidate": null,
+    "score": 0.5352680579510121,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 46,
+    "candidate": null,
+    "score": 0.13411953578613484,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 27,
+    "candidate": 37,
+    "score": 0.5047776566558615,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.8785082348325135,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 73,
+    "candidate": 73,
+    "score": 0.5442491640963179,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 625,
+    "candidate": 625,
+    "score": 0.9082441517159097,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 181,
+    "candidate": null,
+    "score": 0.4158454237415612,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 32,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 723,
+    "candidate": 772,
+    "score": 0.5326420883143812,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.8194090846512714,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.8743143489283085,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 61,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.7759416815697385,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.7761804222463199,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9101219401249487,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 393,
+    "candidate": 393,
+    "score": 0.6708753005697312,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 702,
+    "candidate": 712,
+    "score": 0.45817100293929963,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 20,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.3071154423189338,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8885807631211587,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 186,
+    "candidate": 186,
+    "score": 0.6698293122118203,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.8279525352364306,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.6525593748236144,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 405,
+    "candidate": null,
+    "score": 0.3031757558607056,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 531,
+    "candidate": 531,
+    "score": 0.9451165347151758,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 144,
+    "candidate": null,
+    "score": 0.29488851991995674,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": 0.547092335929799,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 55,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 57,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 95,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 396,
+    "candidate": 396,
+    "score": 0.9179053708269369,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 981,
+    "candidate": 981,
+    "score": 0.46800196226603846,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": 0.4545708699447434,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 89,
+    "candidate": 89,
+    "score": 0.7785682171401967,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 218,
+    "candidate": 718,
+    "score": 0.7549235370211872,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 337,
+    "candidate": null,
+    "score": 0.3669764505547844,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 14,
+    "candidate": 14,
+    "score": 0.9498289654636323,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 47,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 61,
+    "candidate": 61,
+    "score": 0.9514002819964342,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 17,
+    "candidate": 47,
+    "score": 0.5333023156420172,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 43,
+    "candidate": 43,
+    "score": 0.9266989346284421,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.96365796701649,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.49880898013563896,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 26,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 166,
+    "candidate": null,
+    "score": 0.26484154124801745,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 0,
+    "score": 0.7256935035413796,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 76,
+    "candidate": 76,
+    "score": 0.5069154004193178,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 0,
+    "score": 0.7615470674770937,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 376,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 47,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.900844421248486,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 249,
+    "candidate": 249,
+    "score": 0.3964176361973163,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 36,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": 0.3805045687174171,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 831,
+    "candidate": 831,
+    "score": 0.39438692413481,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": 0.5745679017944448,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 31,
+    "candidate": 21,
+    "score": 0.8130364733080464,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 95,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 609,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 25,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 365,
+    "candidate": 365,
+    "score": 0.7637440299028317,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 942,
+    "candidate": 942,
+    "score": 0.6306462926096108,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 66,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 95,
+    "candidate": 95,
+    "score": 0.9585715226374909,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 44,
+    "candidate": 44,
+    "score": 0.5826595371140427,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 17,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.7274665952336186,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 480,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.41136411977221043,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 231,
+    "candidate": 231,
+    "score": 0.946139276253086,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9809290867037188,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 71,
+    "candidate": 71,
+    "score": 0.43706619426898546,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 239,
+    "candidate": 239,
+    "score": 0.9901575924780841,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 14,
+    "candidate": 14,
+    "score": 0.7327391526222085,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 55,
+    "candidate": null,
+    "score": 0.6811723000112098,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 54,
+    "candidate": 54,
+    "score": 0.984576833897045,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 5,
+    "score": 0.6926382747532382,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 90,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 63,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 82,
+    "candidate": null,
+    "score": 0.47406536763504026,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 223,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 3,
+    "score": 0.7601810423841181,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 208,
+    "candidate": 208,
+    "score": 0.8145871917001946,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 67,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": 0.17714318248374286,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 8,
+    "score": 0.3689359409042607,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 163,
+    "candidate": 163,
+    "score": 0.8328655028156736,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 188,
+    "candidate": 188,
+    "score": 0.4606273615162389,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 0,
+    "score": 0.7847350480670262,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 97,
+    "candidate": 97,
+    "score": 0.9514243653256538,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 575,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.7630702210337273,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 761,
+    "candidate": 761,
+    "score": 0.827492550503803,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.8853356511766814,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 506,
+    "candidate": 506,
+    "score": 0.9811710632802829,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 4,
+    "score": 0.36699603565725475,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 354,
+    "candidate": null,
+    "score": 0.6088488767729132,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 889,
+    "candidate": null,
+    "score": 0.7095765638296442,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 0,
+    "score": 0.6292232670623606,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 72,
+    "candidate": 72,
+    "score": 0.8994324497350005,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 92,
+    "candidate": 92,
+    "score": 0.9420265384270554,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.7147612812323524,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 15,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 76,
+    "candidate": 76,
+    "score": 0.8400198656273613,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9353467933056482,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 78,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.7218198078423423,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 967,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 99,
+    "candidate": 99,
+    "score": 0.8025202577400687,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 45,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 600,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 2,
+    "score": 0.7777421176207938,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": 0.4605845586262602,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 870,
+    "candidate": 870,
+    "score": 0.5787186631945717,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 438,
+    "candidate": 438,
+    "score": 0.9244636794001921,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.4154023441733228,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 155,
+    "candidate": 155,
+    "score": 0.8665057781164738,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 36,
+    "candidate": 36,
+    "score": 0.8929678328112909,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 33,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.5800033113758822,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 70,
+    "candidate": 70,
+    "score": 0.5639063883124438,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 85,
+    "candidate": 85,
+    "score": 0.7920071572909884,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 99,
+    "candidate": 99,
+    "score": 0.796458807240823,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 71,
+    "candidate": null,
+    "score": 0.33564069207791564,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 638,
+    "candidate": 638,
+    "score": 0.6964683964695996,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9283568680988552,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9369571303839735,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 956,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 0,
+    "score": 0.48875252082166354,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 65,
+    "candidate": 65,
+    "score": 0.8070044526399546,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 671,
+    "candidate": 671,
+    "score": 0.9529036308461967,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 0,
+    "score": 0.9187409728422262,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9416257560046498,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": 58,
+    "score": 0.9490027194705608,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 305,
+    "candidate": null,
+    "score": 0.5563552134776825,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 841,
+    "candidate": 841,
+    "score": 0.8369758855218788,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 838,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 42,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 363,
+    "candidate": 363,
+    "score": 0.9958933150754683,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 327,
+    "candidate": 327,
+    "score": 0.5337125999291397,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": null,
+    "score": 0.4977654173680822,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 699,
+    "candidate": null,
+    "score": 0.2728959788589461,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 366,
+    "candidate": null,
+    "score": 0.7065710129471896,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 545,
+    "candidate": 545,
+    "score": 0.8281514166981411,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 866,
+    "candidate": null,
+    "score": 0.21841260177521993,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 979,
+    "candidate": 979,
+    "score": 0.4025486965130798,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 682,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 840,
+    "candidate": null,
+    "score": 0.44117870656544506,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9508471360628944,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9714456753502655,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 474,
+    "candidate": 474,
+    "score": 0.8721366424304389,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 272,
+    "candidate": 777,
+    "score": 0.27763234959274724,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.6951537992202205,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.7927467337888591,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 32,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 3,
+    "score": 0.7106268499861359,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 288,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 94,
+    "candidate": 94,
+    "score": 0.8748068073892495,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.7013303532888278,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 456,
+    "candidate": null,
+    "score": 0.6180583018009594,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 0,
+    "score": 0.7715865228120897,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 451,
+    "candidate": 451,
+    "score": 0.9719909326325167,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 835,
+    "candidate": null,
+    "score": 0.16236074998796213,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.8474930988545697,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 250,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 710,
+    "candidate": null,
+    "score": 0.21075503589092934,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 66,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 408,
+    "candidate": 408,
+    "score": 0.6116413301903576,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.4810505894388943,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 604,
+    "candidate": 604,
+    "score": 0.8277599295719564,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9869729233357922,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.7167338179223989,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_plausible_segmentation"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 438,
+    "candidate": 438,
+    "score": 0.862819316887845,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.740171853910402,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.9921332178124832,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.7482417920377455,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 849,
+    "candidate": null,
+    "score": 0.21115305341142485,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 477,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 8,
+    "score": 0.590718739801771,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 56,
+    "candidate": 56,
+    "score": 0.9682070052221232,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": 0.3518204254439451,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 31,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 826,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.7191858328612648,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 59,
+    "candidate": 59,
+    "score": 0.742306797711104,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 859,
+    "candidate": 859,
+    "score": 0.9959679222976842,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": 0.30873540862597754,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 701,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 448,
+    "candidate": null,
+    "score": 0.6974478197285487,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 482,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 64,
+    "candidate": 64,
+    "score": 0.960485437382648,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 19,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8603087861406337,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 12,
+    "candidate": null,
+    "score": 0.2999988790862102,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 223,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 619,
+    "candidate": 619,
+    "score": 0.8540899410713843,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9220004888775485,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 633,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 24,
+    "candidate": 24,
+    "score": 0.8282114683865277,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 697,
+    "candidate": null,
+    "score": 0.30994843953378365,
+    "reason": "ambiguous_sequence"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 8,
+    "score": 0.4717613058116386,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.5712587312201538,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 27,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 315,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 20,
+    "candidate": null,
+    "score": 0.4744223255438597,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 64,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.5501322964851878,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.896792603419224,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 841,
+    "candidate": null,
+    "score": 0.5908670139208978,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 3,
+    "score": 0.3956222950969695,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 339,
+    "candidate": null,
+    "score": 0.7150226611461034,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 526,
+    "candidate": 526,
+    "score": 0.782941098863255,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 78,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 556,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 76,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 64,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 309,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.896338741935454,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.6851594642546716,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.867917032513997,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 69,
+    "candidate": 69,
+    "score": 0.782514768107831,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 813,
+    "candidate": null,
+    "score": 0.20446030089278014,
+    "reason": "no_threshold_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "all_invalid_or_rejected"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 312,
+    "candidate": 312,
+    "score": 0.8977308330701743,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 568,
+    "candidate": 568,
+    "score": 0.8483275345013688,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 393,
+    "candidate": null,
+    "score": 0.49845949135983275,
+    "reason": "ambiguous_sequence"
+  }
+]

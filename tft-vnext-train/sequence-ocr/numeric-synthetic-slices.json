@@ -1,0 +1,113 @@
+{
+  "note": "same untouched Noto-font test, sliced after model frozen. Ink crop height includes padding; not true glyph height.",
+  "kind": "numeric",
+  "threshold": 0.2,
+  "native_ink_crop_height": {
+    "0-9px": {
+      "samples": 526,
+      "visible": 442,
+      "negative": 84,
+      "abstained_visible": 16,
+      "abstained_negative": 80,
+      "accepted_correct": 391,
+      "accepted_wrong": 35,
+      "false_assertion_negative": 4,
+      "accepted": 430,
+      "precision": 0.9093023255813953,
+      "visible_correct_coverage": 0.8846153846153846
+    },
+    "10-15px": {
+      "samples": 1719,
+      "visible": 1450,
+      "negative": 269,
+      "abstained_visible": 18,
+      "abstained_negative": 266,
+      "accepted_correct": 1390,
+      "accepted_wrong": 42,
+      "false_assertion_negative": 3,
+      "accepted": 1435,
+      "precision": 0.9686411149825784,
+      "visible_correct_coverage": 0.9586206896551724
+    },
+    "16-20px": {
+      "samples": 1398,
+      "visible": 1177,
+      "negative": 221,
+      "abstained_visible": 2,
+      "abstained_negative": 221,
+      "accepted_correct": 1170,
+      "accepted_wrong": 5,
+      "false_assertion_negative": 0,
+      "accepted": 1175,
+      "precision": 0.9957446808510638,
+      "visible_correct_coverage": 0.994052676295667
+    },
+    "21-30px": {
+      "samples": 1357,
+      "visible": 1160,
+      "negative": 197,
+      "abstained_visible": 1,
+      "abstained_negative": 197,
+      "accepted_correct": 1155,
+      "accepted_wrong": 4,
+      "false_assertion_negative": 0,
+      "accepted": 1159,
+      "precision": 0.996548748921484,
+      "visible_correct_coverage": 0.9956896551724138
+    }
+  },
+  "sequence_length": {
+    "1": {
+      "samples": 1653,
+      "visible": 1653,
+      "negative": 0,
+      "abstained_visible": 9,
+      "abstained_negative": 0,
+      "accepted_correct": 1621,
+      "accepted_wrong": 23,
+      "false_assertion_negative": 0,
+      "accepted": 1644,
+      "precision": 0.9860097323600974,
+      "visible_correct_coverage": 0.9806412583182094
+    },
+    "2": {
+      "samples": 1720,
+      "visible": 1720,
+      "negative": 0,
+      "abstained_visible": 14,
+      "abstained_negative": 0,
+      "accepted_correct": 1674,
+      "accepted_wrong": 32,
+      "false_assertion_negative": 0,
+      "accepted": 1706,
+      "precision": 0.981242672919109,
+      "visible_correct_coverage": 0.9732558139534884
+    },
+    "3": {
+      "samples": 856,
+      "visible": 856,
+      "negative": 0,
+      "abstained_visible": 14,
+      "abstained_negative": 0,
+      "accepted_correct": 811,
+      "accepted_wrong": 31,
+      "false_assertion_negative": 0,
+      "accepted": 842,
+      "precision": 0.9631828978622328,
+      "visible_correct_coverage": 0.947429906542056
+    }
+  },
+  "negative_only": {
+    "samples": 771,
+    "visible": 0,
+    "negative": 771,
+    "abstained_visible": 0,
+    "abstained_negative": 764,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "false_assertion_negative": 7,
+    "accepted": 7,
+    "precision": 0.0,
+    "visible_correct_coverage": 0.0
+  }
+}

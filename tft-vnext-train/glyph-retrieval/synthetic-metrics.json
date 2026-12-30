@@ -1,0 +1,106 @@
+{
+  "description": "whole-token PCA retrieval with prototype nearest class and synthetic correctness gate; no real pixels/labels in training/calibration",
+  "prototype_training_counts": {
+    "phase.round_raw": {
+      "prototype_count": 3427,
+      "unknown_prototypes": 718,
+      "distinct_labels": 82,
+      "gate_samples": 318
+    },
+    "lobby.level": {
+      "prototype_count": 1789,
+      "unknown_prototypes": 724,
+      "distinct_labels": 11,
+      "gate_samples": 222
+    },
+    "economy.gold": {
+      "prototype_count": 13498,
+      "unknown_prototypes": 1646,
+      "distinct_labels": 1001,
+      "gate_samples": 266
+    }
+  },
+  "sequence_calibration": {
+    "phase.round_raw": {
+      "total": 400,
+      "visible": 300,
+      "hidden": 100,
+      "accepted": 112,
+      "correct": 110,
+      "wrong_visible": 2,
+      "false_unknown": 0,
+      "visible_coverage": 0.37333333333333335,
+      "accepted_precision": 0.9821428571428571,
+      "visible_accuracy": 0.36666666666666664
+    },
+    "lobby.level": {
+      "total": 400,
+      "visible": 300,
+      "hidden": 100,
+      "accepted": 128,
+      "correct": 127,
+      "wrong_visible": 1,
+      "false_unknown": 0,
+      "visible_coverage": 0.4266666666666667,
+      "accepted_precision": 0.9921875,
+      "visible_accuracy": 0.42333333333333334
+    },
+    "economy.gold": {
+      "total": 400,
+      "visible": 300,
+      "hidden": 100,
+      "accepted": 42,
+      "correct": 42,
+      "wrong_visible": 0,
+      "false_unknown": 0,
+      "visible_coverage": 0.14,
+      "accepted_precision": 1.0,
+      "visible_accuracy": 0.14
+    }
+  },
+  "sequence_holdout": {
+    "phase.round_raw": {
+      "total": 320,
+      "visible": 240,
+      "hidden": 80,
+      "accepted": 72,
+      "correct": 69,
+      "wrong_visible": 3,
+      "false_unknown": 0,
+      "visible_coverage": 0.3,
+      "accepted_precision": 0.9583333333333334,
+      "visible_accuracy": 0.2875
+    },
+    "lobby.level": {
+      "total": 320,
+      "visible": 240,
+      "hidden": 80,
+      "accepted": 82,
+      "correct": 81,
+      "wrong_visible": 1,
+      "false_unknown": 0,
+      "visible_coverage": 0.3416666666666667,
+      "accepted_precision": 0.9878048780487805,
+      "visible_accuracy": 0.3375
+    },
+    "economy.gold": {
+      "total": 320,
+      "visible": 240,
+      "hidden": 80,
+      "accepted": 33,
+      "correct": 33,
+      "wrong_visible": 0,
+      "false_unknown": 0,
+      "visible_coverage": 0.1375,
+      "accepted_precision": 1.0,
+      "visible_accuracy": 0.1375
+    }
+  },
+  "thresholds": {
+    "phase.round_raw": 0.8200012021055202,
+    "lobby.level": 0.8351242837420223,
+    "economy.gold": 0.8116425994806421
+  },
+  "elapsed_sec": 138.56993974700003,
+  "weights_sha256": "6be3d6c38ab64f2559fa553f127b3ca21f5c0a0e1406979bc3ab7023bc0e1236"
+}

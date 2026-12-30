@@ -1,0 +1,83 @@
+{
+  "kind": "hypothetical; not measured or quoted",
+  "units": "USD, decimal GB, hours",
+  "assumptions": {
+    "decoded_fps": 30,
+    "sample_hz": 1,
+    "burst_hz": 8,
+    "burst_share": 0.1,
+    "score_share": 0.35,
+    "rois": 8,
+    "decode_speed": 12,
+    "cpu_ms": 2,
+    "gpu_roi_ms": 2,
+    "util": 0.65,
+    "cpu_rate": 0.15,
+    "gpu_rate": 0.8,
+    "review_share": 0.001,
+    "review_s": 10,
+    "bytes_obs": 420
+  },
+  "rows": [
+    {
+      "video_hours": 1,
+      "decoded_frames": 108000,
+      "sampled_frames": 6120,
+      "scored_rois": 17136,
+      "cpu_worker_h": 0.087,
+      "gpu_busy_h": 0.01,
+      "gpu_provisioned_h": 0.015,
+      "optimistic_overlapped_wall_h": 0.087,
+      "serial_wall_h": 0.101,
+      "marginal_compute_usd": 0.025,
+      "hypothetical_review_cases": 17,
+      "hypothetical_review_person_h": 0.048,
+      "scored_row_GB_decimal": 0.007
+    },
+    {
+      "video_hours": 250,
+      "decoded_frames": 27000000,
+      "sampled_frames": 1530000,
+      "scored_rois": 4284000,
+      "cpu_worker_h": 21.683,
+      "gpu_busy_h": 2.38,
+      "gpu_provisioned_h": 3.662,
+      "optimistic_overlapped_wall_h": 21.683,
+      "serial_wall_h": 25.345,
+      "marginal_compute_usd": 6.182,
+      "hypothetical_review_cases": 4284,
+      "hypothetical_review_person_h": 11.9,
+      "scored_row_GB_decimal": 1.799
+    },
+    {
+      "video_hours": 1000,
+      "decoded_frames": 108000000,
+      "sampled_frames": 6120000,
+      "scored_rois": 17136000,
+      "cpu_worker_h": 86.733,
+      "gpu_busy_h": 9.52,
+      "gpu_provisioned_h": 14.646,
+      "optimistic_overlapped_wall_h": 86.733,
+      "serial_wall_h": 101.379,
+      "marginal_compute_usd": 24.727,
+      "hypothetical_review_cases": 17136,
+      "hypothetical_review_person_h": 47.6,
+      "scored_row_GB_decimal": 7.197
+    },
+    {
+      "video_hours": 10000,
+      "decoded_frames": 1080000000,
+      "sampled_frames": 61200000,
+      "scored_rois": 171360000,
+      "cpu_worker_h": 867.333,
+      "gpu_busy_h": 95.2,
+      "gpu_provisioned_h": 146.462,
+      "optimistic_overlapped_wall_h": 867.333,
+      "serial_wall_h": 1013.795,
+      "marginal_compute_usd": 247.269,
+      "hypothetical_review_cases": 171360,
+      "hypothetical_review_person_h": 476.0,
+      "scored_row_GB_decimal": 71.971
+    }
+  ]
+}

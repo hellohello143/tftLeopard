@@ -1,0 +1,168 @@
+{
+  "static_reference": {
+    "rows": 113471,
+    "versions": 95,
+    "unique_content_groups": 35262,
+    "sources": [
+      [
+        "JSONDecodeError",
+        1,
+        0
+      ],
+      [
+        "http_403",
+        129,
+        0
+      ],
+      [
+        "ok",
+        419,
+        113471
+      ]
+    ],
+    "types": [
+      [
+        "anomalies",
+        61,
+        61,
+        1
+      ],
+      [
+        "arena",
+        748,
+        144,
+        6
+      ],
+      [
+        "augments",
+        34223,
+        2068,
+        93
+      ],
+      [
+        "champion",
+        13816,
+        1146,
+        92
+      ],
+      [
+        "encounters",
+        25,
+        25,
+        1
+      ],
+      [
+        "item",
+        40684,
+        2027,
+        93
+      ],
+      [
+        "queues",
+        48,
+        16,
+        5
+      ],
+      [
+        "regalia",
+        152,
+        27,
+        6
+      ],
+      [
+        "region-portals",
+        245,
+        122,
+        4
+      ],
+      [
+        "six-cost-drop-rates-data",
+        31,
+        31,
+        1
+      ],
+      [
+        "stage-round-data",
+        53,
+        53,
+        1
+      ],
+      [
+        "tactician",
+        11348,
+        2064,
+        6
+      ],
+      [
+        "trait",
+        11962,
+        773,
+        93
+      ],
+      [
+        "unlockable",
+        75,
+        75,
+        2
+      ]
+    ],
+    "sqlite_sha256": "d829164b99c1c73fdfbc5ae63f990a1ae93864e535fc88248803de518ed60264",
+    "compressed_sha256": "9f9323950a355a62c4dc70397235ecc77ce600e80f4cef5f602c3eb6508b4026",
+    "compressed_bytes": 14491217
+  },
+  "historical_terminal_reference": [
+    {
+      "corpus": "ranked2020",
+      "source_rows": 399998,
+      "source_files": 5,
+      "rejected": 0,
+      "exact_unique_terminal_payload_variants": 399778,
+      "provisional_group_count": 49981,
+      "conflicting_groups": 7,
+      "complete_conflict_free_groups": 49965
+    },
+    {
+      "corpus": "ranked2022",
+      "source_rows": 554768,
+      "source_files": 19,
+      "rejected": 0,
+      "exact_unique_terminal_payload_variants": 331854,
+      "provisional_group_count": 40344,
+      "conflicting_groups": 1139,
+      "complete_conflict_free_groups": 39205
+    },
+    {
+      "corpus": "set4_2021",
+      "source_rows": 748928,
+      "source_files": 1,
+      "rejected": 0,
+      "exact_unique_terminal_payload_variants": 748928,
+      "provisional_group_count": 93616,
+      "conflicting_groups": 0,
+      "complete_conflict_free_groups": 93616
+    },
+    {
+      "corpus": "set65_2022",
+      "source_rows": 40000,
+      "source_files": 1,
+      "rejected": 0,
+      "exact_unique_terminal_payload_variants": 40000,
+      "provisional_group_count": 5000,
+      "conflicting_groups": 0,
+      "complete_conflict_free_groups": 5000
+    }
+  ],
+  "historical_catalog_rows": 357,
+  "companion_2020_records": 106,
+  "scope": "Historical source-local terminal records and static references; no cross-corpus dedup, no temporal labels, no claim of legal training or redistribution rights.",
+  "totals": {
+    "source_rows": 1743694,
+    "rejected": 0,
+    "exact_unique_terminal_payload_variants": 1520560,
+    "provisional_group_count": 188941,
+    "conflicting_groups": 1146,
+    "complete_conflict_free_groups": 187786
+  },
+  "set65_dictionary_mappings": 618,
+  "other_factual_records": 1081
+}

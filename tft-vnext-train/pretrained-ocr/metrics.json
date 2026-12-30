@@ -1,0 +1,296 @@
+{
+  "model_sha256": "e16e242de5937ad92609223f19bc2aff3727ee40b095f996907c24749bad251b",
+  "onnxruntime": "1.23.2",
+  "cal_seed": 826230,
+  "test_seed": 826231,
+  "font_paths_and_hashes": {
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf": "21f02ebcea75529d3ed9d26e089cd1b9c59a4b784119ba3a96e9bc83cf755ec7",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf": "1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939",
+    "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+    "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf": "e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5",
+    "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f"
+  },
+  "synthetic_count_each": 450,
+  "threshold": 0.9,
+  "vote_count": 2,
+  "gate_status": "synthetic_calibration_only",
+  "calibration_grid": [
+    [
+      0.5,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 345,
+        "wrong": 0,
+        "abstained": 29,
+        "hidden_false_accept": 3,
+        "precision": 0.9913793103448276,
+        "visible_correct_coverage": 0.9224598930481284
+      }
+    ],
+    [
+      0.65,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 345,
+        "wrong": 0,
+        "abstained": 29,
+        "hidden_false_accept": 2,
+        "precision": 0.9942363112391931,
+        "visible_correct_coverage": 0.9224598930481284
+      }
+    ],
+    [
+      0.75,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 343,
+        "wrong": 0,
+        "abstained": 31,
+        "hidden_false_accept": 1,
+        "precision": 0.997093023255814,
+        "visible_correct_coverage": 0.9171122994652406
+      }
+    ],
+    [
+      0.8,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 342,
+        "wrong": 0,
+        "abstained": 32,
+        "hidden_false_accept": 1,
+        "precision": 0.9970845481049563,
+        "visible_correct_coverage": 0.9144385026737968
+      }
+    ],
+    [
+      0.85,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 333,
+        "wrong": 0,
+        "abstained": 41,
+        "hidden_false_accept": 1,
+        "precision": 0.9970059880239521,
+        "visible_correct_coverage": 0.8903743315508021
+      }
+    ],
+    [
+      0.9,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 317,
+        "wrong": 0,
+        "abstained": 57,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.8475935828877005
+      }
+    ],
+    [
+      0.95,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 271,
+        "wrong": 0,
+        "abstained": 103,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.7245989304812834
+      }
+    ],
+    [
+      0.98,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 237,
+        "wrong": 0,
+        "abstained": 137,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.6336898395721925
+      }
+    ],
+    [
+      0.99,
+      {
+        "visible": 374,
+        "hidden": 76,
+        "correct": 217,
+        "wrong": 0,
+        "abstained": 157,
+        "hidden_false_accept": 0,
+        "precision": 1.0,
+        "visible_correct_coverage": 0.5802139037433155
+      }
+    ]
+  ],
+  "calibration": {
+    "phase.round_raw": {
+      "visible": 122,
+      "hidden": 28,
+      "correct": 107,
+      "wrong": 0,
+      "abstained": 15,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.8770491803278688
+    },
+    "lobby.level": {
+      "visible": 123,
+      "hidden": 27,
+      "correct": 87,
+      "wrong": 0,
+      "abstained": 36,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.7073170731707317
+    },
+    "economy.gold": {
+      "visible": 129,
+      "hidden": 21,
+      "correct": 123,
+      "wrong": 0,
+      "abstained": 6,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9534883720930233
+    },
+    "overall": {
+      "visible": 374,
+      "hidden": 76,
+      "correct": 317,
+      "wrong": 0,
+      "abstained": 57,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.8475935828877005
+    }
+  },
+  "independent_generated_test": {
+    "phase.round_raw": {
+      "visible": 124,
+      "hidden": 26,
+      "correct": 101,
+      "wrong": 0,
+      "abstained": 23,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.8145161290322581
+    },
+    "lobby.level": {
+      "visible": 117,
+      "hidden": 33,
+      "correct": 82,
+      "wrong": 0,
+      "abstained": 35,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.7008547008547008
+    },
+    "economy.gold": {
+      "visible": 115,
+      "hidden": 35,
+      "correct": 110,
+      "wrong": 0,
+      "abstained": 5,
+      "hidden_false_accept": 2,
+      "precision": 0.9821428571428571,
+      "visible_correct_coverage": 0.9565217391304348
+    },
+    "overall": {
+      "visible": 356,
+      "hidden": 94,
+      "correct": 293,
+      "wrong": 0,
+      "abstained": 63,
+      "hidden_false_accept": 2,
+      "precision": 0.9932203389830508,
+      "visible_correct_coverage": 0.8230337078651685
+    }
+  },
+  "historical_development": {
+    "phase.round_raw": {
+      "visible": 12,
+      "hidden": 0,
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 12,
+      "hidden_false_accept": 0,
+      "precision": null,
+      "visible_correct_coverage": 0.0
+    },
+    "lobby.level": {
+      "visible": 10,
+      "hidden": 2,
+      "correct": 2,
+      "wrong": 0,
+      "abstained": 8,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.2
+    },
+    "economy.gold": {
+      "visible": 10,
+      "hidden": 2,
+      "correct": 9,
+      "wrong": 0,
+      "abstained": 1,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.9
+    },
+    "overall": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 11,
+      "wrong": 0,
+      "abstained": 21,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.34375
+    }
+  },
+  "historical_fixed_gates": {
+    "0.65": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 24,
+      "wrong": 0,
+      "abstained": 8,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.75
+    },
+    "0.85": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 22,
+      "wrong": 0,
+      "abstained": 10,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.6875
+    },
+    "0.95": {
+      "visible": 32,
+      "hidden": 4,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 24,
+      "hidden_false_accept": 0,
+      "precision": 1.0,
+      "visible_correct_coverage": 0.25
+    }
+  },
+  "median_ms_per_crop": 21.567239000034988
+}

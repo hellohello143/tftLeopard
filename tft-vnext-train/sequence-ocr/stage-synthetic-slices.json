@@ -1,0 +1,87 @@
+{
+  "note": "same untouched Noto-font test, sliced after model frozen. Ink crop height includes padding; not true glyph height.",
+  "kind": "stage",
+  "threshold": 0.2,
+  "native_ink_crop_height": {
+    "0-9px": {
+      "samples": 502,
+      "visible": 398,
+      "negative": 104,
+      "abstained_visible": 10,
+      "abstained_negative": 103,
+      "accepted_correct": 355,
+      "accepted_wrong": 33,
+      "false_assertion_negative": 1,
+      "accepted": 389,
+      "precision": 0.9125964010282777,
+      "visible_correct_coverage": 0.8919597989949749
+    },
+    "10-15px": {
+      "samples": 1698,
+      "visible": 1417,
+      "negative": 281,
+      "abstained_visible": 11,
+      "abstained_negative": 278,
+      "accepted_correct": 1372,
+      "accepted_wrong": 34,
+      "false_assertion_negative": 3,
+      "accepted": 1409,
+      "precision": 0.9737402413058907,
+      "visible_correct_coverage": 0.9682427664079041
+    },
+    "16-20px": {
+      "samples": 1435,
+      "visible": 1217,
+      "negative": 218,
+      "abstained_visible": 0,
+      "abstained_negative": 218,
+      "accepted_correct": 1214,
+      "accepted_wrong": 3,
+      "false_assertion_negative": 0,
+      "accepted": 1217,
+      "precision": 0.9975349219391948,
+      "visible_correct_coverage": 0.9975349219391948
+    },
+    "21-30px": {
+      "samples": 1365,
+      "visible": 1147,
+      "negative": 218,
+      "abstained_visible": 0,
+      "abstained_negative": 218,
+      "accepted_correct": 1145,
+      "accepted_wrong": 2,
+      "false_assertion_negative": 0,
+      "accepted": 1147,
+      "precision": 0.998256320836966,
+      "visible_correct_coverage": 0.998256320836966
+    }
+  },
+  "sequence_length": {
+    "3": {
+      "samples": 4179,
+      "visible": 4179,
+      "negative": 0,
+      "abstained_visible": 21,
+      "abstained_negative": 0,
+      "accepted_correct": 4086,
+      "accepted_wrong": 72,
+      "false_assertion_negative": 0,
+      "accepted": 4158,
+      "precision": 0.9826839826839827,
+      "visible_correct_coverage": 0.9777458722182341
+    }
+  },
+  "negative_only": {
+    "samples": 821,
+    "visible": 0,
+    "negative": 821,
+    "abstained_visible": 0,
+    "abstained_negative": 817,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "false_assertion_negative": 4,
+    "accepted": 4,
+    "precision": 0.0,
+    "visible_correct_coverage": 0.0
+  }
+}

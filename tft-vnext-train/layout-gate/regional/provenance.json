@@ -1,0 +1,18 @@
+{
+  "source_files": {
+    "render.py": "f3f0e3840f683dc20d3739644573f0228243e40baff552707092a70e9e8f9384",
+    "model.py": "fe281c824feb495d17526b60cb378e2675464ab22f4965a9227030f2d189bb3d",
+    "train.py": "19500548e6ce03e101e9ffc58c6a8c6cf09ad13043cb84ef5d3907749e9e6a20",
+    "regional.py": "d57df1844ba668e7529201d3bc09511748904bff33baf1f0f3f7b88e994e88c7",
+    "regional_eval.py": "9f798cecec88537d090faf84f59f79c6a4b293cc40d7e16519e6e7e620e7d06b",
+    "resolution_stress.py": "0d8c9683c7b5cac0e73da67f25b54f5be48f0b5ab31bc56ed1e1c5bdd0691636"
+  },
+  "native_stress_seed_range": [
+    700000,
+    700099
+  ],
+  "native_stress_style_range": [
+    88,
+    95
+  ]
+}

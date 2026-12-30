@@ -1,0 +1,33 @@
+{
+  "source": "https://huggingface.co/datasets/ZhaokunYan/OmniGame-Bench/tree/ee7e9f8d71fc644e143d27c01da38dd4d110d08e",
+  "source_authors": "ZhaokunYan/OmniGame-Bench contributors",
+  "revision": "ee7e9f8d71fc644e143d27c01da38dd4d110d08e",
+  "checked_on": "2026-12-30",
+  "collection_license": "CC-BY-4.0 for dataset material licensor controls; source footage not independently cleared",
+  "metadata_payloads_sha256": {
+    "video_urls.json": "06129f8d7015404b04a04b2cec3b8f0ebdb75f28b593aa224222d88160722d53",
+    "videos/manifest.json": "3c16fc78e64bdede568e55180740424f84e258ae83d053e45701e475f0187eff",
+    "data/questions.parquet": "05cf2f135db35dda621a0a85494aa8695c80a2432317c327b5fdd28b0067860f"
+  },
+  "video_manifest_entries": 51,
+  "watch_url_locators": 50,
+  "with_annotations": 50,
+  "unannotated": 1,
+  "distinct_parent_url_families": 34,
+  "unique_source_hashes": 51,
+  "annotated_source_hours": 34.395,
+  "questions": 500,
+  "question_dimensions": {
+    "Temporal Localization": 100,
+    "Entity Tracking": 100,
+    "State Evolution": 100,
+    "Event Understanding": 100,
+    "Multi-event Reasoning": 100
+  },
+  "evidence_clock_status_counts": {
+    "parsed": 1164
+  },
+  "media_bytes_downloaded": 0,
+  "local_match_rows": 0,
+  "modifications": "Filtered TFT metadata, retained source URI/id and upstream hashes; grouped multipart URLs, derived coarse millisecond locators from source timestamp strings, omitted questions, answers, event text and all video. Duration and clock labels are source claims. This is external bench metadata, not newly observed gameplay or independently audited ground truth."
+}

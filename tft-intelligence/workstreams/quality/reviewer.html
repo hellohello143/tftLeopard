@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>TFT Evidence Desk · Local review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141b1e;color:#f3efe4;font:16px/1.5 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:24px}header{margin:0 0 18px;border-bottom:1px solid #495959}.tag{font:12px monospace;color:#a8d8bf;text-transform:uppercase;letter-spacing:.14em}h1{font:clamp(30px,5vw,64px)/1.1 Georgia,serif;margin:.15em 0}p{color:#cbd7d1}.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:22px}.panel{background:#1b2629;padding:16px}label{display:block;margin-top:10px;font-size:14px}input,select,textarea,button{width:100%;font:inherit;color:inherit;background:#111a1d;border:1px solid #647575;padding:8px}textarea{resize:vertical}button{cursor:pointer;background:#2d4440}button.main{background:#b8d5bc;color:#13281a;border:0;font-weight:700}button:hover,button:focus-visible{outline:2px solid #c0dcc1}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.actions>*{width:auto}.stage{position:relative;line-height:0;background:#101518}.stage video{display:block;width:100%;height:auto;max-height:none}.stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}output{display:block;min-height:2em;margin:8px 0;color:#bef1c1}.meta{color:#c2cec6;font:13px monospace}.list{padding-left:22px}.list li{margin:.4em 0;word-break:break-word}input:focus,select:focus,textarea:focus{outline:2px solid #b8d5bc}@media(max-width:780px){main{padding:12px}.layout{grid-template-columns:1fr}}
+</style></head><body><main><header><div class="tag">TFT · post-game research / local only</div><h1>Evidence desk</h1><p>Mark what the selected viewpoint shows. A hidden item is not an empty slot. Nothing leaves this browser.</p></header>
+<div class="layout"><section class="panel"><label>Authorized local video <input id="file" type="file" accept="video/*"></label>
+<div class="stage"><video id="video" playsinline muted preload="metadata"></video><canvas id="overlay" aria-label="Drag a rectangle over the evidence; optional"></canvas></div>
+<div class="actions"><button id="play">Play / pause</button><button id="back">−0.25 s</button><button id="next">+0.25 s</button><button id="clear">Clear box</button></div>
+<label>Seek through video <input type="range" id="seek" aria-label="Seek" min="0" step="0.001" value="0" max="1"></label><div class="meta" id="clock">No file loaded</div><p>Pause and drag in the video for a normalized bounding box. These are player-clock marks, not frame-accurate source PTS. Set the source ID from your acquisition manifest; do not enter a username, path or token.</p>
+<hr><h2>Queue</h2><p>Entries stay in memory. Export before closing or changing video. Review exports are drafts, not adjudicated gold.</p><ol id="rows" class="list"></ol><div class="actions"><button id="undo">Undo last entry</button><button id="export">Export JSONL</button></div></section>
+<section class="panel"><form id="form"><div class="tag">Observation / offline annotation</div>
+<label>Manifest source ID <input id="source" required placeholder="source:…"></label><label>Match group ID <input id="match" required placeholder="match:…"></label>
+<label>Subject ID <input id="subject" required placeholder="participant:… or unit:…"></label>
+<label>Point of view <select id="pov"><option>player</option><option>scouted_board</option><option>broadcast</option><option>spectator</option><option>unknown</option></select></label>
+<label>Field or event key <input id="field" required placeholder="item.equipped or economy.gold"></label>
+<label>Visibility <select id="visibility"><option>observable</option><option>occluded</option><option>off_screen</option><option>ambiguous</option><option>not_applicable</option><option>unreadable</option></select></label>
+<label>Exact visible value or patch-qualified ID <input id="value" placeholder="No value when ambiguous"></label>
+<label>Candidate IDs, comma-separated <input id="candidates" placeholder="Only if ambiguous; do not guess"></label>
+<label>Evidence note <textarea id="note" rows="2" required placeholder="What is actually visible?"></textarea></label>
+<div class="actions"><button class="main" type="submit">Save observation at playhead</button></div></form><output id="status" role="status"></output></section></div></main>
+<script>
+'use strict';const el=id=>document.getElementById(id),v=el('video'),canvas=el('overlay'),ctx=canvas.getContext('2d');let url,box=null,start=null,queue=[];
+const say=m=>el('status').textContent=m, val=k=>el(k).value.trim(), clamp=n=>Math.min(1,Math.max(0,n));
+function draw(){canvas.width=Math.max(1,canvas.clientWidth);canvas.height=Math.max(1,canvas.clientHeight);if(!box)return;const [x,y,a,b]=box,w=canvas.width,h=canvas.height;ctx.strokeStyle='#8fffb0';ctx.lineWidth=3;ctx.fillStyle='#71e69433';ctx.fillRect(x*w,y*h,(a-x)*w,(b-y)*h);ctx.strokeRect(x*w,y*h,(a-x)*w,(b-y)*h);}
+function resetBox(){box=null;start=null;draw()}
+function pos(e){const r=canvas.getBoundingClientRect();return [clamp((e.clientX-r.left)/r.width),clamp((e.clientY-r.top)/r.height)]}
+canvas.onpointerdown=e=>{if(!v.videoWidth)return;v.pause();start=pos(e);box=null;canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!start)return;let [x,y]=pos(e),[a,b]=start;box=[Math.min(x,a),Math.min(y,b),Math.max(x,a),Math.max(y,b)];draw()};
+canvas.onpointerup=()=>{start=null;if(box&&(box[0]>=box[2]||box[1]>=box[3]))resetBox()};canvas.onpointercancel=resetBox;
+el('clear').onclick=resetBox;new ResizeObserver(draw).observe(v);el('file').onchange=e=>{const file=e.target.files[0];if(!file)return;if(queue.length){say('Export and undo existing rows before changing video.');el('file').value='';return}if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(file);v.src=url;resetBox()};
+function sync(){el('clock').textContent=(v.currentTime||0).toFixed(3)+' s · '+v.videoWidth+' × '+v.videoHeight;el('seek').value=v.currentTime||0}
+v.onloadedmetadata=()=>{el('seek').max=v.duration;sync();draw()};v.ontimeupdate=sync;v.onseeking=resetBox;
+el('seek').oninput=e=>{if(v.readyState)v.currentTime=Number(e.target.value)};el('play').onclick=()=>{if(!v.readyState)return;if(v.paused){resetBox();v.play().catch(()=>say('Playback could not start.'))}else v.pause()};
+for(const [id,delta] of [['back',-.25],['next',.25]])el(id).onclick=()=>{if(v.readyState){v.pause();v.currentTime=Math.max(0,Math.min(v.duration,v.currentTime+delta))}};
+function redraw(){el('rows').replaceChildren(...queue.map(r=>{const li=document.createElement('li');li.textContent=r.media_time_ms+' ms · '+r.field+' · '+(r.value??r.visibility);return li}))}
+el('undo').onclick=()=>{queue.pop();redraw();say(queue.length+' rows in queue.')};el('form').onsubmit=e=>{e.preventDefault();if(!v.videoWidth||v.seeking){say('Load a video and wait for the seek to finish.');return}v.pause();
+const visibility=val('visibility'),value=val('value'),candidates=val('candidates').split(',').map(s=>s.trim()).filter(Boolean);
+if((visibility==='observable')!==!!value){say('Visible rows require a value; non-observable rows must have none.');return}
+if(candidates.length&&visibility!=='ambiguous'){say('Candidates belong only on ambiguous rows.');return}
+const media_time_ms=Math.round(v.currentTime*1000);queue.push({format:'tft-review-draft/1',source_id:val('source'),match_group:val('match'),subject_id:val('subject'),perspective:val('pov'),field:val('field'),visibility,value:value||null,candidates,evidence_note:val('note'),media_time_ms,known_at_media_ms:media_time_ms,clock:'html_media_currentTime',estimated_source_pts:true,box_xyxy_normalized:box?[...box]:null,review_state:'draft',annotation_origin:'human',confidence:null});redraw();say('Saved observation '+queue.length+'.')};
+el('export').onclick=()=>{if(!queue.length){say('Nothing to export.');return}const blob=new Blob([queue.map(x=>JSON.stringify(x)).join('\n')+'\n'],{type:'application/x-ndjson'}),h=URL.createObjectURL(blob),a=document.createElement('a');a.href=h;a.download='tft-review-draft.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(h),2000);say('Exported '+queue.length+' draft rows. The queue is still in memory.')};window.addEventListener('beforeunload',e=>{if(queue.length){e.preventDefault();e.returnValue=''}});
+</script></body></html>

@@ -1,0 +1,71 @@
+{
+  "ontology": "metadata-only audit; no images evaluated, no legal clearance, no canonical ID assignments",
+  "rf100": {
+    "images": 1581,
+    "boxes": 3038,
+    "classes": 59,
+    "box_median_encoded_width_px": 30.5,
+    "box_median_encoded_height_px": 66.5,
+    "min_side_encoded_px_bins": {
+      "16..31": 1636,
+      "32..63": 1356,
+      "64+": 43,
+      "<16": 3
+    },
+    "class_count_range": [
+      35,
+      82
+    ],
+    "test_labels_missing": [],
+    "filename_patterns": {
+      "number_background_prefix": 1050,
+      "client_filename_prefix": 74,
+      "other": 1,
+      "picture_background_prefix": 456
+    },
+    "game_patch_known": 0,
+    "with_match_id": 0
+  },
+  "catalogs": {
+    "14.24.1": {
+      "champion": 159,
+      "item": 340,
+      "trait": 85,
+      "augments": 393
+    },
+    "16.24.1": {
+      "champion": 94,
+      "item": 170,
+      "trait": 50,
+      "augments": 346
+    }
+  },
+  "same_normalized_name_multiple_refs": {
+    "14.24.1": {
+      "champion": 35,
+      "item": 8,
+      "trait": 2,
+      "augments": 20
+    },
+    "16.24.1": {
+      "champion": 1,
+      "item": 0,
+      "trait": 0,
+      "augments": 32
+    }
+  },
+  "rf100_name_candidate_counts": {
+    "14.24.1": {
+      "multiple": 23,
+      "one": 21,
+      "none": 15
+    },
+    "16.24.1": {
+      "multiple": 1,
+      "none": 28,
+      "one": 30
+    }
+  },
+  "candidate_queries": 118,
+  "canonical_joins": 0
+}

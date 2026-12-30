@@ -1,0 +1,232 @@
+{
+  "version": "1.0.0",
+  "event_types": [
+    {
+      "id": "inventory_visible",
+      "meaning": "Visible inventory snapshot",
+      "minimum_evidence": "At least one visible slot or explicit empty-state evidence.",
+      "ambiguity": "Hidden inventory is not empty."
+    },
+    {
+      "id": "item_seen",
+      "meaning": "An item definition is recognized on screen",
+      "minimum_evidence": "Timestamped icon/tooltip with view ownership.",
+      "ambiguity": "Similar icons or icons changing across patches."
+    },
+    {
+      "id": "item_unidentified",
+      "meaning": "Item present with unresolved definition",
+      "minimum_evidence": "Bounding region and screenshot locator or annotation reference.",
+      "ambiguity": "Multiple plausible definitions are allowed."
+    },
+    {
+      "id": "item_lost_visibility",
+      "meaning": "View no longer supports tracking an object",
+      "minimum_evidence": "Scene cut, hover closing, board switch, or occlusion.",
+      "ambiguity": "Never equate with destruction."
+    },
+    {
+      "id": "item_offered",
+      "meaning": "One candidate in a selectable offer",
+      "minimum_evidence": "Source-specific choice UI and offer-group link.",
+      "ambiguity": "Never equals received."
+    },
+    {
+      "id": "offer_rerolled",
+      "meaning": "A choice set changed after a reroll",
+      "minimum_evidence": "Observable old/new offers plus reroll interaction, otherwise infer.",
+      "ambiguity": "Refresh/cut may resemble reroll."
+    },
+    {
+      "id": "item_selected",
+      "meaning": "Choice made from offer",
+      "minimum_evidence": "Selected state or unambiguous input/outcome.",
+      "ambiguity": "Choice timeout may select automatically; maker unknown."
+    },
+    {
+      "id": "item_granted",
+      "meaning": "Item enters owner possession",
+      "minimum_evidence": "Before/after or explicit grant + destination.",
+      "ambiguity": "Exact loot origin may be unknown."
+    },
+    {
+      "id": "loot_revealed",
+      "meaning": "Loot opens revealing visible item(s)",
+      "minimum_evidence": "Reveal or related event reference.",
+      "ambiguity": "Off-camera pieces or overflow may be missing."
+    },
+    {
+      "id": "carousel_acquired",
+      "meaning": "A carousel unit or loose item was taken",
+      "minimum_evidence": "Carousel choice with agent-visible recipient/ref.",
+      "ambiguity": "Not necessarily manually equipped."
+    },
+    {
+      "id": "item_equipped",
+      "meaning": "Inventory item attached to holder",
+      "minimum_evidence": "Visible pre/post or continuous attach interaction.",
+      "ambiguity": "Newly revealed holder is not proof of equip time."
+    },
+    {
+      "id": "item_moved",
+      "meaning": "Instance changes location",
+      "minimum_evidence": "Continuity, same tracked instance, source and destination.",
+      "ambiguity": "Same-name duplicate instances cannot be swapped by assumption."
+    },
+    {
+      "id": "item_removed",
+      "meaning": "Item detached from its holder",
+      "minimum_evidence": "Track holder/pre-state and post-state.",
+      "ambiguity": "Do not infer remover consumed."
+    },
+    {
+      "id": "holder_sold",
+      "meaning": "Holder is sold; equipped items may return",
+      "minimum_evidence": "Visible sale action or labeled causal inference.",
+      "ambiguity": "Board disappearance alone is not a sale."
+    },
+    {
+      "id": "item_returned",
+      "meaning": "Item returned to inventory",
+      "minimum_evidence": "Trace holder or ground to visible inventory.",
+      "ambiguity": "Return and acquisition are distinct."
+    },
+    {
+      "id": "item_combined",
+      "meaning": "Components consumed into a resulting item",
+      "minimum_evidence": "Unique result and visible inputs or clearly labeled inference.",
+      "ambiguity": "Duplicate ingredients are a multiset; recipe presence alone never proves a craft."
+    },
+    {
+      "id": "item_reforged",
+      "meaning": "Reforger or comparable mechanic transformed an item",
+      "minimum_evidence": "Transformation evidence with input and output; tool instance optional.",
+      "ambiguity": "Do not assume reroll merely because identity changed."
+    },
+    {
+      "id": "item_upgraded",
+      "meaning": "An item upgrades or becomes radiant or another tier",
+      "minimum_evidence": "Mechanic + pre/post identity when visible.",
+      "ambiguity": "Common name does not license inferred radiant identity."
+    },
+    {
+      "id": "item_downgraded",
+      "meaning": "An item transitions to lower tier",
+      "minimum_evidence": "Verified mechanic and observable transition.",
+      "ambiguity": "Never infer from status icon alone."
+    },
+    {
+      "id": "item_split",
+      "meaning": "One item yields multiple components or outputs",
+      "minimum_evidence": "One input to multiple new identities with causal proof.",
+      "ambiguity": "Outcome can be partially visible."
+    },
+    {
+      "id": "item_transformed",
+      "meaning": "Unspecified rule changes the identity",
+      "minimum_evidence": "Pre/post or explicit change with unknown cause allowed.",
+      "ambiguity": "Possible interruption or unrelated item."
+    },
+    {
+      "id": "consumable_used",
+      "meaning": "Consumable applied to target or board",
+      "minimum_evidence": "Consumption animation/action or manual trace.",
+      "ambiguity": "Inventory count change alone is insufficient."
+    },
+    {
+      "id": "charges_changed",
+      "meaning": "Instance charges or remaining uses changed",
+      "minimum_evidence": "Readable values or explicit gauge and uncertainty.",
+      "ambiguity": "Missing display is unknown, not zero."
+    },
+    {
+      "id": "stack_count_changed",
+      "meaning": "Effect stacks changed",
+      "minimum_evidence": "Legible counter or unique visual evidence.",
+      "ambiguity": "Derived damage is not observed stacks."
+    },
+    {
+      "id": "temporary_created",
+      "meaning": "Temporary item instance produced",
+      "minimum_evidence": "Rule provenance and visible new item; unknown provenance permitted.",
+      "ambiguity": "Distinguish permanence, generation root, and holder."
+    },
+    {
+      "id": "temporary_expired",
+      "meaning": "Temporary instance ceases to exist",
+      "minimum_evidence": "Rule plus before/after proof; use lost_visibility if merely hidden.",
+      "ambiguity": "Effect end is distinct from permanent removal."
+    },
+    {
+      "id": "item_proc",
+      "meaning": "Mechanically attributable item effect triggers",
+      "minimum_evidence": "Unique visual/tooltip/combat telemetry; rule alone is not a proc.",
+      "ambiguity": "Shared visuals and simultaneous damage easily confounded."
+    },
+    {
+      "id": "item_effect_ended",
+      "meaning": "Active effect ends",
+      "minimum_evidence": "Observable effect expiry or explicit rule-derived hypothesis.",
+      "ambiguity": "No visual evidence is not zero uptime."
+    },
+    {
+      "id": "item_disposed",
+      "meaning": "Confirmed item disappears irreversibly",
+      "minimum_evidence": "Supported disposal or destruction event.",
+      "ambiguity": "Hidden, traded and sold are different."
+    },
+    {
+      "id": "item_sent",
+      "meaning": "Item transferred to partner or other participant",
+      "minimum_evidence": "Mode allows sending and source is visible.",
+      "ambiguity": "Unseen recipient receipt remains unknown."
+    },
+    {
+      "id": "item_received",
+      "meaning": "Partner transfer received",
+      "minimum_evidence": "Destination receipt visible or postgame/authorized source confirms.",
+      "ambiguity": "Do not auto-pair with sender event."
+    },
+    {
+      "id": "item_in_terminal_board",
+      "meaning": "Server postgame or final-screen holder equipment",
+      "minimum_evidence": "Source explicitly postgame, or terminal snapshot.",
+      "ambiguity": "Not evidence of acquisition, direction, exact timing or earlier position."
+    }
+  ],
+  "category_axis": [
+    "component",
+    "completed",
+    "emblem",
+    "radiant",
+    "artifact",
+    "support",
+    "consumable",
+    "armory_or_choice",
+    "temporary_or_generated",
+    "tactician_equipment",
+    "set_mechanic",
+    "mode_specific",
+    "internal_or_placeholder",
+    "unknown"
+  ],
+  "source_kind": [
+    "visible",
+    "official_postgame",
+    "inferred",
+    "unknown"
+  ],
+  "possessor_locations": [
+    "inventory",
+    "board_unit",
+    "bench_unit",
+    "carousel_unit",
+    "armory",
+    "loot",
+    "ground",
+    "partner",
+    "combat_effect",
+    "unknown"
+  ],
+  "availability_rule": "as-of filters require observer POV, visible evidence, evidence availability <= decision time; all postgame and inferred evidence excluded by default"
+}

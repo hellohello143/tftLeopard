@@ -1,0 +1,33 @@
+{
+  "archive_url": "https://www.kaggle.com/api/v1/datasets/download/cmsc320tftproject/cmsc320-tft-challenger-dataset-set-65?datasetVersionNumber=3",
+  "source_version": 3,
+  "archive_sha256": "8c8966ee0672b09835d6398463783bf5c9cf2c3e442d9639562566d16fd697e2",
+  "publisher_license": "CC0",
+  "members": [
+    {
+      "member": "data/TFTAugmentDictionary.json",
+      "size": 6077,
+      "sha256": "c87fdfb5432e936f043078c206514782fb4485fb46cf083d147c91b1522e2025",
+      "rows": 212
+    },
+    {
+      "member": "data/TFTAugmentNamesDict.json",
+      "size": 7663,
+      "sha256": "52f32534473ad8c95338e78afeba80fc6923475031b38f8f952dc3e493677e7e",
+      "rows": 212
+    },
+    {
+      "member": "data/TFTTraitDictionary.json",
+      "size": 2364,
+      "sha256": "eb55b6edb4be5ac6b1561b23984ef2ecebc5f7a7b7ada4cb670a50e1a51e1a0d",
+      "rows": 79
+    },
+    {
+      "member": "data/TFTitemDictionary.json",
+      "size": 2968,
+      "sha256": "3e905a62458a66d62bc7fbc164317b4e397795e5b2771b4663ba0a7786632ef4",
+      "rows": 115
+    }
+  ],
+  "rows": 618
+}

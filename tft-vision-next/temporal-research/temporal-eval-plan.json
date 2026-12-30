@@ -1,0 +1,26 @@
+{
+  "version":"0.1.0-proposal",
+  "status":"proposed_not_measured_no_modern_video",
+  "measured_context":{"historical_original":{"correct":2,"visible_fields":32,"stills":12},"experimental_held_screenshots":{"correct":5,"wrong_accepted":0,"abstained":11,"visible_fields":16,"stills":6},"contiguous_modern_matches_evaluated":0},
+  "milestones":[
+    {"id":"M0","depends":[],"output":"rights ledger + one creator-supplied completed source; original file hash and allowed uses","gate":"No decoded processing, training or release without the applicable scope."},
+    {"id":"M1","depends":["M0"],"output":"PTS-aligned source-bound view spans, phase masks, three verified anchors per released affine span; cut/POV/clock audit","gate":"No extrapolated game clocks or cross-view propagation."},
+    {"id":"M2","depends":["M1"],"output":"Two independent gold passes plus adjudication; source-family split, coverage ledger, no-annotation zones and frozen query probes","gate":"All calibration and thresholds set without test labels; under-supported slice cannot pass."},
+    {"id":"M3","depends":["M2"],"output":"Compare per-frame against causal voting, gated tracker, patch-constrained graph and retrospective smoother","gate":"Release only held-out field/slice results meeting a registered gate and zero structural leakage violations."},
+    {"id":"M4","depends":["M3"],"output":"Fresh future-patch canary and prior-release regression, manifest, cost profile, rights check, rollback switch","gate":"Unsupported new patches remain abstain/candidate-only until independently marked."}
+  ],
+  "pilot":{"match_families":40,"split":{"development":20,"calibration":8,"locked_diagnostic":12},"fresh_forward_patch_additional":true,"split_unit":"connected_component_of_same_match_and_its_recording_derivatives","separate_creator_holdout":true,"test_policy":"frozen_preinference_random_and_stratified_complete_clips_never_candidate_only"},
+  "sampling":{"assumed_minutes_per_match":40,"base_fps":2,"trigger_fps":8,"trigger_time_fraction":0.1,"estimated_decoded_samples_before_dedup":249600,"retain_pts":true,"unavailable_frames":"abstain"},
+  "ablation_order":["frame_only","causal_vote","view_gate","assignment_with_null","patch_constraints","optional_learned_event_head"],
+  "preregistered_candidate_gates":[
+    {"name":"media_and_leakage","denominator":"all emitted records, retrievals and adversarial fixtures","require":"100% source evidence and applicable grant coverage; zero wrong-POV/future/terminal-field exposures in tested cases","insufficient":"block_release"},
+    {"name":"hud_core","unit":"eligible human-readable field, per field and supported layout","point_precision_min":0.99,"clustered_lower95_precision_min":0.97,"answerable_coverage_min":0.80,"min_accepted":500,"min_independent_matches":20,"insufficient":"unvalidated"},
+    {"name":"item_carrier","unit":"eligible visible holder + item multiset (joint exact)","point_precision_min":0.97,"clustered_lower95_precision_min":0.95,"answerable_coverage_min":0.65,"min_accepted":300,"min_independent_matches":20,"insufficient":"unvalidated"},
+    {"name":"event_family","unit":"one-to-one exact typed event with valid actor/operands and time match; class separately","point_precision_min":0.95,"point_recall_min":0.65,"min_gold":100,"min_independent_matches":20,"report":"clustered intervals plus accepted count and p95 bracket width","insufficient":"candidate_only"},
+    {"name":"clock","unit":"independent held-out anchor in verified normal-speed span","residual_p95_ms_max":250,"min_independent_matches":20,"insufficient":"source_time_only"},
+    {"name":"unanswerable_probes","unit":"camera cuts, masks, replays, hidden slots, identical copies and terminal negative queries","unsupported_claims_required":0,"min_probes":200,"min_independent_matches":20,"insufficient":"unvalidated"}
+  ],
+  "event_scoring":{"point_tolerance_ms":500,"interval_extra_width_limit_ms":500,"requires_exact":["game","subject","event_type","required_observable_operands"],"assignment":"maximum-cardinality bipartite matching then minimum timing cost","ambiguous_or_hidden":"unknown_gold; unsupported assertions audited separately","duplicate_predictions":"false_positive"},
+  "reporting":{"cluster_unit":"match_family","paired_cluster_bootstrap_replicates":2000,"uncertainty":"no certify if cluster interval degenerate or support gate unmet; show observed counts","separate_modes":["retrospective","prefix_eligible_offline"],"strata":["patch","layout","resolution","creator","bitrate","POV","phase","item_family","unknown_class"],"release_gold_holdout_independent_of_pilot":true},
+  "invariants":["rights_scope","future_prefix","wrong_pov","terminal_exclusion","cross_shot","hidden_not_empty","ambiguous_instance","dedupe_replay","interval_width","evidence_required"]
+}

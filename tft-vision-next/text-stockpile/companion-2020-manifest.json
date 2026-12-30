@@ -1,0 +1,24 @@
+{
+  "slug": "gyejr95/league-of-legends-tftteamfight-tacticschampion",
+  "version": 2,
+  "license_declared": "CC0: Public Domain",
+  "metadata_sha256": "cdaa022aa9e8d5c0e307644afd29ca3b3bfd0634473bf1aa7dcaad95ec18c700",
+  "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/gyejr95/league-of-legends-tftteamfight-tacticschampion",
+  "url": "https://www.kaggle.com/api/v1/datasets/download/gyejr95/league-of-legends-tftteamfight-tacticschampion?datasetVersionNumber=2",
+  "archive_sha256": "c0fa7dc3134460f6dcf5a9d79d046bca167c318b94cfe4014f8596852fddd278",
+  "compressed_bytes": 2776,
+  "members": [
+    {
+      "member": "TFT_Champion_CurrentVersion.csv",
+      "sha256": "30f0f9b62cafbfa54f295e2e1b537c5327e5aa6d341313c423af54f773dad897",
+      "bytes": 4189,
+      "rows": 52
+    },
+    {
+      "member": "TFT_Item_CurrentVersion.csv",
+      "sha256": "2df46a94fb1d41927f1bc2768904da88ff4496f3f2c64fa9533ffb5cba2c3418",
+      "bytes": 993,
+      "rows": 54
+    }
+  ]
+}

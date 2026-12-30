@@ -1,0 +1,313 @@
+{
+  "schema_version": "entity-detector-task-map/1",
+  "scope": "post-game VOD; proposed contract, not trained weights",
+  "tasks": [
+    {
+      "task": "unit_body",
+      "surface": "board_or_bench",
+      "target": "visible body box, center and optional footpoint keypoint",
+      "head": "class-agnostic detector + visible entity-type head",
+      "ontology_fields": [
+        "unit.screen_bbox",
+        "unit.screen_center",
+        "unit.entity_kind",
+        "unit.zone"
+      ],
+      "emit_only_if": "body visible; when class ambiguous label unit-shaped object, not necessarily champion",
+      "hard_negatives": [
+        "tactician/chibi",
+        "arena ornament",
+        "projectile",
+        "shadow",
+        "summon vs champion",
+        "two bodies occluding each other"
+      ]
+    },
+    {
+      "task": "unit_identity",
+      "surface": "board_or_bench",
+      "target": "patch-scoped archetype and form",
+      "head": "appearance-bank retrieval; corroborating tracked tooltip/selection",
+      "ontology_fields": [
+        "unit.archetype_id",
+        "unit.skin_or_form_id",
+        "unit.display_name_raw"
+      ],
+      "emit_only_if": "verified ruleset and surface-matched identity; forms not separate champion tracks by default",
+      "hard_negatives": [
+        "same name in different sets",
+        "same silhouette in different poses",
+        "stylized tactician",
+        "same archetype transformed",
+        "clone"
+      ]
+    },
+    {
+      "task": "star_badge",
+      "surface": "board_bench_or_panel",
+      "target": "visible star glyph group associated to unit",
+      "head": "small-object detector + count head",
+      "ontology_fields": [
+        "unit.star_level"
+      ],
+      "emit_only_if": "unambiguous badge-to-body association; use allowed values for seen ruleset or null",
+      "hard_negatives": [
+        "item slot group",
+        "arena sparkles",
+        "shop rarity border",
+        "overlapping health bars"
+      ]
+    },
+    {
+      "task": "grid_keypoints",
+      "surface": "planning_board",
+      "target": "noncollinear board keypoints with geometry and camera owner",
+      "head": "keypoint fit + transform; owner-relative offset grid",
+      "ontology_fields": [
+        "board.geometry_id",
+        "board.orientation",
+        "board.camera_transform_id",
+        "board.visibility",
+        "board.phase_scoped"
+      ],
+      "emit_only_if": "geometry profile and sufficient visible stable anchors; score residual, do not flip parity by image width",
+      "hard_negatives": [
+        "reflected opponent half",
+        "arena decor",
+        "crop excluding board edge",
+        "observer angle"
+      ]
+    },
+    {
+      "task": "grid_cell",
+      "surface": "planning_board",
+      "target": "tile occupancy + footpoint projection",
+      "head": "gated geometry; occupied/empty/blocked/unknown",
+      "ontology_fields": [
+        "board.row",
+        "board.column",
+        "board.zone",
+        "board.occupancy",
+        "board.occupant_id",
+        "unit.hex_row",
+        "unit.hex_col"
+      ],
+      "emit_only_if": "visible tile boundaries or validated transform, body anchor within uncertainty margin; owner identity independently established; no planning coordinates inferred in moving combat",
+      "hard_negatives": [
+        "adjacent tile",
+        "footpoint blocked",
+        "dragging",
+        "particles on empty hex",
+        "scouted opponent board"
+      ]
+    },
+    {
+      "task": "bench_cells",
+      "surface": "bench",
+      "target": "slot, occupancy, body footpoint",
+      "head": "geometry-calibrated slot segmentation & assignment",
+      "ontology_fields": [
+        "unit.bench_slot",
+        "board.zone",
+        "board.occupancy",
+        "board.visibility"
+      ],
+      "emit_only_if": "validated queue/layout; unobserved slot stays unknown; do not hardcode slot count across modes",
+      "hard_negatives": [
+        "item bench",
+        "shop portrait",
+        "bench beneath overlay",
+        "overflow cell"
+      ]
+    },
+    {
+      "task": "shop_container",
+      "surface": "shop",
+      "target": "shop panel, visible slots and affordances",
+      "head": "panel/slot anchor detector + state heads",
+      "ontology_fields": [
+        "shop.shop_visible",
+        "shop.slot_index",
+        "shop.slot_occupied",
+        "shop.lock_active",
+        "shop.was_highlighted",
+        "shop.affordable_ui"
+      ],
+      "emit_only_if": "visible slot with known layout; highlighted/disabled does not prove purchase or affordability unless specific UI is legible",
+      "hard_negatives": [
+        "sold/empty slot vs covered",
+        "facecam",
+        "shop suppressed",
+        "scouting board",
+        "special offer"
+      ]
+    },
+    {
+      "task": "shop_offer",
+      "surface": "shop",
+      "target": "card art crop, price/rarity/star indicators and localized name",
+      "head": "patch + surface retrieval; OCR independent price/name cues",
+      "ontology_fields": [
+        "shop.offer_entity_id",
+        "shop.offer_kind",
+        "shop.displayed_name_raw",
+        "shop.displayed_cost",
+        "shop.displayed_tier",
+        "shop.offered_stars"
+      ],
+      "emit_only_if": "card position verified; name or portrait supports identity; price/border/stars have separate observations",
+      "hard_negatives": [
+        "same cost or border",
+        "same champion in different skin",
+        "discounted cost",
+        "non-champion offer",
+        "spotlight shimmer"
+      ]
+    },
+    {
+      "task": "item_slots",
+      "surface": "unit_item_strip_or_inventory",
+      "target": "occupied icon slots and owner attachment",
+      "head": "tiny ROI detector + one-to-one slot matching",
+      "ontology_fields": [
+        "item_view.zone",
+        "item_view.slot_index",
+        "item_view.holder_unit_id",
+        "unit.item_track_ids"
+      ],
+      "emit_only_if": "establish holder link separately; if strip partially hidden, missing icons are unknown and never complete empty list",
+      "hard_negatives": [
+        "two identical adjacent icons",
+        "item bench vs unit bench",
+        "adjacent unit strip",
+        "effects or badges"
+      ]
+    },
+    {
+      "task": "item_identity",
+      "surface": "item_strip_inventory_tooltip",
+      "target": "item icon identity, variant, counts and charge badges",
+      "head": "catalog-specific retrieval + detail panel OCR",
+      "ontology_fields": [
+        "item_view.catalog_id",
+        "item_view.variant_id",
+        "item_view.stack_count",
+        "item_view.charges_remaining",
+        "item_view.tooltip_open"
+      ],
+      "emit_only_if": "variant visibly distinguishable or directly named; quantity only via confirmed numeral; persistent instances are tracked downstream",
+      "hard_negatives": [
+        "radiant vs normal",
+        "item vs component",
+        "same icon reused in modes",
+        "count vs charges",
+        "border/emblem forged by glare"
+      ]
+    },
+    {
+      "task": "trait_chip",
+      "surface": "trait_sidebar_or_tooltip",
+      "target": "trait glyph, raw counts, display tier, detail state",
+      "head": "glyph retrieval + text/count reader",
+      "ontology_fields": [
+        "traits.trait_id",
+        "traits.active_count",
+        "traits.current_tier",
+        "traits.tier_style",
+        "traits.next_threshold",
+        "traits.thresholds",
+        "traits.tooltip_visible"
+      ],
+      "emit_only_if": "subject known; visible count versus threshold separately; do not infer contributors or active status by icon alone",
+      "hard_negatives": [
+        "inactive/inverted glyph",
+        "emblem icon",
+        "selected tab glow",
+        "threshold denominator vs active count"
+      ]
+    },
+    {
+      "task": "augment_options",
+      "surface": "decision_panel",
+      "target": "option slot, short name, icon and visible tier",
+      "head": "panel classification + icon retrieval + OCR disambiguation",
+      "ontology_fields": [
+        "choices.category",
+        "choices.option_slot",
+        "choices.option_entity_id",
+        "choices.option_tier",
+        "choices.offer_text_raw",
+        "choices.option_enabled"
+      ],
+      "emit_only_if": "first distinguish augment from reward/shop/armory; offer is NEVER selected/owned based solely on presence",
+      "hard_negatives": [
+        "identical glyph on multiple augments",
+        "grant item icon vs offered augment",
+        "hover highlight",
+        "armory option",
+        "rerolled replacement"
+      ]
+    },
+    {
+      "task": "active_augments",
+      "surface": "active_augment_panel",
+      "target": "actually equipped augment icons in visible list",
+      "head": "panel-scoped retrieval + tooltip corroboration",
+      "ontology_fields": [
+        "choices.active_augment_ids"
+      ],
+      "emit_only_if": "must see active rather than offered list; missing list not empty",
+      "hard_negatives": [
+        "offered but unselected choice",
+        "opponent player panel",
+        "cached prior POV selection"
+      ]
+    },
+    {
+      "task": "tooltip_binding",
+      "surface": "tooltip",
+      "target": "target pointer or selected body plus short text/identifier",
+      "head": "per-surface detector + spatiotemporal association",
+      "ontology_fields": [
+        "unit.display_name_raw",
+        "item_view.tooltip_open",
+        "traits.tooltip_visible",
+        "choices.offer_text_raw"
+      ],
+      "emit_only_if": "show source evidence; if two possible targets, leave item/unit associations unknown",
+      "hard_negatives": [
+        "lingering previous tooltip",
+        "cursor occlusion",
+        "caster overlay",
+        "name of granted unit in an augment"
+      ]
+    }
+  ],
+  "evidence_fields": [
+    "evidence.field_id",
+    "evidence.subject_id",
+    "evidence.source_segment_id",
+    "evidence.frame_pts",
+    "evidence.screen_bbox",
+    "evidence.perspective_id",
+    "evidence.surface",
+    "evidence.source_method",
+    "evidence.confidence",
+    "evidence.alternatives",
+    "evidence.missing_reason",
+    "evidence.extractor_version",
+    "evidence.review_status"
+  ],
+  "not_single_frame_targets": [
+    "unit.track_id",
+    "item_view.instance_id",
+    "unit.owner_slot_id",
+    "board.owner_slot_id",
+    "item_view.component_input_ids",
+    "item_view.lifecycle_event",
+    "choices.selected_option_id",
+    "choices.select_method",
+    "shop.revision_id"
+  ],
+  "missing_semantics": "Use the main release missing_reason vocabulary; unknown, uncertain, invisible or unsupported are not empty, false, or zero."
+}

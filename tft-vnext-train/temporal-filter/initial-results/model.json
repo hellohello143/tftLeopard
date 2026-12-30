@@ -1,0 +1,283 @@
+{
+  "schema": "causal-toy-v1",
+  "simulator": "toy-sensor-v1",
+  "status": "generated_sensor_only_not_TFT_accuracy",
+  "seeds": {
+    "train": 12001,
+    "calibration": 24001,
+    "test": 36001,
+    "ood": 48001
+  },
+  "cohort_sizes": {
+    "train": 130,
+    "calibration": 44,
+    "test": 60,
+    "ood": 50
+  },
+  "training": {
+    "episodes": 130,
+    "train_digest": "f372d157d50cb5c8f1a2d30b8ba2d95af1ffc305037c9c83da04b38cfb4885bf",
+    "software": {
+      "numpy": "2.3.5",
+      "scikit_learn": "1.8.0"
+    }
+  },
+  "calibration_digest": "82d1a7bb89e06557de9ea62ce2a5c7c75e9646e0c99b6bcf7413a35af97542ca",
+  "calibration_target_precision": 0.95,
+  "calibration_min_accepted_per_field": 100,
+  "models": {
+    "raw_frame": {
+      "mode": "independent",
+      "score_type": "raw",
+      "name": "raw_frame"
+    },
+    "trained_frame": {
+      "mode": "independent",
+      "name": "trained_frame",
+      "score_type": "fitted_logistic",
+      "coef": [
+        -0.5027528721578157,
+        1.5547140698727309,
+        8.668820922050696,
+        1.1492316233006132,
+        -0.023560136616181407,
+        -0.02853448848979103,
+        -0.25823019783727685,
+        -0.24023383907068813,
+        -0.22115883644275444,
+        -0.24661196993386209,
+        -0.24198375038785622
+      ],
+      "intercept": -1.2602500169913582,
+      "features": [
+        "score",
+        "rank",
+        "margin_from_other",
+        "top_score",
+        "quality_blur",
+        "quality_overlay",
+        "field_stage",
+        "field_gold",
+        "field_level",
+        "field_shop",
+        "field_item"
+      ],
+      "training_rows": 108026,
+      "positive_rows": 51234,
+      "fit_iterations": 31
+    },
+    "trained_causal": {
+      "mode": "causal",
+      "name": "trained_causal",
+      "score_type": "fitted_logistic",
+      "coef": [
+        -1.3945633647001696,
+        2.0604486474089487,
+        9.105085640894949,
+        2.3286441748787925,
+        0.30394148533040233,
+        0.03853688189378499,
+        -0.2761431614680124,
+        -0.07413436856601777,
+        -0.6261289537856216,
+        -0.2929502669571572,
+        -0.4061626555975039,
+        -0.5291687273353336,
+        -1.4592479111994854,
+        5.060135855106026,
+        1.97355003350328,
+        2.485761647849435,
+        -1.34371986856383,
+        -3.437923252395094,
+        0.9300791838640982,
+        -0.2142023222591799,
+        -0.22759582510560808
+      ],
+      "intercept": -1.8651635242824365,
+      "features": [
+        "score",
+        "rank",
+        "margin_from_other",
+        "top_score",
+        "quality_blur",
+        "quality_overlay",
+        "field_stage",
+        "field_gold",
+        "field_level",
+        "field_shop",
+        "field_item",
+        "past_weight",
+        "same_top_weight",
+        "same_any_score_weight",
+        "same_top_fraction",
+        "same_any_fraction",
+        "latest_top_agrees",
+        "latest_decay",
+        "prior_top_conflict_weight",
+        "independent_past_count",
+        "duplicate_signal"
+      ],
+      "training_rows": 108026,
+      "positive_rows": 51234,
+      "fit_iterations": 92
+    }
+  },
+  "policies": {
+    "raw_frame": {
+      "stage": {
+        "threshold": 1.0001,
+        "margin": 0.0,
+        "accepted": 0,
+        "correct": 0,
+        "eligible": 3747,
+        "precision": null,
+        "coverage": 0.0,
+        "status": "unsupported_on_calibration"
+      },
+      "gold": {
+        "threshold": 1.0001,
+        "margin": 0.0,
+        "accepted": 0,
+        "correct": 0,
+        "eligible": 3769,
+        "precision": null,
+        "coverage": 0.0,
+        "status": "unsupported_on_calibration"
+      },
+      "level": {
+        "threshold": 1.0001,
+        "margin": 0.0,
+        "accepted": 0,
+        "correct": 0,
+        "eligible": 3736,
+        "precision": null,
+        "coverage": 0.0,
+        "status": "unsupported_on_calibration"
+      },
+      "shop": {
+        "threshold": 1.0001,
+        "margin": 0.0,
+        "accepted": 0,
+        "correct": 0,
+        "eligible": 3325,
+        "precision": null,
+        "coverage": 0.0,
+        "status": "unsupported_on_calibration"
+      },
+      "item": {
+        "threshold": 1.0001,
+        "margin": 0.0,
+        "accepted": 0,
+        "correct": 0,
+        "eligible": 3731,
+        "precision": null,
+        "coverage": 0.0,
+        "status": "unsupported_on_calibration"
+      }
+    },
+    "trained_frame": {
+      "stage": {
+        "threshold": 0.9000000000000005,
+        "margin": 0.1,
+        "accepted": 855,
+        "correct": 816,
+        "eligible": 3747,
+        "precision": 0.9543859649122807,
+        "coverage": 0.22818254603682947,
+        "status": "calibration_target_met"
+      },
+      "gold": {
+        "threshold": 0.9000000000000005,
+        "margin": 0.1,
+        "accepted": 985,
+        "correct": 940,
+        "eligible": 3769,
+        "precision": 0.9543147208121827,
+        "coverage": 0.2613425311753781,
+        "status": "calibration_target_met"
+      },
+      "level": {
+        "threshold": 0.9300000000000005,
+        "margin": 0.1,
+        "accepted": 605,
+        "correct": 581,
+        "eligible": 3736,
+        "precision": 0.9603305785123967,
+        "coverage": 0.16193790149892934,
+        "status": "calibration_target_met"
+      },
+      "shop": {
+        "threshold": 0.9100000000000005,
+        "margin": 0.1,
+        "accepted": 722,
+        "correct": 687,
+        "eligible": 3325,
+        "precision": 0.9515235457063712,
+        "coverage": 0.21714285714285714,
+        "status": "calibration_target_met"
+      },
+      "item": {
+        "threshold": 0.9200000000000005,
+        "margin": 0.1,
+        "accepted": 623,
+        "correct": 599,
+        "eligible": 3731,
+        "precision": 0.9614767255216693,
+        "coverage": 0.1669793621013133,
+        "status": "calibration_target_met"
+      }
+    },
+    "trained_causal": {
+      "stage": {
+        "threshold": 0.7000000000000003,
+        "margin": 0.1,
+        "accepted": 2921,
+        "correct": 2778,
+        "eligible": 3747,
+        "precision": 0.9510441629578912,
+        "coverage": 0.7795569789164665,
+        "status": "calibration_target_met"
+      },
+      "gold": {
+        "threshold": 0.8300000000000004,
+        "margin": 0.1,
+        "accepted": 2281,
+        "correct": 2169,
+        "eligible": 3769,
+        "precision": 0.9508987286277948,
+        "coverage": 0.60520031838684,
+        "status": "calibration_target_met"
+      },
+      "level": {
+        "threshold": 0.8000000000000004,
+        "margin": 0.1,
+        "accepted": 2416,
+        "correct": 2299,
+        "eligible": 3736,
+        "precision": 0.9515728476821192,
+        "coverage": 0.6466809421841542,
+        "status": "calibration_target_met"
+      },
+      "shop": {
+        "threshold": 0.8600000000000004,
+        "margin": 0.05,
+        "accepted": 1798,
+        "correct": 1709,
+        "eligible": 3325,
+        "precision": 0.9505005561735261,
+        "coverage": 0.5407518796992481,
+        "status": "calibration_target_met"
+      },
+      "item": {
+        "threshold": 0.7800000000000004,
+        "margin": 0.1,
+        "accepted": 2558,
+        "correct": 2431,
+        "eligible": 3731,
+        "precision": 0.9503518373729476,
+        "coverage": 0.6856070758509782,
+        "status": "calibration_target_met"
+      }
+    }
+  }
+}

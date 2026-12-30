@@ -1,0 +1,60 @@
+{
+  "release": "tft-atlas-v0.1.0",
+  "created": "2026-12-30",
+  "release_kind": "offline research foundation with reference corpora",
+  "dataset_counts": {
+    "real_timed_game_matches": 0,
+    "real_vod_bytes": 0,
+    "trained_model_weights": 0,
+    "reference_image_records": 1581,
+    "reference_object_boxes": 3038,
+    "reference_classes": 59,
+    "legacy_match_groups": 617,
+    "legacy_participants": 4858,
+    "legacy_trait_values": 40751,
+    "complete_legacy_groups": 603,
+    "external_annotated_video_locators": 50,
+    "external_hash_only_video_locators": 1,
+    "external_source_reported_hours": 34.395,
+    "external_question_refs": 500,
+    "external_coarse_evidence_refs": 1164,
+    "item_reference_rows_riot": 510,
+    "item_reference_rows_community": 2548,
+    "recipe_reference_rows": 337,
+    "static_entity_rows": 1243,
+    "game_state_field_definitions": 359,
+    "deliberately_forbidden_fields": 11,
+    "item_event_types": 32,
+    "agent_catalog_index_records": 5647,
+    "synthetic_vision_frames": 7,
+    "synthetic_vision_observation_facts": 15
+  },
+  "software_verification": {
+    "tests_passed": 114,
+    "suites": {
+      "ontology": 19,
+      "items": 7,
+      "acquisition": 10,
+      "schema": 47,
+      "vision": 16,
+      "quality": 15
+    },
+    "real_detector_accuracy_measured": false
+  },
+  "data_scope": {
+    "historical_reference": "External labels and historical terminal records are not joined and not modern gameplay truth.",
+    "source_rights": "Third-party terms apply; no raw external VODs or pixels; no global training/publication permission granted.",
+    "decision_scope": "Post-game research; temporal prototype output retrospective only."
+  },
+  "how_to_use": [
+    "README.md",
+    "AGENT_GUIDE.md",
+    "NEXT_PHASE.md",
+    "agent_catalog.py",
+    "reference/query_reference.py",
+    "workstreams/schema/tftdb.py",
+    "workstreams/vision/pipeline.py",
+    "workstreams/quality/reviewer.html",
+    "VERIFICATION.json"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "source_id": "dd:14.24.1",
+      "url": "https://ddragon.leagueoflegends.com/cdn/14.24.1/data/en_US/tft-item.json",
+      "raw_sha256": "b6c6221664ce6b9fbc4e61b650a134a1c97bcd7e4d450e66a8aad0542f1dba01",
+      "bytes": 78632,
+      "locale": "en_US",
+      "source_version_field": "14.24.1",
+      "version_path": "14.24.1"
+    },
+    {
+      "source_id": "dd:16.24.1",
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-item.json",
+      "raw_sha256": "d78c80e49edcd1fc5fdf63858ea0ee0fceeec7ff1d638bca7c4683b514e0f5a9",
+      "bytes": 25257,
+      "locale": "en_US",
+      "source_version_field": "16.24.1",
+      "version_path": "16.24.1"
+    },
+    {
+      "source_id": "cd:14.24",
+      "url": "https://raw.communitydragon.org/14.24/cdragon/tft/en_us.json",
+      "raw_sha256": "c1237ba2441f932a1b9761ce12887ad21089dffbd3a8004671cc9cb82dfd5bd3",
+      "bytes": 12061650,
+      "locale": "en_US",
+      "source_version_field": null,
+      "version_path": "14.24"
+    },
+    {
+      "source_id": "cd:16.24",
+      "url": "https://raw.communitydragon.org/16.24/cdragon/tft/en_us.json",
+      "raw_sha256": "caed07e9b1602557b8bce09ed2c80a29d67a1d3fa83c676d85592a52b11c3a9e",
+      "bytes": 24184714,
+      "locale": "en_US",
+      "source_version_field": null,
+      "version_path": "16.24"
+    }
+  ],
+  "tables": [
+    {
+      "file": "riot_items.jsonl",
+      "rows": 510,
+      "bytes": 178213,
+      "sha256": "2063bbab6295af231cbdfb09392d4c41401a094e250bf7ddfef9060398046110"
+    },
+    {
+      "file": "community_item_definitions.jsonl",
+      "rows": 2548,
+      "bytes": 1336081,
+      "sha256": "e6a469f6a3aaba6ffb766e0d15e7ba8dc773a5478d9f355ed75c755fe86e1e90"
+    },
+    {
+      "file": "item_recipes.jsonl",
+      "rows": 337,
+      "bytes": 134020,
+      "sha256": "3255274f17a2b4331f8227b853a5e2f77834c04982f365197f8a5217976f19cb"
+    },
+    {
+      "file": "mutator_index.jsonl",
+      "rows": 57,
+      "bytes": 6108,
+      "sha256": "8e1908b5cc446826de9e446ab01c7228cf1d035ed26814ca356959988f1889fa"
+    },
+    {
+      "file": "provider_id_candidates.jsonl",
+      "rows": 464,
+      "bytes": 110142,
+      "sha256": "492ba7d94df4b404463eb5e0d20e3a093c1b3b8822ccdc47dca5a5eadced4ca0"
+    }
+  ],
+  "record_kind": "reference_metadata_not_gameplay",
+  "rights": "No game images, videos, or tooltip prose are bundled. Provider data remains subject to Riot and provider terms; not a grant to train or redistribute media.",
+  "notes": [
+    "source_id and exact source_key define identity",
+    "CD source mutators are co-listed configuration, not proof of live playability",
+    "CD 16.24 does not list live Set 19; do not transfer mechanics into Riot Set 19 without additional evidence",
+    "class_hints are lexical heuristics, not official categories; provider candidates are not aliases confirmed across sets"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "rows": 113471,
+  "versions": 95,
+  "unique_content_groups": 35262,
+  "sources": [
+    [
+      "JSONDecodeError",
+      1,
+      0
+    ],
+    [
+      "http_403",
+      129,
+      0
+    ],
+    [
+      "ok",
+      419,
+      113471
+    ]
+  ],
+  "types": [
+    [
+      "anomalies",
+      61,
+      61,
+      1
+    ],
+    [
+      "arena",
+      748,
+      144,
+      6
+    ],
+    [
+      "augments",
+      34223,
+      2068,
+      93
+    ],
+    [
+      "champion",
+      13816,
+      1146,
+      92
+    ],
+    [
+      "encounters",
+      25,
+      25,
+      1
+    ],
+    [
+      "item",
+      40684,
+      2027,
+      93
+    ],
+    [
+      "queues",
+      48,
+      16,
+      5
+    ],
+    [
+      "regalia",
+      152,
+      27,
+      6
+    ],
+    [
+      "region-portals",
+      245,
+      122,
+      4
+    ],
+    [
+      "six-cost-drop-rates-data",
+      31,
+      31,
+      1
+    ],
+    [
+      "stage-round-data",
+      53,
+      53,
+      1
+    ],
+    [
+      "tactician",
+      11348,
+      2064,
+      6
+    ],
+    [
+      "trait",
+      11962,
+      773,
+      93
+    ],
+    [
+      "unlockable",
+      75,
+      75,
+      2
+    ]
+  ],
+  "sqlite_sha256": "d829164b99c1c73fdfbc5ae63f990a1ae93864e535fc88248803de518ed60264",
+  "compressed_sha256": "9f9323950a355a62c4dc70397235ecc77ce600e80f4cef5f602c3eb6508b4026",
+  "compressed_bytes": 14491217
+}

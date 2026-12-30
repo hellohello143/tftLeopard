@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "grant_id": "vision-fixture-grant-1",
+  "source_id": "vision-fixture-source-1",
+  "basis": "synthetic_fixture",
+  "evidence_ref": "fixture-declaration",
+  "evidence_sha256": "be93441cd1edfac7f1a06280fd78f47b21179da2f5c6bb41afd8557d7d10b22e",
+  "media_sha256": "1d50f406363acb5d1548f4940e1b3b81daea42c863bec2cf30eacab852378816",
+  "scopes": {
+    "analyze_local": true,
+    "train": false,
+    "evaluate": true,
+    "publish_labels": false,
+    "redistribute_media": false,
+    "use_audio": false
+  },
+  "expires_at": null,
+  "completed_game": false,
+  "dataset_class": "synthetic_fixture",
+  "family_key": "synthetic-demo-only"
+}

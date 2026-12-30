@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "status": "generated-synthetic-training",
+  "generator_sha256": "f3f0e3840f683dc20d3739644573f0228243e40baff552707092a70e9e8f9384",
+  "feature_sha256": "fe281c824feb495d17526b60cb378e2675464ab22f4965a9227030f2d189bb3d",
+  "seed_ranges": {
+    "train": [
+      100000,
+      102199
+    ],
+    "val": [
+      200000,
+      200439
+    ],
+    "test": [
+      300000,
+      300599
+    ]
+  },
+  "family_ranges": {
+    "train": [
+      0,
+      23
+    ],
+    "val": [
+      24,
+      31
+    ],
+    "test": [
+      32,
+      43
+    ]
+  },
+  "counts": {
+    "train": 2200,
+    "val": 440,
+    "test": 600
+  },
+  "pixel_files_packaged": 0,
+  "historical_training_frames": 0,
+  "real_games": 0,
+  "weights_sha256": "98001eacaa62dd9fc8e4b9c975da2eea11c4ee9adff83e7e0efbf0305efd850a",
+  "samples_sha256": "b126695a47a7e811cee25dd2399254bfc150fbb3ea78cc53797373bd027f7dc5",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "sklearn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "elapsed_seconds_approx": 167.33,
+  "class_counts": {
+    "train": {
+      "round": {
+        "absent": 406,
+        "visible": 1652,
+        "obscured": 142
+      },
+      "level": {
+        "absent": 407,
+        "visible": 1654,
+        "obscured": 139
+      },
+      "gold": {
+        "absent": 387,
+        "visible": 1573,
+        "obscured": 240
+      },
+      "shop": {
+        "absent": 747,
+        "occupied": 673,
+        "partial": 481,
+        "obscured": 141,
+        "empty": 158
+      }
+    },
+    "val": {
+      "round": {
+        "visible": 321,
+        "obscured": 27,
+        "absent": 92
+      },
+      "level": {
+        "visible": 318,
+        "absent": 95,
+        "obscured": 27
+      },
+      "gold": {
+        "visible": 295,
+        "obscured": 51,
+        "absent": 94
+      },
+      "shop": {
+        "occupied": 126,
+        "absent": 170,
+        "partial": 89,
+        "obscured": 28,
+        "empty": 27
+      }
+    },
+    "test": {
+      "round": {
+        "visible": 459,
+        "absent": 106,
+        "obscured": 35
+      },
+      "level": {
+        "visible": 437,
+        "absent": 108,
+        "obscured": 55
+      },
+      "gold": {
+        "obscured": 56,
+        "absent": 108,
+        "visible": 436
+      },
+      "shop": {
+        "absent": 205,
+        "occupied": 166,
+        "partial": 140,
+        "obscured": 39,
+        "empty": 50
+      }
+    }
+  }
+}

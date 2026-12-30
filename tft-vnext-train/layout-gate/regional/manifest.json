@@ -1,0 +1,123 @@
+{
+  "dataset_class": "synthetic",
+  "real_training_games": 0,
+  "real_training_frames": 0,
+  "base_weight_sha256": "98001eacaa62dd9fc8e4b9c975da2eea11c4ee9adff83e7e0efbf0305efd850a",
+  "regional_weight_sha256": "f840491a1ab544d1e38cfe0e8020c3b204f3130b27ed7abc2b06bfe3b10acef5",
+  "seed_ranges": {
+    "regional_train": [
+      400000,
+      401599
+    ],
+    "regional_val": [
+      500000,
+      500399
+    ],
+    "regional_test": [
+      600000,
+      600499
+    ]
+  },
+  "style_ranges": {
+    "regional_train": [
+      44,
+      67
+    ],
+    "regional_val": [
+      68,
+      75
+    ],
+    "regional_test": [
+      76,
+      87
+    ]
+  },
+  "counts": {
+    "regional_train": 1600,
+    "regional_val": 400,
+    "regional_test": 500
+  },
+  "sample_sha256": "878c50e8b530dc3c630b04778b20afa87742024fcff4e997f128da45aac63500",
+  "elapsed_seconds": 152.35,
+  "class_counts": {
+    "regional_train": {
+      "round": {
+        "visible": 1231,
+        "obscured": 101,
+        "absent": 268
+      },
+      "level": {
+        "visible": 1217,
+        "absent": 267,
+        "obscured": 116
+      },
+      "gold": {
+        "visible": 1152,
+        "absent": 274,
+        "obscured": 174
+      },
+      "shop": {
+        "partial": 340,
+        "occupied": 525,
+        "absent": 508,
+        "empty": 118,
+        "obscured": 109
+      }
+    },
+    "regional_val": {
+      "round": {
+        "visible": 308,
+        "absent": 74,
+        "obscured": 18
+      },
+      "level": {
+        "visible": 301,
+        "absent": 78,
+        "obscured": 21
+      },
+      "gold": {
+        "visible": 275,
+        "obscured": 48,
+        "absent": 77
+      },
+      "shop": {
+        "occupied": 130,
+        "partial": 85,
+        "absent": 124,
+        "obscured": 31,
+        "empty": 30
+      }
+    },
+    "regional_test": {
+      "round": {
+        "visible": 396,
+        "absent": 78,
+        "obscured": 26
+      },
+      "level": {
+        "visible": 378,
+        "absent": 82,
+        "obscured": 40
+      },
+      "gold": {
+        "visible": 358,
+        "obscured": 52,
+        "absent": 90
+      },
+      "shop": {
+        "occupied": 159,
+        "absent": 161,
+        "partial": 108,
+        "obscured": 41,
+        "empty": 31
+      }
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "sklearn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}

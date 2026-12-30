@@ -1,0 +1,130 @@
+[
+  {
+    "family": "dejavu",
+    "font_filename": "DejaVuSans.ttf",
+    "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "license": "Bitstream Vera + public-domain DejaVu changes",
+    "license_document_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "dejavu",
+    "font_filename": "DejaVuSans-Bold.ttf",
+    "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+    "license": "Bitstream Vera + public-domain DejaVu changes",
+    "license_document_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "dejavu",
+    "font_filename": "DejaVuSerif.ttf",
+    "font_sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+    "license": "Bitstream Vera + public-domain DejaVu changes",
+    "license_document_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "dejavu",
+    "font_filename": "DejaVuSerif-Bold.ttf",
+    "font_sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+    "license": "Bitstream Vera + public-domain DejaVu changes",
+    "license_document_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "dejavu",
+    "font_filename": "DejaVuSansCondensed.ttf",
+    "font_sha256": "6de96c09bf752e3774583eea6bc3fb0b60f1733c595f22a926c89219ba8ade43",
+    "license": "Bitstream Vera + public-domain DejaVu changes",
+    "license_document_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "liberation",
+    "font_filename": "LiberationSans-Regular.ttf",
+    "font_sha256": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "liberation",
+    "font_filename": "LiberationSans-Bold.ttf",
+    "font_sha256": "1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "liberation",
+    "font_filename": "LiberationSerif-Regular.ttf",
+    "font_sha256": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "liberation",
+    "font_filename": "LiberationSerif-Bold.ttf",
+    "font_sha256": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "open-sans",
+    "font_filename": "OpenSans-Regular.ttf",
+    "font_sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+    "license": "Apache-2.0",
+    "license_document_sha256": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "open-sans",
+    "font_filename": "OpenSans-Semibold.ttf",
+    "font_sha256": "aa3b0ef53db12e3d45094030cac0e69d384e44cc5978643dd4390041cad546e2",
+    "license": "Apache-2.0",
+    "license_document_sha256": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "open-sans",
+    "font_filename": "OpenSans-Bold.ttf",
+    "font_sha256": "5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323",
+    "license": "Apache-2.0",
+    "license_document_sha256": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0",
+    "use": "train/monitor/cal with distinct seeds"
+  },
+  {
+    "family": "noto-held-out",
+    "font_filename": "NotoSans-Regular.ttf",
+    "font_sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+    "use": "independent test only"
+  },
+  {
+    "family": "noto-held-out",
+    "font_filename": "NotoSans-Bold.ttf",
+    "font_sha256": "e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+    "use": "independent test only"
+  },
+  {
+    "family": "noto-held-out",
+    "font_filename": "NotoSerif-Regular.ttf",
+    "font_sha256": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+    "use": "independent test only"
+  },
+  {
+    "family": "noto-held-out",
+    "font_filename": "NotoSerif-Bold.ttf",
+    "font_sha256": "0af0ff2be8f84910fb21ec5fe1b6b7395e3073250502a334baf6ca2f860c88fe",
+    "license": "SIL OFL 1.1",
+    "license_document_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+    "use": "independent test only"
+  }
+]

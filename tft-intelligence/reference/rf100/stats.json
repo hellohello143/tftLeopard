@@ -1,0 +1,20 @@
+{
+  "source": "https://huggingface.co/datasets/LibreYOLO/team-fight-tactics",
+  "revision": "bb86f9450fffa8b0ad4a012b9c41ef7487341aa7",
+  "license": "CC-BY-4.0",
+  "images_referenced": 1581,
+  "image_pixels_downloaded": 0,
+  "annotation_boxes": 3038,
+  "classes": 59,
+  "classes_nonempty": 59,
+  "source_splits": {
+    "test": 112,
+    "train": 1162,
+    "valid": 307
+  },
+  "duplicate_pixel_hash_groups": 0,
+  "cross_split_exact_pixel_hash_groups": 0,
+  "source_split_verified": false,
+  "video_matches": 0,
+  "source_patch": null
+}

@@ -1,0 +1,176 @@
+{
+  "source_class": "synthetic_fixture",
+  "asset_sha256": "1d50f406363acb5d1548f4940e1b3b81daea42c863bec2cf30eacab852378816",
+  "frame_size": [
+    640,
+    400
+  ],
+  "segments": [
+    {
+      "segment_id": "panel-A",
+      "start_us": 0,
+      "end_us": 400000,
+      "view": "synthetic_test_panel",
+      "viewport": [
+        0,
+        0.05,
+        1,
+        0.95
+      ],
+      "occlusions": [],
+      "fields": [
+        {
+          "field": "fixture.counter_text",
+          "kind": "ocr",
+          "rect": [
+            0.1,
+            0.15,
+            0.3,
+            0.3277777777777778
+          ],
+          "pattern": "[0-9]{2}",
+          "min_score": 0.55
+        },
+        {
+          "field": "fixture.shape_id",
+          "kind": "template",
+          "rect": [
+            0.7,
+            0.15,
+            0.8,
+            0.3277777777777778
+          ],
+          "templates": {
+            "shape_triangle": "shape_triangle.png",
+            "shape_square": "shape_square.png"
+          },
+          "min_score": 0.95,
+          "min_margin": 0.05
+        },
+        {
+          "field": "fixture.board",
+          "kind": "region",
+          "rect": [
+            0.328125,
+            0.4166666666666667,
+            0.625,
+            0.6388888888888888
+          ]
+        }
+      ]
+    },
+    {
+      "segment_id": "panel-B-covered",
+      "start_us": 760000,
+      "end_us": 1160000,
+      "view": "synthetic_test_panel",
+      "viewport": [
+        0,
+        0.05,
+        1,
+        0.95
+      ],
+      "occlusions": [
+        [
+          0.1,
+          0.15,
+          0.3,
+          0.3277777777777778
+        ]
+      ],
+      "fields": [
+        {
+          "field": "fixture.counter_text",
+          "kind": "ocr",
+          "rect": [
+            0.1,
+            0.15,
+            0.3,
+            0.3277777777777778
+          ],
+          "pattern": "[0-9]{2}",
+          "min_score": 0.55
+        },
+        {
+          "field": "fixture.shape_id",
+          "kind": "template",
+          "rect": [
+            0.7,
+            0.15,
+            0.8,
+            0.3277777777777778
+          ],
+          "templates": {
+            "shape_triangle": "shape_triangle.png",
+            "shape_square": "shape_square.png"
+          },
+          "min_score": 0.95,
+          "min_margin": 0.05
+        },
+        {
+          "field": "fixture.board",
+          "kind": "region",
+          "rect": [
+            0.328125,
+            0.4166666666666667,
+            0.625,
+            0.6388888888888888
+          ]
+        }
+      ]
+    },
+    {
+      "segment_id": "panel-B-clear",
+      "start_us": 1160000,
+      "end_us": 1500000,
+      "view": "synthetic_test_panel",
+      "viewport": [
+        0,
+        0.05,
+        1,
+        0.95
+      ],
+      "occlusions": [],
+      "fields": [
+        {
+          "field": "fixture.counter_text",
+          "kind": "ocr",
+          "rect": [
+            0.1,
+            0.15,
+            0.3,
+            0.3277777777777778
+          ],
+          "pattern": "[0-9]{2}",
+          "min_score": 0.55
+        },
+        {
+          "field": "fixture.shape_id",
+          "kind": "template",
+          "rect": [
+            0.7,
+            0.15,
+            0.8,
+            0.3277777777777778
+          ],
+          "templates": {
+            "shape_triangle": "shape_triangle.png",
+            "shape_square": "shape_square.png"
+          },
+          "min_score": 0.95,
+          "min_margin": 0.05
+        },
+        {
+          "field": "fixture.board",
+          "kind": "region",
+          "rect": [
+            0.328125,
+            0.4166666666666667,
+            0.625,
+            0.6388888888888888
+          ]
+        }
+      ]
+    }
+  ]
+}

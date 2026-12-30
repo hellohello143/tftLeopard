@@ -1,0 +1,18 @@
+[
+  {
+    "arm": "global_original",
+    "frames": 25,
+    "median_ms": 64.031,
+    "p95_ms": 138.372,
+    "max_ms": 171.965,
+    "excludes": "render/decode, model loading, downstream OCR, tracking, IO; one frame per call; shared CPU load may vary"
+  },
+  {
+    "arm": "regional",
+    "frames": 25,
+    "median_ms": 112.647,
+    "p95_ms": 349.45,
+    "max_ms": 406.015,
+    "excludes": "render/decode, model loading, downstream OCR, tracking, IO; one frame per call; shared CPU load may vary"
+  }
+]

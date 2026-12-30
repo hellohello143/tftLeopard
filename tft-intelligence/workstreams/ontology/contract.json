@@ -1,0 +1,163 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "publisher": "Riot Games",
+      "url": "https://developer.riotgames.com/docs/tft",
+      "note": "TFT match history accuracy by patch; Data Dragon release/version/locale changes; post-game policy."
+    },
+    {
+      "id": "R02",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-gb/news/game-updates/what-is-teamfight-tactics/",
+      "note": "General game goals and concepts, not a HUD schema."
+    },
+    {
+      "id": "R03",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-14-1-notes-2025/",
+      "note": "Cyber City launch; Hacks, variable schedule and shop rules, revamped Double Up."
+    },
+    {
+      "id": "R04",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-gb/news/game-updates/mechanics-cyber-city/",
+      "note": "Offers and rerolls may vary per slot; shops can be modified."
+    },
+    {
+      "id": "R05",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/lore-and-legends-overview/",
+      "note": "Set 16 unlock mechanics, unlock requirements, effective weights."
+    },
+    {
+      "id": "R06",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1/",
+      "note": "Set 19 return of Unlockable champions; rules differ from past versions."
+    },
+    {
+      "id": "R07",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/",
+      "note": "19.2 and addendum: Double Up changes, interaction between shop lock and unlock offer."
+    },
+    {
+      "id": "R08",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-14-23-notes/",
+      "note": "Into the Arcane launch: Augments removed from EOG and Match History; dated evidence, not a guarantee for all future deployments."
+    },
+    {
+      "id": "R09",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-11-23-notes/",
+      "note": "Historical Double Up launch; shared HP, gifts and reinforcement. Not current rule definitions."
+    },
+    {
+      "id": "R10",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/cyber-city-overview/",
+      "note": "Set-specific board hexes, trait mods, tier thresholds, summoned/transforming units and persistent counters."
+    },
+    {
+      "id": "R11",
+      "publisher": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-16-6/",
+      "note": "Unlock rules revised within Set 16; a set alone is too coarse a key."
+    },
+    {
+      "id": "DESIGN",
+      "publisher": "Project",
+      "url": "urn:tft-replay:ontology:v1",
+      "note": "Original proposed annotation design; not a claim Riot exposes a field or the extractor already implements it."
+    }
+  ],
+  "modes": {
+    "hud": "Explicit visible UI reading or attributed visual annotation, captured at the original frame.",
+    "api": "Authorized documented endpoint/copy, keyed to exact response version; only the record's own time.",
+    "static": "Version-pinned published static game data, not a match observation.",
+    "derived": "Derived output with named algorithm, version and evidence dependency IDs; never relabel observed.",
+    "annotation": "Human or machine interpretation. Retain annotator, method, evidence interval and confidence; not privileged truth.",
+    "ingest": "Capture provenance or permission ledger, not gameplay evidence.",
+    "unavailable": "Cannot be recovered from permitted source by design; no fabricated values, no collection."
+  },
+  "roles": {
+    "input": "Eligible only if known to the chosen POV by the cutoff and policy permits.",
+    "target": "Future event/outcome for retrospective evaluation, never a predecision input.",
+    "reference": "Patch/rights/provenance side information; point-in-time eligibility still required.",
+    "audit": "Audit only; never in a model input or label unless explicitly opt-in for a documented task.",
+    "forbidden": "Do not populate or expose."
+  },
+  "types": {
+    "id": "nonempty opaque string (namespace and grain scoped)",
+    "ids": "ordered array of nonempty opaque strings; [] only for verified absence",
+    "str": "Unicode text; raw locale retained where relevant",
+    "enum": "closed enum defined inline or versioned catalog",
+    "int": "integer; count/index constraints field-specific",
+    "num": "finite real",
+    "frac": "finite real in [0,1]",
+    "bool": "true|false; null not false",
+    "ms": "nonnegative integer milliseconds",
+    "s": "nonnegative real seconds",
+    "utc": "RFC 3339 timestamp with offset",
+    "interval": "[earliest_ms,latest_ms] within one monotonic source segment; bounds inclusive for event uncertainty",
+    "box": "[x_min,y_min,x_max,y_max] in normalized original image coordinates; 0≤min<max≤1",
+    "point": "[x,y] in normalized original image coordinates",
+    "array": "versioned ordered list, each element individually maskable",
+    "map": "schema-versioned structured object, retain units/provenance per nested metric",
+    "sha": "lowercase 64-hex SHA-256 exact-byte digest",
+    "uri": "opaque authorized source locator; redact tokens and private local paths"
+  },
+  "null_reasons": [
+    "not_visible",
+    "occluded",
+    "not_readable",
+    "not_recorded",
+    "not_applicable",
+    "not_supported_by_patch",
+    "not_provided_by_source",
+    "conflicting_evidence",
+    "identity_unresolved",
+    "rights_withheld",
+    "not_yet_available",
+    "unknown"
+  ],
+  "status": [
+    "observed",
+    "derived",
+    "annotated",
+    "unknown",
+    "conflict",
+    "out_of_scope"
+  ],
+  "rulesets": [
+    {
+      "id": "generic",
+      "scope": "Game concepts across supported recorded modes; never assume fixed lobby size, star cap, board capacity, offers, costs or item limits. Apply only when present."
+    },
+    {
+      "id": "cyber14",
+      "scope": "Cyber City launch, TFT 14.1 (2025), standard mode; R03/R04/R10. No inheritance of probabilities, costs or effects to 14.2+ without review."
+    },
+    {
+      "id": "arcane_14_23",
+      "scope": "Into the Arcane launch, public patch 14.23 (2024), R08; distinct patch numbering system from Cyber City 14.1 (2025)."
+    },
+    {
+      "id": "lore16",
+      "scope": "Lore & Legends 16.1, R05. Do not carry individual unlock conditions to 16.6; R11 notes changes."
+    },
+    {
+      "id": "prismatic19",
+      "scope": "Prismatic Tour, 19.1 and 19.2 including intervening hotfixes; R06/R07. Exact patch/hotfix and mode still required for rule values."
+    },
+    {
+      "id": "doubleup",
+      "scope": "Double Up only; identify variant and version from evidenced mode and patch: R09 historical 11.23; R03 14.1; R07 19.2. Do not borrow mechanics across iterations."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "retrieval_date": "2026-12-30",
+  "purpose": "Completed games only. Capture unambiguous observations; distinguish per-event time from time the label became known. No live tracking, hidden game data or performance-directed game client."
+}

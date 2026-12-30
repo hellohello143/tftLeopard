@@ -1,0 +1,4 @@
+numpy>=1.24,<3
+Pillow>=9.1,<14
+# System binaries: ffmpeg, ffprobe, tesseract + appropriate language data.
+# Optional interactive review smoke test: playwright + a local Chromium binary.

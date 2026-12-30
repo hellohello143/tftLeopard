@@ -1,0 +1,134 @@
+{
+  "status": "synthetic_interval_candidate_only",
+  "base_model_sha256": "9651a8654f898084b04b330e5130e0738086b70785e306fd1aeb8ad46114a65c",
+  "target_precision": 0.9,
+  "min_accepted_per_domain": 35,
+  "models": {
+    "normal_event_verifier": {
+      "coef": [
+        -0.2797150754705101,
+        0.20293482940201213,
+        0.7763250826400516,
+        -0.9729929414809737,
+        2.522953345977902,
+        2.7212859680270984,
+        0.9439971094881604,
+        -0.17796917794771863,
+        1.0890178883780204,
+        2.7267923673453196,
+        -1.2603244897962145,
+        0.2299039810325892,
+        -0.21563899103223225,
+        0.23967257070826187,
+        -0.035542166169560366,
+        0.17797136049666823,
+        -0.18544802502261712
+      ],
+      "intercept": -4.220272519745652,
+      "fit_rows": 598,
+      "fit_positives": 384,
+      "features": [
+        "minimum_boundary_score",
+        "mean_boundary_score",
+        "old_min",
+        "new_min",
+        "minimum_margin",
+        "mean_margin",
+        "bracket_seconds",
+        "confirmation_delay_seconds",
+        "explicit_cue",
+        "max_cue_score",
+        "number_cues",
+        "distinct_cues",
+        "field_stage",
+        "field_gold",
+        "field_level",
+        "field_shop",
+        "field_item"
+      ],
+      "fit_iterations": 40
+    },
+    "robust_event_verifier": {
+      "coef": [
+        -0.48374028215030274,
+        -0.05273426532103129,
+        0.4461283515901965,
+        -1.1121873247469016,
+        2.721797949756389,
+        3.626802936253202,
+        1.048171879040347,
+        0.48019909541544437,
+        0.678179952511695,
+        3.2050804826713057,
+        -1.1925459512022305,
+        -0.12519106269659136,
+        -0.26217554471932375,
+        0.10172269573767607,
+        -0.11748532959482295,
+        0.2244025134403386,
+        -0.03529063074561832
+      ],
+      "intercept": -5.542020833647298,
+      "fit_rows": 1196,
+      "fit_positives": 474,
+      "features": [
+        "minimum_boundary_score",
+        "mean_boundary_score",
+        "old_min",
+        "new_min",
+        "minimum_margin",
+        "mean_margin",
+        "bracket_seconds",
+        "confirmation_delay_seconds",
+        "explicit_cue",
+        "max_cue_score",
+        "number_cues",
+        "distinct_cues",
+        "field_stage",
+        "field_gold",
+        "field_level",
+        "field_shop",
+        "field_item"
+      ],
+      "fit_iterations": 48
+    }
+  },
+  "policies": {
+    "normal_event_verifier": {
+      "threshold": 0.72,
+      "counts": [
+        {
+          "accepted": 143,
+          "correct": 129
+        }
+      ],
+      "status": "calibration_target_met"
+    },
+    "robust_event_verifier": {
+      "threshold": 1.0001,
+      "counts": [],
+      "status": "unsupported_on_calibration"
+    }
+  },
+  "train_cal_digests": {
+    "event_train": "32afa0a50cc44fe559006914efa63e1370dc66cc23acbbcbfac8d4c129e0c51d",
+    "event_shift_train": "92abadf1845cdb65cd9efec42da9b29cdc86669add801a92488128d12573455b",
+    "event_cal": "bd2508e7b0e92e6d39fefe5647b9fa27b68090abe82a6c531b29b6e786226d33",
+    "event_shift_cal": "a89c3a1531c9b8d67adbf4bf46c9691fe5bbe8a5559d904b22faa48843ae33f5"
+  },
+  "split_sizes": {
+    "event_train": 130,
+    "event_shift_train": 110,
+    "event_cal": 60,
+    "event_shift_cal": 60
+  },
+  "split_seeds": {
+    "event_train": 116001,
+    "event_shift_train": 127001,
+    "event_cal": 138001,
+    "event_shift_cal": 149001,
+    "event_test": 160001,
+    "event_shift_test": 171001,
+    "event_stress_test": 182001
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "status": "fixed training-median geometry baseline, all-visible classification baseline",
+  "synthetic": {
+    "round": {
+      "n_visible": 459,
+      "candidate_all_true_positive": 459,
+      "candidate_all_hidden_false_positive": 141,
+      "median_train_roi": [
+        0.389583,
+        0.05,
+        0.5022135,
+        0.082
+      ],
+      "fixed_mean_iou": 0.24880468071311138,
+      "fixed_iou_ge_0_5": 66,
+      "learned_mean_iou": 0.6739485620915033,
+      "learned_iou_ge_0_5": 399
+    },
+    "level": {
+      "n_visible": 437,
+      "candidate_all_true_positive": 437,
+      "candidate_all_hidden_false_positive": 163,
+      "median_train_roi": [
+        0.10625,
+        0.813889,
+        0.157552,
+        0.854
+      ],
+      "fixed_mean_iou": 0.16661457273142052,
+      "fixed_iou_ge_0_5": 27,
+      "learned_mean_iou": 0.614376819221968,
+      "learned_iou_ge_0_5": 337
+    },
+    "gold": {
+      "n_visible": 436,
+      "candidate_all_true_positive": 436,
+      "candidate_all_hidden_false_positive": 164,
+      "median_train_roi": [
+        0.4625,
+        0.813889,
+        0.5175,
+        0.853125
+      ],
+      "fixed_mean_iou": 0.2094836842240085,
+      "fixed_iou_ge_0_5": 40,
+      "learned_mean_iou": 0.6088882568807339,
+      "learned_iou_ge_0_5": 329
+    },
+    "shop": {
+      "n_visible": 356,
+      "candidate_all_true_positive": 356,
+      "candidate_all_hidden_false_positive": 244,
+      "median_train_roi": [
+        0.194444,
+        0.859259,
+        0.879167,
+        0.977778
+      ],
+      "fixed_mean_iou": 0.7010433667273007,
+      "fixed_iou_ge_0_5": 276,
+      "learned_mean_iou": 0.9392081179775279,
+      "learned_iou_ge_0_5": 356
+    }
+  },
+  "historical": {
+    "round": {
+      "n_visible": 12,
+      "candidate_all_true_positive": 12,
+      "candidate_all_hidden_false_positive": 0,
+      "median_train_roi": [
+        0.389583,
+        0.05,
+        0.5022135,
+        0.082
+      ],
+      "fixed_mean_iou": 0.0,
+      "fixed_iou_ge_0_5": 0,
+      "learned_mean_iou": 0.0,
+      "learned_iou_ge_0_5": 0
+    },
+    "level": {
+      "n_visible": 10,
+      "candidate_all_true_positive": 10,
+      "candidate_all_hidden_false_positive": 2,
+      "median_train_roi": [
+        0.10625,
+        0.813889,
+        0.157552,
+        0.854
+      ],
+      "fixed_mean_iou": 0.13090197737693204,
+      "fixed_iou_ge_0_5": 0,
+      "learned_mean_iou": 0.0022245580154931655,
+      "learned_iou_ge_0_5": 0
+    },
+    "gold": {
+      "n_visible": 10,
+      "candidate_all_true_positive": 10,
+      "candidate_all_hidden_false_positive": 2,
+      "median_train_roi": [
+        0.4625,
+        0.813889,
+        0.5175,
+        0.853125
+      ],
+      "fixed_mean_iou": 0.23209337123347146,
+      "fixed_iou_ge_0_5": 0,
+      "learned_mean_iou": 0.3721237709394695,
+      "learned_iou_ge_0_5": 0
+    }
+  }
+}

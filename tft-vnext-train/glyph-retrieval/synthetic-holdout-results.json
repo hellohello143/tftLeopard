@@ -1,0 +1,6722 @@
+[
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-3",
+    "score": 0.34491998599199475,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": "4-8",
+    "score": 0.3689743122855394,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-2",
+    "candidate": "7-2",
+    "score": 0.9745303310968998,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-5",
+    "candidate": "3-5",
+    "score": 0.7686302147597971,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-1",
+    "candidate": "8-1",
+    "score": 0.2734756477283968,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-9",
+    "candidate": "3-8",
+    "score": 0.2875153440015332,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-3",
+    "candidate": "3-3",
+    "score": 0.9844736282172778,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-2",
+    "candidate": "5-7",
+    "score": 0.16274360616336914,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-5",
+    "candidate": "8-5",
+    "score": 0.9796781726265584,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-1",
+    "candidate": "8-1",
+    "score": 0.6089018076386501,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-8",
+    "candidate": "1-8",
+    "score": 0.912734746140011,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": "5-1",
+    "score": 0.7820216910312118,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-4",
+    "candidate": "1-4",
+    "score": 0.8416710589805091,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": "4-8",
+    "score": 0.20227288577712188,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-6",
+    "candidate": "7-8",
+    "score": 0.6814998674204562,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "4-6",
+    "score": 0.21725646160654186,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": "3-4",
+    "score": 0.15059823609046474,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-1",
+    "candidate": "3-9",
+    "score": 0.1417218534802749,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.9904541307538951,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-1",
+    "candidate": "2-1",
+    "score": 0.7324771538743261,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-5",
+    "candidate": "2-5",
+    "score": 0.9493259787847138,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-9",
+    "candidate": "3-9",
+    "score": 0.9360900873275986,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-3",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": "1-1",
+    "score": 0.8298029327574842,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-2",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": "6-4",
+    "score": 0.5471297933756575,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.9650525068437008,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-9",
+    "candidate": "2-9",
+    "score": 0.9960150831559694,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-9",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-7",
+    "candidate": "1-7",
+    "score": 0.35311687864125446,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-6",
+    "score": 0.9868970301723619,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-6",
+    "score": 0.8819220959647048,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-6",
+    "score": 0.4334652304120115,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.9039773051126623,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-8",
+    "score": 0.9541901709899082,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "3-7",
+    "score": 0.8065685374738344,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": "7-1",
+    "score": 0.5465722061675656,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-7",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": "5-3",
+    "score": 0.3156507848942923,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-6",
+    "candidate": "3-8",
+    "score": 0.3909187772772648,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": "6-4",
+    "score": 0.9793307625455534,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-9",
+    "candidate": "4-9",
+    "score": 0.41861065950392595,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-6",
+    "score": 0.9641005940439603,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-4",
+    "score": 0.4763967237434822,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-8",
+    "candidate": "4-8",
+    "score": 0.9488305743110891,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": "4-6",
+    "score": 0.4299599081159948,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.13617497007248688,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-2",
+    "candidate": "3-2",
+    "score": 0.8820179721826376,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": "3-5",
+    "score": 0.6351888241554243,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-8",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-3",
+    "candidate": "5-3",
+    "score": 0.13970646964986122,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": "4-1",
+    "score": 0.21639082850413838,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.9374938000287697,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-8",
+    "score": 0.9378211928354082,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-8",
+    "candidate": "6-8",
+    "score": 0.7933054796616533,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-9",
+    "candidate": "4-9",
+    "score": 0.5077833154771234,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-4",
+    "candidate": "5-4",
+    "score": 0.954228642509634,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-6",
+    "candidate": "2-5",
+    "score": 0.22229897073084992,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-6",
+    "score": 0.9287247565230413,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-1",
+    "candidate": "2-1",
+    "score": 0.7225745754338316,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-9",
+    "candidate": "3-8",
+    "score": 0.1863203432777953,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-8",
+    "candidate": "7-8",
+    "score": 0.7918358280933674,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": "4-8",
+    "score": 0.38492090787758015,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-7",
+    "candidate": "4-2",
+    "score": 0.6092470997268737,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "8-2",
+    "score": 0.31256730348450595,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-5",
+    "candidate": "1-2",
+    "score": 0.4425507796749415,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-4",
+    "candidate": "3-4",
+    "score": 0.9117803110220877,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": "5-5",
+    "score": 0.9856540654064271,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-5",
+    "score": 0.2747465526005185,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-8",
+    "candidate": "6-8",
+    "score": 0.9537204126787087,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": "4-8",
+    "score": 0.15742815255321155,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-3",
+    "candidate": "2-3",
+    "score": 0.9477454386265927,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-1",
+    "candidate": "6-4",
+    "score": 0.45253888289858935,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-3",
+    "candidate": "8-3",
+    "score": 0.9285291737100109,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": "1-3",
+    "score": 0.3950184739695383,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.9709122057754492,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "6-9",
+    "score": 0.6415422017848661,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-8",
+    "candidate": "5-3",
+    "score": 0.8444560487892175,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.6777432249260013,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-4",
+    "candidate": "9-4",
+    "score": 0.9244567956329508,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-2",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-8",
+    "score": 0.33533078478282147,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-4",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-2",
+    "candidate": "5-8",
+    "score": 0.23955743627447046,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-4",
+    "candidate": "4-4",
+    "score": 0.9982331249249715,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.6281027398278212,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-5",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-8",
+    "score": 0.4717325373622379,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-2",
+    "candidate": "9-7",
+    "score": 0.2637097221517188,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-4",
+    "candidate": "5-4",
+    "score": 0.2662465964013662,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": "2-5",
+    "score": 0.9030690648182774,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-9",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-6",
+    "candidate": "8-8",
+    "score": 0.19986596555623237,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": "7-7",
+    "score": 0.7106979164986056,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-6",
+    "score": 0.5909794090976714,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.7636113266150525,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-5",
+    "candidate": "6-7",
+    "score": 0.11987406659551447,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-8",
+    "candidate": "7-9",
+    "score": 0.5410068954551291,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "9-7",
+    "score": 0.1291110605801846,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-4",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": "2-9",
+    "score": 0.28774561903798196,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-3",
+    "score": 0.5760107979420849,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": "4-8",
+    "score": 0.7436814211929592,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-2",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-1",
+    "candidate": "8-1",
+    "score": 0.7080692554829905,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-9",
+    "candidate": "8-9",
+    "score": 0.6683288786495993,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-5",
+    "candidate": "8-5",
+    "score": 0.15190635677008033,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "2-1",
+    "score": 0.4508433514130871,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-9",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-4",
+    "candidate": "7-1",
+    "score": 0.49693335386875914,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": "7-9",
+    "score": 0.912809443044753,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-3",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-2",
+    "candidate": "7-2",
+    "score": 0.1720360653627224,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-3",
+    "score": 0.4154643602669869,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-1",
+    "candidate": "7-1",
+    "score": 0.7171144770612259,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": "7-8",
+    "score": 0.2940920087356484,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-6",
+    "candidate": "4-6",
+    "score": 0.9579582422842533,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "5-6",
+    "score": 0.17872465987415262,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-2",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-8",
+    "score": 0.8093052837837214,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": "2-1",
+    "score": 0.2670532068238007,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-8",
+    "candidate": "7-6",
+    "score": 0.47796818275728453,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.9541302721674916,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": "2-4",
+    "score": 0.76495941144214,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "5-9",
+    "score": 0.9557866233749902,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-6",
+    "candidate": "9-6",
+    "score": 0.6367838549400743,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": "1-1",
+    "score": 0.5678262757135659,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-1",
+    "candidate": "1-1",
+    "score": 0.48869590518321415,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": "7-9",
+    "score": 0.974827729206614,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": "2-6",
+    "score": 0.33322160343515445,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": "9-3",
+    "score": 0.9733624943248103,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": "9-9",
+    "score": 0.099500907465436,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-5",
+    "candidate": "9-8",
+    "score": 0.36347992554419106,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": "7-4",
+    "score": 0.3117820063370345,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-3",
+    "candidate": "7-3",
+    "score": 0.7687862517648574,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-8",
+    "candidate": "9-8",
+    "score": 0.793628404383969,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-1",
+    "candidate": "2-1",
+    "score": 0.4282218103340119,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-3",
+    "score": 0.2704705073652591,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-4",
+    "candidate": "6-4",
+    "score": 0.900763033700051,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-9",
+    "candidate": "2-6",
+    "score": 0.2473440793046126,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-9",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.8710278757901915,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": "2-3",
+    "score": 0.30037833933931274,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-4",
+    "candidate": "1-4",
+    "score": 0.9876401907738399,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-2",
+    "candidate": "6-2",
+    "score": 0.9609419993751394,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-2",
+    "candidate": "5-2",
+    "score": 0.524856278027512,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-9",
+    "candidate": "2-9",
+    "score": 0.30560339152088817,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-6",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-3",
+    "candidate": "4-3",
+    "score": 0.9863811631575686,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-4",
+    "candidate": "7-4",
+    "score": 0.9923925718919816,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-2",
+    "candidate": "5-2",
+    "score": 0.8783643973413122,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": "4-5",
+    "score": 0.9044181182207958,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-7",
+    "candidate": "5-7",
+    "score": 0.9314528716583149,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-3",
+    "candidate": "3-3",
+    "score": 0.5246545277896477,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": "3-8",
+    "score": 0.8049022295844619,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-1",
+    "candidate": "6-9",
+    "score": 0.4569499893473176,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": "6-5",
+    "score": 0.32321764767640904,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.972736418720426,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-1",
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-6",
+    "candidate": "9-8",
+    "score": 0.11561856537599308,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-8",
+    "candidate": "1-8",
+    "score": 0.9422315681216628,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-9",
+    "candidate": "1-9",
+    "score": 0.8928684817112513,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-1",
+    "candidate": "9-1",
+    "score": 0.3518850007869472,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": "6-3",
+    "score": 0.7109391841494892,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-9",
+    "candidate": "2-9",
+    "score": 0.9860111666610172,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-5",
+    "candidate": "1-5",
+    "score": 0.7505465072320129,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-1",
+    "candidate": "3-1",
+    "score": 0.8094146887004939,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-9",
+    "candidate": "6-9",
+    "score": 0.9164874856755302,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-5",
+    "candidate": "2-5",
+    "score": 0.3608726184502732,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-6",
+    "candidate": "6-6",
+    "score": 0.9347330302223695,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-5",
+    "candidate": "6-5",
+    "score": 0.561282357079726,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "1-3",
+    "score": 0.775671047563968,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-8",
+    "score": 0.3935163390719282,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-7",
+    "candidate": "6-7",
+    "score": 0.8898179996593619,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-4",
+    "candidate": "9-4",
+    "score": 0.8850666490853704,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-8",
+    "candidate": "6-8",
+    "score": 0.9456786054666161,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-1",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": "4-9",
+    "score": 0.2498369981206105,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.8563405600778848,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-7",
+    "candidate": "1-7",
+    "score": 0.3317340412656574,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-8",
+    "candidate": "8-8",
+    "score": 0.8234037981458382,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "4-4",
+    "score": 0.540497678551466,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-5",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-7",
+    "candidate": "7-7",
+    "score": 0.9597136074654674,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-4",
+    "candidate": "4-4",
+    "score": 0.9849660652987866,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-2",
+    "candidate": "1-2",
+    "score": 0.8604872986949742,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-8",
+    "candidate": "3-8",
+    "score": 0.9612217550677588,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-9",
+    "candidate": "8-9",
+    "score": 0.5383901538513847,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-5",
+    "candidate": "5-5",
+    "score": 0.9550023912139054,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-4",
+    "candidate": "8-4",
+    "score": 0.9966658433716623,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-7",
+    "candidate": "1-2",
+    "score": 0.8737606548036868,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-1",
+    "candidate": "3-1",
+    "score": 0.44778917742998464,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-3",
+    "candidate": "5-9",
+    "score": 0.29041857042965996,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "6-3",
+    "candidate": "9-3",
+    "score": 0.6387740524147013,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-9",
+    "candidate": "5-9",
+    "score": 0.9153425374756043,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-7",
+    "candidate": "9-7",
+    "score": 0.9520939358792555,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-3",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "2-4",
+    "candidate": "2-4",
+    "score": 0.9976559645759382,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.9741945918866373,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-6",
+    "candidate": "5-8",
+    "score": 0.7359892168711345,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "4-7",
+    "candidate": "8-2",
+    "score": 0.40144224805809403,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-5",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-3",
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-6",
+    "score": 0.7841884628394158,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-1",
+    "candidate": "8-1",
+    "score": 0.6756677421425629,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-6",
+    "candidate": "1-8",
+    "score": 0.7455133553404628,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-7",
+    "candidate": "8-7",
+    "score": 0.8685625493522668,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "9-1",
+    "candidate": "9-1",
+    "score": 0.5835668215251036,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "5-4",
+    "candidate": "5-4",
+    "score": 0.8720033205306288,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "8-3",
+    "candidate": "8-3",
+    "score": 0.6335992186069952,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "1-3",
+    "candidate": "7-9",
+    "score": 0.49712370947739964,
+    "reason": null
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "7-2",
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "phase.round_raw",
+    "truth": "3-5",
+    "candidate": "2-5",
+    "score": 0.4832982778695365,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.9363952016241566,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.1569891597149871,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9623647597192793,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 4,
+    "score": 0.5089617011989771,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9769033674223692,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.5652194868588569,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 3,
+    "score": 0.18986557554860356,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9100619726963789,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 2,
+    "score": 0.15340868082687567,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.6509716383332071,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.4783034610096757,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.5301780762389412,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 4,
+    "score": 0.28187690419762584,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9856984713263194,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.8655948122352133,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9839278976015843,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 7,
+    "score": 0.29490408877524676,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9885172417708811,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.6533200844216303,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 1,
+    "score": 0.9059230715022222,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.23201580344861092,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 3,
+    "score": 0.366120483097989,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.8573423729264801,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9649904178620372,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9718683615046035,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9649976019547988,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9901776830406638,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9654982116594776,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.16949372627645978,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.926881811353078,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.8610245926052909,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9410876273662396,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.79515219701026,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 7,
+    "score": 0.6667296198673921,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9668266385736914,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.7138722616186252,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8807813817561608,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9726715274528874,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 3,
+    "score": 0.13959287620246882,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9786768843785537,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9440540722601442,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9451024430821612,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.9475274343155915,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 7,
+    "score": 0.21287104667483825,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.961038876053741,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 8,
+    "score": 0.21861671148041004,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.9777042120347896,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 1,
+    "score": 0.6362731513773313,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9667530744359905,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9657959367222154,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 2,
+    "score": 0.4857325404656581,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 3,
+    "score": 0.19981181052925362,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8362969923557376,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 7,
+    "score": 0.6503103869743327,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9421100055432661,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 2,
+    "score": 0.30852033297393644,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.48915828854366145,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 2,
+    "score": 0.3346847157602865,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 8,
+    "score": 0.6164507437850557,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 8,
+    "score": 0.2300920832276163,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9649974731046627,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9748538266425661,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.7798892077150035,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 2,
+    "score": 0.30063562331702726,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 5,
+    "score": 0.19684418265811596,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 5,
+    "score": 0.5136507196923432,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 2,
+    "score": 0.4415451923850659,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9152975395313185,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9707173860589604,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.9790316580533941,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 3,
+    "score": 0.41788203253054296,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.8586484837753618,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9785297544183168,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9668878041150145,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.8955648739465999,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.8132053793101123,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9825820719288888,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9042003133851431,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9551550378285485,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9838363707616163,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9448435209423197,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9680147857811301,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9531636859307525,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 5,
+    "score": 0.6147629956233566,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.9654135445923138,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9627649132728145,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.959637868185253,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 9,
+    "score": 0.28821574278590434,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9610853063446121,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9839885394177775,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 1,
+    "score": 0.2463116662952116,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9892635257429213,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 1,
+    "score": 0.2650407330442405,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 5,
+    "score": 0.25690173674216327,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9897508660118539,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 5,
+    "score": 0.49492652246227625,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9703331003076388,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9642903798007703,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.555778737097852,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9855381471373288,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 1,
+    "score": 0.25179275476577456,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 2,
+    "score": 0.2086103116862968,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.7369357654425056,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.973955963223979,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.9241944022904112,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9865122791615989,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 8,
+    "score": 0.48219868737962385,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 7,
+    "score": 0.1953772053512024,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9787201375462323,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9910571272643143,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9747605664981348,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9853418628331363,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 3,
+    "score": 0.5531317951845843,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 4,
+    "score": 0.10235957038652663,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9924362041352706,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.4627274240796162,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9743676684075347,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9925593540241106,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 3,
+    "score": 0.22169319876091353,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9768899364267681,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 9,
+    "score": 0.3364410900192531,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.4938701929294973,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.9512795122023111,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 2,
+    "score": 0.47018066956351356,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9526987524693852,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 8,
+    "score": 0.4477634733103359,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9774368728188977,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": 6,
+    "score": 0.2049456647502856,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.9766154630202384,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9855080566512641,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9580922657612619,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": 8,
+    "score": 0.5523129152091191,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.9950145782061279,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9842566994073976,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.985506258660866,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 10,
+    "candidate": 10,
+    "score": 0.9781227333431158,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.9522640088401507,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 2,
+    "candidate": 7,
+    "score": 0.2767717261279938,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9929227506698504,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "lobby.level",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.9334967361378831,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.9854235459612868,
+    "reason": null
+  },
+  {
+    "field": "lobby.level",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 423,
+    "candidate": 422,
+    "score": 0.27187325863058304,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 546,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 764,
+    "candidate": 264,
+    "score": 0.4383411207717397,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 459,
+    "candidate": 468,
+    "score": 0.3382536668896993,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 30,
+    "candidate": 30,
+    "score": 0.8484551507263058,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 82,
+    "candidate": 82,
+    "score": 0.7165673322700878,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 46,
+    "candidate": 659,
+    "score": 0.26926706410081974,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 27,
+    "candidate": 27,
+    "score": 0.5399929631784096,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 10,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 73,
+    "candidate": 79,
+    "score": 0.16119671520401999,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 625,
+    "candidate": 635,
+    "score": 0.30388650215119417,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 181,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 32,
+    "candidate": 22,
+    "score": 0.21955166146567193,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 723,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.6298465371176428,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.8074292489078783,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 61,
+    "candidate": 421,
+    "score": 0.2203675350395785,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 87,
+    "score": 0.3134443944061785,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 393,
+    "candidate": 169,
+    "score": 0.20785525460789153,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 702,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 20,
+    "candidate": 70,
+    "score": 0.4641517534416625,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 100,
+    "score": 0.35944077392473606,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 6,
+    "score": 0.24256858259656952,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 186,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.8416426687470998,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 405,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 531,
+    "candidate": 533,
+    "score": 0.3129660914341909,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 144,
+    "candidate": 148,
+    "score": 0.35527376287151674,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 55,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.39861031896137616,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 51,
+    "score": 0.28753760339582074,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 57,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 95,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 396,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 981,
+    "candidate": 440,
+    "score": 0.16182430873213888,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 89,
+    "candidate": 539,
+    "score": 0.2725225003703312,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 218,
+    "candidate": 218,
+    "score": 0.18671079432804896,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 337,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 14,
+    "candidate": 14,
+    "score": 0.9638329476897741,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 47,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 61,
+    "candidate": 61,
+    "score": 0.39907129638495425,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 17,
+    "candidate": 77,
+    "score": 0.25405402487617956,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 43,
+    "candidate": 43,
+    "score": 0.8992569935930754,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.8110588655180658,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.847845386507915,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 26,
+    "candidate": 76,
+    "score": 0.23352754325928743,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 166,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 76,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 10,
+    "score": 0.639175881057178,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 376,
+    "candidate": 376,
+    "score": 0.8223062144566166,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 1,
+    "score": 0.5938875063707103,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 47,
+    "candidate": 47,
+    "score": 0.8749695461012772,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.971507469471938,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 249,
+    "candidate": 245,
+    "score": 0.21872404736885998,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 36,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 78,
+    "score": 0.27458410680637213,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 831,
+    "candidate": 831,
+    "score": 0.22071490181401301,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 4,
+    "score": 0.17649424776110104,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 31,
+    "candidate": 31,
+    "score": 0.5618859990583328,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 95,
+    "candidate": 952,
+    "score": 0.346443959235953,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 609,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 25,
+    "candidate": 25,
+    "score": 0.9452227536819087,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 365,
+    "candidate": 305,
+    "score": 0.35648595542097494,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 942,
+    "candidate": 862,
+    "score": 0.27398447774955514,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 66,
+    "candidate": 96,
+    "score": 0.2609502825397371,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": 58,
+    "score": 0.9237381800963211,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 95,
+    "candidate": 95,
+    "score": 0.858363415464838,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 44,
+    "candidate": 63,
+    "score": 0.138285223980137,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 17,
+    "candidate": 17,
+    "score": 0.6231149851039697,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 480,
+    "candidate": 391,
+    "score": 0.16912221024928786,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": 68,
+    "score": 0.19746262983944546,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 231,
+    "candidate": 231,
+    "score": 0.6562962577975805,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": 76,
+    "score": 0.7039602888476634,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 71,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 239,
+    "candidate": 259,
+    "score": 0.6042507542913373,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 14,
+    "candidate": 14,
+    "score": 0.844783961089609,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 55,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 419,
+    "score": 0.273947416278545,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 54,
+    "candidate": 54,
+    "score": 0.9231796385835375,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.44662316545023345,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 90,
+    "candidate": 92,
+    "score": 0.2222830608683474,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 430,
+    "score": 0.14780503027043812,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 63,
+    "candidate": 214,
+    "score": 0.24839875578730947,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 82,
+    "candidate": 82,
+    "score": 0.8395805023647362,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 223,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 208,
+    "candidate": 208,
+    "score": 0.706250140912157,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 67,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": 47,
+    "score": 0.3825525494025375,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 163,
+    "candidate": 168,
+    "score": 0.18844629791924972,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 188,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": 422,
+    "score": 0.22986200004260515,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 97,
+    "candidate": 97,
+    "score": 0.956661442339526,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 575,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 3,
+    "score": 0.2805791834115469,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": 7,
+    "score": 0.37266610695179586,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 761,
+    "candidate": 781,
+    "score": 0.7215187296786594,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.4731390051854178,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 506,
+    "candidate": 596,
+    "score": 0.4663391408277602,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 100,
+    "score": 0.5794779725170329,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 65,
+    "score": 0.14973451638071286,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 354,
+    "candidate": 354,
+    "score": 0.7653127285720142,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 889,
+    "candidate": 889,
+    "score": 0.6741774454877243,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 72,
+    "candidate": 77,
+    "score": 0.14761947563241637,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 92,
+    "candidate": 92,
+    "score": 0.8243580766638339,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": 100,
+    "score": 0.35345113578271986,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 15,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 76,
+    "candidate": 76,
+    "score": 0.7599066511586119,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 78,
+    "candidate": 78,
+    "score": 0.9584864060114093,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 967,
+    "candidate": 967,
+    "score": 0.5218249965425587,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 99,
+    "candidate": 99,
+    "score": 0.9543726602894599,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 45,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 600,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 3,
+    "score": 0.6966794713532595,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": 36,
+    "score": 0.6103857716271277,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 870,
+    "candidate": 829,
+    "score": 0.2297646238051962,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 438,
+    "candidate": 458,
+    "score": 0.38517660320099595,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 155,
+    "candidate": 156,
+    "score": 0.3233518012417292,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 36,
+    "candidate": 36,
+    "score": 0.623696160811614,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 33,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": 2,
+    "score": 0.8216423586059151,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 70,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 85,
+    "candidate": 85,
+    "score": 0.8676062101806695,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 99,
+    "candidate": 99,
+    "score": 0.6730113658165077,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 71,
+    "candidate": 771,
+    "score": 0.4267157008479542,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 638,
+    "candidate": 610,
+    "score": 0.25769018416518946,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 25,
+    "score": 0.1801355707245308,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.9837274402609667,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.6955415023151236,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 956,
+    "candidate": 996,
+    "score": 0.5009773659178709,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 37,
+    "score": 0.29836021113583283,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 65,
+    "candidate": 55,
+    "score": 0.5538024721846683,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 671,
+    "candidate": 971,
+    "score": 0.252713645074985,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.8033415407155945,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": 58,
+    "score": 0.6377868627999659,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 305,
+    "candidate": 305,
+    "score": 0.2228930802961427,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 841,
+    "candidate": 841,
+    "score": 0.3867229308661179,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 838,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 42,
+    "candidate": 42,
+    "score": 0.92469508192605,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 363,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 327,
+    "candidate": 852,
+    "score": 0.2973548968461173,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 17,
+    "score": 0.5290796340365134,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 699,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 366,
+    "candidate": 366,
+    "score": 0.28415335947486453,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 545,
+    "candidate": 545,
+    "score": 0.3318203313914251,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 866,
+    "candidate": 491,
+    "score": 0.4085840560355203,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 979,
+    "candidate": 915,
+    "score": 0.20976700404446424,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 682,
+    "candidate": 682,
+    "score": 0.5814433973448059,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 840,
+    "candidate": 640,
+    "score": 0.28360352123552696,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.8729898724760036,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.3229537416617208,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 474,
+    "candidate": 474,
+    "score": 0.813831546426985,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 272,
+    "candidate": 222,
+    "score": 0.46023126434975986,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 568,
+    "score": 0.4431269362770094,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 32,
+    "candidate": 82,
+    "score": 0.4390324702492701,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": 6,
+    "score": 0.9480917130146549,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 288,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 94,
+    "candidate": 94,
+    "score": 0.8215735876168964,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": 607,
+    "score": 0.1683718267322978,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 456,
+    "candidate": 456,
+    "score": 0.5024082772462019,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 451,
+    "candidate": 471,
+    "score": 0.16017975429458797,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 835,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.706449880376732,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 250,
+    "candidate": 250,
+    "score": 0.325851411898663,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 58,
+    "candidate": 491,
+    "score": 0.18989082601858057,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 710,
+    "candidate": 76,
+    "score": 0.21333964100601763,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 66,
+    "candidate": 66,
+    "score": 0.7130989167007671,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 408,
+    "candidate": 362,
+    "score": 0.22265065834254116,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 604,
+    "candidate": 504,
+    "score": 0.48119419234972277,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 8,
+    "score": 0.698042682394444,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 9,
+    "candidate": 9,
+    "score": 0.9362371572174819,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 438,
+    "candidate": 430,
+    "score": 0.20273325326231278,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 39,
+    "score": 0.5445844535516104,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 849,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 477,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 56,
+    "candidate": 58,
+    "score": 0.516290499596788,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 0,
+    "candidate": 10,
+    "score": 0.19687186975018384,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 31,
+    "candidate": 31,
+    "score": 0.15291975620879794,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 826,
+    "candidate": 832,
+    "score": 0.3282365479411286,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 2,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": 87,
+    "score": 0.1792175260345956,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 59,
+    "candidate": 59,
+    "score": 0.5123191870905033,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 859,
+    "candidate": 859,
+    "score": 0.7883902916271653,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 6,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 701,
+    "candidate": 781,
+    "score": 0.6391717570598221,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 448,
+    "candidate": 448,
+    "score": 0.8549307718404507,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 482,
+    "candidate": null,
+    "score": null,
+    "reason": "unstable_whole_roi"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 64,
+    "candidate": 64,
+    "score": 0.8994213096198767,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 19,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 4,
+    "score": 0.960690310501616,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 12,
+    "candidate": 11,
+    "score": 0.15968952373919007,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 223,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 619,
+    "candidate": 619,
+    "score": 0.8478387429088892,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.5603554738305818,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 633,
+    "candidate": 653,
+    "score": 0.5658952507153017,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 24,
+    "candidate": 24,
+    "score": 0.7304419014622402,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 697,
+    "candidate": 697,
+    "score": 0.5451440693006071,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 7,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 27,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 315,
+    "candidate": 215,
+    "score": 0.5696859104495522,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 20,
+    "candidate": 30,
+    "score": 0.25530988772522606,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 64,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 1,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 4,
+    "candidate": 34,
+    "score": 0.590860589876443,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 841,
+    "candidate": 641,
+    "score": 0.19834781495611947,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 339,
+    "candidate": 539,
+    "score": 0.3139826499967895,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 526,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 78,
+    "candidate": 78,
+    "score": 0.8961739988917972,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 556,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 76,
+    "candidate": 76,
+    "score": 0.398466671784697,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 64,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 309,
+    "candidate": 309,
+    "score": 0.8069016605034796,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 8,
+    "candidate": null,
+    "score": null,
+    "reason": "no_whole_roi_stability"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 3,
+    "candidate": 39,
+    "score": 0.24518427828118194,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 5,
+    "candidate": 5,
+    "score": 0.6833374613527126,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 69,
+    "candidate": 69,
+    "score": 0.9067160380595076,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 813,
+    "candidate": 853,
+    "score": 0.15377674499663035,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": null,
+    "candidate": null,
+    "score": null,
+    "reason": "unknown_prototypes"
+  },
+  {
+    "field": "economy.gold",
+    "truth": 312,
+    "candidate": 312,
+    "score": 0.4050901247896781,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 568,
+    "candidate": 569,
+    "score": 0.3771505885047593,
+    "reason": null
+  },
+  {
+    "field": "economy.gold",
+    "truth": 393,
+    "candidate": null,
+    "score": null,
+    "reason": "competing_token_hypotheses"
+  }
+]

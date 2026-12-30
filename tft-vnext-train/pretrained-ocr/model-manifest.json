@@ -1,0 +1,23 @@
+{
+  "source_repo": "https://github.com/RapidAI/RapidOCR",
+  "source_commit": "7273a2a8f96ec140036b21888f7256e4d035078f",
+  "registry": "https://raw.githubusercontent.com/RapidAI/RapidOCR/7273a2a8f96ec140036b21888f7256e4d035078f/python/rapidocr/default_models.yaml",
+  "registry_sha256": "90e0159dead16c21adbf000014a46043c981ae097f041d92d8b19a52c2f2ed9a",
+  "license_notice": "https://github.com/RapidAI/RapidOCR/blob/7273a2a8f96ec140036b21888f7256e4d035078f/python/MODEL_LICENSES.md",
+  "models": [
+    {
+      "name": "PP-OCRv6_rec_tiny.onnx",
+      "source_url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_tiny.onnx",
+      "sha256": "e16e242de5937ad92609223f19bc2aff3727ee40b095f996907c24749bad251b",
+      "bytes": 4489813
+    },
+    {
+      "name": "PP-OCRv6_rec_medium.onnx",
+      "source_url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_medium.onnx",
+      "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+      "bytes": 76629984
+    }
+  ],
+  "attribution": "Original PP-OCR models from PaddleOCR; ONNX conversion/registry by RapidOCR Authors. Apache-2.0. No local fine-tuning of these third-party weights.",
+  "runtime": "onnxruntime==1.23.2 CPU; numpy, Pillow. All inference local on verified development frames or generated examples."
+}

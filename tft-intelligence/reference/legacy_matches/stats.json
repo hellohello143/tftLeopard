@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/WanleiZhang/TFT/tree/cd6479ce45a78c7540af6be9ae8d2105c6786c82",
+  "source_db_sha256": "373dc7ec2b54254d0bc58d952a353052c9be474c08582382f5126eede156ac23",
+  "repository_license": "CC0-1.0",
+  "unique_match_groups": 617,
+  "source_match_table_rows": 1288,
+  "participant_outcomes": 4858,
+  "trait_values": 40751,
+  "distinct_source_trait_names": 51,
+  "match_coverage": {
+    "complete_8_distinct_valid_placements": 603,
+    "partial_or_invalid_placements": 14
+  },
+  "placement_quality": {
+    "valid_placement": 4846,
+    "invalid_placement": 12
+  },
+  "patch_known": false,
+  "source_video_matches": 0,
+  "public_redistribution_upstream_policy_review_needed": true
+}

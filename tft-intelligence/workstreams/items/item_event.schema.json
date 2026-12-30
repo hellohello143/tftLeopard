@@ -1,0 +1,319 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:tft-intel:item:event:1",
+  "title": "Temporal item evidence, version 1.0.0",
+  "type": "object",
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "game_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pov_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_tier": {
+      "enum": [
+        "synthetic",
+        "annotated",
+        "candidate"
+      ]
+    },
+    "event_type": {
+      "enum": [
+        "carousel_acquired",
+        "charges_changed",
+        "consumable_used",
+        "holder_sold",
+        "inventory_visible",
+        "item_combined",
+        "item_disposed",
+        "item_downgraded",
+        "item_effect_ended",
+        "item_equipped",
+        "item_granted",
+        "item_in_terminal_board",
+        "item_lost_visibility",
+        "item_moved",
+        "item_offered",
+        "item_proc",
+        "item_received",
+        "item_reforged",
+        "item_removed",
+        "item_returned",
+        "item_seen",
+        "item_selected",
+        "item_sent",
+        "item_split",
+        "item_transformed",
+        "item_unidentified",
+        "item_upgraded",
+        "loot_revealed",
+        "offer_rerolled",
+        "stack_count_changed",
+        "temporary_created",
+        "temporary_expired"
+      ]
+    },
+    "time_ms": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "available_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_kind": {
+      "enum": [
+        "visible",
+        "official_postgame",
+        "inferred",
+        "unknown"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "attribution": {
+      "enum": [
+        "direct",
+        "linked",
+        "hypothesis",
+        "unresolved"
+      ]
+    },
+    "location_before": {
+      "enum": [
+        "inventory",
+        "board_unit",
+        "bench_unit",
+        "carousel_unit",
+        "armory",
+        "loot",
+        "ground",
+        "partner",
+        "combat_effect",
+        "unknown"
+      ]
+    },
+    "location_after": {
+      "enum": [
+        "inventory",
+        "board_unit",
+        "bench_unit",
+        "carousel_unit",
+        "armory",
+        "loot",
+        "ground",
+        "partner",
+        "combat_effect",
+        "unknown"
+      ]
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "instance_id",
+          "ref"
+        ],
+        "properties": {
+          "instance_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "instance_id",
+          "ref"
+        ],
+        "properties": {
+          "instance_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ref",
+          "medium"
+        ],
+        "properties": {
+          "ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "medium": {
+            "enum": [
+              "frame",
+              "video",
+              "api",
+              "annotation",
+              "fixture"
+            ]
+          }
+        }
+      }
+    },
+    "holder_before": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "holder_after": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "offer_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_event_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cause_confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "alternative_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "occlusion": {
+      "enum": [
+        "none",
+        "partial",
+        "full",
+        "unknown"
+      ]
+    },
+    "clock_domain": {
+      "const": "vod_elapsed_ms"
+    }
+  },
+  "required": [
+    "event_id",
+    "game_id",
+    "pov_id",
+    "dataset_tier",
+    "event_type",
+    "time_ms",
+    "available_ms",
+    "source_kind",
+    "confidence",
+    "attribution",
+    "location_before",
+    "location_after",
+    "inputs",
+    "outputs",
+    "evidence"
+  ],
+  "additionalProperties": true,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source_kind": {
+            "const": "official_postgame"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "event_type": {
+            "const": "item_in_terminal_board"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_kind": {
+            "const": "inferred"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "attribution": {
+            "enum": [
+              "hypothesis",
+              "unresolved"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_kind": {
+            "not": {
+              "const": "unknown"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}
