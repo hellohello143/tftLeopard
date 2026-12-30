@@ -1,0 +1,119 @@
+{
+  "source_profile": "ZhongliangGuo/TFT-Copilot pinned authored manual 1920x1080 ROI metadata, exact source example mode supplied; no automatic mode recognition",
+  "source_url": "https://github.com/ZhongliangGuo/TFT-Copilot/blob/82fb02507b3487823ecef7b9b790ef80e865fa11/vision/hud/regions.json",
+  "source_sha256": "56d465964f119dfc57909a9e5a8c4ec2e683c495f7d725d6959e4a3e73e59ac2",
+  "source_license": "PolyForm Noncommercial 1.0.0, private noncommercial use; no source code, assets or trained upstream weights copied",
+  "geometry": {
+    "visible_declared_crop": 5,
+    "contained_at_least_0_75": 5,
+    "hidden_mode_omitted": 4,
+    "hidden_mode_total": 4
+  },
+  "ocr": {
+    "private_prior_native": {
+      "readable": 5,
+      "correct": 3,
+      "wrong": 0,
+      "abstain": 2,
+      "hidden_false_accept": 0
+    },
+    "synthetic_resolution_native": {
+      "readable": 5,
+      "correct": 3,
+      "wrong": 0,
+      "abstain": 2,
+      "hidden_false_accept": 0
+    },
+    "synthetic_selector_native": {
+      "readable": 5,
+      "correct": 3,
+      "wrong": 0,
+      "abstain": 2,
+      "hidden_false_accept": 0
+    }
+  },
+  "prediction_sha256": "c2c595d0996d20db2b1d3779ceee95a10171f3558f77d00270848ac5ca43bed2",
+  "scope": "3 previously seen engineering examples. Exact profile geometry from source authors, no geometry tuning. Mode source metadata, not visual inference. Whole-frame values independently frozen earlier, but shared before this replay, no blind/new quality benchmark. Different crop extents make coarse box containment more interpretable than IoU. All numeric models already frozen. No production approval.",
+  "ppocr_tiny_exploratory": {
+    "scope": "already-seen examples with preexisting fixed .90/2-view agreement, aspect-preserving native views and general CN level prefix grammar; not tuning/independent assessment",
+    "all": {
+      "readable": 5,
+      "correct": 4,
+      "wrong": 0,
+      "abstain": 1,
+      "hidden_false_accept": 0
+    },
+    "by_field": {
+      "phase.round_raw": {
+        "readable": 3,
+        "correct": 3,
+        "wrong": 0,
+        "abstain": 0,
+        "hidden_false_accept": 0
+      },
+      "lobby.level": {
+        "readable": 1,
+        "correct": 1,
+        "wrong": 0,
+        "abstain": 0,
+        "hidden_false_accept": 0
+      },
+      "economy.gold": {
+        "readable": 1,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 1,
+        "hidden_false_accept": 0
+      }
+    },
+    "prediction_sha256": "3c35132fd7f5d70dd0266c0541cf0bb0e850fe1659440081d2900afb562b1d95",
+    "elapsed_ms_per_crop": [
+      36.23448400003326,
+      22.878354999875228,
+      58.448220999935074,
+      19.605358000035267,
+      22.511293999968984
+    ]
+  },
+  "tesseract_stock_exploratory": {
+    "scope": "same previously seen native examples, fixed stock eng OCR PSM7 three generic inverted gray/threshold views strict unanimous valid 2+; no training, no new quality claim",
+    "all": {
+      "readable": 5,
+      "correct": 3,
+      "wrong": 0,
+      "abstain": 2,
+      "hidden_false_accept": 0
+    },
+    "by_field": {
+      "phase.round_raw": {
+        "readable": 3,
+        "correct": 3,
+        "wrong": 0,
+        "abstain": 0,
+        "hidden_false_accept": 0
+      },
+      "lobby.level": {
+        "readable": 1,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 1,
+        "hidden_false_accept": 0
+      },
+      "economy.gold": {
+        "readable": 1,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 1,
+        "hidden_false_accept": 0
+      }
+    },
+    "prediction_sha256": "00682f94aafb00c0fa9c2cafd872ac48e086305a9624d67251b9608c8f9bb8cc",
+    "elapsed_ms_per_visible_crop": [
+      1560.968695000156,
+      1204.26645800012,
+      726.6320939997968,
+      830.4991010002141,
+      553.1098299998121
+    ]
+  }
+}

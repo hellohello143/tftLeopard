@@ -50,6 +50,8 @@ The result is genuine real-image training, but deliberately small: **49 historic
 
 **HUD pipeline timing (engineering replay):** [scene router + localizer + OCR](tft-public-footage/scene-router/README.md) returned 20/21 correct (95.2%) on the same seven already examined historical images. Across 56 warmed repeats, median was 26.1 ms and p95 46.9 ms per frame, excluding entity inference and video decoding. This is preliminary, not the required independent modern HUD benchmark.
 
+**Current Set 19 research:** the [patch-pinned identity catalog and reference matcher](tft-vnext-train/current-set19-identity/PUBLIC-README.md) covers 94 canonical champion IDs and maps the exact 19.2 client model references; raw game art is not distributed. One named shop diagnostic (capture patch not independently verified) ranked all five cards correctly, accepted three, and abstained twice. This is not 3D board-unit accuracy. The [entity optimization](tft-vnext-train/entity-localization/optimization/code/README.md) reproduces 44/44 complete frame candidate outputs with warm median 40–47 ms vs 210–233 ms (approximately fivefold gain); current native performance remains unqualified.
+
 **Why the abstentions matter:** the conservative real-calibration OCR arm accepted none of the 21 holdout fields; the test contains no hidden OCR fields. Localization metrics are relative to incomplete source labels and identity rankings use known reference crops, not detected entities. A high score on a small still-image test is not full-game accuracy.
 
 [Read the benchmark methodology and limitations](docs/BENCHMARKS.md) · [Follow the experiment ledger](tft-progress/EXPERIMENT_LEDGER.md)

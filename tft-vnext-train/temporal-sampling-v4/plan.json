@@ -1,0 +1,18 @@
+{
+ "status":"preregistered_dense_generated_sensor_scheduling_only",
+ "source_cadence":"10 fps actual generated 100ms PTS samples with occasional genuine source timestamp gaps; no interpolation",
+ "development":{"episodes":35,"seed":610001},
+ "new_test":{"mixed":{"episodes":55,"seed":620001},"novel_shift":{"episodes":50,"seed":630001}},
+ "duration_frames":360,
+ "fixed_policies":[2,5,10],
+ "adaptive":{"total_cost_budgets_units_per_second":[3.5,5.0],"cheap_scout_cost_per_dense_sample":0.05,"recognition_cost_per_selected_frame":1.0,
+             "scout_threshold_grid":[0.50,0.60,0.70,0.80],"base_fps":2,"burst_fps":10,"recovery_fps":5,
+             "burst_ms":800,"recovery_ms":900,"token_bucket_capacity":3,"selection_on_dev":"maximize fixed predeclared sensor-supported event count, tie lower cost, then higher scout threshold"},
+ "prediction_models":"frozen gap-v2 base and chain-v3 strict field thresholds, permissive chain-v3 event proposal thresholds, frozen event verifier never overridden",
+ "event_support":"all human-observable generated changes primary denominator. Sensor-supported diagnostic: two distinct present candidate packets containing old before true change and two containing new after, each separated by >=200ms, same contiguous view/phase/shot, time windows <=1500ms before and <=1800ms after; no forward fills.",
+ "event_ablation":"same frozen interval consumer plus common 200ms spacing guard on accepted event-input packets; compare unguarded separately. No real causal action claims.",
+ "costs":"relative planning units (not measured GPU cost), scout sensitivity .01/.05/.10; wall time separately measured on CPU",
+ "hard_requirements":["zero unsafe accepted fields","zero accepted absent-current candidates","no schedule based on unselected expensive packet or gold","no crossing source/scene/POV/phase/patch barriers","no interpolation or unseen state claims"],
+ "novel_shift":"less reliable scout proxy, longer cached repeats and correlated OCR outages, dense overlay interference and short cuts/discontinuities not trained on",
+ "evaluation":"fixed thresholds; precision/selected eligible coverage, correct/all dense human-visible fields, event recall and precision, sensor-supported transitions, median/p95 latency, source-time recognition cost and sample count, match-family bootstrap"
+}

@@ -1,0 +1,108 @@
+{
+  "design": {
+    "total_cost_budgets_units_per_second": [
+      3.5,
+      5.0
+    ],
+    "cheap_scout_cost_per_dense_sample": 0.05,
+    "recognition_cost_per_selected_frame": 1.0,
+    "scout_threshold_grid": [
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "base_fps": 2,
+    "burst_fps": 10,
+    "recovery_fps": 5,
+    "burst_ms": 800,
+    "recovery_ms": 900,
+    "token_bucket_capacity": 3,
+    "selection_on_dev": "maximize fixed predeclared sensor-supported event count, tie lower cost, then higher scout threshold"
+  },
+  "dev_digest": "1e9dca9f04c600eaa038064b2d7ff04d104a8cd30c58cd7e0a40656517c96087",
+  "selected_thresholds": {
+    "3.5": 0.8,
+    "5.0": 0.5
+  },
+  "development_grid": {
+    "3.5:0.5": {
+      "supported": 132,
+      "gold": 714,
+      "cost": 4543.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 3913,
+      "cost_units_per_second": 3.436979875926767,
+      "supported_fraction": 0.18487394957983194
+    },
+    "3.5:0.6": {
+      "supported": 132,
+      "gold": 714,
+      "cost": 4543.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 3913,
+      "cost_units_per_second": 3.436979875926767,
+      "supported_fraction": 0.18487394957983194
+    },
+    "3.5:0.7": {
+      "supported": 132,
+      "gold": 714,
+      "cost": 4543.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 3913,
+      "cost_units_per_second": 3.436979875926767,
+      "supported_fraction": 0.18487394957983194
+    },
+    "3.5:0.8": {
+      "supported": 132,
+      "gold": 714,
+      "cost": 4542.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 3912,
+      "cost_units_per_second": 3.436223331820246,
+      "supported_fraction": 0.18487394957983194
+    },
+    "5.0:0.5": {
+      "supported": 188,
+      "gold": 714,
+      "cost": 6437.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 5807,
+      "cost_units_per_second": 4.8698744136783185,
+      "supported_fraction": 0.26330532212885155
+    },
+    "5.0:0.6": {
+      "supported": 187,
+      "gold": 714,
+      "cost": 6437.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 5807,
+      "cost_units_per_second": 4.8698744136783185,
+      "supported_fraction": 0.2619047619047619
+    },
+    "5.0:0.7": {
+      "supported": 187,
+      "gold": 714,
+      "cost": 6436.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 5806,
+      "cost_units_per_second": 4.869117869571797,
+      "supported_fraction": 0.2619047619047619
+    },
+    "5.0:0.8": {
+      "supported": 186,
+      "gold": 714,
+      "cost": 6432.0,
+      "seconds": 1321.7999999999997,
+      "recognitions": 5802,
+      "cost_units_per_second": 4.866091693145711,
+      "supported_fraction": 0.2605042016806723
+    }
+  },
+  "plan_sha256": "9dc14278718bf9cdf0e874111ed7a71c6bc8bc13d7c07230435a0c8fd1af6ac8",
+  "generator": "dense-generated-scene-sensor-v4",
+  "base_model_sha256": "5b8c21a819fd9c98d785de85a9974edb3b596af9bb49623e080c17d148685f61",
+  "field_model_sha256": "e39f82e88e63d31f9507b7469ce81d673c1263cbba7ec1f837cbc30cce82da30",
+  "event_model_sha256": "2d17568c7b3f312f06632f511537a058a13d681366426d8662e9c64963ea624d",
+  "status": "generated_schedule_policy_only"
+}

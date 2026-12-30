@@ -1,0 +1,61 @@
+{
+  "actual_current_named_shop_cards": {
+    "correct_admitted": 3,
+    "known": 5,
+    "known_coverage": 0.6,
+    "known_exact_recall": 0.6,
+    "p50_ms": 1.092973,
+    "p95_ms": 1.6994798,
+    "per_kind": {
+      "gameplay_shop_card": {
+        "correct": 3,
+        "known": 5,
+        "top1": 5,
+        "top3": 5,
+        "withheld": 2,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": 1.0,
+    "top1": 5,
+    "top3": 5,
+    "unknown": 0,
+    "unknown_false_admitted": 0,
+    "withheld_known": 2,
+    "wrong_admitted": 0
+  },
+  "capture_date_exact": null,
+  "current_board_body_identity_accuracy": null,
+  "external_app_named_icons": {
+    "correct_admitted": 0,
+    "known": 8,
+    "known_coverage": 0.0,
+    "known_exact_recall": 0.0,
+    "p50_ms": 0.5843235,
+    "p95_ms": 1.7463241999999997,
+    "per_kind": {
+      "external_app_named_icon": {
+        "correct": 0,
+        "known": 8,
+        "top1": 6,
+        "top3": 7,
+        "withheld": 8,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": null,
+    "top1": 6,
+    "top3": 7,
+    "unknown": 0,
+    "unknown_false_admitted": 0,
+    "withheld_known": 8,
+    "wrong_admitted": 0
+  },
+  "notes": "One 1600x900 Vietnamese/global PC board image published in late December 2026 with external overlay. Five named shop cards comprise four unique identifiers; app icons shown separately. Direct manually reviewed ROIs and printed names, not inferred labels. No training or threshold tuning. Exact capture date/patch/match unknown.",
+  "one_underlying_game_source": true,
+  "set": 19,
+  "threshold": {
+    "margin": 0.095,
+    "score": 0.79
+  }
+}

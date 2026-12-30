@@ -1,0 +1,150 @@
+{
+  "calibration": {
+    "correct_admitted": 700,
+    "known": 752,
+    "known_coverage": 0.9308510638297872,
+    "known_exact_recall": 0.9308510638297872,
+    "p50_ms": 0.5006185000000001,
+    "p95_ms": 1.3874187000000011,
+    "per_kind": {
+      "art_mix": {
+        "false_admit": 5,
+        "unknown": 200
+      },
+      "geometry": {
+        "false_admit": 0,
+        "unknown": 200
+      },
+      "icon": {
+        "correct": 341,
+        "known": 376,
+        "top1": 376,
+        "top3": 376,
+        "withheld": 35,
+        "wrong": 0
+      },
+      "noise": {
+        "false_admit": 0,
+        "unknown": 200
+      },
+      "splash": {
+        "correct": 359,
+        "known": 376,
+        "top1": 376,
+        "top3": 376,
+        "withheld": 17,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": 0.9929078014184397,
+    "top1": 752,
+    "top3": 752,
+    "unknown": 600,
+    "unknown_false_admitted": 5,
+    "withheld_known": 52,
+    "wrong_admitted": 0
+  },
+  "calibration_seed": 192024,
+  "independent_current_gameplay_accuracy": null,
+  "independent_current_gameplay_observations": 0,
+  "method": "train-free cosine nearest official reference across 3 crop scales and both icon/splash",
+  "ordinary_heldout": {
+    "correct_admitted": 851,
+    "known": 940,
+    "known_coverage": 0.9053191489361702,
+    "known_exact_recall": 0.9053191489361702,
+    "p50_ms": 0.44047400000000003,
+    "p95_ms": 1.0680571999999995,
+    "per_kind": {
+      "art_mix": {
+        "false_admit": 3,
+        "unknown": 200
+      },
+      "geometry": {
+        "false_admit": 0,
+        "unknown": 200
+      },
+      "icon": {
+        "correct": 408,
+        "known": 470,
+        "top1": 470,
+        "top3": 470,
+        "withheld": 62,
+        "wrong": 0
+      },
+      "noise": {
+        "false_admit": 0,
+        "unknown": 200
+      },
+      "splash": {
+        "correct": 443,
+        "known": 470,
+        "top1": 470,
+        "top3": 470,
+        "withheld": 27,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": 0.9964871194379391,
+    "top1": 940,
+    "top3": 940,
+    "unknown": 600,
+    "unknown_false_admitted": 3,
+    "withheld_known": 89,
+    "wrong_admitted": 0
+  },
+  "ordinary_heldout_seed": 192025,
+  "reference_ids": 94,
+  "reference_templates": 564,
+  "scope": "Synthetic query transforms of same official art, not real match imagery. Procedural negatives and art mixes not representative of unknown champions. No model-training or board-identity claim. Hidden/ambiguous identity withheld. Pre-cropped visual input assumed.",
+  "stress_heldout": {
+    "correct_admitted": 372,
+    "known": 940,
+    "known_coverage": 0.39574468085106385,
+    "known_exact_recall": 0.39574468085106385,
+    "p50_ms": 0.42435,
+    "p95_ms": 1.2408649999999999,
+    "per_kind": {
+      "art_mix": {
+        "false_admit": 2,
+        "unknown": 200
+      },
+      "geometry": {
+        "false_admit": 0,
+        "unknown": 200
+      },
+      "icon": {
+        "correct": 158,
+        "known": 470,
+        "top1": 401,
+        "top3": 441,
+        "withheld": 312,
+        "wrong": 0
+      },
+      "noise": {
+        "false_admit": 0,
+        "unknown": 200
+      },
+      "splash": {
+        "correct": 214,
+        "known": 470,
+        "top1": 399,
+        "top3": 428,
+        "withheld": 256,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": 0.9946524064171123,
+    "top1": 800,
+    "top3": 869,
+    "unknown": 600,
+    "unknown_false_admitted": 2,
+    "withheld_known": 568,
+    "wrong_admitted": 0
+  },
+  "stress_heldout_seed": 192026,
+  "threshold": {
+    "margin": 0.095,
+    "score": 0.79
+  }
+}

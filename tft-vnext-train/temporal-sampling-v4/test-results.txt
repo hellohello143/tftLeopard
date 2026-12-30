@@ -1,0 +1,22 @@
+test_adaptive_expensive_callback_only_selected (test_sampling.SamplingTests.test_adaptive_expensive_callback_only_selected) ... ok
+test_fixed_actual_pts_gap_no_interpolation (test_sampling.SamplingTests.test_fixed_actual_pts_gap_no_interpolation) ... ok
+test_fixed_exact_regular_cadences (test_sampling.SamplingTests.test_fixed_exact_regular_cadences) ... ok
+test_frozen_model_schedule_typed_only (test_sampling.SamplingTests.test_frozen_model_schedule_typed_only) ... ok
+test_full_dense_source_valid_and_scout_value_free (test_sampling.SamplingTests.test_full_dense_source_valid_and_scout_value_free) ... ok
+test_prefix_invariance (test_sampling.SamplingTests.test_prefix_invariance) ... ok
+test_sample_subset_preserves_source_ptses (test_sampling.SamplingTests.test_sample_subset_preserves_source_ptses) ... ok
+test_schedule_does_not_need_gold (test_sampling.SamplingTests.test_schedule_does_not_need_gold) ... ok
+test_sensor_supported_distinct_spacing (test_sampling.SamplingTests.test_sensor_supported_distinct_spacing) ... ok
+test_spacing_guard_does_not_use_close_packets (test_sampling.SamplingTests.test_spacing_guard_does_not_use_close_packets) ... ok
+test_spacing_guard_reset (test_sampling.SamplingTests.test_spacing_guard_reset) ... ok
+test_token_cost_constrained (test_sampling.SamplingTests.test_token_cost_constrained) ... ok
+test_unselected_packet_mutation_cannot_affect_decisions (test_sampling.SamplingTests.test_unselected_packet_mutation_cannot_affect_decisions) ... ok
+test_cost_includes_scout_and_subsets (test_sampling_artifacts.SamplingArtifacts.test_cost_includes_scout_and_subsets) ... ok
+test_policy_and_model_digests (test_sampling_artifacts.SamplingArtifacts.test_policy_and_model_digests) ... ok
+test_result_no_unsafe_and_no_confirmed_cause (test_sampling_artifacts.SamplingArtifacts.test_result_no_unsafe_and_no_confirmed_cause) ... ok
+test_selected_thresholds_match_preregistered_development_rule (test_sampling_artifacts.SamplingArtifacts.test_selected_thresholds_match_preregistered_development_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.478s
+
+OK

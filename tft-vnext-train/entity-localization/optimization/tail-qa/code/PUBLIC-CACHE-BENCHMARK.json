@@ -1,0 +1,36 @@
+{
+  "scope": "Generated-only 3 previously computed repeated pixel-identical frames; no new-frame cache-hit throughput claim; includes frame hash and JSON copy. No disk/raw pixels retained.",
+  "uncached": {
+    "n": 30,
+    "p50_ms": 58.4991805,
+    "p95_nearest_rank_ms": 128.662918,
+    "max_ms": 225.035624
+  },
+  "first_cache_misses": {
+    "n": 3,
+    "p50_ms": 61.939846,
+    "p95_nearest_rank_ms": 120.526788,
+    "max_ms": 120.526788
+  },
+  "exact_hits": {
+    "n": 30,
+    "p50_ms": 1.5031979999999998,
+    "p95_nearest_rank_ms": 2.382138,
+    "max_ms": 2.507815
+  },
+  "cache": {
+    "entries": 3,
+    "bytes": 4002,
+    "hits": 30,
+    "misses": 3,
+    "evictions": 0
+  },
+  "disabled_cache": {
+    "entries": 0,
+    "bytes": 0,
+    "hits": 0,
+    "misses": 33,
+    "evictions": 0
+  },
+  "all_candidates_and_pts_parity": true
+}

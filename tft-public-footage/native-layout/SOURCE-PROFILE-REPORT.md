@@ -1,0 +1,15 @@
+# Pinned author-declared CN native geometry (seen-source diagnostic)
+
+After independently testing a generalized masked anchor model, a primary-source geometry configuration was located in [ZhongliangGuo/TFT-Copilot, `vision/hud/regions.json`, commit 82fb02507b3487823ecef7b9b790ef80e865fa11](https://github.com/ZhongliangGuo/TFT-Copilot/blob/82fb02507b3487823ecef7b9b790ef80e865fa11/vision/hud/regions.json). Exact fetched 2,258-byte file SHA-256: `56d465964f119dfc57909a9e5a8c4ec2e683c495f7d725d6959e4a3e73e59ac2`. It provides manually configured 1920×1080 field regions for ally, enemy and augment views, including stage in all modes and own level/gold only in ally mode. Source [license](https://github.com/ZhongliangGuo/TFT-Copilot/blob/82fb02507b3487823ecef7b9b790ef80e865fa11/LICENSE.md) is PolyForm Noncommercial 1.0.0. This report cites source facts only; no source code/config file, images, weights, or protected game assets published. Owner-only research adapter is written independently; source profile coordinates and crop ledgers remain private. The author's separate protocol references support planning-phase recognition, not general modern wide-screen universality.
+
+Using exact source-authored geometry and explicit example mode, all five visible field crops are ≥75% contained in independently reviewed coarse outer regions; four own level/gold fields absent in enemy/augment are omitted. The mode came from the original README example context, NOT automatic scene localization. Three exact native source illustration files were already seen by multiple engineering lanes. Two independent whole-frame value reviews had frozen truth earlier, but values were shared before this source-profile replay. No training, tuning, or cropping modification according to truth; all readback methods previously frozen or fixed before replay. This is conditional known-source engineering, not a new independent accuracy benchmark.
+
+| Method, fixed profile crops | Correct of five readable | Wrong | Abstain | Hidden false accept (4) |
+|---|---:|---:|---:|---:|
+| Private fine-tuned historical sequence native aspect | 3 | 0 | 2 | 0 |
+| Synthetic resolution-robust native aspect | 3 | 0 | 2 | 0 |
+| Synthetic two-stage selector | 3 | 0 | 2 | 0 |
+| Local pinned PP-OCRv6 Tiny, fixed .90 consensus (two of 3 native-aspect views) with narrow language-aware level grammar | 4 | 0 | 1 | 0 |
+| Stock Tesseract PSM7, fixed 3-view strict consensus | 3 | 0 | 2 | 0 |
+
+The stage-only result is 3/3 on each arm; only PP-OCR reads the visible level correctly, and all methods abstain on visible gold. PP-OCR 20–58ms per crop in this diagnostic; stock Tesseract 0.55–1.56s per crop. These are not warmed full-HUD timing or native profile acceptance proof. Subject to source rights, an actual native engineering lane should use independently authorized new same-profile source captures to establish mode recognition, ROI compatibility, visibility, readback, and latency. Do not trigger the 1000-image independent benchmark acquisition on this evidence. No OCR candidate or scene label is final truth.

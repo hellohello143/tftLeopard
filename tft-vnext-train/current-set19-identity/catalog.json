@@ -1,0 +1,2954 @@
+{
+  "asset_bytes": 12102579,
+  "catalog_entries": 94,
+  "changes_from_previous": {},
+  "data_dragon_version": "16.24.1",
+  "developer_reference": "https://developer.riotgames.com/docs/tft",
+  "game_patch": "19.2",
+  "identical_asset_groups": [],
+  "latest_version": "16.24.1",
+  "live_set": 19,
+  "metadata_sources": {
+    "16.23.1": {
+      "count": 94,
+      "sha256": "5e9aa4d7fe12e1f52f3bf35579ef90ec450e8618c9895cb1beae350ccbdfaf12",
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/tft-champion.json"
+    },
+    "16.24.1": {
+      "count": 94,
+      "sha256": "66c547d619290d5306d767fdf8c266873d1359fea9ec6c01c337aa313f29bf4f",
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-champion.json"
+    }
+  },
+  "patch_reference": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/",
+  "previous_version": "16.23.1",
+  "reference_assets": 188,
+  "regional_version_na": "16.24.1",
+  "rows": [
+    {
+      "canonical_id": "DA_19_Ahri",
+      "cost": 4,
+      "display_name_en_US": "Ahri",
+      "icon": {
+        "bytes": 40459,
+        "file": "DA_19_Ahri.png",
+        "height": 128,
+        "id": "DA_19_Ahri",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "150b3da7d77f95c82f47226f03bf9b9c84b1f43cb6af1aa733f481adb1e7008f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_19_Ahri.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_19_Ahri"
+      ],
+      "splash": {
+        "bytes": 85936,
+        "file": "DA_19_Ahri_Splash.png",
+        "height": 152,
+        "id": "DA_19_Ahri",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "c1055801e66d52570eb3c1c5925ef2df6532aeecd291c375a714b56100f6f55c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_19_Ahri_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_AkaliKDA19",
+      "cost": 5,
+      "display_name_en_US": "Akali",
+      "icon": {
+        "bytes": 44849,
+        "file": "DA_AkaliKDA19.png",
+        "height": 128,
+        "id": "DA_AkaliKDA19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "186b9ecb5c57c804d8f2a6dac5b2013325f14f8e0ba1c0f7ebf2ea5c55f02b7c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_AkaliKDA19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_AkaliKDA19",
+        "DA_Akali_TrueDamage19"
+      ],
+      "splash": {
+        "bytes": 97515,
+        "file": "DA_AkaliKDA19_Splash.png",
+        "height": 152,
+        "id": "DA_AkaliKDA19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "1219e49c8e8207dc1ec1c5fa7ba312708136e2badb024e3657ee7aaa65f971dc",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_AkaliKDA19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Akali_TrueDamage19",
+      "cost": 5,
+      "display_name_en_US": "Akali",
+      "icon": {
+        "bytes": 42157,
+        "file": "DA_Akali_TrueDamage19.png",
+        "height": 128,
+        "id": "DA_Akali_TrueDamage19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "00676a4cc320c7687c8a4f5d23cfecd8be56c0c22f9a487dc19234845888db9d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_AkaliKDA19",
+        "DA_Akali_TrueDamage19"
+      ],
+      "splash": {
+        "bytes": 92782,
+        "file": "DA_Akali_TrueDamage19_Splash.png",
+        "height": 152,
+        "id": "DA_Akali_TrueDamage19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "d33c1ccf8fb31b5a3da0627457aabd7cfbb682bcb77bac2a783a22b67662bc39",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Alistar19",
+      "cost": 4,
+      "display_name_en_US": "Alistar",
+      "icon": {
+        "bytes": 43765,
+        "file": "DA_Alistar19.png",
+        "height": 128,
+        "id": "DA_Alistar19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "8a00e827d16502eb00ef6a853d495aa69a7bee79db9f09b7de844b5d9ca90894",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alistar19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Alistar19"
+      ],
+      "splash": {
+        "bytes": 85974,
+        "file": "DA_Alistar19_Splash.png",
+        "height": 152,
+        "id": "DA_Alistar19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "a382a7216037c236584560b6c571e724df9f0360ae09b17740ea814fef9623dd",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alistar19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Alune19",
+      "cost": 4,
+      "display_name_en_US": "Alune",
+      "icon": {
+        "bytes": 42339,
+        "file": "DA_Alune19.png",
+        "height": 128,
+        "id": "DA_Alune19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "33ff5fada7c92647d0e2cb5b4b39797a67f8b9a6c9fdb01cae14ab073448cd3b",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alune19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Alune19"
+      ],
+      "splash": {
+        "bytes": 95229,
+        "file": "DA_Alune19_Splash.png",
+        "height": 152,
+        "id": "DA_Alune19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "9dfc60666f3a05fa84ea90b296a9d9caef5cd41719ff2b6e9428601b9fb74eb6",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alune19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Amumu19",
+      "cost": 3,
+      "display_name_en_US": "Amumu",
+      "icon": {
+        "bytes": 40655,
+        "file": "DA_Amumu19.png",
+        "height": 128,
+        "id": "DA_Amumu19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "ff4d45fd25d8bc6d135aab4ca38363ea2f500f21dc53f719077eb675e000bfcd",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Amumu19"
+      ],
+      "splash": {
+        "bytes": 81518,
+        "file": "DA_Amumu19_Splash.png",
+        "height": 152,
+        "id": "DA_Amumu19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "73572484b6f730cf7541add49f9e8134e013bc543c9419d248562e9deb49101e",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Annie19",
+      "cost": 2,
+      "display_name_en_US": "Annie",
+      "icon": {
+        "bytes": 43363,
+        "file": "DA_Annie19.png",
+        "height": 128,
+        "id": "DA_Annie19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "1a32e1c0c551456af23ae30274f250bfd5b6441323b4a4c94fcb970077bbfaa4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Annie19"
+      ],
+      "splash": {
+        "bytes": 83500,
+        "file": "DA_Annie19_Splash.png",
+        "height": 152,
+        "id": "DA_Annie19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "8292c6f2fa1a9422f29bc96901182125915d0eab4b1d5f15b25c1f0da3e80afc",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Aphelios19",
+      "cost": 5,
+      "display_name_en_US": "Aphelios",
+      "icon": {
+        "bytes": 44116,
+        "file": "DA_Aphelios19.png",
+        "height": 128,
+        "id": "DA_Aphelios19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "c2675d6626ac447630cd07706555f29cdd6d4420e450a6ece9f91874bae0409c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aphelios19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Aphelios19"
+      ],
+      "splash": {
+        "bytes": 102416,
+        "file": "DA_Aphelios19_Splash.png",
+        "height": 152,
+        "id": "DA_Aphelios19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "3b9f1119c5e952caf889fb26e70f653b81010be5aaee02952ac0661f0ff3e9b8",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aphelios19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Ashe19",
+      "cost": 2,
+      "display_name_en_US": "Ashe",
+      "icon": {
+        "bytes": 44662,
+        "file": "DA_Ashe19.png",
+        "height": 128,
+        "id": "DA_Ashe19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "f252335e6c4c1938087e49703c5464a568cb8df0ce43cddfd44d7f5a5341f80a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ashe19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Ashe19"
+      ],
+      "splash": {
+        "bytes": 84016,
+        "file": "DA_Ashe19_Splash.png",
+        "height": 152,
+        "id": "DA_Ashe19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "94e0a4a36a4017182598e5291252b521fdab97b2f72efaaf5b0f4d020066e9bf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ashe19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Aurora19",
+      "cost": 4,
+      "display_name_en_US": "Aurora",
+      "icon": {
+        "bytes": 41506,
+        "file": "DA_Aurora19.png",
+        "height": 128,
+        "id": "DA_Aurora19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "0901fb3956f50b441b01a6c4a8d0a2f67268180287b348af6a4482861e8c4f9b",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aurora19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Aurora19"
+      ],
+      "splash": {
+        "bytes": 85356,
+        "file": "DA_Aurora19_Splash.png",
+        "height": 152,
+        "id": "DA_Aurora19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "4a03393fff81c48d58223222d2278fa68e3683924df09cae4ce06ddf92e61de9",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aurora19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Bard19",
+      "cost": 3,
+      "display_name_en_US": "Bard",
+      "icon": {
+        "bytes": 44309,
+        "file": "DA_Bard19.png",
+        "height": 128,
+        "id": "DA_Bard19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "f0bc1bf478a108c68e1f487f144ca373e91d2dd13575ae722013ce09264c7e87",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Bard19"
+      ],
+      "splash": {
+        "bytes": 97885,
+        "file": "DA_Bard19_Splash.png",
+        "height": 152,
+        "id": "DA_Bard19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "e098594f6729a60699597ad14f557bb4a301f03947d859c256720ae80dc8d61a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_BaronNashor19",
+      "cost": 7,
+      "display_name_en_US": "Baron Nashor",
+      "icon": {
+        "bytes": 42616,
+        "file": "DA_BaronNashor19.png",
+        "height": 128,
+        "id": "DA_BaronNashor19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "09dbc8871c7df0c4082f3a13e73a40022807c436cda7e929a102900f1ee4355e",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_BaronNashor19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_BaronNashor19"
+      ],
+      "splash": {
+        "bytes": 83772,
+        "file": "DA_BaronNashor19_Splash.png",
+        "height": 152,
+        "id": "DA_BaronNashor19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "9f17e392f1d95172915a093a7b23a50493e2e334d6cbced4cddab84f4ba66f62",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_BaronNashor19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Braum19",
+      "cost": 3,
+      "display_name_en_US": "Braum",
+      "icon": {
+        "bytes": 36603,
+        "file": "DA_Braum19.png",
+        "height": 128,
+        "id": "DA_Braum19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "6f90a2599e086b20237cd9badf6a9c5b9123122e5a538c36b7f64a0ebe1d5727",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Braum19"
+      ],
+      "splash": {
+        "bytes": 80212,
+        "file": "DA_Braum19_Splash.png",
+        "height": 152,
+        "id": "DA_Braum19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "310f434a63af0d5ab1b7144375c409795e2524a19b50752f8a3fa06182f889a4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Briar19",
+      "cost": 3,
+      "display_name_en_US": "Briar",
+      "icon": {
+        "bytes": 43774,
+        "file": "DA_Briar19.png",
+        "height": 128,
+        "id": "DA_Briar19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "50339926ef8d7f9b52a72fb60777a831de551540666ee8369e8c049b7900fbef",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Briar19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Briar19"
+      ],
+      "splash": {
+        "bytes": 91528,
+        "file": "DA_Briar19_Splash.png",
+        "height": 152,
+        "id": "DA_Briar19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "8d93c4459c8475ae5615d962f361e6ca8f4f8553d3b3c952c67f968de8337848",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Briar19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Camille19",
+      "cost": 2,
+      "display_name_en_US": "Camille",
+      "icon": {
+        "bytes": 42924,
+        "file": "DA_Camille19.png",
+        "height": 128,
+        "id": "DA_Camille19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "d55aa693830b27a91bc2e28b01e09e806de2a637627758c349dad83796f1a001",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Camille19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Camille19"
+      ],
+      "splash": {
+        "bytes": 92391,
+        "file": "DA_Camille19_Splash.png",
+        "height": 152,
+        "id": "DA_Camille19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "0458d9917b7ee6795a65e65baebaa19c82d7ea0e013a2366aae45ddf65dffdc2",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Camille19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_DrMundo19",
+      "cost": 5,
+      "display_name_en_US": "Dr. Mundo",
+      "icon": {
+        "bytes": 40963,
+        "file": "DA_DrMundo19.png",
+        "height": 128,
+        "id": "DA_DrMundo19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "a5d185c6fd9fe2d32550eb0213c04c072018a13c7a2274fe6413061d5fed9f47",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_DrMundo19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_DrMundo19"
+      ],
+      "splash": {
+        "bytes": 75206,
+        "file": "DA_DrMundo19_Splash.png",
+        "height": 152,
+        "id": "DA_DrMundo19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "cba635b68a5cfd9623428055e188ca23c00255a11ef156499bcf4085ccfb9d65",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_DrMundo19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Draven19",
+      "cost": 3,
+      "display_name_en_US": "Draven",
+      "icon": {
+        "bytes": 40910,
+        "file": "DA_Draven19.png",
+        "height": 128,
+        "id": "DA_Draven19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "96708b70ba274d1a9069f8ba7128db54ad27e78c74dc73ccfd21d5f9a7350cb0",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Draven19"
+      ],
+      "splash": {
+        "bytes": 89580,
+        "file": "DA_Draven19_Splash.png",
+        "height": 152,
+        "id": "DA_Draven19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "a36dc0b3c5b023d9217ca25367c6684f120ff6a6a5c5165ae42196dafd3223f6",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Ekko19",
+      "cost": 3,
+      "display_name_en_US": "Ekko",
+      "icon": {
+        "bytes": 44933,
+        "file": "DA_Ekko19.png",
+        "height": 128,
+        "id": "DA_Ekko19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "0abf1b8d5ab583500073c541db354b0520eb15ea9bb9db5c210a2e85fdb7bb58",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Ekko19"
+      ],
+      "splash": {
+        "bytes": 98851,
+        "file": "DA_Ekko19_Splash.png",
+        "height": 152,
+        "id": "DA_Ekko19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "0266943c8ce1513667d0f5aa02f5c5b43f7cc27d1142a90ddce84893f789366a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Elise19",
+      "cost": 1,
+      "display_name_en_US": "Elise",
+      "icon": {
+        "bytes": 43489,
+        "file": "DA_Elise19.png",
+        "height": 128,
+        "id": "DA_Elise19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "0620dae64120ec2789635e877062af9cc12a9787b8ab1c9ea76ac39467bbf332",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Elise19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Elise19"
+      ],
+      "splash": {
+        "bytes": 91002,
+        "file": "DA_Elise19_Splash.png",
+        "height": 152,
+        "id": "DA_Elise19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b7d7e70f25d88522e5ab46dcbfebb3c3d574f69b19c97ad19c9416eb1a462ecd",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Elise19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Evelynn19",
+      "cost": 3,
+      "display_name_en_US": "Evelynn",
+      "icon": {
+        "bytes": 37355,
+        "file": "DA_Evelynn19.png",
+        "height": 128,
+        "id": "DA_Evelynn19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "a46c9af95121c6acf7eb58c9f798314e56b034802695a848f3e4de0543157553",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Evelynn19"
+      ],
+      "splash": {
+        "bytes": 76007,
+        "file": "DA_Evelynn19_Splash.png",
+        "height": 152,
+        "id": "DA_Evelynn19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "588cfe9b6a40337fc2f5031cd11bd10a8ad020a7e12fd0e8de3ea4a27aae276a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Ezreal19",
+      "cost": 2,
+      "display_name_en_US": "Ezreal",
+      "icon": {
+        "bytes": 41032,
+        "file": "DA_Ezreal19.png",
+        "height": 128,
+        "id": "DA_Ezreal19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "5fcb45ba0a2e352570877cb6876994ad6d59e0c2ab290c61361be2816cd17bdd",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ezreal19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Ezreal19"
+      ],
+      "splash": {
+        "bytes": 100124,
+        "file": "DA_Ezreal19_Splash.png",
+        "height": 152,
+        "id": "DA_Ezreal19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "c13060b1df9d55b2645a35bf8b40ec76e28c23cd58814c8b5cea33bf243e1282",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ezreal19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Galio19",
+      "cost": 3,
+      "display_name_en_US": "Galio",
+      "icon": {
+        "bytes": 41028,
+        "file": "DA_Galio19.png",
+        "height": 128,
+        "id": "DA_Galio19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "61f6dcd15192eb58d2bd9686fa95093ff82f93cf6e5369b3b1f01af94185033a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Galio19"
+      ],
+      "splash": {
+        "bytes": 85725,
+        "file": "DA_Galio19_Splash.png",
+        "height": 152,
+        "id": "DA_Galio19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "1d82d9444d1f161ea24355f084faeca378b33602125e0a5a2a3f4379b32ff97d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Garen19",
+      "cost": 4,
+      "display_name_en_US": "Garen",
+      "icon": {
+        "bytes": 41216,
+        "file": "DA_Garen19.png",
+        "height": 128,
+        "id": "DA_Garen19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "9832254d077304f1d3455550ec68af677fe5b64ceb633ceebdc77e3aae601984",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Garen19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Garen19"
+      ],
+      "splash": {
+        "bytes": 88562,
+        "file": "DA_Garen19_Splash.png",
+        "height": 152,
+        "id": "DA_Garen19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "1df326a9d15d37a9dacc1d0864b419bc25db806a9e213865fa47de35b45ba4ee",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Garen19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Gnar19",
+      "cost": 1,
+      "display_name_en_US": "Gnar",
+      "icon": {
+        "bytes": 41543,
+        "file": "DA_Gnar19.png",
+        "height": 128,
+        "id": "DA_Gnar19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "a6b42620fc444eb056fa7669c9c753e8b22208c6c1e0d9f90f84e81c35d0f418",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Gnar19"
+      ],
+      "splash": {
+        "bytes": 74493,
+        "file": "DA_Gnar19_Splash.png",
+        "height": 152,
+        "id": "DA_Gnar19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "e72426efbd0dc5d4cdad5dcedffed23e8e2e8af65ad7789c39aea25876085499",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Gragas19",
+      "cost": 2,
+      "display_name_en_US": "Gragas",
+      "icon": {
+        "bytes": 38240,
+        "file": "DA_Gragas19.png",
+        "height": 128,
+        "id": "DA_Gragas19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "990dfbfbc5e8fb08768ce451dbd487cdb0b09fe113ee4570e40e8c6564c0b8bc",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Gragas19"
+      ],
+      "splash": {
+        "bytes": 85095,
+        "file": "DA_Gragas19_Splash.png",
+        "height": 152,
+        "id": "DA_Gragas19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "773bbbd32d4f0257b608b179aeb74b18fe7db41bef19103a8f47b302804fcbcf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Graves19",
+      "cost": 4,
+      "display_name_en_US": "Graves",
+      "icon": {
+        "bytes": 36612,
+        "file": "DA_Graves19.png",
+        "height": 128,
+        "id": "DA_Graves19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "8cc03c313584edf61c98274ad61a537a67a34db756db55c677635288ad3b4be0",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Graves19"
+      ],
+      "splash": {
+        "bytes": 68341,
+        "file": "DA_Graves19_Splash.png",
+        "height": 152,
+        "id": "DA_Graves19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f406f3412c6c40d3fe68456fa546fc61461793a4e54247beaeb1ac7ec097c3e4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Gwen19",
+      "cost": 5,
+      "display_name_en_US": "Gwen",
+      "icon": {
+        "bytes": 46001,
+        "file": "DA_Gwen19.png",
+        "height": 128,
+        "id": "DA_Gwen19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "f86acfa6cde0e9d33fa641fca2660bb068241c0b5ac1c938730d5a70263ad654",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Gwen19"
+      ],
+      "splash": {
+        "bytes": 99486,
+        "file": "DA_Gwen19_Splash.png",
+        "height": 152,
+        "id": "DA_Gwen19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "391eef93745e6a9a1bf5c3cf860ae68026269896f05bae80081d4569386e6983",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Illaoi19",
+      "cost": 2,
+      "display_name_en_US": "Illaoi",
+      "icon": {
+        "bytes": 44033,
+        "file": "DA_Illaoi19.png",
+        "height": 128,
+        "id": "DA_Illaoi19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "e0c17bd3902943e29ea0364a96157cf597068ed3739b819a167558bae9e0e02d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Illaoi19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Illaoi19"
+      ],
+      "splash": {
+        "bytes": 97847,
+        "file": "DA_Illaoi19_Splash.png",
+        "height": 152,
+        "id": "DA_Illaoi19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b0a0301d758d5e03d3f0e079479d70f6492499b1d0a3ddf6408adecdacb0768e",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Illaoi19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Janna19",
+      "cost": 5,
+      "display_name_en_US": "Janna",
+      "icon": {
+        "bytes": 44446,
+        "file": "DA_Janna19.png",
+        "height": 128,
+        "id": "DA_Janna19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "95dc8caa4ce05472ba985d39ef4d12f9ebab2ff00847cfa0e5057d4e383a2154",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Janna19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Janna19"
+      ],
+      "splash": {
+        "bytes": 92442,
+        "file": "DA_Janna19_Splash.png",
+        "height": 152,
+        "id": "DA_Janna19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "2788c452e850324e2bc9f3dffb060a1183fdaa341e4680ef2ac6f2977e4b7aa4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Janna19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Jax19",
+      "cost": 2,
+      "display_name_en_US": "Jax",
+      "icon": {
+        "bytes": 42130,
+        "file": "DA_Jax19.png",
+        "height": 128,
+        "id": "DA_Jax19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "47e88e15e55bfb6e9cb367e54dc4a9ce3c841fa4ab045957db60e3c029e6093a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Jax19"
+      ],
+      "splash": {
+        "bytes": 85237,
+        "file": "DA_Jax19_Splash.png",
+        "height": 152,
+        "id": "DA_Jax19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "fd57dbfaf0d19559edc15959cba33301669cb2c5daf5784240e1137e6ef463d0",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Jhin19",
+      "cost": 4,
+      "display_name_en_US": "Jhin",
+      "icon": {
+        "bytes": 39103,
+        "file": "DA_Jhin19.png",
+        "height": 128,
+        "id": "DA_Jhin19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "acd683ba8c9ff66233f2c15507d89e70c3821159000646310582fca13813f5cb",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jhin19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Jhin19"
+      ],
+      "splash": {
+        "bytes": 85320,
+        "file": "DA_Jhin19_Splash.png",
+        "height": 152,
+        "id": "DA_Jhin19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "45bb9f63039a08117964868c8dc825c7594f7d58532ee94babdab872b7dd9fec",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jhin19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Jinx19",
+      "cost": 4,
+      "display_name_en_US": "Jinx",
+      "icon": {
+        "bytes": 44484,
+        "file": "DA_Jinx19.png",
+        "height": 128,
+        "id": "DA_Jinx19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "89ffc64e2d1051bd4cf6d9ee53be40d72817e4cc6c2f7ecb8390cef0eafb8953",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jinx19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Jinx19"
+      ],
+      "splash": {
+        "bytes": 94132,
+        "file": "DA_Jinx19_Splash.png",
+        "height": 152,
+        "id": "DA_Jinx19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "339ac3226646cb4fd33d2ce5053cc0004657ee23e473d398c0b7850f59bd3d82",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jinx19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_KSante19",
+      "cost": 3,
+      "display_name_en_US": "K'Sante",
+      "icon": {
+        "bytes": 40966,
+        "file": "DA_KSante19.png",
+        "height": 128,
+        "id": "DA_KSante19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "76a5e3a28b903e888a070b74cd41812dc028aade393a19f5e177faebb75c3551",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_KSante19"
+      ],
+      "splash": {
+        "bytes": 101342,
+        "file": "DA_KSante19_Splash.png",
+        "height": 152,
+        "id": "DA_KSante19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "2b05bdfc8011ba3ecb1eb4bb699b5a7c95a178698b0639b43c2eac4daa3b40be",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Kaisa19",
+      "cost": 3,
+      "display_name_en_US": "Kai'Sa",
+      "icon": {
+        "bytes": 41553,
+        "file": "DA_Kaisa19.png",
+        "height": 128,
+        "id": "DA_Kaisa19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "acac7fbe54c6e1d5d5769dca36fbb510e6e3f0dc2f9e7d628e54e3feac8cd122",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Kaisa19"
+      ],
+      "splash": {
+        "bytes": 79203,
+        "file": "DA_Kaisa19_Splash.png",
+        "height": 152,
+        "id": "DA_Kaisa19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "700ff0b29439836c21c6dcfa4a39b2a2688d89905b08ee61ac205d993c0ecf4b",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Karthus19",
+      "cost": 2,
+      "display_name_en_US": "Karthus",
+      "icon": {
+        "bytes": 38813,
+        "file": "DA_Karthus19.png",
+        "height": 128,
+        "id": "DA_Karthus19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "6e2bdd50a48166723682b00beda24c71009b0628c6217c59bb0fe0ba27150a55",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Karthus19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Karthus19"
+      ],
+      "splash": {
+        "bytes": 76864,
+        "file": "DA_Karthus19_Splash.png",
+        "height": 152,
+        "id": "DA_Karthus19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f973051ab9d4738784b1557af7a1eb01b670838fc0a842e48d6cfd22b02b7250",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Karthus19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Katarina19",
+      "cost": 1,
+      "display_name_en_US": "Katarina",
+      "icon": {
+        "bytes": 45771,
+        "file": "DA_Katarina19.png",
+        "height": 128,
+        "id": "DA_Katarina19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "9c0c17d55a4aa3f8ac317cce98387535fb20dd3421a7cbc87a0567aad720584f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Katarina19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Katarina19"
+      ],
+      "splash": {
+        "bytes": 91579,
+        "file": "DA_Katarina19_Splash.png",
+        "height": 152,
+        "id": "DA_Katarina19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "ff30287f4eda8a2fc6216d66d811f7e167e9c04423308c029f6b4ff7c1f3367c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Katarina19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Kayle19",
+      "cost": 4,
+      "display_name_en_US": "Kayle",
+      "icon": {
+        "bytes": 38397,
+        "file": "DA_Kayle19.png",
+        "height": 128,
+        "id": "DA_Kayle19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "1efbd84f21b1796fde11a4517c651a8ad04cb9a5cf60ed7d302f26e60e19c2b0",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayle19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Kayle19"
+      ],
+      "splash": {
+        "bytes": 75080,
+        "file": "DA_Kayle19_Splash.png",
+        "height": 152,
+        "id": "DA_Kayle19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "5ded832317a9a0f219bac680dc93b732131553abeb1df013228ae7e3deaef238",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayle19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Kayn19",
+      "cost": 1,
+      "display_name_en_US": "Kayn",
+      "icon": {
+        "bytes": 43981,
+        "file": "DA_Kayn19.png",
+        "height": 128,
+        "id": "DA_Kayn19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "28ee1c60f5f4e339d799de6a54dc4b07ae65c2d304837fa92b902fd7e48f0302",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayn19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Kayn19"
+      ],
+      "splash": {
+        "bytes": 103025,
+        "file": "DA_Kayn19_Splash.png",
+        "height": 152,
+        "id": "DA_Kayn19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "5a05f805f7263ad22a3d9cf893cb7176b10483fb2b37fc7de7f1d5658776cc5c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayn19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Kennen19",
+      "cost": 1,
+      "display_name_en_US": "Kennen",
+      "icon": {
+        "bytes": 41228,
+        "file": "DA_Kennen19.png",
+        "height": 128,
+        "id": "DA_Kennen19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "c5862ceeb7c7ec1443948b0451b7aed1bc4df245c953d9a6d13a2f40a47501a3",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Kennen19"
+      ],
+      "splash": {
+        "bytes": 88339,
+        "file": "DA_Kennen19_Splash.png",
+        "height": 152,
+        "id": "DA_Kennen19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "689bdb9e5b6eb55a584cdfe649cca81774aa3f24f30764fa77566861f922182d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Kobuko19",
+      "cost": 1,
+      "display_name_en_US": "Kobuko",
+      "icon": {
+        "bytes": 42477,
+        "file": "DA_Kobuko19.png",
+        "height": 128,
+        "id": "DA_Kobuko19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "91b0c27ce3f2b8764809510be543727073c17947afe2e78b6fea4c71d9eb17cd",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kobuko19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Kobuko19"
+      ],
+      "splash": {
+        "bytes": 91845,
+        "file": "DA_Kobuko19_Splash.png",
+        "height": 152,
+        "id": "DA_Kobuko19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "8a459581ece2d0e04a91f495a1d20879c6ffd325abd76ed33e84cdbd6d5af90e",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kobuko19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_LeeSin19",
+      "cost": 5,
+      "display_name_en_US": "Lee Sin",
+      "icon": {
+        "bytes": 45093,
+        "file": "DA_LeeSin19.png",
+        "height": 128,
+        "id": "DA_LeeSin19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "0f5d0875bda53494ec5deb2c880d6f4822a86087e7ec63a1f31ec3b0d6fb345d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_LeeSin19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_LeeSin19"
+      ],
+      "splash": {
+        "bytes": 90270,
+        "file": "DA_LeeSin19_Splash.png",
+        "height": 152,
+        "id": "DA_LeeSin19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "d2b471d788b6f28bc5e1da999937103b1d89d2b8d60d6cb4be99b99a4f3d5bec",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_LeeSin19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Leona19",
+      "cost": 4,
+      "display_name_en_US": "Leona",
+      "icon": {
+        "bytes": 40983,
+        "file": "DA_Leona19.png",
+        "height": 128,
+        "id": "DA_Leona19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "1a8aa3d6883438b402150109e2af1006a73c19c7f1ab560bd6a229f8e9f49ca5",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Leona19"
+      ],
+      "splash": {
+        "bytes": 81406,
+        "file": "DA_Leona19_Splash.png",
+        "height": 152,
+        "id": "DA_Leona19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "ab058738fa1b1c27aad7f97ec71fc704d4809b66b14df64a66fe0fc20142eda1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Lillia19",
+      "cost": 1,
+      "display_name_en_US": "Lillia",
+      "icon": {
+        "bytes": 41863,
+        "file": "DA_Lillia19.png",
+        "height": 128,
+        "id": "DA_Lillia19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "b675cd3a28292b13b869cba7b83fe4fd925ae06d427001050beacdafaacd7ee6",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Lillia19"
+      ],
+      "splash": {
+        "bytes": 73115,
+        "file": "DA_Lillia19_Splash.png",
+        "height": 152,
+        "id": "DA_Lillia19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "7bb0348df3318bda5ddee1b62d992d3b304b0f9bda0f941390e6eb5b4523c81d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Locke19",
+      "cost": 4,
+      "display_name_en_US": "Locke",
+      "icon": {
+        "bytes": 38917,
+        "file": "DA_Locke19.png",
+        "height": 128,
+        "id": "DA_Locke19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "38638ed8bc8cbfff57015e7569fbda319128db7a653b962dbd4c30bcd7f5ca57",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Locke19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Locke19"
+      ],
+      "splash": {
+        "bytes": 85095,
+        "file": "DA_Locke19_Splash.png",
+        "height": 152,
+        "id": "DA_Locke19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "2f7a3fa1f16af7845174c445fb6e5da979e854fcfa257171e5a8058c67f627cf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Locke19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Lucian19",
+      "cost": 2,
+      "display_name_en_US": "Lucian",
+      "icon": {
+        "bytes": 39992,
+        "file": "DA_Lucian19.png",
+        "height": 128,
+        "id": "DA_Lucian19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "64e0db487b7e671145853f850d40ca1d8c8cea6d22957c90cbbcc5e3127d8f8d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lucian19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Lucian19"
+      ],
+      "splash": {
+        "bytes": 83839,
+        "file": "DA_Lucian19_Splash.png",
+        "height": 152,
+        "id": "DA_Lucian19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "20c16ea1676cf39b400029b33b10b6824684a0e548d749dfd8de3b454d6e08e7",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lucian19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Lulu19",
+      "cost": 2,
+      "display_name_en_US": "Lulu",
+      "icon": {
+        "bytes": 46947,
+        "file": "DA_Lulu19.png",
+        "height": 128,
+        "id": "DA_Lulu19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "c881b4ce0d0f3b5a5b91215d9f957e8ae8bab2784cd08d22d93fc6938ad8d8ed",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Lulu19"
+      ],
+      "splash": {
+        "bytes": 104167,
+        "file": "DA_Lulu19_Splash.png",
+        "height": 152,
+        "id": "DA_Lulu19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b7e28cb4dfb5106d22b81bc945508c94cabd0d7d0739e9d68e7cee6a71325fa9",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Lux19",
+      "cost": 2,
+      "display_name_en_US": "Lux",
+      "icon": {
+        "bytes": 42041,
+        "file": "DA_Lux19.png",
+        "height": 128,
+        "id": "DA_Lux19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "d1ca803bfdc17c78da44842d4aacab66f360fdbc00edcccea10c1a47d26b7ab1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Lux19"
+      ],
+      "splash": {
+        "bytes": 84715,
+        "file": "DA_Lux19_Splash.png",
+        "height": 152,
+        "id": "DA_Lux19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "35828e0b84b6d2727b150e9e370daba4db26b19dac65f1b0e587f18a28672af8",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Malzahar19",
+      "cost": 3,
+      "display_name_en_US": "Malzahar",
+      "icon": {
+        "bytes": 36835,
+        "file": "DA_Malzahar19.png",
+        "height": 128,
+        "id": "DA_Malzahar19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "18c2571ba07957355727a533f7969db34634ae32bf24782e15b5f8ae45cc05a7",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Malzahar19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Malzahar19"
+      ],
+      "splash": {
+        "bytes": 73776,
+        "file": "DA_Malzahar19_Splash.png",
+        "height": 152,
+        "id": "DA_Malzahar19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "8c51cbcd4285dc2cdecec1a65047c290b87adb61ba46286746202b34cd852afe",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Malzahar19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Mel19",
+      "cost": 4,
+      "display_name_en_US": "Mel",
+      "icon": {
+        "bytes": 40051,
+        "file": "DA_Mel19.png",
+        "height": 128,
+        "id": "DA_Mel19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "76873bac55ca086f9337b0c42d86d609f59dca534b9144c88c3b84b05b1b9e96",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Mel19"
+      ],
+      "splash": {
+        "bytes": 81319,
+        "file": "DA_Mel19_Splash.png",
+        "height": 152,
+        "id": "DA_Mel19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "60b0f618972fc72a2f9ada0d138eed66bb0e436cdfd46ba699ef05f177abb60a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_MissFortune19",
+      "cost": 5,
+      "display_name_en_US": "Miss Fortune",
+      "icon": {
+        "bytes": 43477,
+        "file": "DA_MissFortune19.png",
+        "height": 128,
+        "id": "DA_MissFortune19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "81f89fc86c4c16c71ec1a2b5128b3c0cec7130128537194723d2f2f8b01a51f6",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_MissFortune19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_MissFortune19"
+      ],
+      "splash": {
+        "bytes": 89861,
+        "file": "DA_MissFortune19_Splash.png",
+        "height": 152,
+        "id": "DA_MissFortune19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "3685748fbbdd7c38e479c9a13f607d681a48913e3c92b0ecff8ed72b876378c1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_MissFortune19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Mordekaiser19",
+      "cost": 5,
+      "display_name_en_US": "Mordekaiser",
+      "icon": {
+        "bytes": 40437,
+        "file": "DA_Mordekaiser19.png",
+        "height": 128,
+        "id": "DA_Mordekaiser19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "a20773efa3e53a9b551a7c3582d6d91cfce4e96bfc5726312a823c0a5f9a6690",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mordekaiser19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Mordekaiser19"
+      ],
+      "splash": {
+        "bytes": 80945,
+        "file": "DA_Mordekaiser19_Splash.png",
+        "height": 152,
+        "id": "DA_Mordekaiser19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "43c83fa538726fe670fc7d90646d24247772a7bb69f5b23daebb9d6103dddbc1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mordekaiser19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Nasus19",
+      "cost": 2,
+      "display_name_en_US": "Nasus",
+      "icon": {
+        "bytes": 37872,
+        "file": "DA_Nasus19.png",
+        "height": 128,
+        "id": "DA_Nasus19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "5d89354c5b290e29449041a3b6913259e676ec836532210136e12bdd6db7bbb1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Nasus19"
+      ],
+      "splash": {
+        "bytes": 74238,
+        "file": "DA_Nasus19_Splash.png",
+        "height": 152,
+        "id": "DA_Nasus19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "46c6a4213b1bfabdf103741627ff0341f8499d77b110843ea90629035e68fa03",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Neeko19",
+      "cost": 1,
+      "display_name_en_US": "Neeko",
+      "icon": {
+        "bytes": 44166,
+        "file": "DA_Neeko19.png",
+        "height": 128,
+        "id": "DA_Neeko19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "082da961c13eace644c4b4674d7e8a6b117a9c7b11a76fcd459a737abec694d4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Neeko19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Neeko19"
+      ],
+      "splash": {
+        "bytes": 85200,
+        "file": "DA_Neeko19_Splash.png",
+        "height": 152,
+        "id": "DA_Neeko19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "85ffe1b8f459657b38c727a95c9239396d2f013cfe8e33d42523c806bdd5042b",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Neeko19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Nidalee19",
+      "cost": 5,
+      "display_name_en_US": "Nidalee",
+      "icon": {
+        "bytes": 39731,
+        "file": "DA_Nidalee19.png",
+        "height": 128,
+        "id": "DA_Nidalee19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "cad7400c0d69ef88ed0e6538769a77aa6aa5bb60ea3798cfb322847ddfc602ff",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nidalee19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Nidalee19"
+      ],
+      "splash": {
+        "bytes": 76883,
+        "file": "DA_Nidalee19_Splash.png",
+        "height": 152,
+        "id": "DA_Nidalee19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "89fc9bfa52880feff3dc01ca6e565dec984ec801501b298809967b3a1b92288d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nidalee19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Nunu19",
+      "cost": 5,
+      "display_name_en_US": "Nunu & Willump",
+      "icon": {
+        "bytes": 41731,
+        "file": "DA_Nunu19.png",
+        "height": 128,
+        "id": "DA_Nunu19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "5edcd7dc65423e78b51f30ad0aeab54a71b409a8dc4a5868ab6cd2da15881259",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nunu19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Nunu19"
+      ],
+      "splash": {
+        "bytes": 86800,
+        "file": "DA_Nunu19_Splash.png",
+        "height": 152,
+        "id": "DA_Nunu19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "747823287412ca98b78632e4b464ed98a71897065fd3595a5d8a388b25fe5381",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nunu19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Olaf19",
+      "cost": 1,
+      "display_name_en_US": "Olaf",
+      "icon": {
+        "bytes": 36706,
+        "file": "DA_Olaf19.png",
+        "height": 128,
+        "id": "DA_Olaf19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "199950125c6922d0b2e40f762aefb460a80e8c3d78ad13a634ae0a8aa67c9403",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Olaf19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Olaf19"
+      ],
+      "splash": {
+        "bytes": 66524,
+        "file": "DA_Olaf19_Splash.png",
+        "height": 152,
+        "id": "DA_Olaf19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "a7106f4c6cfc54f8fda4e67de2f0b58a7ec30e70236ded55caafdd9185d1f738",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Olaf19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Pyke19",
+      "cost": 5,
+      "display_name_en_US": "Pyke",
+      "icon": {
+        "bytes": 41356,
+        "file": "DA_Pyke19.png",
+        "height": 128,
+        "id": "DA_Pyke19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "eb5b32b57142adbc2f11bd872f1c664fd9435c7d8c5f739b76851f55c91d50c2",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Pyke19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Pyke19"
+      ],
+      "splash": {
+        "bytes": 94486,
+        "file": "DA_Pyke19_Splash.png",
+        "height": 152,
+        "id": "DA_Pyke19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "d0b886e3aa30f8aeb45411c7ad6131c65e3b5dc431dadf0469b35228b3a3d679",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Pyke19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Qiyana19",
+      "cost": 2,
+      "display_name_en_US": "Qiyana",
+      "icon": {
+        "bytes": 47180,
+        "file": "DA_Qiyana19.png",
+        "height": 128,
+        "id": "DA_Qiyana19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "20f3f0c54281ccc4fe9c73d947ac03137fcde2d0e6b647fd60412d448dcabb8a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Qiyana19"
+      ],
+      "splash": {
+        "bytes": 97322,
+        "file": "DA_Qiyana19_Splash.png",
+        "height": 152,
+        "id": "DA_Qiyana19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "3a79a3d4116178303ad5035cb8baee50bedb0d55a1e68b7fb8c43336b9998ba6",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Rakan19",
+      "cost": 7,
+      "display_name_en_US": "Rakan",
+      "icon": {
+        "bytes": 42262,
+        "file": "DA_Rakan19.png",
+        "height": 128,
+        "id": "DA_Rakan19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "d8b986314c9ffb63c74e5f3030b74b082def885befff47654f32d84222a332ed",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rakan19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Rakan19"
+      ],
+      "splash": {
+        "bytes": 87030,
+        "file": "DA_Rakan19_Splash.png",
+        "height": 152,
+        "id": "DA_Rakan19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "d8a1d2835ea12c18397859b90e67626f69ded892fa1ebbdf7cddfff5f5af04e1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rakan19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Rell19",
+      "cost": 5,
+      "display_name_en_US": "Rell",
+      "icon": {
+        "bytes": 35622,
+        "file": "DA_Rell19.png",
+        "height": 128,
+        "id": "DA_Rell19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "53c26c0ece750193600f879deca134e13d65529757bf8dba615eb32e3065a381",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rell19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Rell19"
+      ],
+      "splash": {
+        "bytes": 78602,
+        "file": "DA_Rell19_Splash.png",
+        "height": 152,
+        "id": "DA_Rell19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "51b67e200a25d0109e6160b3d944c5f4a8f2fc41522ae21d903d2148ce2e4c71",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rell19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_RenataGlasc19",
+      "cost": 2,
+      "display_name_en_US": "Renata Glasc",
+      "icon": {
+        "bytes": 41176,
+        "file": "DA_RenataGlasc19.png",
+        "height": 128,
+        "id": "DA_RenataGlasc19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "3992e29fb7df00d87c1756f613b5afb00a8ef9e73ded982a1808cbada3cf14ac",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_RenataGlasc19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_RenataGlasc19"
+      ],
+      "splash": {
+        "bytes": 86883,
+        "file": "DA_RenataGlasc19_Splash.png",
+        "height": 152,
+        "id": "DA_RenataGlasc19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "5af11fd5277e1d3b7e13752f9035d4b21546d1d2e7098be3fa8803fcc3bec428",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_RenataGlasc19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Renekton19",
+      "cost": 2,
+      "display_name_en_US": "Renekton",
+      "icon": {
+        "bytes": 32686,
+        "file": "DA_Renekton19.png",
+        "height": 128,
+        "id": "DA_Renekton19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "9e4b9eae995cac5c8d25ae0e6082457d74a000b7a6b22c32e1b7f5d67b6dc31a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Renekton19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Renekton19"
+      ],
+      "splash": {
+        "bytes": 74848,
+        "file": "DA_Renekton19_Splash.png",
+        "height": 152,
+        "id": "DA_Renekton19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b17dde8666c2ef681565dca5a255266d18e1650d988d6789b3658ebeafba5e1f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Renekton19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Samira19",
+      "cost": 2,
+      "display_name_en_US": "Samira",
+      "icon": {
+        "bytes": 41746,
+        "file": "DA_Samira19.png",
+        "height": 128,
+        "id": "DA_Samira19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "6525a13430e4c539104fb08bf44c71d106d99c7262c2b3c5cbb0d37aabb940b7",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Samira19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Samira19"
+      ],
+      "splash": {
+        "bytes": 81861,
+        "file": "DA_Samira19_Splash.png",
+        "height": 152,
+        "id": "DA_Samira19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f2fbdaf41adc672e3770ad6d0e1a866f60b3f3e8811ebc031bacf8a5c420f534",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Samira19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Senna19",
+      "cost": 3,
+      "display_name_en_US": "Senna",
+      "icon": {
+        "bytes": 46145,
+        "file": "DA_Senna19.png",
+        "height": 128,
+        "id": "DA_Senna19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "b6bde997ad8e901147befa26fac1618dda0c79953d1624e4b9efdd17bb789347",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Senna19"
+      ],
+      "splash": {
+        "bytes": 87276,
+        "file": "DA_Senna19_Splash.png",
+        "height": 152,
+        "id": "DA_Senna19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b61bbfc79a3624787feb17b8795fa6a909c712fd0f28550996e8757ff0ed284b",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Seraphine19_Indie",
+      "cost": 2,
+      "display_name_en_US": "Seraphine",
+      "icon": {
+        "bytes": 38599,
+        "file": "DA_Seraphine19_Indie.png",
+        "height": 128,
+        "id": "DA_Seraphine19_Indie",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "a92aefedfbec905bce7bd0614fe266baf83319a6a357df9fa216a7e7e6066023",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Seraphine19_Indie"
+      ],
+      "splash": {
+        "bytes": 80295,
+        "file": "DA_Seraphine19_Indie_Splash.png",
+        "height": 152,
+        "id": "DA_Seraphine19_Indie",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f8878bff2455ad16ca418f5e5f1075e1d45dd7ba8fc4bfd1ecc3da59f0f35d7a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_Sett19",
+      "cost": 1,
+      "display_name_en_US": "Sett",
+      "icon": {
+        "bytes": 44216,
+        "file": "DA_Sett19.png",
+        "height": 128,
+        "id": "DA_Sett19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "11dd4ea7d158cb782c6d8b61aabea58b51b94093ff300df2a70655e33de6a767",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Sett19"
+      ],
+      "splash": {
+        "bytes": 98395,
+        "file": "DA_Sett19_Splash.png",
+        "height": 152,
+        "id": "DA_Sett19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "72df5fb0feead151ce1685dc331caf8483f086720b9eb135e2c7bdd9479c16ac",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Shyvana19",
+      "cost": 4,
+      "display_name_en_US": "Shyvana",
+      "icon": {
+        "bytes": 42346,
+        "file": "DA_Shyvana19.png",
+        "height": 128,
+        "id": "DA_Shyvana19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "0c51c7e556101b23308fc0897c4142fd9f63e77d9adfdb117bd616669cca089f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Shyvana19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Shyvana19"
+      ],
+      "splash": {
+        "bytes": 87268,
+        "file": "DA_Shyvana19_Splash.png",
+        "height": 152,
+        "id": "DA_Shyvana19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "7bdff9c25f21bc9a220bcd05f637b6a631f1615be66af6e6ed61cf54a31eb10a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Shyvana19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Smeech19",
+      "cost": 7,
+      "display_name_en_US": "Smeech",
+      "icon": {
+        "bytes": 42340,
+        "file": "DA_Smeech19.png",
+        "height": 128,
+        "id": "DA_Smeech19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "b7538d5b411c013be771325db98177ebe245f875380690b6e5b476120ab35951",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Smeech19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Smeech19"
+      ],
+      "splash": {
+        "bytes": 91341,
+        "file": "DA_Smeech19_Splash.png",
+        "height": 152,
+        "id": "DA_Smeech19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "94608c142a27a2183ac5f5fcc131722324e6090001b1b483a6070003ed7a3870",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Smeech19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Sona19",
+      "cost": 7,
+      "display_name_en_US": "Sona",
+      "icon": {
+        "bytes": 39795,
+        "file": "DA_Sona19.png",
+        "height": 128,
+        "id": "DA_Sona19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "e385471310979e4180a5074f1fdb89700626bc50294229d9d7d3898fbdb60cb5",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sona19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Sona19"
+      ],
+      "splash": {
+        "bytes": 72960,
+        "file": "DA_Sona19_Splash.png",
+        "height": 128,
+        "id": "DA_Sona19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "ee7ad588b632402f256e5dc1219893eec8a78137fb5ffeb4f5839880d6af2dc5",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sona19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Swain19",
+      "cost": 3,
+      "display_name_en_US": "Swain",
+      "icon": {
+        "bytes": 42339,
+        "file": "DA_Swain19.png",
+        "height": 128,
+        "id": "DA_Swain19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "50110228854aeaf3a7fc8a7d86eea734b85d6c5c7453f294fe11bba14a0a2fc0",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Swain19"
+      ],
+      "splash": {
+        "bytes": 96218,
+        "file": "DA_Swain19_Splash.png",
+        "height": 152,
+        "id": "DA_Swain19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "4fb19d8736a4865f4f56269fe82b9fdf11f25d356f57395905ea30f5b5e6f797",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Syndra19",
+      "cost": 3,
+      "display_name_en_US": "Syndra",
+      "icon": {
+        "bytes": 42509,
+        "file": "DA_Syndra19.png",
+        "height": 128,
+        "id": "DA_Syndra19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "c2c6553546791a64b1369f296163bbb94d9f529e8afa3600595378b98e765c16",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Syndra19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Syndra19"
+      ],
+      "splash": {
+        "bytes": 88333,
+        "file": "DA_Syndra19_Splash.png",
+        "height": 152,
+        "id": "DA_Syndra19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "3423a0474517bedba1719dc8148461a57bb74c2f1fe5212d8f00032a94e2df6a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Syndra19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Taliyah19",
+      "cost": 5,
+      "display_name_en_US": "Taliyah",
+      "icon": {
+        "bytes": 41336,
+        "file": "DA_Taliyah19.png",
+        "height": 128,
+        "id": "DA_Taliyah19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "4b7149cae156900a64b68f7b67c63ca667a7c4bde94405968858289112de88c7",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taliyah19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Taliyah19"
+      ],
+      "splash": {
+        "bytes": 82870,
+        "file": "DA_Taliyah19_Splash.png",
+        "height": 152,
+        "id": "DA_Taliyah19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b519a0cae1a8224a335b1d3a9d847d4db27311c4cfb03e1d19236bdd9801cd9b",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taliyah19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Taric19",
+      "cost": 1,
+      "display_name_en_US": "Taric",
+      "icon": {
+        "bytes": 37984,
+        "file": "DA_Taric19.png",
+        "height": 128,
+        "id": "DA_Taric19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "5b55f9245be1db54336b8bff82b2e44609ae89e6fb86ba3f49f77fe64154e4a6",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taric19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Taric19"
+      ],
+      "splash": {
+        "bytes": 77437,
+        "file": "DA_Taric19_Splash.png",
+        "height": 152,
+        "id": "DA_Taric19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "370fbbcce21abeb1fee8b768047b60c87e8f8abf886cf354e4da44adcef9aa5f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taric19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Teemo19",
+      "cost": 5,
+      "display_name_en_US": "Teemo",
+      "icon": {
+        "bytes": 43908,
+        "file": "DA_Teemo19.png",
+        "height": 128,
+        "id": "DA_Teemo19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "d23dece3f196ae533ff28400752f63cc68744e965853c795f0f13e8ca7436e37",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Teemo19"
+      ],
+      "splash": {
+        "bytes": 92881,
+        "file": "DA_Teemo19_Splash.png",
+        "height": 152,
+        "id": "DA_Teemo19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "15b9ed76ddad60aba118f19893c260f635ca2f61b72045ca10bd7beccacc37c5",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Thresh19",
+      "cost": 4,
+      "display_name_en_US": "Thresh",
+      "icon": {
+        "bytes": 39561,
+        "file": "DA_Thresh19.png",
+        "height": 128,
+        "id": "DA_Thresh19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "b61940b4ac5bd92aab5f1976c7658cc69941e5ecec7d65af03934eaaf812bd69",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Thresh19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Thresh19"
+      ],
+      "splash": {
+        "bytes": 88525,
+        "file": "DA_Thresh19_Splash.png",
+        "height": 152,
+        "id": "DA_Thresh19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "0a739bae5db3793bb70fbac8cdcd8c579193d3fe3dddb6824aba42477c72ee8e",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Thresh19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Tibbers19",
+      "cost": 3,
+      "display_name_en_US": "Tibbers",
+      "icon": {
+        "bytes": 38598,
+        "file": "DA_Tibbers19.png",
+        "height": 128,
+        "id": "DA_Tibbers19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "a86137c95424d96f669f6dde800f852dfbad397cc79cffe8a646febe39d982d1",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Tibbers19"
+      ],
+      "splash": {
+        "bytes": 86007,
+        "file": "DA_Tibbers19_Splash.png",
+        "height": 152,
+        "id": "DA_Tibbers19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "92fd35ca96a028fcf98c506ab8d736e9082dfba4ded6129c327adafa7d411d3c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Tristana19",
+      "cost": 2,
+      "display_name_en_US": "Tristana",
+      "icon": {
+        "bytes": 42587,
+        "file": "DA_Tristana19.png",
+        "height": 128,
+        "id": "DA_Tristana19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "8c8f84edc0dfbf93e112b7951c56f51ac3c91a2bf222322b37a7f046a34c4307",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Tristana19"
+      ],
+      "splash": {
+        "bytes": 97901,
+        "file": "DA_Tristana19_Splash.png",
+        "height": 152,
+        "id": "DA_Tristana19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "8776828660d732c1f3a46c68cae96371bbbc05ca53e776ee67c63965ee05c4f4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19_Splash.png",
+        "width": 256
+      },
+      "tier": 2
+    },
+    {
+      "canonical_id": "DA_TwistedFate19",
+      "cost": 5,
+      "display_name_en_US": "Twisted Fate",
+      "icon": {
+        "bytes": 37352,
+        "file": "DA_TwistedFate19.png",
+        "height": 128,
+        "id": "DA_TwistedFate19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "d586710210e0e5f3b312a182b21e932c79e055bc48000283500ea7a7a7e56877",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_TwistedFate19"
+      ],
+      "splash": {
+        "bytes": 76403,
+        "file": "DA_TwistedFate19_Splash.png",
+        "height": 152,
+        "id": "DA_TwistedFate19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "39452fbaf50195b72b7a7b3e67f0b5ab3ed6eaaa87ee8d7c453456649fb4d79c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Varus19",
+      "cost": 1,
+      "display_name_en_US": "Varus",
+      "icon": {
+        "bytes": 43986,
+        "file": "DA_Varus19.png",
+        "height": 128,
+        "id": "DA_Varus19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "201347525641dc2edfb7d912213ec58a52673809d7b89f3b896cb18ed3e296d4",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Varus19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Varus19"
+      ],
+      "splash": {
+        "bytes": 92200,
+        "file": "DA_Varus19_Splash.png",
+        "height": 152,
+        "id": "DA_Varus19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f5c41ce330c4a50d1c33d60a99a7ee3c6ade6bc40905734d3f5dab60970edaaf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Varus19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Vayne19",
+      "cost": 4,
+      "display_name_en_US": "Vayne",
+      "icon": {
+        "bytes": 43502,
+        "file": "DA_Vayne19.png",
+        "height": 128,
+        "id": "DA_Vayne19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "9139d859a37a1b4ba86eb670aec8f0dba68ca833f7092e0fd81181bc69111083",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Vayne19"
+      ],
+      "splash": {
+        "bytes": 96691,
+        "file": "DA_Vayne19_Splash.png",
+        "height": 152,
+        "id": "DA_Vayne19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "716796ca3aa4e7b297b03d137a407457da96d424eb8d89025b6b3f337e2478ce",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Vi19",
+      "cost": 5,
+      "display_name_en_US": "Vi",
+      "icon": {
+        "bytes": 41293,
+        "file": "DA_Vi19.png",
+        "height": 128,
+        "id": "DA_Vi19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "4591abb8fcc833fbbb033a2f632713c6cb0a09980ba13f6cf55d1466c310fd38",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Vi19"
+      ],
+      "splash": {
+        "bytes": 82882,
+        "file": "DA_Vi19_Splash.png",
+        "height": 152,
+        "id": "DA_Vi19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "44eb31f174887b6789ed9a3338a96c2c9fa93993f8b4a95e0410a6a743f71afe",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Viego19",
+      "cost": 3,
+      "display_name_en_US": "Viego",
+      "icon": {
+        "bytes": 43009,
+        "file": "DA_Viego19.png",
+        "height": 128,
+        "id": "DA_Viego19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "d5781bd6b17948c3b4a672848843864085bf412d7f0e7817fca4d5ea24d2f724",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Viego19"
+      ],
+      "splash": {
+        "bytes": 82551,
+        "file": "DA_Viego19_Splash.png",
+        "height": 152,
+        "id": "DA_Viego19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "d319520af0ed0288756637cc3eec684f0a17a3bc2c69e5e8fd6fce1feb02a0cf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
+        "width": 256
+      },
+      "tier": 3
+    },
+    {
+      "canonical_id": "DA_Vladimir19",
+      "cost": 5,
+      "display_name_en_US": "Vladimir",
+      "icon": {
+        "bytes": 40033,
+        "file": "DA_Vladimir19.png",
+        "height": 128,
+        "id": "DA_Vladimir19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "23da1eadab139fb7b483a85bdcbbb901395ba7310e8fa137d698527a7fd3292d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Vladimir19"
+      ],
+      "splash": {
+        "bytes": 87680,
+        "file": "DA_Vladimir19_Splash.png",
+        "height": 152,
+        "id": "DA_Vladimir19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "3e9cc4a5870fe7fd08d4f0914449b6c9ed5fc8215bc7059fd1948f388166625c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Wukong19",
+      "cost": 4,
+      "display_name_en_US": "Wukong",
+      "icon": {
+        "bytes": 42842,
+        "file": "DA_Wukong19.png",
+        "height": 128,
+        "id": "DA_Wukong19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "eb44229ff0aec8eb993d9296607f6e8516cf2f7ab09dbb6b3a0f018ae8534c51",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Wukong19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Wukong19"
+      ],
+      "splash": {
+        "bytes": 89610,
+        "file": "DA_Wukong19_Splash.png",
+        "height": 152,
+        "id": "DA_Wukong19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "fb91ff3781bd260f8df4c732f69bcac2cad5607115040530e5fb68482a816ab2",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Wukong19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Xayah19",
+      "cost": 4,
+      "display_name_en_US": "Xayah",
+      "icon": {
+        "bytes": 44000,
+        "file": "DA_Xayah19.png",
+        "height": 128,
+        "id": "DA_Xayah19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "3816fad3a7d92f0a9a6c886c98bc19575924f0ad102f9ea5f7820431dc90c6a0",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Xayah19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Xayah19"
+      ],
+      "splash": {
+        "bytes": 89588,
+        "file": "DA_Xayah19_Splash.png",
+        "height": 152,
+        "id": "DA_Xayah19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f5e8b404377b986c41f54f23857a956e4a3e033ef607516ed6ef4ce900c18acf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Xayah19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Yasuo19",
+      "cost": 4,
+      "display_name_en_US": "Yasuo",
+      "icon": {
+        "bytes": 42555,
+        "file": "DA_Yasuo19.png",
+        "height": 128,
+        "id": "DA_Yasuo19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "3edfc47a6c397c322193fccddbacf1b91ae94fa49692fb45ad13dcbd6ece9fc2",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Yasuo19"
+      ],
+      "splash": {
+        "bytes": 88745,
+        "file": "DA_Yasuo19_Splash.png",
+        "height": 152,
+        "id": "DA_Yasuo19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "84177bc3a7b0c3068cd0795a79ab06728847f9a334dc5f031413d5c07674564d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Yone19",
+      "cost": 4,
+      "display_name_en_US": "Yone",
+      "icon": {
+        "bytes": 43278,
+        "file": "DA_Yone19.png",
+        "height": 128,
+        "id": "DA_Yone19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "aa804c511610f12524425970699bb3eef1dca8c76a72cf49be0f33c8a08d86bf",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Yone19"
+      ],
+      "splash": {
+        "bytes": 101309,
+        "file": "DA_Yone19_Splash.png",
+        "height": 152,
+        "id": "DA_Yone19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "14f67508eb4894a5cd2f7d037791ac3bc9e5d645fc6aaeddb9c6b50c3590dd5d",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Yorick19",
+      "cost": 4,
+      "display_name_en_US": "Yorick",
+      "icon": {
+        "bytes": 37609,
+        "file": "DA_Yorick19.png",
+        "height": 128,
+        "id": "DA_Yorick19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "b72f3ba538d1d4cc7f675ed8f4515154cfe9577a5706c3f92c70cf3c14b0d71e",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Yorick19"
+      ],
+      "splash": {
+        "bytes": 76689,
+        "file": "DA_Yorick19_Splash.png",
+        "height": 152,
+        "id": "DA_Yorick19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "d496ca93c7c88b3b32a9d6142e7904d7c44749f01b005e2f36d1b4847570b94c",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Yunara19",
+      "cost": 1,
+      "display_name_en_US": "Yunara",
+      "icon": {
+        "bytes": 40939,
+        "file": "DA_Yunara19.png",
+        "height": 128,
+        "id": "DA_Yunara19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "8737da8ae6cdb3587bc75aabb0365a14d98cffd84f279a869bbc61d3df19d3e8",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yunara19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Yunara19"
+      ],
+      "splash": {
+        "bytes": 84844,
+        "file": "DA_Yunara19_Splash.png",
+        "height": 152,
+        "id": "DA_Yunara19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "b8fead260869c46d783a500b5900263d0206b926cd9f2a87641481da3c78635f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yunara19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Yuumi19",
+      "cost": 4,
+      "display_name_en_US": "Yuumi",
+      "icon": {
+        "bytes": 43212,
+        "file": "DA_Yuumi19.png",
+        "height": 128,
+        "id": "DA_Yuumi19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "bb7d979b8cb5a37f58d1c3010196f150eaf4f34d3d6f90bca24266d8b3796fc7",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Yuumi19"
+      ],
+      "splash": {
+        "bytes": 93734,
+        "file": "DA_Yuumi19_Splash.png",
+        "height": 152,
+        "id": "DA_Yuumi19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "1e38a892f77c8bfcba7f34ae25ebcb9902f6e81df2e82efe17c1d1b1929a749a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Zac19",
+      "cost": 4,
+      "display_name_en_US": "Zac",
+      "icon": {
+        "bytes": 39196,
+        "file": "DA_Zac19.png",
+        "height": 128,
+        "id": "DA_Zac19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "789b7fa837ad93843dde558423c82b0cff426ab290bac8a2c4310c332ed18b4f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Zac19"
+      ],
+      "splash": {
+        "bytes": 82873,
+        "file": "DA_Zac19_Splash.png",
+        "height": 152,
+        "id": "DA_Zac19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "770bb4e6df6ed93adc29e2bdd6a66d5177e770849613500179eb488ee3e229d2",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19_Splash.png",
+        "width": 256
+      },
+      "tier": 4
+    },
+    {
+      "canonical_id": "DA_Zeri19",
+      "cost": 5,
+      "display_name_en_US": "Zeri",
+      "icon": {
+        "bytes": 48499,
+        "file": "DA_Zeri19.png",
+        "height": 128,
+        "id": "DA_Zeri19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "2b38294b339598901effe47c02f7cd9d2e5e465f250f2296dd78fd8d61aeea1a",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zeri19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Zeri19"
+      ],
+      "splash": {
+        "bytes": 94029,
+        "file": "DA_Zeri19_Splash.png",
+        "height": 152,
+        "id": "DA_Zeri19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f4685e59126a8deb276f43b0db74363dc2c91b22406996bd0f870dab17b6f1e9",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zeri19_Splash.png",
+        "width": 256
+      },
+      "tier": 5
+    },
+    {
+      "canonical_id": "DA_Ziggs19",
+      "cost": 1,
+      "display_name_en_US": "Ziggs",
+      "icon": {
+        "bytes": 46666,
+        "file": "DA_Ziggs19.png",
+        "height": 128,
+        "id": "DA_Ziggs19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "78855d89c193506a167a7b874c0e564308a989b448088d8af1f9fe3bb36bf0c9",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ziggs19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Ziggs19"
+      ],
+      "splash": {
+        "bytes": 94388,
+        "file": "DA_Ziggs19_Splash.png",
+        "height": 152,
+        "id": "DA_Ziggs19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "f358ca0b54bc4977996c6eaef9b3554e63fdd78c9a6b8a281839787f2223bafe",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ziggs19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    },
+    {
+      "canonical_id": "DA_Zoe19",
+      "cost": 1,
+      "display_name_en_US": "Zoe",
+      "icon": {
+        "bytes": 46116,
+        "file": "DA_Zoe19.png",
+        "height": 128,
+        "id": "DA_Zoe19",
+        "kind": "icon",
+        "mode": "RGBA",
+        "sha256": "bb321db0f0c061c658371570a189be4c6b324f9ba89adba6b35f63ac0430d09f",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zoe19.png",
+        "width": 128
+      },
+      "same_name_ids": [
+        "DA_Zoe19"
+      ],
+      "splash": {
+        "bytes": 82693,
+        "file": "DA_Zoe19_Splash.png",
+        "height": 152,
+        "id": "DA_Zoe19",
+        "kind": "full",
+        "mode": "RGBA",
+        "sha256": "37f573eccb48ed86fdd0b23d6aae6eadd14d4ef000a0980b432dcf152e2cc046",
+        "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zoe19_Splash.png",
+        "width": 256
+      },
+      "tier": 1
+    }
+  ],
+  "same_name_groups": {
+    "Akali": [
+      "DA_Akali_TrueDamage19",
+      "DA_AkaliKDA19"
+    ]
+  },
+  "scope": "Official two-dimensional visual references; no board sprite or game-frame images. No training-license assertion. Local post-game reference matching only; source art retained privately; raw files not redistributed.",
+  "unique_display_names": 93,
+  "valid_reference_assets": 188
+}

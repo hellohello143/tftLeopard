@@ -1,0 +1,3681 @@
+{
+  "additional_associated_references": 35,
+  "canonical_ids": 94,
+  "game_patch": "19.2",
+  "mapped_base_models": 94,
+  "model_counts_by_kind": {
+    "arena": 140,
+    "champion": 129,
+    "character": 2,
+    "minion": 11,
+    "tactician": 2067
+  },
+  "rows": [
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "idle",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 152,
+        "bytes": 3446336,
+        "file": "ahri19.glb",
+        "has_problem": false,
+        "key": "ahri19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Ahri/DA_Ahri19",
+        "triangles": 3767,
+        "vertices": 3023
+      },
+      "canonical_id": "DA_19_Ahri",
+      "communitydragon_champion_key": "ahri",
+      "copies": 10,
+      "name": "Ahri",
+      "shop_tier": 4,
+      "traits": [
+        "kda",
+        "choreographer"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 98,
+        "bytes": 2160292,
+        "file": "akalikda19.glb",
+        "has_problem": false,
+        "key": "akalikda19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Akali_KDA/DA_AkaliKDA19",
+        "triangles": 3900,
+        "vertices": 3196
+      },
+      "canonical_id": "DA_AkaliKDA19",
+      "communitydragon_champion_key": "akalikda",
+      "copies": 9,
+      "name": "Akali",
+      "shop_tier": 5,
+      "traits": [
+        "kda"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 15,
+          "bones": 115,
+          "bytes": 1951200,
+          "file": "akali_truedamage19_3starcopy.glb",
+          "has_problem": false,
+          "key": "akali_truedamage19_3starcopy",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Akali_TrueDamage/DA_Akali_TrueDamage19_3StarCopy",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 3636,
+          "vertices": 3104
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 15,
+        "bones": 115,
+        "bytes": 1951204,
+        "file": "akali_truedamage19.glb",
+        "has_problem": false,
+        "key": "akali_truedamage19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Akali_TrueDamage/DA_Akali_TrueDamage19",
+        "triangles": 3636,
+        "vertices": 3104
+      },
+      "canonical_id": "DA_Akali_TrueDamage19",
+      "communitydragon_champion_key": "akali_truedamage",
+      "copies": 9,
+      "name": "Akali",
+      "shop_tier": 5,
+      "traits": [
+        "truedamage",
+        "akali_truedamage_uniquetrait"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 44,
+        "bytes": 411764,
+        "file": "alistar19.glb",
+        "has_problem": false,
+        "key": "alistar19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Alistar/DA_Alistar19",
+        "triangles": 3996,
+        "vertices": 3150
+      },
+      "canonical_id": "DA_Alistar19",
+      "communitydragon_champion_key": "alistar",
+      "copies": 10,
+      "name": "Alistar",
+      "shop_tier": 4,
+      "traits": [
+        "alistar_uniquetrait"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 62,
+        "bytes": 865540,
+        "file": "alune19.glb",
+        "has_problem": false,
+        "key": "alune19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Alune/DA_Alune19",
+        "triangles": 3994,
+        "vertices": 3172
+      },
+      "canonical_id": "DA_Alune19",
+      "communitydragon_champion_key": "alune",
+      "copies": 10,
+      "name": "Alune",
+      "shop_tier": 4,
+      "traits": [
+        "heartsteel",
+        "manager",
+        "prodigy"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 27,
+        "bytes": 305488,
+        "file": "amumu19.glb",
+        "has_problem": false,
+        "key": "amumu19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Amumu/DA_Amumu19",
+        "triangles": 2719,
+        "vertices": 1774
+      },
+      "canonical_id": "DA_Amumu19",
+      "communitydragon_champion_key": "amumu",
+      "copies": 18,
+      "name": "Amumu",
+      "shop_tier": 3,
+      "traits": [
+        "amumu_uniquetrait"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 10,
+          "bones": 63,
+          "bytes": 1052028,
+          "file": "annie19_heroaugment_override.glb",
+          "has_problem": false,
+          "key": "annie19_heroaugment_override",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Annie/DA_Annie19_HeroAugment_Override",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3987,
+          "vertices": 3238
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 63,
+        "bytes": 1051988,
+        "file": "annie19.glb",
+        "has_problem": false,
+        "key": "annie19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Annie/DA_Annie19",
+        "triangles": 3987,
+        "vertices": 3238
+      },
+      "canonical_id": "DA_Annie19",
+      "communitydragon_champion_key": "annie",
+      "copies": 25,
+      "name": "Annie",
+      "shop_tier": 2,
+      "traits": [
+        "ionicspark",
+        "arcanist",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 67,
+        "bytes": 1323904,
+        "file": "aphelios19.glb",
+        "has_problem": false,
+        "key": "aphelios19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Aphelios/DA_Aphelios19",
+        "triangles": 2619,
+        "vertices": 2184
+      },
+      "canonical_id": "DA_Aphelios19",
+      "communitydragon_champion_key": "aphelios",
+      "copies": 9,
+      "name": "Aphelios",
+      "shop_tier": 5,
+      "traits": [
+        "heartsteel"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 80,
+        "bytes": 1929612,
+        "file": "ashe19.glb",
+        "has_problem": false,
+        "key": "ashe19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Ashe/DA_Ashe19",
+        "triangles": 3803,
+        "vertices": 3128
+      },
+      "canonical_id": "DA_Ashe19",
+      "communitydragon_champion_key": "ashe",
+      "copies": 25,
+      "name": "Ashe",
+      "shop_tier": 2,
+      "traits": [
+        "oceansong",
+        "swiftstriker"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 13,
+        "bones": 71,
+        "bytes": 1508340,
+        "file": "aurora19.glb",
+        "has_problem": false,
+        "key": "aurora19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Aurora/DA_Aurora19",
+        "triangles": 3998,
+        "vertices": 3103
+      },
+      "canonical_id": "DA_Aurora19",
+      "communitydragon_champion_key": "aurora",
+      "copies": 10,
+      "name": "Aurora",
+      "shop_tier": 4,
+      "traits": [
+        "ionicspark",
+        "renegade"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "idle",
+            "run"
+          ],
+          "animations": 2,
+          "bones": 8,
+          "bytes": 160072,
+          "file": "bard19_meeps.glb",
+          "has_problem": false,
+          "key": "bard19_meeps",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Bard/DataAssets/DA_Bard19_Meeps",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 696,
+          "vertices": 1496
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 46,
+        "bytes": 777168,
+        "file": "bard19.glb",
+        "has_problem": false,
+        "key": "bard19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Bard/DA_Bard19",
+        "triangles": 3999,
+        "vertices": 3347
+      },
+      "canonical_id": "DA_Bard19",
+      "communitydragon_champion_key": "bard",
+      "copies": 18,
+      "name": "Bard",
+      "shop_tier": 3,
+      "traits": [
+        "jazz",
+        "swiftstriker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 7,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "run"
+          ],
+          "animations": 6,
+          "bones": 14,
+          "bytes": 219144,
+          "file": "baronnashor19_accordian.glb",
+          "has_problem": false,
+          "key": "baronnashor19_accordian",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Accordian/DA_BaronNashor19_Accordian",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1504,
+          "vertices": 1044
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "run"
+          ],
+          "animations": 6,
+          "bones": 14,
+          "bytes": 219160,
+          "file": "baronnashor19_accordiancombat.glb",
+          "has_problem": false,
+          "key": "baronnashor19_accordiancombat",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Accordian/DA_BaronNashor19_AccordianCombat",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1504,
+          "vertices": 1044
+        },
+        {
+          "animation_roles": [
+            "idle"
+          ],
+          "animations": 7,
+          "bones": 4,
+          "bytes": 245744,
+          "file": "baronnashor19_banjo.glb",
+          "has_problem": false,
+          "key": "baronnashor19_banjo",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Banjo/DA_BaronNashor19_Banjo",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 2911,
+          "vertices": 2004
+        },
+        {
+          "animation_roles": [
+            "idle"
+          ],
+          "animations": 7,
+          "bones": 4,
+          "bytes": 245720,
+          "file": "baronnashor19_banjocombat.glb",
+          "has_problem": false,
+          "key": "baronnashor19_banjocombat",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Banjo/DA_BaronNashor19_BanjoCombat",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 2911,
+          "vertices": 2004
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 20,
+          "bytes": 210044,
+          "file": "baronnashor19_drum.glb",
+          "has_problem": false,
+          "key": "baronnashor19_drum",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Drum/DA_BaronNashor19_Drum",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1326,
+          "vertices": 887
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 20,
+          "bytes": 210056,
+          "file": "baronnashor19_drumcombat.glb",
+          "has_problem": false,
+          "key": "baronnashor19_drumcombat",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Drum/DA_BaronNashor19_DrumCombat",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1326,
+          "vertices": 887
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 76,
+          "bytes": 991956,
+          "file": "baronnashor19_riftherald.glb",
+          "has_problem": false,
+          "key": "baronnashor19_riftherald",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/RiftHerald/DA_BaronNashor19_RiftHerald",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 3936,
+          "vertices": 2695
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 76,
+          "bytes": 992012,
+          "file": "baronnashor19_riftheraldcombat.glb",
+          "has_problem": false,
+          "key": "baronnashor19_riftheraldcombat",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/RiftHerald/DA_BaronNashor19_RiftHeraldCombat",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 3936,
+          "vertices": 2695
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 20,
+          "bytes": 229312,
+          "file": "baronnashor19_trumpet.glb",
+          "has_problem": false,
+          "key": "baronnashor19_trumpet",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Trumpet/DA_BaronNashor19_Trumpet",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1180,
+          "vertices": 839
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 20,
+          "bytes": 229324,
+          "file": "baronnashor19_trumpetcombat.glb",
+          "has_problem": false,
+          "key": "baronnashor19_trumpetcombat",
+          "kind": "champion",
+          "package": "/Set_19/Champions/BaronNashor/Trumpet/DA_BaronNashor19_TrumpetCombat",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1180,
+          "vertices": 839
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 85,
+        "bytes": 1371744,
+        "file": "baronnashor19.glb",
+        "has_problem": false,
+        "key": "baronnashor19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/BaronNashor/BaronNashor/DA_BaronNashor19",
+        "triangles": 3996,
+        "vertices": 3426
+      },
+      "canonical_id": "DA_BaronNashor19",
+      "communitydragon_champion_key": "baronnashor",
+      "copies": 9,
+      "name": "Baron Nashor",
+      "shop_tier": 5,
+      "traits": [
+        "baronnashor_uniquetrait"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 57,
+        "bytes": 787304,
+        "file": "braum19.glb",
+        "has_problem": false,
+        "key": "braum19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Braum/DA_Braum19",
+        "triangles": 3990,
+        "vertices": 2913
+      },
+      "canonical_id": "DA_Braum19",
+      "communitydragon_champion_key": "braum",
+      "copies": 18,
+      "name": "Braum",
+      "shop_tier": 3,
+      "traits": [
+        "illbeats",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 77,
+        "bytes": 1439760,
+        "file": "briar19.glb",
+        "has_problem": false,
+        "key": "briar19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Briar/DA_Briar19",
+        "triangles": 3999,
+        "vertices": 3565
+      },
+      "canonical_id": "DA_Briar19",
+      "communitydragon_champion_key": "briar",
+      "copies": 18,
+      "name": "Briar",
+      "shop_tier": 3,
+      "traits": [
+        "ionicspark",
+        "mosher"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle"
+        ],
+        "animations": 11,
+        "bones": 56,
+        "bytes": 601320,
+        "file": "camille19.glb",
+        "has_problem": false,
+        "key": "camille19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Camille_/DA_Camille19",
+        "triangles": 3832,
+        "vertices": 2956
+      },
+      "canonical_id": "DA_Camille19",
+      "communitydragon_champion_key": "camille",
+      "copies": 25,
+      "name": "Camille",
+      "shop_tier": 2,
+      "traits": [
+        "demonvision",
+        "mosher"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "idle",
+          "run"
+        ],
+        "animations": 25,
+        "bones": 84,
+        "bytes": 1423656,
+        "file": "drmundo19.glb",
+        "has_problem": false,
+        "key": "drmundo19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/DrMundo/DA_DrMundo19",
+        "triangles": 3943,
+        "vertices": 3011
+      },
+      "canonical_id": "DA_DrMundo19",
+      "communitydragon_champion_key": "drmundo",
+      "copies": 9,
+      "name": "Dr. Mundo",
+      "shop_tier": 5,
+      "traits": [
+        "drmundo_uniquetrait",
+        "manager"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 55,
+        "bytes": 847740,
+        "file": "draven19.glb",
+        "has_problem": false,
+        "key": "draven19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Draven/DA_Draven19",
+        "triangles": 3979,
+        "vertices": 3105
+      },
+      "canonical_id": "DA_Draven19",
+      "communitydragon_champion_key": "draven",
+      "copies": 18,
+      "name": "Draven",
+      "shop_tier": 3,
+      "traits": [
+        "illbeats",
+        "trickshot"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 60,
+        "bytes": 1686184,
+        "file": "ekko19.glb",
+        "has_problem": false,
+        "key": "ekko19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Ekko/DA_Ekko19",
+        "triangles": 3802,
+        "vertices": 3263
+      },
+      "canonical_id": "DA_Ekko19",
+      "communitydragon_champion_key": "ekko",
+      "copies": 18,
+      "name": "Ekko",
+      "shop_tier": 3,
+      "traits": [
+        "truedamage",
+        "juggernaut",
+        "prodigy"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 10,
+          "bones": 43,
+          "bytes": 512332,
+          "file": "elise19_heroaugment_override.glb",
+          "has_problem": false,
+          "key": "elise19_heroaugment_override",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Elise/DA_Elise19_HeroAugment_Override",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3994,
+          "vertices": 2792
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 10,
+          "bones": 43,
+          "bytes": 512288,
+          "file": "elise19_spider.glb",
+          "has_problem": false,
+          "key": "elise19_spider",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Elise/old/DA_Elise19_Spider",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3994,
+          "vertices": 2792
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 63,
+        "bytes": 1214484,
+        "file": "elise19.glb",
+        "has_problem": false,
+        "key": "elise19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Elise/DA_Elise19",
+        "triangles": 3997,
+        "vertices": 10791
+      },
+      "canonical_id": "DA_Elise19",
+      "communitydragon_champion_key": "elise",
+      "copies": 30,
+      "name": "Elise",
+      "shop_tier": 1,
+      "traits": [
+        "ionicspark",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 180,
+        "bytes": 3398800,
+        "file": "evelynn19.glb",
+        "has_problem": false,
+        "key": "evelynn19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Evelynn/DA_Evelynn19",
+        "triangles": 3864,
+        "vertices": 3409
+      },
+      "canonical_id": "DA_Evelynn19",
+      "communitydragon_champion_key": "evelynn",
+      "copies": 18,
+      "name": "Evelynn",
+      "shop_tier": 3,
+      "traits": [
+        "kda",
+        "renegade"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 84,
+        "bytes": 1726056,
+        "file": "ezreal19.glb",
+        "has_problem": false,
+        "key": "ezreal19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Ezreal/DA_Ezreal19",
+        "triangles": 3777,
+        "vertices": 3124
+      },
+      "canonical_id": "DA_Ezreal19",
+      "communitydragon_champion_key": "ezreal",
+      "copies": 25,
+      "name": "Ezreal",
+      "shop_tier": 2,
+      "traits": [
+        "heartsteel",
+        "encore"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 61,
+        "bytes": 985908,
+        "file": "galio19.glb",
+        "has_problem": false,
+        "key": "galio19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Galio/DA_Galio19",
+        "triangles": 3958,
+        "vertices": 3004
+      },
+      "canonical_id": "DA_Galio19",
+      "communitydragon_champion_key": "galio",
+      "copies": 18,
+      "name": "Galio",
+      "shop_tier": 3,
+      "traits": [
+        "jazz",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 49,
+        "bytes": 637400,
+        "file": "garen19.glb",
+        "has_problem": false,
+        "key": "garen19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Garen/DA_Garen19",
+        "triangles": 3993,
+        "vertices": 2983
+      },
+      "canonical_id": "DA_Garen19",
+      "communitydragon_champion_key": "garen",
+      "copies": 10,
+      "name": "Garen",
+      "shop_tier": 4,
+      "traits": [
+        "garen_uniquetrait",
+        "choreographer"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 59,
+        "bytes": 689324,
+        "file": "gnar19.glb",
+        "has_problem": false,
+        "key": "gnar19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Gnar/DA_Gnar19",
+        "triangles": 3996,
+        "vertices": 3044
+      },
+      "canonical_id": "DA_Gnar19",
+      "communitydragon_champion_key": "gnar",
+      "copies": 30,
+      "name": "Gnar",
+      "shop_tier": 1,
+      "traits": [
+        "pentakill",
+        "trickshot"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 48,
+        "bytes": 612636,
+        "file": "gragas19.glb",
+        "has_problem": false,
+        "key": "gragas19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Gragas/DA_Gragas19",
+        "triangles": 3997,
+        "vertices": 3020
+      },
+      "canonical_id": "DA_Gragas19",
+      "communitydragon_champion_key": "gragas",
+      "copies": 25,
+      "name": "Gragas",
+      "shop_tier": 2,
+      "traits": [
+        "kda",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 46,
+        "bytes": 623992,
+        "file": "graves19.glb",
+        "has_problem": false,
+        "key": "graves19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Graves/DA_Graves19",
+        "triangles": 3966,
+        "vertices": 3127
+      },
+      "canonical_id": "DA_Graves19",
+      "communitydragon_champion_key": "graves",
+      "copies": 10,
+      "name": "Graves",
+      "shop_tier": 4,
+      "traits": [
+        "oceansong",
+        "renegade"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [
+        {
+          "animation_roles": [],
+          "animations": 1,
+          "bones": 7,
+          "bytes": 99668,
+          "file": "s19_gwen_scissor.glb",
+          "has_problem": false,
+          "key": "s19_gwen_scissor",
+          "kind": "character",
+          "package": "/Set_19/Champions/Gwen/VFX/Meshes/DA_s19_gwen_scissor",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 601,
+          "vertices": 618
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 74,
+        "bytes": 1260228,
+        "file": "gwen19.glb",
+        "has_problem": false,
+        "key": "gwen19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Gwen/DA_Gwen19",
+        "triangles": 3989,
+        "vertices": 3500
+      },
+      "canonical_id": "DA_Gwen19",
+      "communitydragon_champion_key": "gwen",
+      "copies": 9,
+      "name": "Gwen",
+      "shop_tier": 5,
+      "traits": [
+        "ionicspark",
+        "gwen_uniquetrait"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 51,
+        "bytes": 668308,
+        "file": "illaoi19.glb",
+        "has_problem": false,
+        "key": "illaoi19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Illaoi/DA_Illaoi19",
+        "triangles": 4981,
+        "vertices": 3871
+      },
+      "canonical_id": "DA_Illaoi19",
+      "communitydragon_champion_key": "illaoi",
+      "copies": 25,
+      "name": "Illaoi",
+      "shop_tier": 2,
+      "traits": [
+        "illbeats",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 75,
+        "bytes": 2208464,
+        "file": "janna19.glb",
+        "has_problem": false,
+        "key": "janna19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Janna/DA_Janna19",
+        "triangles": 3989,
+        "vertices": 3301
+      },
+      "canonical_id": "DA_Janna19",
+      "communitydragon_champion_key": "janna",
+      "copies": 9,
+      "name": "Janna",
+      "shop_tier": 5,
+      "traits": [
+        "janna_uniquetrait",
+        "heavenscale",
+        "prodigy"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 86,
+        "bytes": 987668,
+        "file": "jax19.glb",
+        "has_problem": false,
+        "key": "jax19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Jax/DA_Jax19",
+        "triangles": 3972,
+        "vertices": 2810
+      },
+      "canonical_id": "DA_Jax19",
+      "communitydragon_champion_key": "jax",
+      "copies": 25,
+      "name": "Jax",
+      "shop_tier": 2,
+      "traits": [
+        "edm",
+        "bodyguard",
+        "swiftstriker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle"
+          ],
+          "animations": 4,
+          "bones": 14,
+          "bytes": 227984,
+          "file": "jhin19_violin.glb",
+          "has_problem": false,
+          "key": "jhin19_violin",
+          "kind": "character",
+          "package": "/Set_19/Champions/Jhin/DA_Jhin19_Violin",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 1498,
+          "vertices": 1113
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 68,
+        "bytes": 936136,
+        "file": "jhin19.glb",
+        "has_problem": false,
+        "key": "jhin19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Jhin/DA_Jhin19",
+        "triangles": 3996,
+        "vertices": 3119
+      },
+      "canonical_id": "DA_Jhin19",
+      "communitydragon_champion_key": "jhin",
+      "copies": 10,
+      "name": "Jhin",
+      "shop_tier": 4,
+      "traits": [
+        "virtuosos",
+        "encore"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 64,
+        "bytes": 944160,
+        "file": "jinx19.glb",
+        "has_problem": false,
+        "key": "jinx19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Jinx/DA_Jinx19",
+        "triangles": 3884,
+        "vertices": 3861
+      },
+      "canonical_id": "DA_Jinx19",
+      "communitydragon_champion_key": "jinx",
+      "copies": 10,
+      "name": "Jinx",
+      "shop_tier": 4,
+      "traits": [
+        "ionicspark",
+        "hitmaker"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 19,
+        "bones": 69,
+        "bytes": 1035940,
+        "file": "ksante19.glb",
+        "has_problem": false,
+        "key": "ksante19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/KSante/DA_KSante19",
+        "triangles": 3590,
+        "vertices": 2756
+      },
+      "canonical_id": "DA_KSante19",
+      "communitydragon_champion_key": "ksante",
+      "copies": 18,
+      "name": "K'Sante",
+      "shop_tier": 3,
+      "traits": [
+        "heartsteel",
+        "bodyguard"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 12,
+        "bones": 63,
+        "bytes": 1113016,
+        "file": "kaisa19.glb",
+        "has_problem": false,
+        "key": "kaisa19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Kaisa/DA_Kaisa19",
+        "triangles": 3520,
+        "vertices": 3094
+      },
+      "canonical_id": "DA_Kaisa19",
+      "communitydragon_champion_key": "kaisa",
+      "copies": 18,
+      "name": "Kai'Sa",
+      "shop_tier": 3,
+      "traits": [
+        "kda",
+        "trickshot"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 94,
+        "bytes": 1218280,
+        "file": "karthus19.glb",
+        "has_problem": false,
+        "key": "karthus19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Karthus/DA_Karthus19",
+        "triangles": 3998,
+        "vertices": 3812
+      },
+      "canonical_id": "DA_Karthus19",
+      "communitydragon_champion_key": "karthus",
+      "copies": 25,
+      "name": "Karthus",
+      "shop_tier": 2,
+      "traits": [
+        "pentakill",
+        "arcanist"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 86,
+        "bytes": 2010824,
+        "file": "katarina19.glb",
+        "has_problem": false,
+        "key": "katarina19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Katarina/DA_Katarina19",
+        "triangles": 3999,
+        "vertices": 2832
+      },
+      "canonical_id": "DA_Katarina19",
+      "communitydragon_champion_key": "katarina",
+      "copies": 30,
+      "name": "Katarina",
+      "shop_tier": 1,
+      "traits": [
+        "virtuosos",
+        "mosher"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 130,
+        "bytes": 2087420,
+        "file": "kayle19.glb",
+        "has_problem": false,
+        "key": "kayle19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Kayle/DA_Kayle19",
+        "triangles": 3471,
+        "vertices": 3976
+      },
+      "canonical_id": "DA_Kayle19",
+      "communitydragon_champion_key": "kayle",
+      "copies": 10,
+      "name": "Kayle",
+      "shop_tier": 4,
+      "traits": [
+        "pentakill",
+        "swiftstriker"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 63,
+        "bytes": 1045216,
+        "file": "kayn19.glb",
+        "has_problem": false,
+        "key": "kayn19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Kayn/DA_Kayn19",
+        "triangles": 3939,
+        "vertices": 3054
+      },
+      "canonical_id": "DA_Kayn19",
+      "communitydragon_champion_key": "kayn",
+      "copies": 30,
+      "name": "Kayn",
+      "shop_tier": 1,
+      "traits": [
+        "heartsteel",
+        "mosher"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 36,
+          "bytes": 442172,
+          "file": "kennen19_heroaugment_override.glb",
+          "has_problem": false,
+          "key": "kennen19_heroaugment_override",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Kennen/DA_Kennen19_HeroAugment_Override",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 4000,
+          "vertices": 2798
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 36,
+        "bytes": 442120,
+        "file": "kennen19.glb",
+        "has_problem": false,
+        "key": "kennen19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Kennen/DA_Kennen19",
+        "triangles": 4000,
+        "vertices": 2798
+      },
+      "canonical_id": "DA_Kennen19",
+      "communitydragon_champion_key": "kennen",
+      "copies": 30,
+      "name": "Kennen",
+      "shop_tier": 1,
+      "traits": [
+        "truedamage",
+        "bodyguard"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 60,
+        "bytes": 1194220,
+        "file": "kobuko19.glb",
+        "has_problem": false,
+        "key": "kobuko19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Kobuko/DA_Kobuko19",
+        "triangles": 3996,
+        "vertices": 2935
+      },
+      "canonical_id": "DA_Kobuko19",
+      "communitydragon_champion_key": "kobuko",
+      "copies": 30,
+      "name": "Kobuko",
+      "shop_tier": 1,
+      "traits": [
+        "glitterbomb",
+        "frontman"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle"
+        ],
+        "animations": 25,
+        "bones": 109,
+        "bytes": 2713164,
+        "file": "leesin19.glb",
+        "has_problem": false,
+        "key": "leesin19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/LeeSin/DA_LeeSin19",
+        "triangles": 6113,
+        "vertices": 4639
+      },
+      "canonical_id": "DA_LeeSin19",
+      "communitydragon_champion_key": "leesin",
+      "copies": 9,
+      "name": "Lee Sin",
+      "shop_tier": 5,
+      "traits": [
+        "heavenscale"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle"
+        ],
+        "animations": 8,
+        "bones": 75,
+        "bytes": 846652,
+        "file": "leona19.glb",
+        "has_problem": false,
+        "key": "leona19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Leona/DA_Leona19",
+        "triangles": 3968,
+        "vertices": 2783
+      },
+      "canonical_id": "DA_Leona19",
+      "communitydragon_champion_key": "leona",
+      "copies": 10,
+      "name": "Leona",
+      "shop_tier": 4,
+      "traits": [
+        "kda",
+        "bodyguard",
+        "manager"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 9,
+          "bones": 91,
+          "bytes": 1052728,
+          "file": "lillia19_heroaugmentoverride.glb",
+          "has_problem": false,
+          "key": "lillia19_heroaugmentoverride",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Lillia/HeroAugment/DA_Lillia19_HeroAugmentOverride",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3999,
+          "vertices": 3573
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 91,
+        "bytes": 1052672,
+        "file": "lillia19.glb",
+        "has_problem": false,
+        "key": "lillia19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Lillia/DA_Lillia19",
+        "triangles": 3999,
+        "vertices": 3573
+      },
+      "canonical_id": "DA_Lillia19",
+      "communitydragon_champion_key": "lillia",
+      "copies": 30,
+      "name": "Lillia",
+      "shop_tier": 1,
+      "traits": [
+        "kda",
+        "bodyguard"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 147,
+        "bytes": 2614396,
+        "file": "locke19.glb",
+        "has_problem": false,
+        "key": "locke19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Locke/DA_Locke19",
+        "triangles": 3976,
+        "vertices": 3370
+      },
+      "canonical_id": "DA_Locke19",
+      "communitydragon_champion_key": "locke",
+      "copies": 10,
+      "name": "Locke",
+      "shop_tier": 4,
+      "traits": [
+        "demonvision",
+        "swiftstriker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 54,
+        "bytes": 596504,
+        "file": "lucian19.glb",
+        "has_problem": false,
+        "key": "lucian19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Lucian/DA_Lucian19",
+        "triangles": 3999,
+        "vertices": 2836
+      },
+      "canonical_id": "DA_Lucian19",
+      "communitydragon_champion_key": "lucian",
+      "copies": 25,
+      "name": "Lucian",
+      "shop_tier": 2,
+      "traits": [
+        "jazz",
+        "hitmaker",
+        "encore"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 58,
+        "bytes": 633620,
+        "file": "lulu19.glb",
+        "has_problem": false,
+        "key": "lulu19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Lulu/DA_Lulu19",
+        "triangles": 4067,
+        "vertices": 3119
+      },
+      "canonical_id": "DA_Lulu19",
+      "communitydragon_champion_key": "lulu",
+      "copies": 25,
+      "name": "Lulu",
+      "shop_tier": 2,
+      "traits": [
+        "glitterbomb",
+        "choreographer"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 58,
+        "bytes": 913412,
+        "file": "lux19.glb",
+        "has_problem": false,
+        "key": "lux19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Lux/DA_Lux19",
+        "triangles": 3703,
+        "vertices": 3543
+      },
+      "canonical_id": "DA_Lux19",
+      "communitydragon_champion_key": "lux",
+      "copies": 25,
+      "name": "Lux",
+      "shop_tier": 2,
+      "traits": [
+        "ionicspark",
+        "prodigy"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 37,
+        "bytes": 952032,
+        "file": "malzahar19.glb",
+        "has_problem": false,
+        "key": "malzahar19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Malzahar/DA_Malzahar19",
+        "triangles": 3996,
+        "vertices": 2732
+      },
+      "canonical_id": "DA_Malzahar19",
+      "communitydragon_champion_key": "malzahar",
+      "copies": 18,
+      "name": "Malzahar",
+      "shop_tier": 3,
+      "traits": [
+        "malzahar_uniquetrait",
+        "prodigy"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 120,
+        "bytes": 1692268,
+        "file": "mel19.glb",
+        "has_problem": false,
+        "key": "mel19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Mel/DA_Mel19",
+        "triangles": 3999,
+        "vertices": 2970
+      },
+      "canonical_id": "DA_Mel19",
+      "communitydragon_champion_key": "mel",
+      "copies": 10,
+      "name": "Mel",
+      "shop_tier": 4,
+      "traits": [
+        "rnb",
+        "arcanist"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 41,
+        "bytes": 782904,
+        "file": "missfortune19.glb",
+        "has_problem": false,
+        "key": "missfortune19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/MissFortune/DA_MissFortune19",
+        "triangles": 3874,
+        "vertices": 2752
+      },
+      "canonical_id": "DA_MissFortune19",
+      "communitydragon_champion_key": "missfortune",
+      "copies": 9,
+      "name": "Miss Fortune",
+      "shop_tier": 5,
+      "traits": [
+        "missfortune_uniquetrait",
+        "hitmaker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 17,
+        "bones": 65,
+        "bytes": 1215776,
+        "file": "mordekaiser19.glb",
+        "has_problem": false,
+        "key": "mordekaiser19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Mordekaiser/DA_Mordekaiser19",
+        "triangles": 3991,
+        "vertices": 3191
+      },
+      "canonical_id": "DA_Mordekaiser19",
+      "communitydragon_champion_key": "mordekaiser",
+      "copies": 9,
+      "name": "Mordekaiser",
+      "shop_tier": 5,
+      "traits": [
+        "pentakill"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 51,
+        "bytes": 473596,
+        "file": "nasus19.glb",
+        "has_problem": false,
+        "key": "nasus19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Nasus/DA_Nasus19",
+        "triangles": 3874,
+        "vertices": 2856
+      },
+      "canonical_id": "DA_Nasus19",
+      "communitydragon_champion_key": "nasus",
+      "copies": 25,
+      "name": "Nasus",
+      "shop_tier": 2,
+      "traits": [
+        "virtuosos",
+        "bodyguard"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 95,
+        "bytes": 1276484,
+        "file": "neeko19.glb",
+        "has_problem": false,
+        "key": "neeko19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Neeko/DA_Neeko19",
+        "triangles": 3991,
+        "vertices": 3190
+      },
+      "canonical_id": "DA_Neeko19",
+      "communitydragon_champion_key": "neeko",
+      "copies": 30,
+      "name": "Neeko",
+      "shop_tier": 1,
+      "traits": [
+        "kda",
+        "encore",
+        "prodigy"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 10,
+          "bones": 32,
+          "bytes": 674892,
+          "file": "nidalee19_cougar.glb",
+          "has_problem": false,
+          "key": "nidalee19_cougar",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Nidalee/Unused/DA_Nidalee19_Cougar",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3972,
+          "vertices": 3162
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 53,
+        "bytes": 923252,
+        "file": "nidalee19.glb",
+        "has_problem": false,
+        "key": "nidalee19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Nidalee/DA_Nidalee19",
+        "triangles": 3864,
+        "vertices": 3011
+      },
+      "canonical_id": "DA_Nidalee19",
+      "communitydragon_champion_key": "nidalee",
+      "copies": 9,
+      "name": "Nidalee",
+      "shop_tier": 5,
+      "traits": [
+        "nidalee_uniquetrait",
+        "choreographer"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 109,
+        "bytes": 2056080,
+        "file": "nunu19.glb",
+        "has_problem": false,
+        "key": "nunu19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Nunu/DA_Nunu19",
+        "triangles": 3996,
+        "vertices": 3182
+      },
+      "canonical_id": "DA_Nunu19",
+      "communitydragon_champion_key": "nunu",
+      "copies": 9,
+      "name": "Nunu & Willump",
+      "shop_tier": 5,
+      "traits": [
+        "nunu_uniquetrait",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 9,
+          "bones": 60,
+          "bytes": 1044848,
+          "file": "olaf19_heroaugment_override.glb",
+          "has_problem": false,
+          "key": "olaf19_heroaugment_override",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Olaf/DA_Olaf19_HeroAugment_Override",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 10778,
+          "vertices": 10295
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 39,
+        "bytes": 581152,
+        "file": "olaf19.glb",
+        "has_problem": false,
+        "key": "olaf19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Olaf/DA_Olaf19",
+        "triangles": 4000,
+        "vertices": 3283
+      },
+      "canonical_id": "DA_Olaf19",
+      "communitydragon_champion_key": "olaf",
+      "copies": 30,
+      "name": "Olaf",
+      "shop_tier": 1,
+      "traits": [
+        "pentakill",
+        "demonvision",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 10,
+          "bones": 85,
+          "bytes": 1892624,
+          "file": "3starpyke_infernalidol.glb",
+          "has_problem": false,
+          "key": "3starpyke_infernalidol",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Pyke/3Star/DA_3StarPyke_InfernalIdol",
+          "reference_category": "summon_prop_or_copy_not_shop_unit",
+          "triangles": 3847,
+          "vertices": 3204
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 81,
+        "bytes": 1615664,
+        "file": "pyke19.glb",
+        "has_problem": false,
+        "key": "pyke19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Pyke/DA_Pyke19",
+        "triangles": 3858,
+        "vertices": 2884
+      },
+      "canonical_id": "DA_Pyke19",
+      "communitydragon_champion_key": "pyke",
+      "copies": 9,
+      "name": "Pyke",
+      "shop_tier": 5,
+      "traits": [
+        "demonvision",
+        "renegade"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 19,
+        "bones": 71,
+        "bytes": 1433300,
+        "file": "qiyana19.glb",
+        "has_problem": false,
+        "key": "qiyana19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Qiyana/DA_Qiyana19",
+        "triangles": 4484,
+        "vertices": 3678
+      },
+      "canonical_id": "DA_Qiyana19",
+      "communitydragon_champion_key": "qiyana",
+      "copies": 25,
+      "name": "Qiyana",
+      "shop_tier": 2,
+      "traits": [
+        "truedamage",
+        "renegade"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 7,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 14,
+          "bones": 103,
+          "bytes": 2103252,
+          "file": "rakan19_uniquetraithistoryoverride.glb",
+          "has_problem": false,
+          "key": "rakan19_uniquetraithistoryoverride",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Rakan/UniqueTrait/DA_Rakan19_UniqueTraitHistoryOverride",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3981,
+          "vertices": 3612
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 14,
+        "bones": 95,
+        "bytes": 1921700,
+        "file": "rakan19.glb",
+        "has_problem": false,
+        "key": "rakan19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Rakan/DA_Rakan19",
+        "triangles": 3244,
+        "vertices": 2961
+      },
+      "canonical_id": "DA_Rakan19",
+      "communitydragon_champion_key": "rakan",
+      "copies": 9,
+      "name": "Rakan",
+      "shop_tier": 5,
+      "traits": [
+        "rakan_uniquetrait",
+        "choreographer"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [
+        {
+          "animation_roles": [],
+          "animations": 11,
+          "bones": 56,
+          "bytes": 820948,
+          "file": "rell19_3starhorse.glb",
+          "has_problem": true,
+          "key": "rell19_3starhorse",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Rell/DA_Rell19_3StarHorse",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3996,
+          "vertices": 3110
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 99,
+        "bytes": 1943636,
+        "file": "rell19.glb",
+        "has_problem": false,
+        "key": "rell19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Rell/DA_Rell19",
+        "triangles": 3993,
+        "vertices": 3093
+      },
+      "canonical_id": "DA_Rell19",
+      "communitydragon_champion_key": "rell",
+      "copies": 9,
+      "name": "Rell",
+      "shop_tier": 5,
+      "traits": [
+        "rnb",
+        "rell_uniquetrait"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 99,
+        "bytes": 920404,
+        "file": "renataglasc19.glb",
+        "has_problem": false,
+        "key": "renataglasc19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/RenataGlasc/DA_RenataGlasc19",
+        "triangles": 3182,
+        "vertices": 2812
+      },
+      "canonical_id": "DA_RenataGlasc19",
+      "communitydragon_champion_key": "renataglasc",
+      "copies": 25,
+      "name": "Renata Glasc",
+      "shop_tier": 2,
+      "traits": [
+        "virtuosos",
+        "choreographer"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 11,
+          "bones": 56,
+          "bytes": 852460,
+          "file": "renekton19_heroaugment_override.glb",
+          "has_problem": false,
+          "key": "renekton19_heroaugment_override",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Renekton/HeroAugment/DA_Renekton19_HeroAugment_Override",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 4000,
+          "vertices": 2774
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 56,
+        "bytes": 852400,
+        "file": "renekton19.glb",
+        "has_problem": false,
+        "key": "renekton19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Renekton/DA_Renekton19",
+        "triangles": 4000,
+        "vertices": 2774
+      },
+      "canonical_id": "DA_Renekton19",
+      "communitydragon_champion_key": "renekton",
+      "copies": 25,
+      "name": "Renekton",
+      "shop_tier": 2,
+      "traits": [
+        "oceansong",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 77,
+        "bytes": 1298056,
+        "file": "samira19.glb",
+        "has_problem": false,
+        "key": "samira19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Samira/DA_Samira19",
+        "triangles": 3956,
+        "vertices": 3050
+      },
+      "canonical_id": "DA_Samira19",
+      "communitydragon_champion_key": "samira",
+      "copies": 25,
+      "name": "Samira",
+      "shop_tier": 2,
+      "traits": [
+        "virtuosos",
+        "renegade",
+        "trickshot"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 12,
+        "bones": 72,
+        "bytes": 1037284,
+        "file": "senna19.glb",
+        "has_problem": false,
+        "key": "senna19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Senna/DA_Senna19",
+        "triangles": 4834,
+        "vertices": 3781
+      },
+      "canonical_id": "DA_Senna19",
+      "communitydragon_champion_key": "senna",
+      "copies": 18,
+      "name": "Senna",
+      "shop_tier": 3,
+      "traits": [
+        "truedamage",
+        "hitmaker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "death",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 75,
+          "bytes": 1161768,
+          "file": "seraphinerisingstar19.glb",
+          "has_problem": false,
+          "key": "seraphinerisingstar19",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Seraphine/DA_SeraphineRisingStar19",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3345,
+          "vertices": 3687
+        },
+        {
+          "animation_roles": [
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 6,
+          "bones": 94,
+          "bytes": 1101288,
+          "file": "seraphinesuperstar19.glb",
+          "has_problem": false,
+          "key": "seraphinesuperstar19",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Seraphine/DA_SeraphineSuperstar19",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3265,
+          "vertices": 2547
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 94,
+        "bytes": 2015264,
+        "file": "seraphineindie19.glb",
+        "has_problem": false,
+        "key": "seraphineindie19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Seraphine/DA_SeraphineIndie19",
+        "triangles": 2611,
+        "vertices": 2448
+      },
+      "canonical_id": "DA_Seraphine19_Indie",
+      "communitydragon_champion_key": "seraphine_indie",
+      "copies": 25,
+      "name": "Seraphine",
+      "shop_tier": 2,
+      "traits": [
+        "seraphine_indietrait"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 18,
+          "bones": 85,
+          "bytes": 2079828,
+          "file": "sett19_heroaugment_override.glb",
+          "has_problem": false,
+          "key": "sett19_heroaugment_override",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sett/DA_Sett19_HeroAugment_Override",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3698,
+          "vertices": 3156
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 85,
+        "bytes": 2079804,
+        "file": "sett19.glb",
+        "has_problem": false,
+        "key": "sett19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Sett/DA_Sett19",
+        "triangles": 3698,
+        "vertices": 3156
+      },
+      "canonical_id": "DA_Sett19",
+      "communitydragon_champion_key": "sett",
+      "copies": 30,
+      "name": "Sett",
+      "shop_tier": 1,
+      "traits": [
+        "heartsteel",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 11,
+          "bones": 105,
+          "bytes": 1528556,
+          "file": "shyvana19_dragon.glb",
+          "has_problem": false,
+          "key": "shyvana19_dragon",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Shyvana/old/DA_Shyvana19_Dragon",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3998,
+          "vertices": 3149
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 73,
+        "bytes": 1074436,
+        "file": "shyvana19.glb",
+        "has_problem": false,
+        "key": "shyvana19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Shyvana/DA_Shyvana19",
+        "triangles": 3982,
+        "vertices": 3403
+      },
+      "canonical_id": "DA_Shyvana19",
+      "communitydragon_champion_key": "shyvana",
+      "copies": 10,
+      "name": "Shyvana",
+      "shop_tier": 4,
+      "traits": [
+        "ionicspark",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 7,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 13,
+        "bones": 90,
+        "bytes": 1095532,
+        "file": "smeech19.glb",
+        "has_problem": false,
+        "key": "smeech19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Smeech/DA_Smeech19",
+        "triangles": 3966,
+        "vertices": 3588
+      },
+      "canonical_id": "DA_Smeech19",
+      "communitydragon_champion_key": "smeech",
+      "copies": 9,
+      "name": "Smeech",
+      "shop_tier": 5,
+      "traits": [
+        "jazz",
+        "mosher"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 7,
+      "alternate_references": [
+        {
+          "animation_roles": [
+            "idle",
+            "run"
+          ],
+          "animations": 6,
+          "bones": 84,
+          "bytes": 1724528,
+          "file": "sona19_heartsteel.glb",
+          "has_problem": false,
+          "key": "sona19_heartsteel",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sona/Champion/DA_Sona19_Heartsteel",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 4672,
+          "vertices": 4369
+        },
+        {
+          "animation_roles": [
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 84,
+          "bytes": 2060728,
+          "file": "sona19_ionicspark.glb",
+          "has_problem": false,
+          "key": "sona19_ionicspark",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sona/Champion/DA_Sona19_IonicSpark",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 4820,
+          "vertices": 3890
+        },
+        {
+          "animation_roles": [
+            "idle",
+            "run"
+          ],
+          "animations": 7,
+          "bones": 87,
+          "bytes": 1334328,
+          "file": "sona19_kda.glb",
+          "has_problem": false,
+          "key": "sona19_kda",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sona/Champion/DA_Sona19_KDA",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 6482,
+          "vertices": 4866
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 9,
+          "bones": 91,
+          "bytes": 1565296,
+          "file": "sona19_pentakill.glb",
+          "has_problem": false,
+          "key": "sona19_pentakill",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sona/Champion/DA_Sona19_Pentakill",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3998,
+          "vertices": 3269
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 9,
+          "bones": 94,
+          "bytes": 1565136,
+          "file": "sona19_truedamage.glb",
+          "has_problem": false,
+          "key": "sona19_truedamage",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sona/Champion/DA_Sona19_TrueDamage",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 5100,
+          "vertices": 4683
+        },
+        {
+          "animation_roles": [
+            "attack",
+            "death",
+            "idle",
+            "run"
+          ],
+          "animations": 14,
+          "bones": 103,
+          "bytes": 2103248,
+          "file": "sona19_uniquetraithistoryoverride.glb",
+          "has_problem": false,
+          "key": "sona19_uniquetraithistoryoverride",
+          "kind": "champion",
+          "package": "/Set_19/Champions/Sona/Champion/DA_Sona19_UniqueTraitHistoryOverride",
+          "reference_category": "body_form_candidate_requires_visual_review",
+          "triangles": 3981,
+          "vertices": 3612
+        }
+      ],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 99,
+        "bytes": 1132532,
+        "file": "sona19.glb",
+        "has_problem": false,
+        "key": "sona19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Sona/Champion/DA_Sona19",
+        "triangles": 5134,
+        "vertices": 4204
+      },
+      "canonical_id": "DA_Sona19",
+      "communitydragon_champion_key": "sona",
+      "copies": 9,
+      "name": "Sona",
+      "shop_tier": 5,
+      "traits": [
+        "sona_uniquetrait",
+        "collab"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 101,
+        "bytes": 1132500,
+        "file": "swain19.glb",
+        "has_problem": false,
+        "key": "swain19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Swain/DA_Swain19",
+        "triangles": 3980,
+        "vertices": 3379
+      },
+      "canonical_id": "DA_Swain19",
+      "communitydragon_champion_key": "swain",
+      "copies": 18,
+      "name": "Swain",
+      "shop_tier": 3,
+      "traits": [
+        "demonvision",
+        "arcanist",
+        "frontman"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 59,
+        "bytes": 1607012,
+        "file": "syndra19.glb",
+        "has_problem": false,
+        "key": "syndra19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Syndra/DA_Syndra19",
+        "triangles": 3473,
+        "vertices": 2616
+      },
+      "canonical_id": "DA_Syndra19",
+      "communitydragon_champion_key": "syndra",
+      "copies": 18,
+      "name": "Syndra",
+      "shop_tier": 3,
+      "traits": [
+        "oceansong",
+        "choreographer"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 13,
+        "bones": 69,
+        "bytes": 1425692,
+        "file": "taliyah19.glb",
+        "has_problem": false,
+        "key": "taliyah19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Taliyah/DA_Taliyah19",
+        "triangles": 3630,
+        "vertices": 2783
+      },
+      "canonical_id": "DA_Taliyah19",
+      "communitydragon_champion_key": "taliyah",
+      "copies": 9,
+      "name": "Taliyah",
+      "shop_tier": 5,
+      "traits": [
+        "oceansong",
+        "encore"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 56,
+        "bytes": 825824,
+        "file": "taric19.glb",
+        "has_problem": false,
+        "key": "taric19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Taric/DA_Taric19",
+        "triangles": 3996,
+        "vertices": 2927
+      },
+      "canonical_id": "DA_Taric19",
+      "communitydragon_champion_key": "taric",
+      "copies": 30,
+      "name": "Taric",
+      "shop_tier": 1,
+      "traits": [
+        "oceansong",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 15,
+        "bones": 88,
+        "bytes": 1493312,
+        "file": "teemo19.glb",
+        "has_problem": false,
+        "key": "teemo19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Teemo/Champion/DA_Teemo19",
+        "triangles": 3442,
+        "vertices": 2435
+      },
+      "canonical_id": "DA_Teemo19",
+      "communitydragon_champion_key": "teemo",
+      "copies": 9,
+      "name": "Teemo",
+      "shop_tier": 5,
+      "traits": [
+        "glitterbomb",
+        "teemo_uniquetrait"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 67,
+        "bytes": 1038724,
+        "file": "thresh19.glb",
+        "has_problem": false,
+        "key": "thresh19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Thresh/DA_Thresh19",
+        "triangles": 3802,
+        "vertices": 2716
+      },
+      "canonical_id": "DA_Thresh19",
+      "communitydragon_champion_key": "thresh",
+      "copies": 10,
+      "name": "Thresh",
+      "shop_tier": 4,
+      "traits": [
+        "virtuosos",
+        "frontman"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 38,
+        "bytes": 1369372,
+        "file": "tibbers19.glb",
+        "has_problem": false,
+        "key": "tibbers19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Tibbers/DA_Tibbers19",
+        "triangles": 3992,
+        "vertices": 3257
+      },
+      "canonical_id": "DA_Tibbers19",
+      "communitydragon_champion_key": "tibbers",
+      "copies": 18,
+      "name": "Tibbers",
+      "shop_tier": 3,
+      "traits": [
+        "ionicspark",
+        "bodyguard"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 2,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 52,
+        "bytes": 801328,
+        "file": "tristana19.glb",
+        "has_problem": false,
+        "key": "tristana19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Tristana/DA_Tristana19",
+        "triangles": 4000,
+        "vertices": 3062
+      },
+      "canonical_id": "DA_Tristana19",
+      "communitydragon_champion_key": "tristana",
+      "copies": 25,
+      "name": "Tristana",
+      "shop_tier": 2,
+      "traits": [
+        "glitterbomb",
+        "hitmaker"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 48,
+        "bytes": 732192,
+        "file": "twistedfate19.glb",
+        "has_problem": false,
+        "key": "twistedfate19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Twisted_Fate/DA_TwistedFate19",
+        "triangles": 3996,
+        "vertices": 2517
+      },
+      "canonical_id": "DA_TwistedFate19",
+      "communitydragon_champion_key": "twistedfate",
+      "copies": 9,
+      "name": "Twisted Fate",
+      "shop_tier": 5,
+      "traits": [
+        "twistedfate_uniquetrait",
+        "trickshot"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 63,
+        "bytes": 1096464,
+        "file": "varus19.glb",
+        "has_problem": false,
+        "key": "varus19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Varus/DA_Varus19",
+        "triangles": 3980,
+        "vertices": 3159
+      },
+      "canonical_id": "DA_Varus19",
+      "communitydragon_champion_key": "varus",
+      "copies": 30,
+      "name": "Varus",
+      "shop_tier": 1,
+      "traits": [
+        "demonvision",
+        "encore"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 19,
+        "bones": 111,
+        "bytes": 2016676,
+        "file": "vayne19.glb",
+        "has_problem": false,
+        "key": "vayne19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Vayne/DA_Vayne19",
+        "triangles": 3661,
+        "vertices": 2794
+      },
+      "canonical_id": "DA_Vayne19",
+      "communitydragon_champion_key": "vayne",
+      "copies": 10,
+      "name": "Vayne",
+      "shop_tier": 4,
+      "traits": [
+        "demonvision",
+        "trickshot"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 11,
+        "bones": 51,
+        "bytes": 1610768,
+        "file": "vi19.glb",
+        "has_problem": false,
+        "key": "vi19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Vi/DA_Vi19",
+        "triangles": 3407,
+        "vertices": 3288
+      },
+      "canonical_id": "DA_Vi19",
+      "communitydragon_champion_key": "vi",
+      "copies": 9,
+      "name": "Vi",
+      "shop_tier": 5,
+      "traits": [
+        "edm",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 3,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 76,
+        "bytes": 900064,
+        "file": "viego19.glb",
+        "has_problem": false,
+        "key": "viego19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Viego/DA_Viego19",
+        "triangles": 3987,
+        "vertices": 3006
+      },
+      "canonical_id": "DA_Viego19",
+      "communitydragon_champion_key": "viego",
+      "copies": 18,
+      "name": "Viego",
+      "shop_tier": 3,
+      "traits": [
+        "pentakill",
+        "choreographer",
+        "mosher"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "run"
+        ],
+        "animations": 10,
+        "bones": 61,
+        "bytes": 920420,
+        "file": "vladimir19.glb",
+        "has_problem": false,
+        "key": "vladimir19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Vladimir/DA_Vladimir19",
+        "triangles": 3774,
+        "vertices": 2868
+      },
+      "canonical_id": "DA_Vladimir19",
+      "communitydragon_champion_key": "vladimir",
+      "copies": 9,
+      "name": "Vladimir",
+      "shop_tier": 5,
+      "traits": [
+        "virtuosos",
+        "arcanist"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 76,
+        "bytes": 1027144,
+        "file": "wukong19.glb",
+        "has_problem": false,
+        "key": "wukong19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Wukong/DA_Wukong19",
+        "triangles": 3967,
+        "vertices": 3003
+      },
+      "canonical_id": "DA_Wukong19",
+      "communitydragon_champion_key": "wukong",
+      "copies": 10,
+      "name": "Wukong",
+      "shop_tier": 4,
+      "traits": [
+        "heavenscale"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 12,
+        "bones": 122,
+        "bytes": 2025428,
+        "file": "xayah19.glb",
+        "has_problem": false,
+        "key": "xayah19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Xayah/DA_Xayah19",
+        "triangles": 4002,
+        "vertices": 3076
+      },
+      "canonical_id": "DA_Xayah19",
+      "communitydragon_champion_key": "xayah",
+      "copies": 10,
+      "name": "Xayah",
+      "shop_tier": 4,
+      "traits": [
+        "heavenscale",
+        "hitmaker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 12,
+        "bones": 67,
+        "bytes": 823500,
+        "file": "yasuo19.glb",
+        "has_problem": false,
+        "key": "yasuo19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Yasuo/DA_Yasuo19",
+        "triangles": 3974,
+        "vertices": 3039
+      },
+      "canonical_id": "DA_Yasuo19",
+      "communitydragon_champion_key": "yasuo",
+      "copies": 10,
+      "name": "Yasuo",
+      "shop_tier": 4,
+      "traits": [
+        "truedamage",
+        "mosher"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 21,
+        "bones": 100,
+        "bytes": 1862812,
+        "file": "yone19.glb",
+        "has_problem": false,
+        "key": "yone19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Yone/DA_Yone19",
+        "triangles": 3360,
+        "vertices": 2719
+      },
+      "canonical_id": "DA_Yone19",
+      "communitydragon_champion_key": "yone",
+      "copies": 10,
+      "name": "Yone",
+      "shop_tier": 4,
+      "traits": [
+        "heartsteel",
+        "mosher"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 8,
+        "bones": 54,
+        "bytes": 893980,
+        "file": "yorick19.glb",
+        "has_problem": false,
+        "key": "yorick19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Yorick/DA_Yorick19",
+        "triangles": 3808,
+        "vertices": 2890
+      },
+      "canonical_id": "DA_Yorick19",
+      "communitydragon_champion_key": "yorick",
+      "copies": 10,
+      "name": "Yorick",
+      "shop_tier": 4,
+      "traits": [
+        "pentakill",
+        "juggernaut"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 75,
+        "bytes": 1121216,
+        "file": "yunara19.glb",
+        "has_problem": false,
+        "key": "yunara19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Yunara/DA_Yunara19",
+        "triangles": 3998,
+        "vertices": 3265
+      },
+      "canonical_id": "DA_Yunara19",
+      "communitydragon_champion_key": "yunara",
+      "copies": 30,
+      "name": "Yunara",
+      "shop_tier": 1,
+      "traits": [
+        "ionicspark",
+        "swiftstriker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 7,
+        "bones": 77,
+        "bytes": 830608,
+        "file": "yuumi19.glb",
+        "has_problem": false,
+        "key": "yuumi19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Yuumi/DA_Yuumi19",
+        "triangles": 4016,
+        "vertices": 3128
+      },
+      "canonical_id": "DA_Yuumi19",
+      "communitydragon_champion_key": "yuumi",
+      "copies": 10,
+      "name": "Yuumi",
+      "shop_tier": 4,
+      "traits": [
+        "illbeats",
+        "encore"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 4,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 10,
+        "bones": 72,
+        "bytes": 2088484,
+        "file": "zac19.glb",
+        "has_problem": false,
+        "key": "zac19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Zac/DA_Zac19",
+        "triangles": 2592,
+        "vertices": 1690
+      },
+      "canonical_id": "DA_Zac19",
+      "communitydragon_champion_key": "zac",
+      "copies": 10,
+      "name": "Zac",
+      "shop_tier": 4,
+      "traits": [
+        "oceansong",
+        "juggernaut"
+      ],
+      "unlock_required": true
+    },
+    {
+      "actual_price": 5,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 18,
+        "bones": 90,
+        "bytes": 2343628,
+        "file": "zeri19.glb",
+        "has_problem": false,
+        "key": "zeri19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Zeri/DA_Zeri19",
+        "triangles": 3994,
+        "vertices": 3471
+      },
+      "canonical_id": "DA_Zeri19",
+      "communitydragon_champion_key": "zeri",
+      "copies": 9,
+      "name": "Zeri",
+      "shop_tier": 5,
+      "traits": [
+        "zeri_uniquetrait",
+        "swiftstriker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "idle",
+          "run"
+        ],
+        "animations": 9,
+        "bones": 35,
+        "bytes": 637384,
+        "file": "ziggs19.glb",
+        "has_problem": false,
+        "key": "ziggs19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Ziggs/DA_Ziggs19",
+        "triangles": 4000,
+        "vertices": 2838
+      },
+      "canonical_id": "DA_Ziggs19",
+      "communitydragon_champion_key": "ziggs",
+      "copies": 30,
+      "name": "Ziggs",
+      "shop_tier": 1,
+      "traits": [
+        "glitterbomb",
+        "arcanist",
+        "swiftstriker"
+      ],
+      "unlock_required": false
+    },
+    {
+      "actual_price": 1,
+      "alternate_references": [],
+      "base_model": {
+        "animation_roles": [
+          "attack",
+          "death",
+          "idle",
+          "run"
+        ],
+        "animations": 12,
+        "bones": 102,
+        "bytes": 1442932,
+        "file": "zoe19.glb",
+        "has_problem": false,
+        "key": "zoe19",
+        "kind": "champion",
+        "package": "/Set_19/Champions/Zoe/DA_Zoe19",
+        "triangles": 3908,
+        "vertices": 2819
+      },
+      "canonical_id": "DA_Zoe19",
+      "communitydragon_champion_key": "zoe",
+      "copies": 30,
+      "name": "Zoe",
+      "shop_tier": 1,
+      "traits": [
+        "oceansong",
+        "arcanist"
+      ],
+      "unlock_required": false
+    }
+  ],
+  "scope": "Metadata only. CommunityDragon volunteer extraction of Riot client assets; preserve copyright and policy scope. Mappings are factual source keys, no real-time assistant, no gameplay body recognition demonstrated. Alternate forms and props require separate labels; do not count every visual object as playable unit.",
+  "source_build_pin": "tft-live-windows-rls-19.2.0-6202275-7F877A6B680FC29B",
+  "source_total_base_model_bytes": 120741384,
+  "sources": {
+    "champions": {
+      "sha256": "aeede087ddc58e9fe2ebf6162a0cbd36fdc39d7416f6ae0e253c89d524dd006b",
+      "url": "https://static.communitydragon.org/tft/19.2/cdragon/champions/en_us.json"
+    },
+    "models": {
+      "sha256": "fe73d1932ffc163216106ddbf97dbb8565855638157c05a2dac0eeb2f24362d9",
+      "url": "https://static.communitydragon.org/tft/19.2/cdragon/models/models.json"
+    }
+  },
+  "sum_reference_bytes_is_not_download_count": true
+}
