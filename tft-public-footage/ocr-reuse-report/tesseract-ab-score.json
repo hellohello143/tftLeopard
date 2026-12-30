@@ -1,0 +1,79 @@
+{
+  "scope": "matched historical diagnostic; not new validation or calibrated accuracy",
+  "prediction_sha256": "5443b7b611a2dfc1f9e7a3448e1f3cf20c9e9c2a2a3573d511fb395cedddf06f",
+  "ground_truth_sha256": "cbc21096fd3d8fdeb4ab977f82ae271ec24522723c812b1777cd251b4333090a",
+  "results": {
+    "installed": {
+      "fields": {
+        "phase.round_raw": {
+          "visible": 12,
+          "hidden": 0,
+          "correct": 0,
+          "wrong_visible": 0,
+          "hidden_false_accept": 0,
+          "abstained_visible": 12
+        },
+        "lobby.level": {
+          "visible": 10,
+          "hidden": 2,
+          "correct": 7,
+          "wrong_visible": 0,
+          "hidden_false_accept": 0,
+          "abstained_visible": 3
+        },
+        "economy.gold": {
+          "visible": 10,
+          "hidden": 2,
+          "correct": 4,
+          "wrong_visible": 0,
+          "hidden_false_accept": 0,
+          "abstained_visible": 6
+        }
+      },
+      "totals": {
+        "visible": 32,
+        "hidden": 4,
+        "correct": 11,
+        "wrong_visible": 0,
+        "hidden_false_accept": 0,
+        "abstained_visible": 21
+      }
+    },
+    "best": {
+      "fields": {
+        "phase.round_raw": {
+          "visible": 12,
+          "hidden": 0,
+          "correct": 0,
+          "wrong_visible": 0,
+          "hidden_false_accept": 0,
+          "abstained_visible": 12
+        },
+        "lobby.level": {
+          "visible": 10,
+          "hidden": 2,
+          "correct": 0,
+          "wrong_visible": 0,
+          "hidden_false_accept": 0,
+          "abstained_visible": 10
+        },
+        "economy.gold": {
+          "visible": 10,
+          "hidden": 2,
+          "correct": 0,
+          "wrong_visible": 0,
+          "hidden_false_accept": 0,
+          "abstained_visible": 10
+        }
+      },
+      "totals": {
+        "visible": 32,
+        "hidden": 4,
+        "correct": 0,
+        "wrong_visible": 0,
+        "hidden_false_accept": 0,
+        "abstained_visible": 32
+      }
+    }
+  }
+}

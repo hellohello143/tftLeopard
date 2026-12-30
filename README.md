@@ -22,6 +22,16 @@ It is not a live-game overlay, an anti-cheat bypass, or a finished model capable
 | [Data program](tft-vision-next/data-program/README.md) | Permission-cleared gold data, quotas, QA, storage and costs | Proposed acquisition plan; not enrolled games |
 | [Pretrained OCR registry](tft-vnext-train/pretrained-ocr/model-manifest.json) | Source URLs and checksums of upstream OCR models | External model source references; locally fetched where permitted |
 
+## Latest real-image experiments — 2026-12-30
+
+| Experiment | Frozen baseline | Adapted result | Evaluation |
+|---|---:|---:|---|
+| [Real-source OCR](tft-public-footage/training/PUBLIC-SAFE-aggregate-report.md) | 17/21 correct, 0 wrong | **20/21 correct, 0 wrong** | 7 historical held-out screenshots, 21 visible fields |
+| [Class-agnostic localization](tft-public-footage/rf100-real-training/entity-adaptation/PUBLIC-README.md) | F1 0.404 | **F1 0.606** | 48 historical reference boxes; IoU ≥ 0.50 |
+| [OCR reuse audit](tft-public-footage/ocr-reuse-report/REUSE-REPORT.md) | Stock Tesseract 11/32 | Tesseract Best 0/32 | Matched historical diagnostic; negative transfer result |
+
+Three OCR checkpoints and an entity localizer were actually trained on a date-partitioned historical still-image collection (35 training, 7 calibration and 7 test images); not current-patch video, full match timelines, or a production accuracy guarantee. The real-derived weights, source images and per-source labels are not distributed in this public repository. The original trainer, source notes, synthetic tests and aggregate findings are included. See the [OCR reproduction notes](tft-public-footage/training/README-public.md).
+
 ## Evidence snapshot
 
 - Atlas v0.1.0: 114 tests passed during its private release verification. See foundational workstream documentation and the public release inventory for packaging differences.

@@ -1,0 +1,61 @@
+{
+  "scope": "original generic clean high-resolution synthetic digits, smoke control only",
+  "records": [
+    {
+      "generated_text": "123",
+      "model": "installed",
+      "returncode": 0,
+      "output": "123",
+      "equal": true
+    },
+    {
+      "generated_text": "123",
+      "model": "best",
+      "returncode": 0,
+      "output": "123",
+      "equal": true
+    },
+    {
+      "generated_text": "10",
+      "model": "installed",
+      "returncode": 0,
+      "output": "10",
+      "equal": true
+    },
+    {
+      "generated_text": "10",
+      "model": "best",
+      "returncode": 0,
+      "output": "10",
+      "equal": true
+    },
+    {
+      "generated_text": "0",
+      "model": "installed",
+      "returncode": 0,
+      "output": "0",
+      "equal": true
+    },
+    {
+      "generated_text": "0",
+      "model": "best",
+      "returncode": 0,
+      "output": "0",
+      "equal": true
+    },
+    {
+      "generated_text": "3-2",
+      "model": "installed",
+      "returncode": 0,
+      "output": "3-2",
+      "equal": true
+    },
+    {
+      "generated_text": "3-2",
+      "model": "best",
+      "returncode": 0,
+      "output": "3-2",
+      "equal": true
+    }
+  ]
+}
