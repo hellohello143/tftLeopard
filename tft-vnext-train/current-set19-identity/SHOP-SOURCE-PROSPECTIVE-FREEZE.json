@@ -1,0 +1,19 @@
+{
+  "scope": "Prospective genuinely new native-source 1280\u00d7720 preview scenes, independent frozen human labels; no 1280 resolution-upgrade repeat. Compare automatic native router all-prices and identity-only modes, exact identity parity required; original 1280 baseline output comparator optional. All slots including hidden and known empty retained. Reference patch is not capture patch. No trusted identity/price/ownership. Exact Portuguese printed names via pinned pt_BR aliases and same normalization, ambiguity/unmapped labels remain unscorable, no guessing. Caller-provided reviewed viewport only if present; no feed manual slot visibility/labels into inference. Explicit unsupported nonfull viewport abstain. Warm recognition and source adapter wall (source bytes decode/hash/ROI binding) timing separately; Atlas validator after inference. No per-row source data exported.",
+  "hashes": {
+    "shop_source_evidence.py": "a887da77b3d0255589ad3ad2c5cca6db186db520d8a336acd8ec81407c97c46b",
+    "auto_shop_geometry.py": "172c326b864aaaba81e7e32331eb01d482e3c23bd8dbbabad46641de0ae30aa6",
+    "fast_shop_geometry.py": "5109d9fbd2210d9bcd7c358b124f7781db2f0b6db974b49698698dc2b827657c",
+    "lazy_shop_transfer.py": "e7c69bb2020c5e5ac1313eaa929fef599f1043c285a0c42287b022cad4eedb9f",
+    "evaluate_auto_shop.py": "b6d0e34c4af5da919887a884d1c4e4e2bc2efc366f2cce4260cee2f6e6210aa7",
+    "shop_evidence_cascade.py": "8438a1144b2310ba3ea1b6ac1237351eb264bf99202542cc14e66aa5c75de371",
+    "icon_retrieval.py": "7d3f7cd3b51340f0dde0762e394a9fff30cb16e2be3f4c57aec392fd46b6e69a",
+    "trait_icon_diagnostic.py": "03ac43baf43bfef468f0a66b51e45ffa318bde4660e23dd061ab9e14070dbafa",
+    "trait_shop_fusion.py": "697522ed2adbcea9c35db0e70570a8c91ee104fa85e951293047c3315245433b",
+    "catalog.json": "4041015cfacf0e29d95117f4e71c6376ddb3e41df7d78b2d062a69287d25da35",
+    "PATCH-LANGUAGE-ALIASES.json": "06071c31a236224284977f0e20a2154b7cd26240ba39164718376085397ad11a",
+    "TRAIT-CATALOG.json": "40450749da046bb7f8070e6e4bfb0281b4b23e018665540ded0cc76be72303e7",
+    "3D-REFERENCE-CATALOG.json": "96cdc72eba739955e17764b7135ede1bca642f51851c94f989ea3baffc42f077",
+    "PUBLIC-REFERENCE-AGGREGATE.json": "6a1e921ad00eba391b6b968a27adb75d248eaed94954b66ed2291f5d93a53cba"
+  }
+}

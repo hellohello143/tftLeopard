@@ -1,0 +1,45 @@
+{
+  "scope": "Prior development and staged downsampled 640 sources only. No new heldouts, no real source values emitted. Prototype not promoted.",
+  "counts": {
+    "live_dev/down/old": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/down/new": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/jpeg/old": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/jpeg/new": {
+      "correct": 6,
+      "abstain": 2,
+      "excluded": 1
+    },
+    "staged/down/old": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/down/new": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg/old": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    },
+    "staged/jpeg/new": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "source_manifest_sha256": "8c3502085090cc9cb474c9820f09e922094548e24a7714fc2a9773b9f8a00099",
+  "freeze_sha256": "ca7f74396b46f1505596e717763f4c8280afbe65bd19fb9c09dad7748a011fdc",
+  "excluded_manifest_sha256s": [
+    "fd8356c83781dc2cf21590e18616e32f542bdda48157ed4a7fcc28bef9d77ee2",
+    "0637501e7528e261ac94832ce1ca44a5701f82293f1482258bcbd6a89ebc0ae9",
+    "dda70c96c529a5a2aa7cd05e6731c1a425825cece9387dea7d741caed6b265e0",
+    "c3c997ffe3897037ea3927554abc36b84d62bc814045fcce53bac4f3cc356b37"
+  ],
+  "native_size": [
+    1280,
+    720
+  ],
+  "source_stills": 3,
+  "conservative_creator_groups": 3,
+  "source_slot_opportunities": 15,
+  "known_named": 9,
+  "known_price": 9,
+  "visible_empty": 1,
+  "hidden_or_unscorable_other": 5,
+  "unmapped_frozen_names": 0,
+  "layout_candidates": 2,
+  "layout_status_counts": {
+    "localized_profile_candidate": 2,
+    "divider_support_withheld": 1
+  },
+  "mode_geometry_and_identity_parity": true,
+  "atlas_validated_counts": {
+    "identity_only_claims": 60,
+    "identity_only_candidate_records": 19,
+    "all_prices_claims": 60,
+    "all_prices_candidate_records": 28
+  },
+  "metrics": {
+    "identity_only": {
+      "identity": {
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 0,
+        "empty_false": 0,
+        "unscorable_nonempty_candidates": 0
+      },
+      "price": {
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 9,
+        "empty_false": 0,
+        "unscorable_nonempty_candidates": 0
+      },
+      "price_slot_attempts": 0,
+      "warm_engine_p95_ms": 33.43633989999999,
+      "full_source_adapter_p95_ms": 67.86724369999999
+    },
+    "all_prices": {
+      "identity": {
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 0,
+        "empty_false": 0,
+        "unscorable_nonempty_candidates": 0
+      },
+      "price": {
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 0,
+        "empty_false": 0,
+        "unscorable_nonempty_candidates": 0
+      },
+      "price_slot_attempts": 10,
+      "warm_engine_p95_ms": 38.9618715,
+      "full_source_adapter_p95_ms": 46.694194599999996
+    }
+  },
+  "trusted_known_claims": 0,
+  "scope": "Prospective independent new 1280\u00d7720 linked original static previews, not same-source upgrades, publisher/capture context not exact game proof. Two reviewer truth, exact digest and ROI verification; unsupported windowed viewport policy if explicitly known. Locale-exact printed aliases, unknown labels not guessed. Candidate agreement only, no trusted identity/price/occupancy/timeline. Small source sample; warm engine excludes decode/initialization, full source adapter includes source loading/hash/ROI evidence but not Atlas export. Explicit price skipped withheld, no false empty inference. No per-source rows exported."
+}

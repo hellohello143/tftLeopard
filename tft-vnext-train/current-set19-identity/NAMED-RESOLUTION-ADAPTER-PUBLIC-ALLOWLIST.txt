@@ -1,0 +1,11 @@
+NAMED-RESOLUTION-AND-SOURCE-ADAPTER-REPORT.md
+freeze_named_resolution_pairs.py
+evaluate_named_resolution_pairs.py
+PUBLIC-NAMED-RESOLUTION-PAIRS-AGGREGATE.json
+freeze_panel_ring_resolution.py
+evaluate_panel_ring_resolution.py
+PUBLIC-PANEL-RING-RESOLUTION-AGGREGATE.json
+shop_source_evidence.py
+test_shop_source_evidence.py
+replay_shop_source_evidence.py
+PUBLIC-SHOP-SOURCE-EVIDENCE-SMOKE-AGGREGATE.json

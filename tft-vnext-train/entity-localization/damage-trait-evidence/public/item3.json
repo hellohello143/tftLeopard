@@ -1,0 +1,54 @@
+{
+  "scope": "Three new static VOD previews same creator; two item tooltip images same visible item identity and distinct sources, one separately marked non-tooltip selected-panel scene. Two independent reviewers approximate source geometry. Frozen outer box matching IoU>=.5; title/icon containment >=80% and unadmitted OCR candidates conditional on matched outer. No inferred canonical item/holder selection or body link. Oracle star crops are NOT automatic extraction or rank assignments. Timing geometry only. No raw source rows.",
+  "results": {
+    "tooltip_source_count": 2,
+    "tooltip_refs": 2,
+    "tooltip_candidates": 3,
+    "geometry_by_reviewer": {
+      "root": {
+        "matches": 2,
+        "icon_contains80": 0,
+        "title_contains80": 1,
+        "owner_footer_contains80": 1
+      },
+      "luna": {
+        "matches": 2,
+        "icon_contains80": 0,
+        "title_contains80": 0,
+        "owner_footer_contains80": 1
+      }
+    },
+    "title_attempted": 2,
+    "title_exact": 1,
+    "title_abstained": 0,
+    "title_wrong_candidate": 1,
+    "owner_printed_exact": 0,
+    "owner_printed_abstained": 1,
+    "owner_printed_wrong_candidate": 0,
+    "stats_percent_exact_line": 0,
+    "armory_manually_named_offers": 4,
+    "armory_icon_proposals": 0,
+    "armory_matched_icons_by_reviewer": {
+      "root": 0,
+      "luna": 0
+    },
+    "armory_named_texts_automatically_read": 0,
+    "star_region_oracle": [
+      {
+        "scope": "reviewer-cropped visual upgrade particles, not assigned rank or identity",
+        "reviewed_visible_star_glyphs": 2,
+        "shape_proposals": 0
+      },
+      {
+        "scope": "reviewer-cropped detail-header star shapes only, not automatic panel/identity/rank association",
+        "reviewed_visible_star_glyphs": 2,
+        "shape_proposals": 0
+      }
+    ],
+    "negative_source_tooltip_candidates": 0,
+    "decode_plus_panel_armory_p50_p95_ms": [
+      78.5,
+      132.0
+    ]
+  }
+}

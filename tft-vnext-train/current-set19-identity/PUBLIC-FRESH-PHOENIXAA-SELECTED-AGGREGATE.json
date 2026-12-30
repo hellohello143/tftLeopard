@@ -1,0 +1,27 @@
+{
+  "source_stills": 1,
+  "source_groups": 1,
+  "native_size": [
+    1280,
+    720
+  ],
+  "native_body_crop_size": [
+    53,
+    62
+  ],
+  "native_panel_crop_size": [
+    160,
+    94
+  ],
+  "printed_panel_name": "Ashe",
+  "body_rank": 12,
+  "panel_rank": 1,
+  "reference_classes": 94,
+  "frozen_panel_gate_would_admit": true,
+  "frozen_panel_gate_correct": true,
+  "warm_body_inference_ms": 110.349392,
+  "warm_panel_comparison_ms": 2.34374,
+  "trusted_identity_assignments": 0,
+  "frozen_manifest_sha256": "99af0f828f150e3c0c97cb28bcbe26fba737ac7fcdc5d4dd3c022ec0978343af",
+  "scope": "One genuinely distinct source preview. Two reviewers agree direct selected cyan ring and printed unit detail panel, two star pips and two matching item-square appearances; exact game capture patch/time and ownership unverified. Original 94-class body and official art matcher unchanged, root frozen body crop only, standard portrait strip visually frozen before inference. The name is comparison truth only. No automatic world-body identity, item identity, timeline or rank inferred."
+}

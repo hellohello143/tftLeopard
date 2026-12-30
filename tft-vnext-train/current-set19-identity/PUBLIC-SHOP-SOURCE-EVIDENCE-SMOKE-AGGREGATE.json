@@ -1,0 +1,29 @@
+{
+  "native_router_slices": {
+    "old_development_1280": {
+      "exports": 8,
+      "slot_parity_checks": 40,
+      "machine_name_candidates": 32,
+      "price_attempted": 22,
+      "price_skipped_identity_only": 18,
+      "source_roi_hashes_verified": 240,
+      "atlas_claims": 160,
+      "atlas_rank_only_candidates": 90,
+      "source_stills": 4
+    },
+    "already_scored_640": {
+      "exports": 10,
+      "slot_parity_checks": 50,
+      "machine_name_candidates": 30,
+      "price_attempted": 20,
+      "price_skipped_identity_only": 20,
+      "atlas_claims": 200,
+      "atlas_rank_only_candidates": 78,
+      "source_stills": 5,
+      "source_roi_hashes_verified": 240
+    }
+  },
+  "explicit_windowed_policy_smoke": true,
+  "trusted_known_atlas_claims": 0,
+  "scope": "Prior-used dev 1280 and already-scored 640 static sources only, exact byte/ROI SHA verified and source-local Atlas validation. Parity with corresponding original engines, not new independent accuracy. Both price policies; candidate identity matches always, all-price exact prior price and attempted identity-only values match, skipped price null. Explicit windowed viewport test rejects unlocalized slots; no automatic viewport truth. No source rows or media exported."
+}

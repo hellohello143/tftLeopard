@@ -1,0 +1,50 @@
+{
+  "scope": "Negative stage research only; original generated-model source, prior-development aggregate probes and docs, no checkpoint/media/real-source rows. No promotion.",
+  "files": [
+    {
+      "path": "LOWRAS-STAGE-NEGATIVE-RESEARCH.md",
+      "bytes": 4095,
+      "sha256": "ccdd796e187b200f85f6983e5565442fe248348161cebf31f76abc5c96675771"
+    },
+    {
+      "path": "lowras_stage_synthetic.py",
+      "bytes": 5852,
+      "sha256": "4a0221d16dcaa3e9fb6b50155129bbedb854996d5036cd9b4596529db3a7c730"
+    },
+    {
+      "path": "lowras_digit_synthetic.py",
+      "bytes": 4848,
+      "sha256": "d7875f886e87505066aacd7b00db6afa10fafb37facd25d9a5d806ae3bc08609"
+    },
+    {
+      "path": "lowres_stage_shape_probe_dev.py",
+      "bytes": 3663,
+      "sha256": "84fd4de9520368dd7b4b59db9dc8832e5dd614d38221d038f307435b3e236c86"
+    },
+    {
+      "path": "lowras_stage_digit_probe.py",
+      "bytes": 5141,
+      "sha256": "686e7c93081d32bc1a46467f178dce9ac8562e46d2ceab2ba2da567dee487bf4"
+    },
+    {
+      "path": "lowras-stage-synthetic-aggregate.json",
+      "bytes": 2724,
+      "sha256": "bb0479d99df9b2dba71ad15e7af8e15f9b86c3381b5d8c5db3812c2f032f3ec8"
+    },
+    {
+      "path": "lowras-digit-synthetic-aggregate.json",
+      "bytes": 2039,
+      "sha256": "fb578d9cef5c89f42ff6bf9a3a739f7ab42f63efff8866d671c4d5c080548cf5"
+    },
+    {
+      "path": "lowres-stage-shape-probe-aggregate.json",
+      "bytes": 942,
+      "sha256": "16779c46eed3557653cdc7eb2b025477727d9c62a0a933f9052604b58323575a"
+    },
+    {
+      "path": "lowras-stage-digit-probe-aggregate.json",
+      "bytes": 966,
+      "sha256": "8d5a3618becf1da62b92df28ed21ae72f5c5a25d6d818e4ec291dd783f272bd3"
+    }
+  ]
+}

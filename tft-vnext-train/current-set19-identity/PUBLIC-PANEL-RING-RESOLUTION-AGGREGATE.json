@@ -1,0 +1,36 @@
+{
+  "panel_pairs": 3,
+  "independent_new_scenes": 0,
+  "panel_rank_metrics": {
+    "low": {
+      "top1": 3,
+      "top3": 3,
+      "top10": 3,
+      "correct_frozen_gate": 3,
+      "gate_would_admit": 3
+    },
+    "high": {
+      "top1": 3,
+      "top3": 3,
+      "top10": 3,
+      "correct_frozen_gate": 3,
+      "gate_would_admit": 3
+    }
+  },
+  "panel_rank_improved": 0,
+  "panel_rank_same": 3,
+  "panel_rank_worsened": 0,
+  "ring_high_resolution_frames": 2,
+  "ring_high_competitors": 27,
+  "ring_high_shortlists": 1,
+  "ring_high_context_agreements": 0,
+  "ring_high_context_disagreements": 1,
+  "ring_high_unknown_frames": 1,
+  "ring_high_context_target_top1_shape": 1,
+  "ring_high_context_target_top3_shape": 2,
+  "ring_high_warm_full_competitor_p95_ms": 353.31304704999997,
+  "ring_low_previously_scored_context_agreements": 0,
+  "ring_low_previously_scored_context_disagreements": 2,
+  "trusted_identity_assignments": 0,
+  "scope": "Same three repeated 640/1280 native source preview pairs. Detail panel full art strip incl trait overlays pre-frozen exact doubled profile, directly printed names used only as label; not body ID or ownership. High resolution ring on same independent competitor geometry scaled \u00d72, two contextual post-disclosure target overlaps, no new source independence or patch/PTS. Original ring algorithm unchanged; low comparison from prior stored diagnostic; no new threshold fit or promotion."
+}

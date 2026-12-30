@@ -1,0 +1,31 @@
+{
+  "resolution_pairs": 3,
+  "independent_new_scenes": 0,
+  "conservative_creator_groups": 2,
+  "checkpoint_sha256": "6dd30a78920b6a7011c502eb3adb2febcb4932bb446f5ddb75842540899a26f5",
+  "paired_frozen_manifest_sha256": "a2710c360aed3d3043718781b56f6e4f643fe624b26ec44b3b1c975b772a6a34",
+  "alignment_correlation_min": 0.963836098038059,
+  "metrics": {
+    "low": {
+      "top1": 1,
+      "top3": 2,
+      "top10": 2,
+      "rank_min": 1,
+      "rank_max": 38,
+      "warm_crop_p95_ms": 105.3321645
+    },
+    "high": {
+      "top1": 2,
+      "top3": 2,
+      "top10": 2,
+      "rank_min": 1,
+      "rank_max": 20,
+      "warm_crop_p95_ms": 89.1951856
+    }
+  },
+  "rank_improved_pairs": 2,
+  "rank_unchanged_pairs": 1,
+  "rank_worsened_pairs": 0,
+  "trusted_identity_assignments": 0,
+  "scope": "Three repeated source pairs; 1280 linked preview vs previous 640 preview of same scene, with exact doubled body polygons and both source/crop hashes. No full-frame image upsample. Existing model square crop preprocessing unchanged. Two contextual card-associated bodies (post-disclosure review) and one directly ring-associated body, exact game patch/time/capture dimensions unverified. Not new independent samples; no tuning or promotion. Per-source ranks private."
+}

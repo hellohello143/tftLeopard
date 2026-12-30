@@ -1,0 +1,50 @@
+{
+  "scope": "Original Python, tests and aggregate counts only. No source media, private manifests, per-source row labels, image crops, or weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "18e71db54dcc4a5930c3f80fb934abb419227ebf959c1465ed871f1af6f33060",
+      "bytes": 2973
+    },
+    {
+      "path": "damage.py",
+      "sha256": "61f923dabd76d3218c19753aac4ada4ee0eca75983c44947f2f383fb6cb79b13",
+      "bytes": 2824
+    },
+    {
+      "path": "tooltips.py",
+      "sha256": "e8cec2987e939074643f3343132e36ec0513d5a325be7a19d444d339ca1198b5",
+      "bytes": 3906
+    },
+    {
+      "path": "evidence.py",
+      "sha256": "50b6ee72cb5fa0efa0ad4cae97ceb7be062a6f3294fad8aa64ef9ddc5db8d055",
+      "bytes": 1676
+    },
+    {
+      "path": "extra_score.py",
+      "sha256": "afc22b64ded476890427aee19a342c829ccb9b02e7b8fd472a3870e657b9d7a0",
+      "bytes": 6737
+    },
+    {
+      "path": "item_score.py",
+      "sha256": "36076c121aa7e571cb4cb939655c73981bb3f787452960d1e35b251043bbe48d",
+      "bytes": 5334
+    },
+    {
+      "path": "test_evidence.py",
+      "sha256": "08ee5e2f14f592a01565c97e585637407a964a7b668280903e8cfa5ecc69cf25",
+      "bytes": 1031
+    },
+    {
+      "path": "public/extra3.json",
+      "sha256": "b8fd97820c92025a3843dabcbd1d361d7b3253e2d5be1215ff010e63058fdd7b",
+      "bytes": 2064
+    },
+    {
+      "path": "public/item3.json",
+      "sha256": "969b2042bb5a9a0169209a3be531acc1a6905d909e5f5537635430dc4c4a1631",
+      "bytes": 1952
+    }
+  ]
+}

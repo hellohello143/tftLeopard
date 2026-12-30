@@ -1,0 +1,73 @@
+{
+  "scope": "Three newly acquired source previews. Damage row outer geometry IoU>=.5 against both raters, numeric/name text conditional on matched region; portrait class never inferred. Trait semantic text must contain exact numbers and named concept. Rank-shape testing uses supplied reviewed regions only; no star count/owner inferred. Geometry wall-clock decode includes all scene negatives. No private reference rows.",
+  "results": {
+    "damage": {
+      "refs": 5,
+      "proposals": 5,
+      "by_reviewer": {
+        "root": {
+          "matches": 0,
+          "value_region_contains80": 0,
+          "portrait_region_contains80": 0
+        },
+        "luna": {
+          "matches": 5,
+          "value_region_contains80": 4,
+          "portrait_region_contains80": 0,
+          "number_attempted": 5,
+          "number_exact": 5
+        }
+      },
+      "number_exact": 0,
+      "number_wrong_candidate": 0,
+      "number_withheld": 0,
+      "number_attempted": 0
+    },
+    "trait_tooltip": {
+      "refs": 1,
+      "proposals": 1,
+      "by_reviewer": {
+        "root": {
+          "matched": true,
+          "iou": 0.84,
+          "title_contains80": false
+        },
+        "luna": {
+          "matched": true,
+          "iou": 0.812,
+          "title_contains80": true,
+          "icon_contains80": true
+        }
+      },
+      "title_exact": 0,
+      "title_wrong_candidate": 0,
+      "title_abstained": 1,
+      "body_line_candidate_count": 13,
+      "body_line_transcribed_candidates": 5,
+      "threshold_pairs_exact_text": 0,
+      "stat_percent_fields_exact_text": 1,
+      "canonical_state": null
+    },
+    "marker_appearance": {
+      "reviewed_angular_regions": 4,
+      "star_shape_candidates_in_reviewed_regions": 0,
+      "regions_with_star_shape_candidate": 0,
+      "numeric_star_ground_truth": null,
+      "numeric_star_predictions": null
+    }
+  },
+  "non_damage_control_proposals": [
+    0,
+    0
+  ],
+  "decode_geometry_timings": {
+    "damage": [
+      15.2,
+      19.5
+    ],
+    "panel": [
+      46.1,
+      57.8
+    ]
+  }
+}

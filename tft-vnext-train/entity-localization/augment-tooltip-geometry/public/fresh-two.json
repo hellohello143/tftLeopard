@@ -1,0 +1,99 @@
+{
+  "scope": "Two genuinely new 1280x720 direct VOD previews, two creators, two independent reviewers agree text, retain both outer/icon/title geometry. Evaluation of all frozen arms without adjusting thresholds. Matching outer boxes IoU>=.50; icon and title opportunities require >=80% independent reference pixel containment. OCR fields conditional on matched outer and proposed row, result untrusted candidates not states. Geometry CPU timing includes decoded file, no OCR/init; tiny n2 not general accuracy. No raw media or per-image references.",
+  "results": {
+    "connected": {
+      "card_refs": 3,
+      "predicted_card_count": 0,
+      "wrong_scene_card_count": 0,
+      "metrics_by_reviewer": {
+        "root": {
+          "matches": 0,
+          "icon_contains80": 0,
+          "title_contains80": 0,
+          "mean_iou": null
+        },
+        "luna": {
+          "matches": 0,
+          "icon_contains80": 0,
+          "title_contains80": 0,
+          "mean_iou": null
+        }
+      },
+      "ocr_reviewed_fields": 0,
+      "ocr_exact": 0,
+      "ocr_abstained": 0,
+      "ocr_wrong_candidate": 0,
+      "geometry_ms_p50_p95": [
+        33.27,
+        43.81
+      ],
+      "single_name_ms_p50_p95": null
+    },
+    "symmetric": {
+      "card_refs": 3,
+      "predicted_card_count": 3,
+      "wrong_scene_card_count": 0,
+      "metrics_by_reviewer": {
+        "root": {
+          "matches": 3,
+          "icon_contains80": 3,
+          "title_contains80": 3,
+          "mean_iou": 0.877
+        },
+        "luna": {
+          "matches": 3,
+          "icon_contains80": 3,
+          "title_contains80": 3,
+          "mean_iou": 0.876
+        }
+      },
+      "ocr_reviewed_fields": 3,
+      "ocr_exact": 1,
+      "ocr_abstained": 2,
+      "ocr_wrong_candidate": 0,
+      "geometry_ms_p50_p95": [
+        39.38,
+        53.06
+      ],
+      "single_name_ms_p50_p95": [
+        19.71,
+        24.06
+      ]
+    },
+    "dark_overlay": {
+      "panel_refs": 2,
+      "choice_scene_overlay_candidates": 5,
+      "hover_scene_overlay_candidates": 5,
+      "metrics_by_reviewer": {
+        "root": {
+          "matches": 2,
+          "list_outer_matched": true,
+          "hover_outer_matched": true,
+          "list_row_opportunities": 3,
+          "list_icon_contains80": 3,
+          "list_title_contains80": 3,
+          "hover_icon_contains80": 0,
+          "hover_title_contains80": 0
+        },
+        "luna": {
+          "matches": 2,
+          "list_outer_matched": true,
+          "hover_outer_matched": true,
+          "list_row_opportunities": 3,
+          "list_icon_contains80": 3,
+          "list_title_contains80": 3,
+          "hover_icon_contains80": 0,
+          "hover_title_contains80": 0
+        }
+      },
+      "ocr_reviewed_fields": 5,
+      "ocr_exact": 2,
+      "ocr_abstained": 1,
+      "ocr_wrong_candidate": 2,
+      "geometry_ms_p50_p95": [
+        87.48,
+        105.82
+      ]
+    }
+  }
+}

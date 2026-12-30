@@ -1,0 +1,13 @@
+{
+  "scope": "Retrospective geometry-only old wave4, all nine frames, not held-out or representative. Source scene categories confirmed visually before these calls. All broad dark-text overlays remain untyped candidates, not item or augment truth.",
+  "frames": 9,
+  "source_groups": 3,
+  "choice_positive": 4,
+  "choice_triplets_detected": 1,
+  "nonchoice_negative": 5,
+  "false_choice_triplets": 0,
+  "overlay_untyped_count_total": 13,
+  "timed_calls": 18,
+  "geometry_decode_p50_ms": 76.8,
+  "geometry_decode_p95_ms": 97.0
+}

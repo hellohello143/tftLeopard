@@ -1,0 +1,92 @@
+{
+  "scope": "Separate synthetic-only 3\u20139px digit/partial fragments; distinct RNG and held-out font styles, some negative fragment shapes inherently ambiguous. Not real stage or full-frame accuracy.",
+  "train_rows": 18000,
+  "cal_rows": 3000,
+  "novel_rows": 3000,
+  "weight_sha256": "6b9edee80432a8d37f0c3bef2de15b0bcd27336bdea263ea0fa91a69321e2c62",
+  "training_seconds": 3.3097087559999636,
+  "calibration": {
+    "0.75": {
+      "readable": 2500,
+      "correct": 2324,
+      "wrong": 17,
+      "withheld": 159,
+      "negative": 500,
+      "negative_false": 32
+    },
+    "0.85": {
+      "readable": 2500,
+      "correct": 2262,
+      "wrong": 10,
+      "withheld": 228,
+      "negative": 500,
+      "negative_false": 29
+    },
+    "0.9": {
+      "readable": 2500,
+      "correct": 2204,
+      "wrong": 8,
+      "withheld": 288,
+      "negative": 500,
+      "negative_false": 23
+    },
+    "0.95": {
+      "readable": 2500,
+      "correct": 2088,
+      "wrong": 4,
+      "withheld": 408,
+      "negative": 500,
+      "negative_false": 16
+    },
+    "0.98": {
+      "readable": 2500,
+      "correct": 1897,
+      "wrong": 2,
+      "withheld": 601,
+      "negative": 500,
+      "negative_false": 9
+    }
+  },
+  "novel_font": {
+    "0.75": {
+      "readable": 2500,
+      "correct": 2098,
+      "wrong": 37,
+      "withheld": 365,
+      "negative": 500,
+      "negative_false": 34
+    },
+    "0.85": {
+      "readable": 2500,
+      "correct": 1985,
+      "wrong": 17,
+      "withheld": 498,
+      "negative": 500,
+      "negative_false": 25
+    },
+    "0.9": {
+      "readable": 2500,
+      "correct": 1888,
+      "wrong": 12,
+      "withheld": 600,
+      "negative": 500,
+      "negative_false": 21
+    },
+    "0.95": {
+      "readable": 2500,
+      "correct": 1717,
+      "wrong": 3,
+      "withheld": 780,
+      "negative": 500,
+      "negative_false": 17
+    },
+    "0.98": {
+      "readable": 2500,
+      "correct": 1458,
+      "wrong": 1,
+      "withheld": 1041,
+      "negative": 500,
+      "negative_false": 13
+    }
+  }
+}

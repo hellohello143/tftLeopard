@@ -1,0 +1,9 @@
+SELECTION-RING-REPORT.md
+SELECTION-RING-FREEZE.json
+selection_ring_candidate.py
+test_selection_ring_candidate.py
+vector_ring_candidate.py
+test_vector_ring_candidate.py
+evaluate_selection_ring.py
+evaluate_janelle_ring_context.py
+PUBLIC-JANELLE-RING-CONTEXT-AGGREGATE.json

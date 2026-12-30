@@ -1,0 +1,27 @@
+{
+  "scope": "Resumed acquisition cumulative update. 2026 December source-session static previews; exact bytes/dimensions SHA verified, no native game capture assertion. New scenes distinct from prior source grouping and resolution-pair variants. Not the gated 1000 screenshot benchmark; no external source images, URLs, individual row labels or rights inference in public aggregate.",
+  "prior_distinct_scenes": 45,
+  "newly_saved_additional_distinct_scenes": 9,
+  "additional_same_scene_resolution_upgrades": 7,
+  "distinct_scenes_total": 54,
+  "saved_file_variants_total": 61,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 18,
+    "640x360": 36
+  },
+  "higher_resolution_same_scene_upgrades": {
+    "1280x720": 7
+  },
+  "total_bytes_all_saved_variants": 7894247,
+  "high_res_additional_evidence_review": {
+    "augment_choice_printed_titles_agreed": 3,
+    "chosen_augment_list_printed_titles_agreed": 3,
+    "hovered_augment_title_agreed": 1,
+    "damage_numeric_rows_agreed": 5,
+    "trait_tooltip_name_and_thresholds_stat_reviewed": 1,
+    "additional_phoenixaa_item_tooltip_sources_same_creator": 2,
+    "additional_phoenixaa_selected_unit_panel_reviewed": 1,
+    "French_item_tooltip_source_unreviewed": 1
+  },
+  "note": "Three named-body examples and four ordinary shop scenes stored at two resolutions; no claim that higher resolution variants are separate sources or newly captured frame timestamps. Same-source pairs used only for resolution comparison. Human reviews here are manual agent reviews, not independent ground truth from engine."
+}

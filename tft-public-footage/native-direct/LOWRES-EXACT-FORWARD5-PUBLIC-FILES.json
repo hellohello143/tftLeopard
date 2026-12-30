@@ -1,0 +1,20 @@
+{
+  "scope": "Additional original forward evaluator, docs and aggregate only. Requires previous lowres source releases; no private sources or weights.",
+  "files": [
+    {
+      "path": "LOWRES-EXACT-FORWARD5.md",
+      "bytes": 2139,
+      "sha256": "a454492d12200fccbbc19b931d8e373aa7c5c5d162019a4cafc2960e0ccfd915"
+    },
+    {
+      "path": "replay_lowres_exact_forward5.py",
+      "bytes": 5813,
+      "sha256": "08a8ba660f0921036cb52a0d52947ee3eddf3b2d9a24638322391795b4abf81a"
+    },
+    {
+      "path": "lowres-v32-forward5-aggregate.json",
+      "bytes": 3839,
+      "sha256": "f25af51f171d67a7a7d725fe154b104a9ca877d5207241e3b54d5cbedcc03d18"
+    }
+  ]
+}

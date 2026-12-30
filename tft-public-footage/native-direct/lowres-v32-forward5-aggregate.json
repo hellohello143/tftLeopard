@@ -1,0 +1,126 @@
+{
+  "scope": "Five prospectively frozen actual 640x360 static previews, five VOD source groups and two creators (possible overlap), consensus from two independent manual agent source reviews prior to inference. 14 readable scored fields; one chat-obscured level is unreadable and explicitly unscored, not hidden. First drag/sell panel separately identified; numeric HUD still manually visible. No previous 13/8 sources reopened, no retuning. Repeated paired decoded full-frame timing, 10 calls/source/arm, no disk decode. Exact compare covers panel lists, geometry candidate dicts and full output/attempts excluding time and profile ID.",
+  "consensus_sha256": "10baa43ba1979d2f7ad72e55348a07c20a016cd42611190709170fc9ef314975",
+  "code_pins": {
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "lowres_source_predictor.py": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+    "lowres_source_v3.py": "45ec51262287ef4c0649637983837b9ea981d8e8955ab472e96d9ad772c8b0c5",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "ae7e261dbb915e878056a6bccfaa4ed33c48af206e12b47c7844763b2900ec82",
+  "source_count": 5,
+  "creator_count": 2,
+  "creator_sizes": {
+    "creator_2": 3,
+    "creator_1": 2
+  },
+  "reference_status_counts": {
+    "visible": 14,
+    "unreadable_overlay": 1
+  },
+  "parity": {
+    "panel_candidate_lists_exact": 10,
+    "proposal_lists_exact": 15,
+    "full_frame_outputs_exact": 5,
+    "field_outputs_exact": 15
+  },
+  "models": {
+    "v31": {
+      "counts": {
+        "correct": 9,
+        "abstain": 5,
+        "unreadable_withheld_unscored": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1,
+          "abstain": 4
+        },
+        "lobby.level": {
+          "correct": 4,
+          "unreadable_withheld_unscored": 1
+        },
+        "economy.gold": {
+          "correct": 4,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 7,
+          "abstain": 2
+        },
+        "creator_1": {
+          "abstain": 3,
+          "unreadable_withheld_unscored": 1,
+          "correct": 2
+        }
+      },
+      "by_scene": {
+        "drag_sell_panel": {
+          "correct": 3
+        },
+        "other_four": {
+          "abstain": 5,
+          "correct": 6,
+          "unreadable_withheld_unscored": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 110.936,
+        "p95_nearest_rank": 180.192
+      }
+    },
+    "v32_exact": {
+      "counts": {
+        "correct": 9,
+        "abstain": 5,
+        "unreadable_withheld_unscored": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1,
+          "abstain": 4
+        },
+        "lobby.level": {
+          "correct": 4,
+          "unreadable_withheld_unscored": 1
+        },
+        "economy.gold": {
+          "correct": 4,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 7,
+          "abstain": 2
+        },
+        "creator_1": {
+          "abstain": 3,
+          "unreadable_withheld_unscored": 1,
+          "correct": 2
+        }
+      },
+      "by_scene": {
+        "drag_sell_panel": {
+          "correct": 3
+        },
+        "other_four": {
+          "abstain": 5,
+          "correct": 6,
+          "unreadable_withheld_unscored": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 82.928,
+        "p95_nearest_rank": 160.925
+      }
+    }
+  },
+  "accuracy_gate": false
+}

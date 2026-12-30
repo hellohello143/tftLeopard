@@ -1,0 +1,65 @@
+{
+  "scope": "Original code, generated tests and aggregate metrics only. No original screenshots, source identifiers, title/reference rows or weights. Private freeze files and consensus omitted; no benchmark input bundled.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4673b63caff158c56624517b7036055dacc935966748b361e0e08ad617af093f",
+      "bytes": 2906
+    },
+    {
+      "path": "choices.py",
+      "sha256": "33d53224615bb38e1c4848255d545e4d1cba254051619b6cac2b030987269332",
+      "bytes": 2408
+    },
+    {
+      "path": "choices_v2.py",
+      "sha256": "79c81dca19e9b30d404935eac30b75c22516e580fcaf9a4b287c952c11afadcf",
+      "bytes": 2275
+    },
+    {
+      "path": "hover.py",
+      "sha256": "4e0cb40828b5fb2e7a955ed7ad872fba13baf387d5c4a3eb1f7e3d0b459e6767",
+      "bytes": 2788
+    },
+    {
+      "path": "evidence.py",
+      "sha256": "3e080093168e445b999563fd8c4ba596f70d1e8a3587ae51890d2bd903eefd5d",
+      "bytes": 3426
+    },
+    {
+      "path": "stars.py",
+      "sha256": "5bd5d38d58752d536e4930a50de72db670ba263d1126897375e1e5673fba028e",
+      "bytes": 1606
+    },
+    {
+      "path": "score.py",
+      "sha256": "8f9cd9560999eb700d9c18b5c3502fc824bddc62c7a855656abc998c1e6a32cc",
+      "bytes": 4432
+    },
+    {
+      "path": "forward.py",
+      "sha256": "35d7ed6baee2bd08a21f092da548c4eed76b90792a5b32e2adc388da5e0386b3",
+      "bytes": 6041
+    },
+    {
+      "path": "test_geometry.py",
+      "sha256": "028ffe28ee9cd7e782e889b9220b1d0dfb5fc1c876cd009fea135b02ea57729d",
+      "bytes": 1313
+    },
+    {
+      "path": "test_score.py",
+      "sha256": "eb85e1d4fc5e35c63e389d4ab660d842ef895b332aa2531b4ba6a7e18b6df993",
+      "bytes": 389
+    },
+    {
+      "path": "public/fresh-two.json",
+      "sha256": "e63119b3dd54057540cacc0dcf463a78fc175f21201e1ec1488c44bbe8c9eb70",
+      "bytes": 2933
+    },
+    {
+      "path": "public/wave4.json",
+      "sha256": "8338ec8fa5003bc950b39f0b9bc58a54bbf29a49bafc50daff91d666ca640364",
+      "bytes": 527
+    }
+  ]
+}

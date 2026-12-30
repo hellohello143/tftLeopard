@@ -1,0 +1,23 @@
+{
+  "source_stills": 2,
+  "conservative_source_groups": 1,
+  "native_size": [
+    640,
+    360
+  ],
+  "all_competitors": 27,
+  "uncertain_or_avatar_competitors": 4,
+  "explicit_observed_contacts": 6,
+  "unambiguous_overlap_context_targets": 2,
+  "spatial_shortlists": 2,
+  "contextual_target_agreements": 0,
+  "contextual_target_disagreements": 2,
+  "unknown_output_frames": 0,
+  "targets_top1_shape_rank": 1,
+  "targets_top3_shape_rank": 1,
+  "warm_frame_all_competitors_p95_ms": 237.6628277,
+  "panel_manifest_sha256": "546edfc4ad18e86f336053939c1f982bb32a3ba2e4018b44acd4d1216dd7ef3c",
+  "competitor_manifest_sha256": "a77611fbdd7418674e8dbe8bde48a8fa5dfec792fa21972be9f3807b71d8b658",
+  "trusted_identity_assignments": 0,
+  "scope": "Separate reviewer supplied all plausible native boxes/contact estimates plus ambiguous/avatar distractors without knowing panel-selected targets. Position review partial/nonexhaustive, most contacts estimated; panel-body linkage corroborated post-disclosure, not blind verified direct selection truth. Unique IoU overlap maps contextual expected target prior to inference; actual cue rank is conditional on given proposals. No patch, ownership, selection association, timing or canonical identity established. No per-source rows exported."
+}

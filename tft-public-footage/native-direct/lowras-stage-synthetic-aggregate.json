@@ -1,0 +1,109 @@
+{
+  "scope": "Synthetic generated fonts only; independent RNG and separate held-out font families and more compression/blur. No real screenshots in training, validation or synthetic holdout. Negative controls are generated and may be visually ambiguous at native 5-9px.",
+  "training_rows": 18000,
+  "calibration_rows": 3000,
+  "novel_font_rows": 3000,
+  "font_families": {
+    "train": [
+      "dejavu/DejaVuSans.ttf",
+      "dejavu/DejaVuSans-Bold.ttf",
+      "liberation/LiberationSans-Regular.ttf",
+      "liberation/LiberationSans-Bold.ttf",
+      "artifacts/carlito/Carlito_400Regular.ttf",
+      "artifacts/carlito/Carlito_700Bold.ttf",
+      "artifacts/barlow-condensed/BarlowCondensed_400Regular.ttf",
+      "artifacts/dm-sans/DMSans_400Regular.ttf"
+    ],
+    "novel": [
+      "artifacts/dm-sans/DMSans_700Bold.ttf",
+      "artifacts/barlow-condensed/BarlowCondensed_700Bold.ttf",
+      "artifacts/bebas-neue/BebasNeue_400Regular.ttf"
+    ]
+  },
+  "training_seconds": 6.4486094449998745,
+  "weight_sha256": "ab3db008686d300f4b378cb86188f0258655ed85bde4369e479623c827d8a47c",
+  "calibration": {
+    "0.75": {
+      "readable": 2400,
+      "correct": 1719,
+      "wrong": 102,
+      "withheld": 579,
+      "negative": 600,
+      "negative_false": 9
+    },
+    "0.85": {
+      "readable": 2400,
+      "correct": 1569,
+      "wrong": 55,
+      "withheld": 776,
+      "negative": 600,
+      "negative_false": 7
+    },
+    "0.9": {
+      "readable": 2400,
+      "correct": 1445,
+      "wrong": 37,
+      "withheld": 918,
+      "negative": 600,
+      "negative_false": 4
+    },
+    "0.95": {
+      "readable": 2400,
+      "correct": 1230,
+      "wrong": 20,
+      "withheld": 1150,
+      "negative": 600,
+      "negative_false": 4
+    },
+    "0.98": {
+      "readable": 2400,
+      "correct": 932,
+      "wrong": 7,
+      "withheld": 1461,
+      "negative": 600,
+      "negative_false": 4
+    }
+  },
+  "novel_font": {
+    "0.75": {
+      "readable": 2400,
+      "correct": 1158,
+      "wrong": 220,
+      "withheld": 1022,
+      "negative": 600,
+      "negative_false": 14
+    },
+    "0.85": {
+      "readable": 2400,
+      "correct": 972,
+      "wrong": 124,
+      "withheld": 1304,
+      "negative": 600,
+      "negative_false": 9
+    },
+    "0.9": {
+      "readable": 2400,
+      "correct": 840,
+      "wrong": 79,
+      "withheld": 1481,
+      "negative": 600,
+      "negative_false": 6
+    },
+    "0.95": {
+      "readable": 2400,
+      "correct": 629,
+      "wrong": 33,
+      "withheld": 1738,
+      "negative": 600,
+      "negative_false": 5
+    },
+    "0.98": {
+      "readable": 2400,
+      "correct": 383,
+      "wrong": 16,
+      "withheld": 2001,
+      "negative": 600,
+      "negative_false": 4
+    }
+  }
+}
