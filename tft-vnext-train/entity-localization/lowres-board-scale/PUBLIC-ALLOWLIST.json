@@ -1,0 +1,30 @@
+{
+  "scope": "Original sources and aggregate results only. No media, reference rows, weights or bins.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "dfe1bb43533b7de49dcb4925db2e2da08c34ea54bfb9cb43517a88f939687650",
+      "bytes": 1087
+    },
+    {
+      "path": "small_frame.py",
+      "sha256": "e0f752306b338612890e6446c064b04a3d365d709e54872673bbb570dfe0be83",
+      "bytes": 541
+    },
+    {
+      "path": "test_small.py",
+      "sha256": "b4b7a69f379679a4ecb76fa840bf69b990787f4d1f979298bb46fef514322a98",
+      "bytes": 765
+    },
+    {
+      "path": "evaluate_lowres.py",
+      "sha256": "bc316a8059d642f819506d688964d861b1da200671c3dac6d5dc119c5e9285dc",
+      "bytes": 3038
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "0d63ab17e517dee17f088c69e5263fb673024aea982daf4a740adb0664134c68",
+      "bytes": 1597
+    }
+  ]
+}

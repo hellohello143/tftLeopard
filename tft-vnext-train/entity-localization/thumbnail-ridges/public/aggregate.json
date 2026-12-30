@@ -1,0 +1,110 @@
+{
+  "scope": "One-to-one body localization, IoU >=.5, partial selected references. Source phase supplied: no processing for hand-reviewed carousel control; timing excludes that control. Fresh groups refer to distinct videos, not distinct creators relative to previous cohorts. Prior and new complete still decode and detector timed with direct reduced resolution. Captures 640x360, no exact identities/equips/occupancy; data not a representative population.",
+  "results": {
+    "fresh_4_vods_3_boards_1_carousel": {
+      "original": {
+        "frames": 4,
+        "boards": 3,
+        "refs": 25,
+        "props": 15,
+        "tp": 2,
+        "missed": 23,
+        "unmatched_to_review": 13,
+        "p50_ms": 15.5,
+        "p95_ms": 29.4
+      },
+      "native_ridges_8": {
+        "frames": 4,
+        "boards": 3,
+        "refs": 25,
+        "props": 24,
+        "tp": 7,
+        "missed": 18,
+        "unmatched_to_review": 17,
+        "p50_ms": 44.6,
+        "p95_ms": 73.7
+      },
+      "native_ridges_16": {
+        "frames": 4,
+        "boards": 3,
+        "refs": 25,
+        "props": 48,
+        "tp": 9,
+        "missed": 16,
+        "unmatched_to_review": 39,
+        "p50_ms": 44.6,
+        "p95_ms": 81.9
+      }
+    },
+    "prior_3_vods": {
+      "original": {
+        "frames": 3,
+        "boards": 3,
+        "refs": 28,
+        "props": 18,
+        "tp": 2,
+        "missed": 26,
+        "unmatched_to_review": 16,
+        "p50_ms": 17.6,
+        "p95_ms": 19.3
+      },
+      "native_ridges_8": {
+        "frames": 3,
+        "boards": 3,
+        "refs": 28,
+        "props": 24,
+        "tp": 12,
+        "missed": 16,
+        "unmatched_to_review": 12,
+        "p50_ms": 27.1,
+        "p95_ms": 31.3
+      },
+      "native_ridges_16": {
+        "frames": 3,
+        "boards": 3,
+        "refs": 28,
+        "props": 48,
+        "tp": 17,
+        "missed": 11,
+        "unmatched_to_review": 31,
+        "p50_ms": 29.3,
+        "p95_ms": 31.5
+      }
+    },
+    "prior_4_vods": {
+      "original": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 17,
+        "props": 9,
+        "tp": 0,
+        "missed": 17,
+        "unmatched_to_review": 9,
+        "p50_ms": 15.1,
+        "p95_ms": 37.7
+      },
+      "native_ridges_8": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 17,
+        "props": 32,
+        "tp": 7,
+        "missed": 10,
+        "unmatched_to_review": 25,
+        "p50_ms": 28.6,
+        "p95_ms": 53.9
+      },
+      "native_ridges_16": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 17,
+        "props": 64,
+        "tp": 7,
+        "missed": 10,
+        "unmatched_to_review": 57,
+        "p50_ms": 31.9,
+        "p95_ms": 37.8
+      }
+    }
+  }
+}

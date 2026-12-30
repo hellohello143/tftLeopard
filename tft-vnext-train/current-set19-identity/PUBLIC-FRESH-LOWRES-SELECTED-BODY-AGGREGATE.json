@@ -1,0 +1,22 @@
+{
+  "source_groups": 1,
+  "native_source_size": [
+    640,
+    360
+  ],
+  "native_crop_size": [
+    20,
+    29
+  ],
+  "label": "Qiyana",
+  "rank": 3,
+  "classes": 94,
+  "top1": 0,
+  "top3": 1,
+  "top10": 1,
+  "checkpoint_sha256": "6dd30a78920b6a7011c502eb3adb2febcb4932bb446f5ddb75842540899a26f5",
+  "review_manifest_sha256": "8b2ec3136e38c96aaf49443617f2242713014445106eb9874489c7062e9e09b3",
+  "crop_inference_ms": 99.097154,
+  "trusted_identity_assignments": 0,
+  "scope": "Two pre-prediction independent source reviewers agree printed Qiyana and unique visible selection ring/cursor-linked body. Exact patch capture unverified. One native low-res crop, no model tuning. Frozen existing square preprocessing resizes only crop for inference; no full-frame resizing. This is a single selected-body diagnostic, not full board detection or competitive match accuracy."
+}

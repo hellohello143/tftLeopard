@@ -1,0 +1,626 @@
+{
+  "counts": {
+    "live_dev/downsampled/bilinear": {
+      "abstain": 7,
+      "hidden_withheld": 14,
+      "correct": 5,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bilinear/phase.round_raw": {
+      "abstain": 5,
+      "correct": 3,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bilinear/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/bilinear/economy.gold": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/downsampled/nearest": {
+      "abstain": 8,
+      "hidden_withheld": 14,
+      "correct": 4,
+      "excluded": 1
+    },
+    "live_dev/downsampled/nearest/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/downsampled/nearest/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/downsampled/nearest/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/downsampled/bicubic": {
+      "abstain": 8,
+      "hidden_withheld": 14,
+      "correct": 4,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bicubic/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bicubic/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/bicubic/economy.gold": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/downsampled/lanczos": {
+      "abstain": 9,
+      "hidden_withheld": 14,
+      "correct": 3,
+      "excluded": 1
+    },
+    "live_dev/downsampled/lanczos/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/downsampled/lanczos/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/lanczos/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/downsampled/nearest+bicubic": {
+      "abstain": 9,
+      "hidden_withheld": 14,
+      "correct": 3,
+      "excluded": 1
+    },
+    "live_dev/downsampled/nearest+bicubic/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/downsampled/nearest+bicubic/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/nearest+bicubic/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/downsampled/bilinear+bicubic": {
+      "abstain": 8,
+      "hidden_withheld": 14,
+      "correct": 4,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bilinear+bicubic/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bilinear+bicubic/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/bilinear+bicubic/economy.gold": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/downsampled/bicubic+lanczos": {
+      "abstain": 9,
+      "hidden_withheld": 14,
+      "correct": 3,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bicubic+lanczos/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/downsampled/bicubic+lanczos/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/bicubic+lanczos/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/jpeg73/bilinear": {
+      "abstain": 9,
+      "hidden_withheld": 14,
+      "correct": 3,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bilinear/phase.round_raw": {
+      "abstain": 5,
+      "correct": 3,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bilinear/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bilinear/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/nearest": {
+      "abstain": 10,
+      "hidden_withheld": 14,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/nearest/phase.round_raw": {
+      "abstain": 7,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/nearest/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/jpeg73/nearest/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bicubic": {
+      "abstain": 10,
+      "hidden_withheld": 14,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bicubic/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bicubic/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bicubic/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/lanczos": {
+      "abstain": 11,
+      "hidden_withheld": 14,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/lanczos/phase.round_raw": {
+      "abstain": 7,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/lanczos/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/lanczos/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/nearest+bicubic": {
+      "abstain": 11,
+      "hidden_withheld": 14,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/nearest+bicubic/phase.round_raw": {
+      "abstain": 7,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/nearest+bicubic/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/nearest+bicubic/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bilinear+bicubic": {
+      "abstain": 10,
+      "hidden_withheld": 14,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bilinear+bicubic/phase.round_raw": {
+      "abstain": 6,
+      "correct": 2,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bilinear+bicubic/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bilinear+bicubic/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bicubic+lanczos": {
+      "abstain": 11,
+      "hidden_withheld": 14,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bicubic+lanczos/phase.round_raw": {
+      "abstain": 7,
+      "correct": 1,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/bicubic+lanczos/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/bicubic+lanczos/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "staged/downsampled/bilinear": {
+      "hidden_withheld": 30,
+      "abstain": 6,
+      "correct": 12
+    },
+    "staged/downsampled/bilinear/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/bilinear/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/downsampled/bilinear/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/nearest": {
+      "hidden_withheld": 30,
+      "abstain": 5,
+      "correct": 13
+    },
+    "staged/downsampled/nearest/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/nearest/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/nearest/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/bicubic": {
+      "hidden_withheld": 30,
+      "abstain": 5,
+      "correct": 13
+    },
+    "staged/downsampled/bicubic/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/bicubic/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/bicubic/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/lanczos": {
+      "hidden_withheld": 30,
+      "abstain": 6,
+      "correct": 12
+    },
+    "staged/downsampled/lanczos/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/lanczos/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/downsampled/lanczos/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/nearest+bicubic": {
+      "hidden_withheld": 30,
+      "abstain": 5,
+      "correct": 13
+    },
+    "staged/downsampled/nearest+bicubic/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/nearest+bicubic/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/nearest+bicubic/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/bilinear+bicubic": {
+      "hidden_withheld": 30,
+      "abstain": 6,
+      "correct": 12
+    },
+    "staged/downsampled/bilinear+bicubic/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/bilinear+bicubic/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/downsampled/bilinear+bicubic/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/downsampled/bicubic+lanczos": {
+      "hidden_withheld": 30,
+      "abstain": 6,
+      "correct": 12
+    },
+    "staged/downsampled/bicubic+lanczos/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/downsampled/bicubic+lanczos/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/downsampled/bicubic+lanczos/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/jpeg73/bilinear": {
+      "hidden_withheld": 30,
+      "abstain": 11,
+      "correct": 7
+    },
+    "staged/jpeg73/bilinear/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/bilinear/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/bilinear/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/nearest": {
+      "hidden_withheld": 30,
+      "abstain": 11,
+      "correct": 7
+    },
+    "staged/jpeg73/nearest/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/nearest/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/nearest/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/bicubic": {
+      "hidden_withheld": 30,
+      "abstain": 11,
+      "correct": 7
+    },
+    "staged/jpeg73/bicubic/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/bicubic/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/bicubic/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/lanczos": {
+      "hidden_withheld": 30,
+      "abstain": 12,
+      "correct": 6
+    },
+    "staged/jpeg73/lanczos/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 6
+    },
+    "staged/jpeg73/lanczos/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/lanczos/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/nearest+bicubic": {
+      "hidden_withheld": 30,
+      "abstain": 11,
+      "correct": 7
+    },
+    "staged/jpeg73/nearest+bicubic/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/nearest+bicubic/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/nearest+bicubic/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/bilinear+bicubic": {
+      "hidden_withheld": 30,
+      "abstain": 11,
+      "correct": 7
+    },
+    "staged/jpeg73/bilinear+bicubic/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/bilinear+bicubic/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/bilinear+bicubic/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/bicubic+lanczos": {
+      "hidden_withheld": 30,
+      "abstain": 12,
+      "correct": 6
+    },
+    "staged/jpeg73/bicubic+lanczos/phase.round_raw": {
+      "hidden_withheld": 10,
+      "abstain": 6
+    },
+    "staged/jpeg73/bicubic+lanczos/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/bicubic+lanczos/economy.gold": {
+      "hidden_withheld": 10,
+      "abstain": 5,
+      "correct": 1
+    }
+  },
+  "full_frame_timing_ms": {
+    "live_dev/downsampled/bilinear": {
+      "n": 9,
+      "p50": 88.706,
+      "p95_nearest_rank": 277.195
+    },
+    "live_dev/downsampled/nearest": {
+      "n": 9,
+      "p50": 69.952,
+      "p95_nearest_rank": 183.124
+    },
+    "live_dev/downsampled/bicubic": {
+      "n": 9,
+      "p50": 136.942,
+      "p95_nearest_rank": 280.982
+    },
+    "live_dev/downsampled/lanczos": {
+      "n": 9,
+      "p50": 78.647,
+      "p95_nearest_rank": 208.045
+    },
+    "live_dev/jpeg73/bilinear": {
+      "n": 9,
+      "p50": 66.6,
+      "p95_nearest_rank": 318.349
+    },
+    "live_dev/jpeg73/nearest": {
+      "n": 9,
+      "p50": 52.465,
+      "p95_nearest_rank": 172.498
+    },
+    "live_dev/jpeg73/bicubic": {
+      "n": 9,
+      "p50": 84.675,
+      "p95_nearest_rank": 190.305
+    },
+    "live_dev/jpeg73/lanczos": {
+      "n": 9,
+      "p50": 130.934,
+      "p95_nearest_rank": 252.954
+    },
+    "staged/downsampled/bilinear": {
+      "n": 16,
+      "p50": 53.084,
+      "p95_nearest_rank": 164.318
+    },
+    "staged/downsampled/nearest": {
+      "n": 16,
+      "p50": 51.556,
+      "p95_nearest_rank": 165.489
+    },
+    "staged/downsampled/bicubic": {
+      "n": 16,
+      "p50": 81.98,
+      "p95_nearest_rank": 161.539
+    },
+    "staged/downsampled/lanczos": {
+      "n": 16,
+      "p50": 70.501,
+      "p95_nearest_rank": 242.403
+    },
+    "staged/jpeg73/bilinear": {
+      "n": 16,
+      "p50": 90.022,
+      "p95_nearest_rank": 177.675
+    },
+    "staged/jpeg73/nearest": {
+      "n": 16,
+      "p50": 40.685,
+      "p95_nearest_rank": 136.117
+    },
+    "staged/jpeg73/bicubic": {
+      "n": 16,
+      "p50": 70.155,
+      "p95_nearest_rank": 257.208
+    },
+    "staged/jpeg73/lanczos": {
+      "n": 16,
+      "p50": 82.123,
+      "p95_nearest_rank": 261.081
+    }
+  }
+}

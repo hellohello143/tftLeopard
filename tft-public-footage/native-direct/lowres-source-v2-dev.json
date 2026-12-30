@@ -1,0 +1,108 @@
+{
+  "scope": "Nine previously known current development and 16 known staged official frames downsampled to 640 using LANCZOS with additional correlated quality73 JPEG; not naturally received 640 images. Complete source-frame calls, excluding disk and decode. No fresh code/labels or source opened.",
+  "code_sha256": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+  "counts": {
+    "live_dev/downsampled": {
+      "correct": 6,
+      "hidden_withheld": 14,
+      "abstain": 6,
+      "excluded": 1
+    },
+    "live_dev/downsampled/phase.round_raw": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/downsampled/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/downsampled/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/jpeg73": {
+      "correct": 6,
+      "hidden_withheld": 14,
+      "abstain": 6,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/phase.round_raw": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/lobby.level": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/jpeg73/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "staged/downsampled": {
+      "hidden_withheld": 30,
+      "correct": 13,
+      "abstain": 5
+    },
+    "staged/downsampled/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/downsampled/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    },
+    "staged/downsampled/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    },
+    "staged/jpeg73": {
+      "hidden_withheld": 30,
+      "correct": 13,
+      "abstain": 5
+    },
+    "staged/jpeg73/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    },
+    "staged/jpeg73/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    }
+  },
+  "warm_full_frame_ms": {
+    "live_dev/downsampled": {
+      "n": 36,
+      "p50": 53.031,
+      "p95_nearest_rank": 335.408
+    },
+    "live_dev/jpeg73": {
+      "n": 36,
+      "p50": 46.752,
+      "p95_nearest_rank": 183.263
+    },
+    "staged/downsampled": {
+      "n": 64,
+      "p50": 64.699,
+      "p95_nearest_rank": 186.521
+    },
+    "staged/jpeg73": {
+      "n": 64,
+      "p50": 61.797,
+      "p95_nearest_rank": 140.536
+    }
+  }
+}

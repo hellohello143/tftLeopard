@@ -1,0 +1,53 @@
+{
+  "scope": "Frozen prior weights, fixed bilinear 2x below <=800x400 then restores original coordinates. Primary one-to-one IoU >=.5; loose IoU .3 secondary, not interchangeable. Selected visible partial references at 640x360 only; no identity/occupancy and no claims about other patches or whole-state speed. Four previously seen sources plus three other creator/VOD groups predeclared for confirmation. Decode and complete marker geometry timed on shared hardware.",
+  "sets": {
+    "next_3_creator_vods": {
+      "unchanged": {
+        "frames": 3,
+        "ref": 28,
+        "proposals": 18,
+        "match_IoU50": 2,
+        "diagnostic_match_IoU30": 4,
+        "missed_IoU50": 26,
+        "unmatched_IoU50": 16,
+        "p50_ms": 19.0,
+        "p95_ms": 32.8
+      },
+      "up2": {
+        "frames": 3,
+        "ref": 28,
+        "proposals": 10,
+        "match_IoU50": 1,
+        "diagnostic_match_IoU30": 3,
+        "missed_IoU50": 27,
+        "unmatched_IoU50": 9,
+        "p50_ms": 57.7,
+        "p95_ms": 87.4
+      }
+    },
+    "seen_4_creator_vods": {
+      "unchanged": {
+        "frames": 4,
+        "ref": 17,
+        "proposals": 9,
+        "match_IoU50": 0,
+        "diagnostic_match_IoU30": 1,
+        "missed_IoU50": 17,
+        "unmatched_IoU50": 9,
+        "p50_ms": 11.6,
+        "p95_ms": 17.6
+      },
+      "up2": {
+        "frames": 4,
+        "ref": 17,
+        "proposals": 10,
+        "match_IoU50": 2,
+        "diagnostic_match_IoU30": 2,
+        "missed_IoU50": 15,
+        "unmatched_IoU50": 8,
+        "p50_ms": 51.6,
+        "p95_ms": 88.1
+      }
+    }
+  }
+}

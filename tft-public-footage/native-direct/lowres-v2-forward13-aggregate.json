@@ -1,0 +1,266 @@
+{
+  "prediction_sha256": "3c251155ce05b048932fc8fdd12d9dfb19b3e7739bb0a8d0f73e3cb8ba943fe2",
+  "reviewer_sha256": [
+    "30a24ebccda4b6d5dc3778d5a49c132efab1c4673fd732247429083b60f7fcd7",
+    "004ea9166f3bc82a103301a8fce77988202d06ac0d3a0996090e3732cf8cd116"
+  ],
+  "reviewed": 39,
+  "agreed": 39,
+  "excluded": 0,
+  "models": {
+    "v37_bilinear_rescale": {
+      "model_sha256": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+      "counts": {
+        "correct": 12,
+        "abstain": 23,
+        "hidden_withheld": 4
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1,
+          "abstain": 12
+        },
+        "lobby.level": {
+          "abstain": 8,
+          "correct": 3,
+          "hidden_withheld": 2
+        },
+        "economy.gold": {
+          "correct": 8,
+          "abstain": 3,
+          "hidden_withheld": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_5": {
+          "abstain": 4,
+          "correct": 2
+        },
+        "creator_3": {
+          "abstain": 1,
+          "correct": 2
+        },
+        "creator_1": {
+          "abstain": 15,
+          "hidden_withheld": 2,
+          "correct": 4
+        },
+        "creator_4": {
+          "abstain": 2,
+          "correct": 2,
+          "hidden_withheld": 2
+        }
+      },
+      "by_creator_field": {
+        "creator_2": {
+          "phase.round_raw": {
+            "correct": 1
+          },
+          "lobby.level": {
+            "abstain": 1
+          },
+          "economy.gold": {
+            "correct": 1
+          }
+        },
+        "creator_5": {
+          "phase.round_raw": {
+            "abstain": 2
+          },
+          "lobby.level": {
+            "correct": 1,
+            "abstain": 1
+          },
+          "economy.gold": {
+            "abstain": 1,
+            "correct": 1
+          }
+        },
+        "creator_3": {
+          "phase.round_raw": {
+            "abstain": 1
+          },
+          "lobby.level": {
+            "correct": 1
+          },
+          "economy.gold": {
+            "correct": 1
+          }
+        },
+        "creator_1": {
+          "phase.round_raw": {
+            "abstain": 7
+          },
+          "lobby.level": {
+            "hidden_withheld": 1,
+            "abstain": 6
+          },
+          "economy.gold": {
+            "hidden_withheld": 1,
+            "abstain": 2,
+            "correct": 4
+          }
+        },
+        "creator_4": {
+          "phase.round_raw": {
+            "abstain": 2
+          },
+          "lobby.level": {
+            "correct": 1,
+            "hidden_withheld": 1
+          },
+          "economy.gold": {
+            "correct": 1,
+            "hidden_withheld": 1
+          }
+        }
+      },
+      "timing_ms": {
+        "n": 78,
+        "p50": 78.462,
+        "p95_nearest_rank": 156.664
+      }
+    },
+    "native640_source_v2": {
+      "model_sha256": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+      "counts": {
+        "correct": 14,
+        "abstain": 21,
+        "hidden_withheld": 4
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 5,
+          "abstain": 8
+        },
+        "lobby.level": {
+          "abstain": 8,
+          "correct": 3,
+          "hidden_withheld": 2
+        },
+        "economy.gold": {
+          "correct": 6,
+          "abstain": 5,
+          "hidden_withheld": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_5": {
+          "abstain": 4,
+          "correct": 2
+        },
+        "creator_3": {
+          "abstain": 1,
+          "correct": 2
+        },
+        "creator_1": {
+          "abstain": 15,
+          "hidden_withheld": 2,
+          "correct": 4
+        },
+        "creator_4": {
+          "correct": 4,
+          "hidden_withheld": 2
+        }
+      },
+      "by_creator_field": {
+        "creator_2": {
+          "phase.round_raw": {
+            "correct": 1
+          },
+          "lobby.level": {
+            "abstain": 1
+          },
+          "economy.gold": {
+            "correct": 1
+          }
+        },
+        "creator_5": {
+          "phase.round_raw": {
+            "abstain": 2
+          },
+          "lobby.level": {
+            "correct": 1,
+            "abstain": 1
+          },
+          "economy.gold": {
+            "abstain": 1,
+            "correct": 1
+          }
+        },
+        "creator_3": {
+          "phase.round_raw": {
+            "abstain": 1
+          },
+          "lobby.level": {
+            "correct": 1
+          },
+          "economy.gold": {
+            "correct": 1
+          }
+        },
+        "creator_1": {
+          "phase.round_raw": {
+            "abstain": 5,
+            "correct": 2
+          },
+          "lobby.level": {
+            "hidden_withheld": 1,
+            "abstain": 6
+          },
+          "economy.gold": {
+            "hidden_withheld": 1,
+            "abstain": 4,
+            "correct": 2
+          }
+        },
+        "creator_4": {
+          "phase.round_raw": {
+            "correct": 2
+          },
+          "lobby.level": {
+            "correct": 1,
+            "hidden_withheld": 1
+          },
+          "economy.gold": {
+            "correct": 1,
+            "hidden_withheld": 1
+          }
+        }
+      },
+      "timing_ms": {
+        "n": 78,
+        "p50": 58.704,
+        "p95_nearest_rank": 120.593
+      }
+    }
+  },
+  "creator_size": {
+    "creator_2": 1,
+    "creator_5": 2,
+    "creator_3": 1,
+    "creator_1": 7,
+    "creator_4": 2
+  },
+  "unique_vod_groups": 13,
+  "scope": "Actual 640x360 public static preview rasters; same-size source mode only. Two manual-agent source-bound reviewers before inference. Non-independent within creator and possible match clusters. Candidate-only claims, no exact capture patch verified. Repeated warm full-frame CPU timing excludes decode; not a representative promotion gate.",
+  "source_count": 13,
+  "creator_or_source_group_count": 5,
+  "source_group_size_histogram": {
+    "1": 13
+  },
+  "accuracy_gate": false,
+  "viewport": [
+    640,
+    360
+  ],
+  "manifest_sha256": "6e863e7678d667a2684aaaa03a2dd43706fe99093a31b51e05ba03a0a1aee032"
+}

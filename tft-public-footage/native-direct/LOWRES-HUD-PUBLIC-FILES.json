@@ -1,0 +1,70 @@
+{
+  "scope": "Original source, generated tests and aggregate only for exact 640 source profile; previous STAGE-OCR and COIN-HUD source dependencies required. No private labels, media, row-level predictions or checkpoint weights included.",
+  "files": [
+    {
+      "path": "LOWRES-HUD-RESEARCH.md",
+      "bytes": 5828,
+      "sha256": "932434547469f5bdb6d090bdf1f80e0f2daf0e7a6a6ae60d7dc04b8858b0405e"
+    },
+    {
+      "path": "lowres_source_predictor.py",
+      "bytes": 7367,
+      "sha256": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e"
+    },
+    {
+      "path": "lowres_source_v1_frozen.py",
+      "bytes": 6739,
+      "sha256": "de3647db11c1e1ef62645c9f35375e6b89c2fd0126f77fae7b376abd066dcb33"
+    },
+    {
+      "path": "eval_lowres_dev.py",
+      "bytes": 2711,
+      "sha256": "23b19cf4f9471a6442a9b7b4d8dfb10d5d694dc21056220bd47b0b170f6f6ee1"
+    },
+    {
+      "path": "eval_lowres_source.py",
+      "bytes": 1656,
+      "sha256": "66b3dd70f8cac956e03ae2116114289b7b4f1fb7e3cfec2f791cf090d3c5d15d"
+    },
+    {
+      "path": "eval_lowres_hidden.py",
+      "bytes": 1506,
+      "sha256": "20d8cb1a3d176c1fc37d155299e912c395762697bdfe21247919c305bf15c6f3"
+    },
+    {
+      "path": "replay_lowres_forward.py",
+      "bytes": 5724,
+      "sha256": "9f862287dabaeb1d0f61be6c11ae870b5d228eb175b3c71da984f004909ba8ea"
+    },
+    {
+      "path": "test_lowres_source.py",
+      "bytes": 1421,
+      "sha256": "6078d9345653ff4802953032c823be0a57794e2292c6615649f560e8ad559ba0"
+    },
+    {
+      "path": "lowres-resample-dev-comparison.json",
+      "bytes": 15154,
+      "sha256": "6de0e807c04c10de5accfcc738a3e7631c03a5babd6aae299b5087ab79078a83"
+    },
+    {
+      "path": "lowres-source-v1-dev.json",
+      "bytes": 2597,
+      "sha256": "b7ec6baab5f8c3d14b078d47a7e1b8107eae791b1ba1a016ec457f2c962cd088"
+    },
+    {
+      "path": "lowres-source-v2-dev.json",
+      "bytes": 2620,
+      "sha256": "f2f2c41fbcd132230a44e6390c0227d726464940f112d65207236623ab0492c7"
+    },
+    {
+      "path": "lowres-hidden-v2-dev.json",
+      "bytes": 517,
+      "sha256": "33256c1b28055a3a9f43daadd123319e72e2db5254cde876c46eab97d3a8d54e"
+    },
+    {
+      "path": "lowres-v2-forward13-aggregate.json",
+      "bytes": 6293,
+      "sha256": "6211dda398182819ccb97bf8ba28c26d818bd1ef1af4f1968210ee25939e3d96"
+    }
+  ]
+}

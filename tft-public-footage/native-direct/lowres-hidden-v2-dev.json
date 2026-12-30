@@ -1,0 +1,21 @@
+{
+  "scope": "Two known development screens, two edits each and two correlated low-resolution encodings. Not independent hidden gameplay.",
+  "counts": {
+    "gold_erased/downsampled": {
+      "panel_eligible": 2,
+      "withheld": 2
+    },
+    "gold_erased/jpeg73": {
+      "panel_eligible": 2,
+      "withheld": 2
+    },
+    "nearby_ui_substituted/downsampled": {
+      "panel_eligible": 2,
+      "withheld": 2
+    },
+    "nearby_ui_substituted/jpeg73": {
+      "panel_eligible": 2,
+      "withheld": 2
+    }
+  }
+}

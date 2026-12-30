@@ -1,0 +1,30 @@
+{
+  "scope": "Original source and aggregate counts only. No source media, labels or binaries.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "926a95e59f5d666340dcdae4b32ad726c0bac94367aba3d128856fe9b320936e",
+      "bytes": 1834
+    },
+    {
+      "path": "ridges.py",
+      "sha256": "2312fa5bd9eb8a8fc1809440083bfc1442db4d2d6b7fbbcab1ad21d8339d8998",
+      "bytes": 2368
+    },
+    {
+      "path": "test_ridges.py",
+      "sha256": "8e6989469a8c3f7a120fb37c5128d44e06baeef51ac091dde1ed739e50b75060",
+      "bytes": 897
+    },
+    {
+      "path": "evaluate_ridges.py",
+      "sha256": "64c286ccfff890566fc48b252ea0fb1675c2bdfcd38b7a69682daf92a5921950",
+      "bytes": 2959
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "05b90ab0e1f8c23622142d37e99dfd606831969ecfc06645dfe50a9d47d1e746",
+      "bytes": 2726
+    }
+  ]
+}

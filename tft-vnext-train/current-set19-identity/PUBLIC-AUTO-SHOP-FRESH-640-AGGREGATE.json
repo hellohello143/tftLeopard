@@ -1,0 +1,46 @@
+{
+  "manifest_sha256": "0637501e7528e261ac94832ce1ca44a5701f82293f1482258bcbd6a89ebc0ae9",
+  "source_protocol_sha256": "aadb55349beb3481c0c387d5ca97026257da772563ebd2353608577bc8041e18",
+  "auto_geometry_sha256": "172c326b864aaaba81e7e32331eb01d482e3c23bd8dbbabad46641de0ae30aa6",
+  "unmapped_frozen_names": 0,
+  "native_strata": {
+    "640x360": {
+      "frames": 10,
+      "conservative_source_groups": 2,
+      "visible_shop_frames": 10,
+      "layout_candidates": 10,
+      "visible_shop_layout_candidates": 10,
+      "nonvisible_or_unclear_layout_candidates": 0,
+      "slot_opportunities": 50,
+      "known_named": 42,
+      "visible_empty": 8,
+      "name_unscorable_nonempty_or_unknown": 0,
+      "known_price": 42,
+      "price": {
+        "correct": 18,
+        "wrong": 0,
+        "withheld": 24,
+        "empty_false": 0,
+        "unscorable_nonempty_or_unknown_candidates": 0
+      },
+      "warm_frame_geometry_p95_ms": 12.109389499999986,
+      "warm_frame_all_five_price_and_art_p95_ms": 27.35790869999999,
+      "art": {
+        "correct": 19,
+        "wrong": 0,
+        "withheld_named": 23,
+        "empty_false": 0,
+        "unscorable_nonempty_or_unknown_candidates": 0
+      },
+      "fused": {
+        "correct": 19,
+        "wrong": 0,
+        "withheld_named": 23,
+        "empty_false": 0,
+        "unscorable_nonempty_or_unknown_candidates": 0
+      }
+    }
+  },
+  "scope": "Source-bound reviewed static thumbnails. Exact 19.2 capture builds and match IDs unverified; no PTS. Readable printed names and price only; unknowns remain unscorable, candidate counts separate. Layout, art, complete-token OCR and icons are automatic native-coordinate crop proposals. Candidate agreement only, no trusted new identities or observed ownership. Warm CPU excludes image decode, initialization and human truth. No full-frame resolution enlargement. No source images or individual predictions exported.",
+  "trusted_identity_assignments": 0
+}

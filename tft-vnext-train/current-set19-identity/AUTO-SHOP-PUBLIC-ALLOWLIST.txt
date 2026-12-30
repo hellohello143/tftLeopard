@@ -1,0 +1,9 @@
+AUTO-SHOP-AND-SELECTED-BODY-REPORT.md
+AUTO-SHOP-LOCALIZATION-FREEZE.json
+auto_shop_geometry.py
+evaluate_auto_shop.py
+test_auto_shop_geometry.py
+PUBLIC-AUTO-SHOP-DEV-GROUPED-AGGREGATE.json
+PUBLIC-AUTO-SHOP-FRESH-640-AGGREGATE.json
+evaluate_fresh_selected_body.py
+PUBLIC-FRESH-LOWRES-SELECTED-BODY-AGGREGATE.json
