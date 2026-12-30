@@ -34,6 +34,8 @@ def adapt(root,release,raw,sidecars,registry,grant_id,fixtures=False):
     cls=source["dataset_class"];require(cls==game["dataset_class"] and cls in ("synthetic","real"),"partition mismatch")
     require(cls!="synthetic" or fixtures,"fixture opt-in required")
     asset=source["sha256"];g=grant_for(root,registry,grant_id,asset,cls,fixtures)
+    group="group_"+hashlib.sha256(json.dumps([g["family_key"]],separators=(",",":")).encode()).hexdigest()[:24]
+    require(game["group_id"]==group,"grant family and normalized split group differ")
     patches={p["id"]:p for p in release["patches"]};patch=patches[game["patch_id"]]
     segs={s["id"]:s for s in release["segments"]};ev={e["id"]:e for e in release["evidence"]}
     links={}
@@ -70,6 +72,9 @@ def adapt(root,release,raw,sidecars,registry,grant_id,fixtures=False):
             require(k in norm and k not in used and field not in fields,"unmatched or repeated raw observation");used.add(k)
             f,e,p,s,note=norm[k]
             require(p["elapsed_us"]==t and p["calibration_sha256"]==r["calibration_sha256"] and f["value"]==o["value"] and note["raw_score"]==o["raw_score"],"raw/normalized provenance mismatch")
+            require(r["frame_size"][0]>=o["bbox_xyxy_px"][2] and r["frame_size"][1]>=o["bbox_xyxy_px"][3],"ROI outside source frame")
+            expected_status="known" if o["status"]=="machine_candidate" else "not_visible" if o["reason"]=="declared_occlusion" else "ambiguous" if o["reason"]=="ambiguous_templates" else "unknown"
+            require(f["status"]==expected_status,"raw/normalized status mismatch")
             require(segid is None or segid==s["id"],"mixed segment frame");segid=s["id"];pov=s["pov_id"];view=s["view"]
             masked=f["status"]=="not_visible" or o.get("reason") in ("declared_occlusion","not_visible","calibration_missing","resolution_mismatch","detector_not_installed")
             alternatives=[]
@@ -82,7 +87,7 @@ def adapt(root,release,raw,sidecars,registry,grant_id,fixtures=False):
             distinct={json.dumps(a["value"],sort_keys=True) for a in alternatives}
             status="hidden" if masked else "contradictory" if len(distinct)>1 else "visible_candidate_unadjudicated" if alternatives else "unknown"
             # Preserve both rival candidates, never select via incomparable score.
-            fields[field]={"visibility":status,"candidates":alternatives,"evidence":{"source_sha256":asset,"pts":r["pts"],"time_base":r["time_base"],"bbox_xyxy_px":o["bbox_xyxy_px"],"roi_rgb_sha256":o["roi_rgb_sha256"],"fact_id":f["id"],"evidence_id":e["id"]},"value":None,"available_ms":None,"reason":o["reason"]}
+            fields[field]={"visibility":status,"candidates":alternatives,"evidence":{"source_sha256":asset,"pts":r["pts"],"time_base":r["time_base"],"bbox_xyxy_px":o["bbox_xyxy_px"],"roi_rgb_sha256":o["roi_rgb_sha256"],"fact_id":f["id"],"evidence_id":e["id"]},"value":None,"available_ms":None,"reason":o["reason"],"discarded_masked_sidecars":len(extras.get(k,[])) if masked else 0}
         # Auditory or postgame information cannot enter this candidate consumer.
         # Absence/hidden/conflict clears continuity, never carries older values.
         current={f for f,v in fields.items() if v["visibility"]=="visible_candidate_unadjudicated"} if view=="player" and pov is not None else set()
@@ -90,7 +95,7 @@ def adapt(root,release,raw,sidecars,registry,grant_id,fixtures=False):
                         "episode_id":game["canonical_key"],"grant_id":grant_id,"grant_scope":"analyze_local","pts":r["pts"],"time_base":r["time_base"],
                         "elapsed_us":t,"shot_id":segid,"raw_segment_id":r["segment_id"],"raw_view":r["view"],"cut":bool(r["scene_cut_candidate"]),
                         "view_role":view,"view_subject":pov,"hud_subject":None,"phase":"unknown","patch_scope":patch,
-                        "availability_ms":None,"mode":"retrospective_review_only","model_eligible":False,"fields":fields,"cues":[],
+                        "available_ms":None,"availability_ms":None,"mode":"retrospective_review_only","model_eligible":False,"fields":fields,"cues":[],
                         "audit":{"reset":bool(reset or view!="player" or pov is None),"cleared_fields":sorted(seen_field-current),"accepted_values":0,"causal_output":False,"reason":"No calibrated temporal model or player-time availability"}})
         seen_field=current
     require(set(norm)==used,"normalized facts missing source frames")

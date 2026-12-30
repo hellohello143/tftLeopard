@@ -19,6 +19,12 @@ class Adapter(unittest.TestCase):
   r=self.raw[0];o=r['observations'][0];p=self.packet([self.side(r,o,'different')]);z=p[0]['fields'][o['field']];self.assertEqual(z['visibility'],'contradictory');self.assertIsNone(z['value']);self.assertEqual(len(z['candidates']),2)
  def test_hidden_sidecar(self):
   r,o=next((r,o) for r in self.raw for o in r['observations'] if o['reason']=='declared_occlusion');p=self.packet([self.side(r,o,'bad')]);z=next(x for x in p if x['pts']==r['pts'])['fields'][o['field']];self.assertEqual(z['visibility'],'hidden');self.assertEqual(z['candidates'],[])
+ def test_future_sidecar_does_not_change_prefix(self):
+  r,o=next((r,o) for r in reversed(self.raw) for o in r['observations'] if o['status']=='machine_candidate');base=self.packet();alt=self.packet([self.side(r,o,'new')]);n=next(i for i,x in enumerate(base) if x['pts']==r['pts']);self.assertEqual(base[:n],alt[:n])
+ def test_unknown_never_empty_or_carry(self):
+  p=self.packet()
+  for x in p:
+   for v in x['fields'].values():self.assertIsNone(v['value']);self.assertIsNone(v['available_ms'])
  def test_mismatch(self):
   r=self.raw[0];o=r['observations'][0];x=self.side(r,o,'different');x['roi_rgb_sha256']='c'*64
   with self.assertRaises(ValueError):self.packet([x])
