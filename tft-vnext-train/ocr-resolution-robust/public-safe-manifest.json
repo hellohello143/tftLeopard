@@ -1,0 +1,120 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4079,
+      "sha256": "4a5e87fd7b1c6ee2e1de6261242d57646bc625b8858b135f4c7002c62085a16e"
+    },
+    {
+      "path": "train_resolution.py",
+      "bytes": 13116,
+      "sha256": "8174b26d987534591fbb53b72b708e06d88d80f3605cf66db8d34fcc5714a5fe"
+    },
+    {
+      "path": "resolution_predictor.py",
+      "bytes": 3193,
+      "sha256": "1be807d3ccbdca01a6cb33d69f65a439b90b819cbf3329a54127b77496d2aaa8"
+    },
+    {
+      "path": "evaluate_old_regression.py",
+      "bytes": 2597,
+      "sha256": "f4e82449b8daf614eb590b148b152fbc4dd9808ff52d4aa89f3ca65f54499397"
+    },
+    {
+      "path": "evaluate_native_diagnostic.py",
+      "bytes": 3238,
+      "sha256": "72bd73780b937caae62947dbcba758b40f5b1beaf3d88f7665e09c94febad6d3"
+    },
+    {
+      "path": "test_resolution_api.py",
+      "bytes": 1895,
+      "sha256": "5a59e177d563720f9701035f91b019d7cfa363867d50754b102152cd18f8a2ba"
+    },
+    {
+      "path": "api-tests.log",
+      "bytes": 582,
+      "sha256": "9d56d8c66e8b31ecf1f542e83c700f8c9988f816904fad2b28ad59013aa56eeb"
+    },
+    {
+      "path": "font_manifest.json",
+      "bytes": 7956,
+      "sha256": "0e00903f5f4496aca8695ab5166159b300659f7cb600c06fd56a3e1fab9a7a90"
+    },
+    {
+      "path": "train.log",
+      "bytes": 6571,
+      "sha256": "eeeaed5ea7848da10a7e7dd89b0bb36553c42332eee7ac6605ddc6106813675e"
+    },
+    {
+      "path": "manual-crop-latency.json",
+      "bytes": 365,
+      "sha256": "a6adb03049c4a568fd1f6ff5a8605b105058a9e8608ec1d0e6c0c1a1da932da2"
+    },
+    {
+      "path": "aggregate-summary.json",
+      "bytes": 77092,
+      "sha256": "f58a678a274f2a8a8c949ad88c9b75ed32316f78d7e48077db952db446adb21b"
+    },
+    {
+      "path": "PUBLIC-SAFE-results.md",
+      "bytes": 2918,
+      "sha256": "8465beca5aedd54974573ba602ade7b07f42bb308ae060a2fc8da89e2065d34a"
+    },
+    {
+      "path": "stage-weights.npz",
+      "bytes": 966142,
+      "sha256": "2bb8f6265fae09495d26c37a4375d88e2c9da27d8c97cd29b14f498077661c92"
+    },
+    {
+      "path": "stage-metrics.json",
+      "bytes": 24064,
+      "sha256": "996da12400179dc7d388d34c48b970e61aaec827b2d8c1c2fa36c5ef9f70a5f5"
+    },
+    {
+      "path": "level-weights.npz",
+      "bytes": 968907,
+      "sha256": "424e19d7ce763c53c1a9591471d029c1b43246f5a2785caf4addb124bc9fe3af"
+    },
+    {
+      "path": "level-metrics.json",
+      "bytes": 27733,
+      "sha256": "8d5f0b152e0890b36815bb71626954a069a9cf128d098043f459b9d7f9593c40"
+    },
+    {
+      "path": "gold-weights.npz",
+      "bytes": 1322675,
+      "sha256": "c68e92b936f084052c4f83a0ef1d3ca8d290da418312c7feb3cc69c59ea5decf"
+    },
+    {
+      "path": "gold-metrics.json",
+      "bytes": 24170,
+      "sha256": "7a2735b7161fe8a513db99112ffd3b456b8ea1fec41a7728f169d7f7a305b386"
+    },
+    {
+      "path": "font-licenses/fonts-dejavu-core.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "font-licenses/fonts-liberation.txt",
+      "bytes": 5756,
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "font-licenses/fonts-lmodern.txt",
+      "bytes": 7335,
+      "sha256": "5e385a99d447892ae5e2010e60b3cd45fe395d4fc93394b643f1b5591b53fd50"
+    },
+    {
+      "path": "font-licenses/fonts-noto-core.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "font-licenses/fonts-open-sans.txt",
+      "bytes": 1031,
+      "sha256": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0"
+    }
+  ],
+  "scope": "synthetic-only weights/source + aggregate results/notice; no raw or private per-source records"
+}

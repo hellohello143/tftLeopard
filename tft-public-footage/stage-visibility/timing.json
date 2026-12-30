@@ -1,0 +1,79 @@
+{
+  "historical_warm_full_frame": {
+    "samples": 56,
+    "fields_attempted_per_frame": {
+      "3": 56
+    },
+    "metrics": {
+      "normalize": {
+        "p50_ms": 0.251,
+        "p95_ms": 0.321,
+        "max_ms": 0.462
+      },
+      "scene": {
+        "p50_ms": 7.854,
+        "p95_ms": 13.61,
+        "max_ms": 19.466
+      },
+      "localizer": {
+        "p50_ms": 12.321,
+        "p95_ms": 22.958,
+        "max_ms": 48.068
+      },
+      "stage_visibility": {
+        "p50_ms": 9.733,
+        "p95_ms": 21.023,
+        "max_ms": 27.19
+      },
+      "ocr": {
+        "p50_ms": 2.467,
+        "p95_ms": 3.725,
+        "max_ms": 5.766
+      },
+      "total": {
+        "p50_ms": 33.173,
+        "p95_ms": 59.882,
+        "max_ms": 93.986
+      }
+    }
+  },
+  "native_diagnostic_warm_reject_path": {
+    "samples": 24,
+    "fields_attempted_per_frame": {
+      "0": 24
+    },
+    "metrics": {
+      "normalize": {
+        "p50_ms": 15.86,
+        "p95_ms": 21.605,
+        "max_ms": 46.366
+      },
+      "scene": {
+        "p50_ms": 7.858,
+        "p95_ms": 24.066,
+        "max_ms": 30.507
+      },
+      "localizer": {
+        "p50_ms": 12.533,
+        "p95_ms": 17.21,
+        "max_ms": 44.893
+      },
+      "stage_visibility": {
+        "p50_ms": 0.003,
+        "p95_ms": 0.003,
+        "max_ms": 0.004
+      },
+      "ocr": {
+        "p50_ms": 0.002,
+        "p95_ms": 0.002,
+        "max_ms": 0.002
+      },
+      "total": {
+        "p50_ms": 36.072,
+        "p95_ms": 81.413,
+        "max_ms": 94.117
+      }
+    }
+  },
+  "scope": "already-seen historical 7 test images; native 3 examples profile all fields withheld, so native timing is not full 3-field throughput. Warm decoded PIL RGB CPU, no video decoding/entities, no new accuracy claim."
+}

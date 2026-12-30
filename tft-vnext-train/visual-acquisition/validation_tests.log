@@ -1,0 +1,10 @@
+test_cross_split_exact_duplicate_and_bboxes (test_coco_import.TestImport.test_cross_split_exact_duplicate_and_bboxes) ... ok
+test_mismatched_dimensions (test_coco_import.TestImport.test_mismatched_dimensions) ... ok
+test_out_of_bounds_rejected (test_coco_import.TestImport.test_out_of_bounds_rejected) ... ok
+test_unsafe_zip_member (test_coco_import.TestImport.test_unsafe_zip_member) ... ok
+test_group_and_duplicate_fail_closed (test_review_plan.TestReviewPlan.test_group_and_duplicate_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.097s
+
+OK

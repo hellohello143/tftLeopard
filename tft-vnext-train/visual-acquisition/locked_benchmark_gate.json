@@ -1,0 +1,11 @@
+{
+ "status":"not_acquired_gate_pending",
+ "target_screenshot_count":1000,
+ "target_patch_policy":"actual current patch verified by source evidence, not filename/upload date",
+ "prerequisites":{"minimum_real_heldout_core_correctness":0.95,"maximum_full_frame_cpu_latency_ms":100,"latency_report":"recommend P95 warm end-to-end full-frame with CPU hardware/thread count; freeze qualification metric","synthetic_qualifies":false,"prior_development_frames_qualify":false,"freeze_model_before_gate":true,"require_matched_scope":true},
+ "proposed_sampling":{"minimum_distinct_match_groups":50,"max_frames_per_match":20,"minimum_creator_sessions":10,"require_exact_byte_unique":true,"require_group_disjoint_from_train_calibration_dev":true,"no_audio":true,"native_dimensions":true,"rank_before_model_predictions":true},
+ "core_fields":["phase.round_raw","lobby.level","economy.gold"],
+ "visibility_policy":{"visible_abstention":"miss","visible_wrong_value":"miss","hidden_abstention":"correct visibility behavior","hidden_fabricated_value":"false_emission"},
+ "locked_set_reuse":"no tuning, threshold adjustment, model selection or calibration on final 1000",
+ "raw_release":"none absent explicit separate rights"
+}

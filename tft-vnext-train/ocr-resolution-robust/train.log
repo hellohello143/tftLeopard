@@ -1,0 +1,69 @@
+stage train ready 44.27
+stage monitor ready 47.17
+stage map ready 55.09
+stage threshold ready 62.14
+{'epoch': 1, 'train_nll': 0.2577364993413289, 'monitor_nll': 0.39493870735168457}
+{'epoch': 2, 'train_nll': 0.18897966798146565, 'monitor_nll': 0.3599875867366791}
+{'epoch': 3, 'train_nll': 0.16927413889567058, 'monitor_nll': 0.3430444896221161}
+{'epoch': 4, 'train_nll': 0.15429822800954182, 'monitor_nll': 0.3361188769340515}
+{'epoch': 5, 'train_nll': 0.1434718781153361, 'monitor_nll': 0.3323456943035126}
+{'epoch': 6, 'train_nll': 0.13518208249409994, 'monitor_nll': 0.32818567752838135}
+{'epoch': 7, 'train_nll': 0.1279012169679006, 'monitor_nll': 0.3237745761871338}
+{'epoch': 8, 'train_nll': 0.12129378578662872, 'monitor_nll': 0.31737828254699707}
+{'epoch': 9, 'train_nll': 0.11573520568211873, 'monitor_nll': 0.32097429037094116}
+{'epoch': 10, 'train_nll': 0.11053596531550089, 'monitor_nll': 0.31860339641571045}
+{'epoch': 11, 'train_nll': 0.10646073214213053, 'monitor_nll': 0.3204095959663391}
+{'epoch': 12, 'train_nll': 0.10243251468340556, 'monitor_nll': 0.32264795899391174}
+{'epoch': 13, 'train_nll': 0.0912003072420756, 'monitor_nll': 0.31584662199020386}
+{'epoch': 14, 'train_nll': 0.08849932417074839, 'monitor_nll': 0.31614819169044495}
+{'epoch': 15, 'train_nll': 0.08662190612157186, 'monitor_nll': 0.32229092717170715}
+{'epoch': 16, 'train_nll': 0.0853933812101682, 'monitor_nll': 0.31568342447280884}
+{'epoch': 17, 'train_nll': 0.0838001518090566, 'monitor_nll': 0.320464164018631}
+{'epoch': 18, 'train_nll': 0.08252221132914225, 'monitor_nll': 0.320022314786911}
+stage Latin stress prior/new {'samples': 6000, 'visible': 4184, 'negative': 1816, 'abstained_visible': 1514, 'abstained_negative': 1739, 'accepted_correct': 2169, 'accepted_wrong': 501, 'false_assertion_negative': 77, 'accepted': 2747, 'precision': 0.7895886421550783, 'visible_correct_coverage': 0.5184034416826003} {'samples': 6000, 'visible': 4184, 'negative': 1816, 'abstained_visible': 1584, 'abstained_negative': 1815, 'accepted_correct': 2373, 'accepted_wrong': 227, 'false_assertion_negative': 1, 'accepted': 2601, 'precision': 0.9123414071510957, 'visible_correct_coverage': 0.5671606118546845}
+level train ready 42.02
+level monitor ready 45.29
+level map ready 51.95
+level threshold ready 59.2
+{'epoch': 1, 'train_nll': 0.24147517714500427, 'monitor_nll': 0.2665671408176422}
+{'epoch': 2, 'train_nll': 0.15428617839813233, 'monitor_nll': 0.24114321172237396}
+{'epoch': 3, 'train_nll': 0.13206560583114624, 'monitor_nll': 0.23431788384914398}
+{'epoch': 4, 'train_nll': 0.11915884847640991, 'monitor_nll': 0.2255154401063919}
+{'epoch': 5, 'train_nll': 0.11018908796310425, 'monitor_nll': 0.21685007214546204}
+{'epoch': 6, 'train_nll': 0.10102766955693562, 'monitor_nll': 0.21885262429714203}
+{'epoch': 7, 'train_nll': 0.09598486332893372, 'monitor_nll': 0.20987951755523682}
+{'epoch': 8, 'train_nll': 0.0898067098458608, 'monitor_nll': 0.21143946051597595}
+{'epoch': 9, 'train_nll': 0.08502285129229227, 'monitor_nll': 0.2085690051317215}
+{'epoch': 10, 'train_nll': 0.08120462420781453, 'monitor_nll': 0.20956295728683472}
+{'epoch': 11, 'train_nll': 0.07651379783948263, 'monitor_nll': 0.2093615084886551}
+{'epoch': 12, 'train_nll': 0.07297172764142354, 'monitor_nll': 0.20912805199623108}
+{'epoch': 13, 'train_nll': 0.06547990614573161, 'monitor_nll': 0.20410916209220886}
+{'epoch': 14, 'train_nll': 0.06352540467580159, 'monitor_nll': 0.2055821269750595}
+{'epoch': 15, 'train_nll': 0.062106929119428, 'monitor_nll': 0.20570886135101318}
+{'epoch': 16, 'train_nll': 0.061099631230036415, 'monitor_nll': 0.20532234013080597}
+{'epoch': 17, 'train_nll': 0.05959299298922221, 'monitor_nll': 0.20627157390117645}
+{'epoch': 18, 'train_nll': 0.05875409450531006, 'monitor_nll': 0.20784960687160492}
+level Latin stress prior/new {'samples': 6000, 'visible': 4161, 'negative': 1839, 'abstained_visible': 2294, 'abstained_negative': 1792, 'accepted_correct': 1706, 'accepted_wrong': 161, 'false_assertion_negative': 47, 'accepted': 1914, 'precision': 0.8913270637408568, 'visible_correct_coverage': 0.4099975967315549} {'samples': 6000, 'visible': 4161, 'negative': 1839, 'abstained_visible': 1357, 'abstained_negative': 1786, 'accepted_correct': 2714, 'accepted_wrong': 90, 'false_assertion_negative': 53, 'accepted': 2857, 'precision': 0.9499474973748687, 'visible_correct_coverage': 0.6522470559961547}
+gold train ready 73.51
+gold monitor ready 77.47
+gold map ready 87.86
+gold threshold ready 99.25
+{'epoch': 1, 'train_nll': 0.4291062156041463, 'monitor_nll': 0.5866187810897827}
+{'epoch': 2, 'train_nll': 0.3183556735038757, 'monitor_nll': 0.5517817139625549}
+{'epoch': 3, 'train_nll': 0.28790421883265177, 'monitor_nll': 0.5207712650299072}
+{'epoch': 4, 'train_nll': 0.2664718056360881, 'monitor_nll': 0.5196810364723206}
+{'epoch': 5, 'train_nll': 0.25173524754842125, 'monitor_nll': 0.5126504302024841}
+{'epoch': 6, 'train_nll': 0.23900800539652506, 'monitor_nll': 0.49084147810935974}
+{'epoch': 7, 'train_nll': 0.2284764718055725, 'monitor_nll': 0.5006700158119202}
+{'epoch': 8, 'train_nll': 0.21865622172355653, 'monitor_nll': 0.49167412519454956}
+{'epoch': 9, 'train_nll': 0.2095893089612325, 'monitor_nll': 0.5022372007369995}
+{'epoch': 10, 'train_nll': 0.20167589327494304, 'monitor_nll': 0.5064473748207092}
+{'epoch': 11, 'train_nll': 0.1964406584103902, 'monitor_nll': 0.49440768361091614}
+{'epoch': 12, 'train_nll': 0.18920060262680052, 'monitor_nll': 0.4957273602485657}
+{'epoch': 13, 'train_nll': 0.17249732325871786, 'monitor_nll': 0.49760252237319946}
+{'epoch': 14, 'train_nll': 0.1683619797070821, 'monitor_nll': 0.5037513971328735}
+{'epoch': 15, 'train_nll': 0.16610204219818114, 'monitor_nll': 0.49692800641059875}
+{'epoch': 16, 'train_nll': 0.1639980970064799, 'monitor_nll': 0.5014252662658691}
+{'epoch': 17, 'train_nll': 0.16164257106781005, 'monitor_nll': 0.5128487348556519}
+{'epoch': 18, 'train_nll': 0.16000811462402345, 'monitor_nll': 0.509745717048645}
+gold Latin stress prior/new {'samples': 6000, 'visible': 4193, 'negative': 1807, 'abstained_visible': 1888, 'abstained_negative': 1577, 'accepted_correct': 1980, 'accepted_wrong': 325, 'false_assertion_negative': 230, 'accepted': 2535, 'precision': 0.7810650887573964, 'visible_correct_coverage': 0.47221559742427854} {'samples': 6000, 'visible': 4193, 'negative': 1807, 'abstained_visible': 2857, 'abstained_negative': 1779, 'accepted_correct': 1321, 'accepted_wrong': 15, 'false_assertion_negative': 28, 'accepted': 1364, 'precision': 0.968475073313783, 'visible_correct_coverage': 0.3150488910088242}

@@ -1,0 +1,200 @@
+{
+  "freeze": {
+    "status": "private train/cal gate frozen before heldout source inference",
+    "sha256": "75c0ac90c6a4f8a42d05cc3e030a0edbb8695081f2b11d5a421db5e7ed10d060",
+    "train_sources": 35,
+    "calibration_sources": 7,
+    "train_variants_per_source_positive": 3,
+    "train_occlusion_variants_per_source": 12,
+    "calibration_synthetic_occlusion_variants": 42,
+    "calibration_positive_accepted": 7,
+    "calibration_negative_false_accept": 0,
+    "threshold": 0.5,
+    "calibration_positive_range": [
+      0.9214285714285714,
+      1.0
+    ],
+    "calibration_negative_max": 0.0754682159945318,
+    "stage_value_labels_used": false,
+    "native_profile": {
+      "name": "experimental-16x9-anisotropic-rf100",
+      "aspect_ratio": 1.7777777777777777,
+      "min_width": 960,
+      "min_height": 540,
+      "requires_explicit_opt_in": true,
+      "derivation": "historical square capture normalized by x/y independently; no Copilot fitting"
+    },
+    "new_holdout_styles": [
+      "wide_banner",
+      "patterned_card"
+    ]
+  },
+  "historical_test": {
+    "phase.round_raw": {
+      "n": 7,
+      "correct": 7,
+      "wrong": 0,
+      "readable_abstain": 0,
+      "hidden_false_accept": 0
+    },
+    "lobby.level": {
+      "n": 7,
+      "correct": 6,
+      "wrong": 0,
+      "readable_abstain": 1,
+      "hidden_false_accept": 0
+    },
+    "economy.gold": {
+      "n": 7,
+      "correct": 7,
+      "wrong": 0,
+      "readable_abstain": 0,
+      "hidden_false_accept": 0
+    }
+  },
+  "synthetic_occlusion_heldout": {
+    "solid_full": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "tight_block": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "text_bar": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "texture": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "blur_erase": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "glyph_cover": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "wide_banner": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    },
+    "patterned_card": {
+      "n": 7,
+      "false_visibility_accept": 0,
+      "withheld": 7
+    }
+  },
+  "native_diagnostic": {
+    "images": 3,
+    "scene_route_counts": {
+      "unknown": 2,
+      "board_no_shop": 1
+    },
+    "eligible_field_counts": {},
+    "note": "3 explicit native profile diagnostics; no numeric truth used or accuracy claim. Native normalization is experimental, not route approval."
+  },
+  "native_manual_coarse_geometry_comparison": {
+    "phase.round_raw": {
+      "n": 3,
+      "manual_visible": 3,
+      "diag_iou_ge_0_5": 1,
+      "any_layout_accept": 0,
+      "layout_on_hidden": 0
+    },
+    "lobby.level": {
+      "n": 3,
+      "manual_visible": 1,
+      "diag_iou_ge_0_5": 0,
+      "any_layout_accept": 1,
+      "layout_on_hidden": 0
+    },
+    "economy.gold": {
+      "n": 3,
+      "manual_visible": 1,
+      "diag_iou_ge_0_5": 0,
+      "any_layout_accept": 1,
+      "layout_on_hidden": 0
+    }
+  },
+  "fresh_exact_sources": 2,
+  "fresh_label_availability": "independent frozen numeric truth received and source+ROI digests verified",
+  "cropped_viewport_stress": {
+    "center_crop": {
+      "n": 7,
+      "stage_eligible": 0,
+      "stage_value_false_accept": 0,
+      "withheld": 7
+    },
+    "bottom_square": {
+      "n": 7,
+      "stage_eligible": 0,
+      "stage_value_false_accept": 0,
+      "withheld": 7
+    },
+    "shifted_square": {
+      "n": 7,
+      "stage_eligible": 0,
+      "stage_value_false_accept": 0,
+      "withheld": 7
+    },
+    "non_square_crop": {
+      "n": 7,
+      "stage_eligible": 0,
+      "stage_value_false_accept": 0,
+      "withheld": 7
+    },
+    "undersized_square": {
+      "n": 7,
+      "stage_eligible": 0,
+      "stage_value_false_accept": 0,
+      "withheld": 7
+    }
+  },
+  "fresh_exact_diagnostic": {
+    "by_field": {
+      "phase.round_raw": {
+        "readable": 2,
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 0,
+        "hidden_false_accept": 0,
+        "exact_localized": 2
+      },
+      "lobby.level": {
+        "readable": 2,
+        "correct": 1,
+        "wrong": 0,
+        "abstain": 1,
+        "hidden_false_accept": 0,
+        "exact_localized": 2
+      },
+      "economy.gold": {
+        "readable": 2,
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 0,
+        "hidden_false_accept": 0,
+        "exact_localized": 2
+      }
+    },
+    "all": {
+      "readable": 6,
+      "correct": 5,
+      "wrong": 0,
+      "abstain": 1,
+      "hidden_false_accept": 0,
+      "exact_localized": 6
+    },
+    "scope": "two exact-source disjoint historical screenshots, independently manually transcribed after predictions froze; same source date families as earlier screenshots, no independent match claim. Six targets only. No tuning on this data."
+  }
+}

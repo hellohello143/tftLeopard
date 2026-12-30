@@ -1,0 +1,20 @@
+# Synthetic-only native-resolution OCR robustness experiment
+
+**Research candidates, not a production release.** Existing real-still adapted private models are NOT used. Initialization is from the synthetic-only stage/numeric tiny-heavy or gold-specific checkpoint. Training uses original generated glyphs from licensed local fonts. No TFT screenshots, item thumbnails, game fonts, audio, game media or private real-data weights enter fitting/calibration.
+
+The renderer includes native glyph sizes 5–35px, tested on a harder 4–39px distribution; horizontal squeeze/stretch and independent reviewed display-pixel aspect correction. It includes procedural dark/light panels, text polarity, subpixel placement, varied margins, noise, gradual glow, blur, quantized block offsets and actual JPEG compression. Simulated blocking is not H.264 encoding. Separate stage, level and gold targets support level 10, gold zero, 100+, repeated and rare numeric patterns. Invalid stage separators, out-of-range level, icons/line-shaped background negatives, clipped numbers and peripheral decoration are included.
+
+Synthetic prior replay is used for stage/gold only. Level is domain-specific, rather than treating arbitrary 1–3 digit gold and level strings identically. The anchored small neural models use a fixed optimizer and monitor-only checkpoint selection. Temperature and exact-candidate isotonic fit use one synthetic map split; threshold fitting uses a separate fresh synthetic seed. Neither uses the independent font-family stress test or historical real-frame label.
+
+The freshly held-out Latin Modern font family is never used for model fitting. The Noto secondary test uses another fresh seed (Noto family was previously used in synthetic tests). Train, monitoring, map-fitting, threshold-selection, test and prior-compatibility seeds are separate. The prior comparison within each synthetic stress test receives exactly the same polarity-normalized feature inputs as the new model, isolating checkpoint and calibration effects; in historical regression use the old legacy predictor unchanged for comparison. The old renderer compatibility sample uses fresh seeds; for level, the comparator is an independent prior-like level-specific render distribution because the previous numeric generator was not level-specific.
+
+Nominal 4% and 1% synthetic error thresholds are selected by the pre-existing heuristic unadjusted interval on synthetic threshold-fit data. Held-out font performance, quality bins and reliability are reported, but scores are NOT calibrated real TFT probabilities. No test image informs any hyperparameter or threshold. On legacy still diagnostic tests, use the model unchanged and disclose all candidate errors, abstentions, and hidden-field assertions; those images have been previously examined and are not independent holdout video.
+
+Native API: resolution_predictor.predict_native_crop(crop,field,pixel_aspect_restore,strict=False) accepts an already reviewed native glyph crop and documented display aspect; does not localize HUD/POV or know if a shop shifted. The predict_crop and predict_crop_strict APIs are separately defined historical square-distorted 640×640 ROI adapters. Modern top-shop HUD, mobile landscape, overlays and player swaps require a real view/layout localizer followed by correctly scoped field crops. Do not reuse old legacy coordinate offsets for a new patch.
+
+Reproduce within the existing synthetic OCR training repo (font licenses and names in manifest):
+
+    python train_resolution.py --samples 30000 --epochs 18
+    python evaluate_old_regression.py --dataset prior-dev /your/authorized-manual-labels.json /your/authorized-local-images --output /your/private-regression-directory
+
+The evaluator requires caller-supplied paths; it never expects private diagnostic labels in a public checkout. Do not distribute source images, per-source regression prediction rows, privately adapted real-still weights, or font binaries. Synthetic code, weights, aggregate metrics and license notices are separate public-safe artifacts.

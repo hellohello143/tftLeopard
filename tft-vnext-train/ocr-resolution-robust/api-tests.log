@@ -1,0 +1,10 @@
+test_aspect_and_field_validation (__main__.ResolutionAPI.test_aspect_and_field_validation) ... ok
+test_empty_crop_abstention_all_fields (__main__.ResolutionAPI.test_empty_crop_abstention_all_fields) ... ok
+test_native_contract_and_legacy (__main__.ResolutionAPI.test_native_contract_and_legacy) ... ok
+test_no_inference_truth_parameter (__main__.ResolutionAPI.test_no_inference_truth_parameter) ... ok
+test_polarity_invariance (__main__.ResolutionAPI.test_polarity_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.046s
+
+OK

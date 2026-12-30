@@ -1,0 +1,7 @@
+{
+  "scope": "predecoded native 1920x1080 frames in memory; warmed manual-ROI crop extraction + three OCR candidates, two CPU BLAS threads; no automatic HUD locator/visibility gate, decode, renderer or end-to-end production path. NOT full-frame inference qualification.",
+  "runs": 180,
+  "p50_ms": 2.6556685,
+  "p95_ms": 5.004138149999998,
+  "max_ms": 10.207458
+}
