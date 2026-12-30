@@ -1,0 +1,100 @@
+{
+  "scope": "Public synthetic checkpoint and source code + aggregate diagnostic metrics only; private real-derived model, individual labels/media/predictions excluded.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3513,
+      "sha256": "020b6dd0dd79f29f50ebab32ec222d3851cb2e88e2a9b91434aea2ac2f39cfc9"
+    },
+    {
+      "path": "train_level.py",
+      "bytes": 8796,
+      "sha256": "4082d613a9a0cec4779dc91ac321578f63ab7f8e1670bd0fe6ca49ef8320e18b"
+    },
+    {
+      "path": "replay_synthetic.py",
+      "bytes": 2783,
+      "sha256": "e6154ab6a1e39700ed17aa700e69c5132d836557b9ec9d2246fd23ea88736cfe"
+    },
+    {
+      "path": "level_predictor.py",
+      "bytes": 2961,
+      "sha256": "9557a222b8dcfe879648723918fe57905684cd3b5e73cd88554b8bfca9863334"
+    },
+    {
+      "path": "evaluate_level_regression.py",
+      "bytes": 3093,
+      "sha256": "b15e7b179365f93c3e0beee19461cc1ce1994b564d0fccd5dc0a0b11e8324ca1"
+    },
+    {
+      "path": "finetune_level_private.py",
+      "bytes": 7039,
+      "sha256": "f4118a8a7cddcf3c2568638e23c46fe0fd5463fa18b2b4f226875f5ae13618e3"
+    },
+    {
+      "path": "test_level_api.py",
+      "bytes": 735,
+      "sha256": "f5efaed3d55f42c0bc39360baacb247754a6621a1ace044663e37988556b16db"
+    },
+    {
+      "path": "api-tests.log",
+      "bytes": 278,
+      "sha256": "30d02c3c54ed165310003532b0dced84e64b7add213ad94d686fc5e5c5ce4e56"
+    },
+    {
+      "path": "synthetic-replay.log",
+      "bytes": 891,
+      "sha256": "ce95a9a09a26fa83e04fe15a4f2010f6b9bf34e4bb6e7ccf29a34dc4cf7538bd"
+    },
+    {
+      "path": "level-closedset-synthetic.npz",
+      "bytes": 1090133,
+      "sha256": "c9a33b7f2fb7777980bc7127e5719eb81600c41db69fa0d6294656f5da92e0d2"
+    },
+    {
+      "path": "level-closedset-synthetic-metrics.json",
+      "bytes": 22896,
+      "sha256": "8859e81913ba9f02db1b3c32290e0c3cc9fe5134deb3d9c79fabd2c0309c9611"
+    },
+    {
+      "path": "PUBLIC-SAFE-results.md",
+      "bytes": 1869,
+      "sha256": "60e9f8ebfd495fdb61c9f05b18df4619c105d960fa2a80649fe44855f460aaf9"
+    },
+    {
+      "path": "aggregate-summary.json",
+      "bytes": 25621,
+      "sha256": "23904397ac47a253cbf540d14abee209b7537683c682be5605c0117086a8ddbb"
+    },
+    {
+      "path": "font-licenses/fonts-dejavu-core.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "font-licenses/fonts-liberation.txt",
+      "bytes": 5756,
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "font-licenses/fonts-lmodern.txt",
+      "bytes": 7335,
+      "sha256": "5e385a99d447892ae5e2010e60b3cd45fe395d4fc93394b643f1b5591b53fd50"
+    },
+    {
+      "path": "font-licenses/fonts-noto-core.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "font-licenses/fonts-open-sans.txt",
+      "bytes": 1031,
+      "sha256": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0"
+    },
+    {
+      "path": "font-licenses/fonts-osifont.txt",
+      "bytes": 2386,
+      "sha256": "713741eab3d21c3daef5bed0396d317b24a926c7e47ade22d2184083a0f11c5d"
+    }
+  ]
+}

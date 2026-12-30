@@ -1,0 +1,33 @@
+{
+  "metrics": {
+    "correct_admitted": 4,
+    "known": 5,
+    "known_coverage": 0.8,
+    "known_exact_recall": 0.8,
+    "p50_ms": 2.049935,
+    "p95_ms": 2.931934,
+    "per_kind": {
+      "official_staged_demo_shop": {
+        "correct": 4,
+        "known": 5,
+        "top1": 5,
+        "top3": 5,
+        "withheld": 1,
+        "wrong": 0
+      }
+    },
+    "precision_all_admits": 1.0,
+    "top1": 5,
+    "top3": 5,
+    "unknown": 0,
+    "unknown_false_admitted": 0,
+    "withheld_known": 1,
+    "wrong_admitted": 0
+  },
+  "scope": "Official Riot Set19 staged pre-release Twisted Fate demo (Nov17 announcement); one source, five named shop cards. Independent of previous HexForge board; exact capture build not asserted. Same original frozen reference threshold; no training/tuning on these frames.",
+  "source_groups": 1,
+  "threshold": {
+    "margin": 0.095,
+    "score": 0.79
+  }
+}

@@ -1,0 +1,17 @@
+# Dedicated level 1–10 + invalid OCR experiment
+The level classifier is a candidate-only reading model, not a layout recognizer. It directly predicts class 0 (hidden/invalid) or classes 1 through 10 from reviewed numeric crops. It adds 7×7-cell gradient orientation histograms, row/column intensity and gradient shape projections to the previous normalized raw/binary features. Synthetic-only initialization copies the existing synthetic resolution-level hidden feature layers, widens input features and creates a new 11-way head. Training: 45,000 generated observations / 22 epochs; distinct train/monitor/map/threshold/test seeds; OSIFONT, Latin Modern, Noto held-out font families (never used for these weight fits). No source game pixels enter public synthetic weight fitting. The first evaluation JSON serialization failed after weights were written; the frozen weights were not retrained and the exact planned synthetic test seeds were evaluated again. Original epoch loss trace is retained.
+
+The private adaptation experiment is strictly separate: 34 exact verified source TRAIN level fields from the previously rights-reviewed RF100 stills (24 visible, 10 hidden; one prior exact cross-split ROI duplicate excluded). Twelve fixed epochs with separate generated replay and date-group-balanced repeated real training draws. The private runner accepts only explicit train/calibration files and known exact-hash exclusion manifests. It never reads test/seen diagnostic files. The seven real calibration fields (6 visible, 1 hidden; one separate filename-date group) are evaluated after training and used only for an exploratory calibration temperature; too few independent observations to certify a real acceptance threshold. The private candidate retains the predeclared synthetic score threshold for comparable coverage; raw-class exploratory outputs are not a deployable policy. Privately trained weights must not be published.
+
+The previously seen diagnostic sets (24 historical stills, prior 7 real adaptation holdout stills, and 3 native sample stills) are post-fit regression only, never independent new evaluation. The new HexForge 1600x900 source diagnostic is one reviewed source-bound screenshot with unverified capture patch/date. No source image variants count more than once. Native recognition permission is not training or redistribution permission.
+
+Reproducible public synthetic commands:
+
+    python train_level.py --samples 45000 --epochs 22
+    python test_level_api.py
+
+For separately authorized private research only, the operator supplies actual manually reviewed train and calibration label manifests, private source stills, hash-only prior exclusions and cross-split duplicate exclusions:
+
+    python finetune_level_private.py --train /your/train-labels.json --cal /your/cal-labels.json --imgs /your/local-stills --prior-hash /your/prior-hashes.json --exclude-level /your/overlap-exclusions.json --output /your/private-new-model
+
+Native API level_predictor.predict_native_crop accepts reviewed numeric glyph crop + display aspect, with optional explicit private weights path and optional independently inferred machine visibility veto. Legacy wrapper predict_crop accepts only lobby.level and manually calibrated historical ROI boxes. An automatically localized full-frame field/POV/visibility pipeline is required before real use. No actual >=95% independent actual correct/readable and <=100ms full-frame CPU gate is established. Abstentions are misses, not counted as correct.

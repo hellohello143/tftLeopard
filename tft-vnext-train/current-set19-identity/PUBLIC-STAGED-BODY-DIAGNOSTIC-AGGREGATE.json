@@ -1,0 +1,45 @@
+{
+  "first_named_crop_per_source_group_metrics": {
+    "admission_precision": null,
+    "correct_admitted": 0,
+    "known": 6,
+    "known_exact_recall": 0.0,
+    "known_withheld": 6,
+    "model_oov": 0,
+    "model_oov_admitted": 0,
+    "p95_ms": 3.1593980000000004,
+    "procedural_oov": 0,
+    "procedural_oov_admitted": 0,
+    "top1": 1,
+    "top3": 1,
+    "wrong_known_admitted": 0
+  },
+  "independent_current_live_match_body_accuracy": null,
+  "named_crops": 7,
+  "named_metrics": {
+    "admission_precision": null,
+    "correct_admitted": 0,
+    "known": 7,
+    "known_exact_recall": 0.0,
+    "known_withheld": 7,
+    "model_oov": 0,
+    "model_oov_admitted": 0,
+    "p95_ms": 3.086582799999999,
+    "procedural_oov": 0,
+    "procedural_oov_admitted": 0,
+    "top1": 1,
+    "top3": 1,
+    "wrong_known_admitted": 0
+  },
+  "named_source_groups": 6,
+  "named_unique_labels": 6,
+  "repeat_source_crops": 1,
+  "scope": "source-named pre-release staged official Set19 examples, no confirmed live patch or independent regular matches; source labels manual and context-dependent. Threshold fixed on rendered queries, not these board crops. Pre-cropped ROI manually reviewed by agents. No trusted assignment until more actual match data. Geometry-only examples excluded from identity accuracy.",
+  "thresholds_render_calibrated": [
+    0.92,
+    0.035
+  ],
+  "unnamed_geometry_crops": 26,
+  "unnamed_research_gate_would_admit": 1,
+  "unnamed_trusted_assignments": 0
+}

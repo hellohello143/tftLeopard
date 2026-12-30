@@ -1,0 +1,74 @@
+{
+  "status": "preregistered_reserve_backoff_generated_scheduling_only",
+  "development": [
+    [
+      "dev_mixed",
+      35,
+      "mixed",
+      1000
+    ],
+    [
+      "dev_outage",
+      30,
+      "novel_shift",
+      1500
+    ]
+  ],
+  "fresh_holdouts": [
+    [
+      "reserve_mixed",
+      55,
+      "mixed",
+      2000
+    ],
+    [
+      "reserve_novel_outage",
+      50,
+      "novel_shift",
+      2500
+    ]
+  ],
+  "generator": "frozen dense v4 generator on disjoint source indices; extra correlated multi-field OCR outages and false scout spikes in outage domains",
+  "budget": {
+    "recognition_tokens_per_actual_source_sample": 0.45,
+    "scout_unit_cost": 0.05,
+    "target_total_units_per_actual_source_sample": 0.5,
+    "base_reserve_ms": 400,
+    "minimum_recognition_spacing_ms": 200,
+    "capacity": 3.0,
+    "initial_credit": 1.0,
+    "minimum_extra_credit": 1.2,
+    "base_reserve_detail": "400ms base priority under strict source-sample credit; if source discontinuities exhaust credit defer to next actual eligible PTS, never borrow/overspend; extras require >=200ms before next base and after last recognition"
+  },
+  "policy_grid": {
+    "scout_threshold": [
+      0.55,
+      0.65,
+      0.75
+    ],
+    "missing_fraction_backoff": [
+      0.35,
+      0.55
+    ],
+    "idle_credit": [
+      1.8,
+      2.4
+    ],
+    "credible_change_score_min": 0.82,
+    "credible_margin_min": 0.16,
+    "burst_ms": 650,
+    "backoff_ms": 900
+  },
+  "dev_selection": "maximize sensor-supported gold transitions subject to modeled relative cost <= fixed5 development cost + 0.03 units/second, tie lower cost, then conservative threshold; no model threshold retraining",
+  "comparisons": [
+    "fixed5",
+    "prior_adaptive5",
+    "reserve_backoff",
+    "reserve_uniform_no_scout",
+    "fixed10_reference"
+  ],
+  "frozen_models": "same gap-v2/chain-v3 field strict/high and event thresholds, identical 200ms spacing guard as prior sprint",
+  "goal": "at least fixed5 event support and matched recall at same/lower modeled cost on fresh tests; report failure honestly",
+  "safety": "no scheduling information from unselected expensive data or gold, no forward fill/interpolation, hard barriers, zero unsafe/absent candidate emissions, no action promotion",
+  "report": "source actual samples, selected counts, base/extra/backoff counters, modeled scout cost, event eligibility+recall+precision+delay, field precision and correct/all dense visible opportunities, hidden bracket audit, real future sampling settings marked untested"
+}

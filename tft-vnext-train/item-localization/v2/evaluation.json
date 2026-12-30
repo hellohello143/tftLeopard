@@ -1,0 +1,219 @@
+{
+  "scope": "synthetic changed-corruption evaluation only, candidates not canonical, V1 and V2 weights frozen",
+  "frames": 80,
+  "seed_start": 2200000,
+  "heldout_corruption_family": "directional blur, translucent scrims/elliptical occlusion, independent RGB cast, lower quality JPEG and unseen seeds",
+  "v2_cutoff": 0.85,
+  "v1_guard": {
+    "empty_min": 0.9,
+    "occupied_min": 0.65,
+    "unknown_max": 0.32
+  },
+  "model_hash": "ba2bf43097777d5fe7bc58259274e7d387de430cc63786c425dd34eb2ef756ab",
+  "results": {
+    "v1": {
+      "counts": {
+        "all_proposals": 7317,
+        "accepted": 4266,
+        "accepted_good": 1731,
+        "hint_count": 1453,
+        "hint_visible_count": 834,
+        "hint_visible_correct_iou": 635,
+        "hint_accepted": 915,
+        "hint_accepted_good": 635,
+        "hint_unknown": 619,
+        "hint_unk_to_empty": 53,
+        "hint_unk_to_occupied": 192,
+        "fake_count": 513,
+        "fake_accepted": 351
+      },
+      "all_candidate_precision": 0.4057665260196906,
+      "hint_visible_correct_iou_coverage": 0.7613908872901679,
+      "hint_accepted_precision": 0.6939890710382514,
+      "hint_unknown_to_empty": 0.08562197092084006,
+      "hint_unknown_to_occupied": 0.31017770597738287,
+      "fake_accept_rate": 0.6842105263157895,
+      "hint_state_confusion": {
+        "empty": {
+          "empty": 278,
+          "unknown": 98,
+          "occupied": 2
+        },
+        "occupied": {
+          "unknown": 66,
+          "occupied": 390
+        },
+        "unknown": {
+          "unknown": 374,
+          "empty": 53,
+          "occupied": 192
+        }
+      },
+      "broad": {
+        "edge": {
+          "counts": {
+            "candidate_count": 3303,
+            "acceptable_v1": 773,
+            "accepted": 2028,
+            "good": 773,
+            "occupied_accepted": 1469,
+            "occupied_good": 509
+          },
+          "accepted_precision": 0.381163708086785,
+          "good_v1_candidate_retention": 1.0,
+          "occupied_proposal_precision": 0.34649421375085093
+        },
+        "fixed": {
+          "counts": {
+            "candidate_count": 2048,
+            "acceptable_v1": 323,
+            "accepted": 972,
+            "good": 323,
+            "occupied_accepted": 616,
+            "occupied_good": 185
+          },
+          "accepted_precision": 0.3323045267489712,
+          "good_v1_candidate_retention": 1.0,
+          "occupied_proposal_precision": 0.3003246753246753
+        }
+      }
+    },
+    "legacy_guard": {
+      "counts": {
+        "all_proposals": 7317,
+        "accepted": 3021,
+        "accepted_good": 1343,
+        "hint_count": 1453,
+        "hint_visible_count": 834,
+        "hint_visible_correct_iou": 472,
+        "hint_accepted": 657,
+        "hint_accepted_good": 472,
+        "hint_unknown": 619,
+        "hint_unk_to_empty": 9,
+        "hint_unk_to_occupied": 158,
+        "fake_count": 513,
+        "fake_accepted": 285
+      },
+      "all_candidate_precision": 0.444554783184376,
+      "hint_visible_correct_iou_coverage": 0.565947242206235,
+      "hint_accepted_precision": 0.7184170471841704,
+      "hint_unknown_to_empty": 0.014539579967689823,
+      "hint_unknown_to_occupied": 0.2552504038772213,
+      "fake_accept_rate": 0.5555555555555556,
+      "hint_state_confusion": {
+        "empty": {
+          "empty": 134,
+          "unknown": 243,
+          "occupied": 1
+        },
+        "occupied": {
+          "unknown": 101,
+          "occupied": 355
+        },
+        "unknown": {
+          "unknown": 452,
+          "occupied": 158,
+          "empty": 9
+        }
+      },
+      "broad": {
+        "edge": {
+          "counts": {
+            "candidate_count": 3303,
+            "acceptable_v1": 773,
+            "accepted": 1497,
+            "good": 644,
+            "occupied_accepted": 1236,
+            "occupied_good": 480
+          },
+          "accepted_precision": 0.4301937207748831,
+          "good_v1_candidate_retention": 0.833117723156533,
+          "occupied_proposal_precision": 0.3883495145631068
+        },
+        "fixed": {
+          "counts": {
+            "candidate_count": 2048,
+            "acceptable_v1": 323,
+            "accepted": 582,
+            "good": 227,
+            "occupied_accepted": 475,
+            "occupied_good": 163
+          },
+          "accepted_precision": 0.3900343642611684,
+          "good_v1_candidate_retention": 0.7027863777089783,
+          "occupied_proposal_precision": 0.3431578947368421
+        }
+      }
+    },
+    "v2_learned": {
+      "counts": {
+        "all_proposals": 7317,
+        "accepted": 285,
+        "accepted_good": 272,
+        "hint_count": 1453,
+        "hint_visible_count": 834,
+        "hint_visible_correct_iou": 168,
+        "hint_accepted": 180,
+        "hint_accepted_good": 168,
+        "hint_unknown": 619,
+        "hint_unk_to_empty": 10,
+        "hint_unk_to_occupied": 1,
+        "fake_count": 513,
+        "fake_accepted": 0
+      },
+      "all_candidate_precision": 0.9543859649122807,
+      "hint_visible_correct_iou_coverage": 0.2014388489208633,
+      "hint_accepted_precision": 0.9333333333333333,
+      "hint_unknown_to_empty": 0.01615508885298869,
+      "hint_unknown_to_occupied": 0.0016155088852988692,
+      "fake_accept_rate": 0.0,
+      "hint_state_confusion": {
+        "empty": {
+          "unknown": 243,
+          "empty": 135
+        },
+        "occupied": {
+          "unknown": 422,
+          "occupied": 34
+        },
+        "unknown": {
+          "unknown": 608,
+          "empty": 10,
+          "occupied": 1
+        }
+      },
+      "broad": {
+        "edge": {
+          "counts": {
+            "candidate_count": 3303,
+            "acceptable_v1": 773,
+            "accepted": 89,
+            "good": 88,
+            "occupied_accepted": 3,
+            "occupied_good": 3
+          },
+          "accepted_precision": 0.9887640449438202,
+          "good_v1_candidate_retention": 0.11384217335058215,
+          "occupied_proposal_precision": 1.0
+        },
+        "fixed": {
+          "counts": {
+            "candidate_count": 2048,
+            "acceptable_v1": 323,
+            "accepted": 16,
+            "good": 16,
+            "occupied_accepted": 0,
+            "occupied_good": 0
+          },
+          "accepted_precision": 1.0,
+          "good_v1_candidate_retention": 0.04953560371517028,
+          "occupied_proposal_precision": null
+        }
+      }
+    }
+  },
+  "runtime_full_candidate_pipeline_p50_ms": 262.2233074998803,
+  "runtime_full_candidate_pipeline_p95_ms": 398.0077082500883,
+  "runtime_note": "nonproduction Python prototype CPU includes geometric discovery; no HUD latency claim",
+  "elapsed_s": 28.403152475999832
+}

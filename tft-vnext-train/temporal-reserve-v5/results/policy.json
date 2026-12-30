@@ -1,0 +1,173 @@
+{
+  "status": "generated_schedule_only",
+  "dev_digests": {
+    "dev_mixed": "c5ddf7af6572ab997f5206a789f52101fea4b6d43671151d655db21722685149",
+    "dev_outage": "ce9b6139b71c313fb2ab4e0134040113d8ace9cc45ed962285091ed8ac09f21f"
+  },
+  "fixed5_development": {
+    "cost": 11775.0,
+    "seconds": 2538.7000000000007,
+    "supported": 241,
+    "gold": 1355,
+    "recognitions": 11775,
+    "cost_per_second": 4.638200653877968
+  },
+  "grid": {
+    "0.55:0.35:1.8": {
+      "cost": 10953.0,
+      "seconds": 2538.7000000000007,
+      "supported": 224,
+      "gold": 1355,
+      "recognitions": 9783,
+      "backoff_blocks": 1574,
+      "reserved_base": 5958,
+      "reserved_extra": 3825,
+      "cost_per_second": 4.314412888486232,
+      "supported_fraction": 0.16531365313653137
+    },
+    "0.55:0.35:2.4": {
+      "cost": 10917.0,
+      "seconds": 2538.7000000000007,
+      "supported": 222,
+      "gold": 1355,
+      "recognitions": 9747,
+      "backoff_blocks": 1576,
+      "reserved_base": 5959,
+      "reserved_extra": 3788,
+      "cost_per_second": 4.300232402410681,
+      "supported_fraction": 0.16383763837638377
+    },
+    "0.55:0.55:1.8": {
+      "cost": 11167.0,
+      "seconds": 2538.7000000000007,
+      "supported": 228,
+      "gold": 1355,
+      "recognitions": 9997,
+      "backoff_blocks": 1198,
+      "reserved_base": 5957,
+      "reserved_extra": 4040,
+      "cost_per_second": 4.398708000157559,
+      "supported_fraction": 0.16826568265682657
+    },
+    "0.55:0.55:2.4": {
+      "cost": 11135.0,
+      "seconds": 2538.7000000000007,
+      "supported": 223,
+      "gold": 1355,
+      "recognitions": 9965,
+      "backoff_blocks": 1200,
+      "reserved_base": 5957,
+      "reserved_extra": 4008,
+      "cost_per_second": 4.38610312364596,
+      "supported_fraction": 0.16457564575645756
+    },
+    "0.65:0.35:1.8": {
+      "cost": 10948.0,
+      "seconds": 2538.7000000000007,
+      "supported": 225,
+      "gold": 1355,
+      "recognitions": 9778,
+      "backoff_blocks": 1573,
+      "reserved_base": 5958,
+      "reserved_extra": 3820,
+      "cost_per_second": 4.312443376531294,
+      "supported_fraction": 0.16605166051660517
+    },
+    "0.65:0.35:2.4": {
+      "cost": 10901.0,
+      "seconds": 2538.7000000000007,
+      "supported": 222,
+      "gold": 1355,
+      "recognitions": 9731,
+      "backoff_blocks": 1574,
+      "reserved_base": 5960,
+      "reserved_extra": 3771,
+      "cost_per_second": 4.293929964154882,
+      "supported_fraction": 0.16383763837638377
+    },
+    "0.65:0.55:1.8": {
+      "cost": 11164.0,
+      "seconds": 2538.7000000000007,
+      "supported": 226,
+      "gold": 1355,
+      "recognitions": 9994,
+      "backoff_blocks": 1199,
+      "reserved_base": 5957,
+      "reserved_extra": 4037,
+      "cost_per_second": 4.3975262929845975,
+      "supported_fraction": 0.16678966789667896
+    },
+    "0.65:0.55:2.4": {
+      "cost": 11128.0,
+      "seconds": 2538.7000000000007,
+      "supported": 223,
+      "gold": 1355,
+      "recognitions": 9958,
+      "backoff_blocks": 1201,
+      "reserved_base": 5958,
+      "reserved_extra": 4000,
+      "cost_per_second": 4.3833458069090465,
+      "supported_fraction": 0.16457564575645756
+    },
+    "0.75:0.35:1.8": {
+      "cost": 10944.0,
+      "seconds": 2538.7000000000007,
+      "supported": 226,
+      "gold": 1355,
+      "recognitions": 9774,
+      "backoff_blocks": 1576,
+      "reserved_base": 5959,
+      "reserved_extra": 3815,
+      "cost_per_second": 4.310867766967344,
+      "supported_fraction": 0.16678966789667896
+    },
+    "0.75:0.35:2.4": {
+      "cost": 10879.0,
+      "seconds": 2538.7000000000007,
+      "supported": 222,
+      "gold": 1355,
+      "recognitions": 9709,
+      "backoff_blocks": 1575,
+      "reserved_base": 5962,
+      "reserved_extra": 3747,
+      "cost_per_second": 4.285264111553156,
+      "supported_fraction": 0.16383763837638377
+    },
+    "0.75:0.55:1.8": {
+      "cost": 11160.0,
+      "seconds": 2538.7000000000007,
+      "supported": 226,
+      "gold": 1355,
+      "recognitions": 9990,
+      "backoff_blocks": 1199,
+      "reserved_base": 5958,
+      "reserved_extra": 4032,
+      "cost_per_second": 4.395950683420647,
+      "supported_fraction": 0.16678966789667896
+    },
+    "0.75:0.55:2.4": {
+      "cost": 11111.0,
+      "seconds": 2538.7000000000007,
+      "supported": 224,
+      "gold": 1355,
+      "recognitions": 9941,
+      "backoff_blocks": 1200,
+      "reserved_base": 5959,
+      "reserved_extra": 3982,
+      "cost_per_second": 4.376649466262259,
+      "supported_fraction": 0.16531365313653137
+    }
+  },
+  "selected": {
+    "scout_threshold": 0.55,
+    "missing_fraction_backoff": 0.55,
+    "idle_credit": 1.8
+  },
+  "plan_sha256": "4dc6d71859155ca830a6b624b79444106bae8c2c1cf09fc0976603afd3697373",
+  "base_model_sha256": "5b8c21a819fd9c98d785de85a9974edb3b596af9bb49623e080c17d148685f61",
+  "field_model_sha256": "e39f82e88e63d31f9507b7469ce81d673c1263cbba7ec1f837cbc30cce82da30",
+  "event_model_sha256": "2d17568c7b3f312f06632f511537a058a13d681366426d8662e9c64963ea624d",
+  "previous_policy_sha256": "099dba9b3451dd5589dfefad5304518824956436168bd24b53c2bd0caed3e441",
+  "previous_threshold": 0.5,
+  "generator": "generated-reserve-outage-v5"
+}

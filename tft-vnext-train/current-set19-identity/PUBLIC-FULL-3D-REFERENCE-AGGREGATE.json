@@ -1,0 +1,138 @@
+{
+  "canonical_gallery_ids_with_usable_views": 93,
+  "canonical_ids_missing_usable_gallery": 1,
+  "experiments": [
+    {
+      "calibration": {
+        "admission_precision": 1.0,
+        "correct_admitted": 667,
+        "known": 936,
+        "known_exact_recall": 0.7126068376068376,
+        "known_withheld": 269,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 4.50165125,
+        "procedural_oov": 300,
+        "procedural_oov_admitted": 0,
+        "top1": 864,
+        "top3": 913,
+        "wrong_known_admitted": 0
+      },
+      "calibration_model_oov_ids": 0,
+      "gallery_canonical_ids": 93,
+      "heldout_model_oov_ids": 0,
+      "heldout_pose_normal": {
+        "admission_precision": 0.9639175257731959,
+        "correct_admitted": 187,
+        "known": 600,
+        "known_exact_recall": 0.31166666666666665,
+        "known_withheld": 407,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 2.9247429999999994,
+        "procedural_oov": 300,
+        "procedural_oov_admitted": 1,
+        "top1": 453,
+        "top3": 555,
+        "wrong_known_admitted": 6
+      },
+      "heldout_pose_stress": {
+        "admission_precision": 0.8793103448275862,
+        "correct_admitted": 102,
+        "known": 600,
+        "known_exact_recall": 0.17,
+        "known_withheld": 485,
+        "model_oov": 0,
+        "model_oov_admitted": 0,
+        "p95_ms": 2.5470253499999984,
+        "procedural_oov": 300,
+        "procedural_oov_admitted": 1,
+        "top1": 313,
+        "top3": 431,
+        "wrong_known_admitted": 13
+      },
+      "low_quality_calibration_queries": 0,
+      "low_quality_normal_queries": 9,
+      "low_quality_stress_queries": 9,
+      "open_set_id_disjoint": false,
+      "template_vectors": 936,
+      "thresholds": [
+        0.92,
+        0.035
+      ]
+    },
+    {
+      "calibration": {
+        "admission_precision": 1.0,
+        "correct_admitted": 459,
+        "known": 747,
+        "known_exact_recall": 0.6144578313253012,
+        "known_withheld": 288,
+        "model_oov": 72,
+        "model_oov_admitted": 0,
+        "p95_ms": 3.0179383999999985,
+        "procedural_oov": 300,
+        "procedural_oov_admitted": 0,
+        "top1": 704,
+        "top3": 733,
+        "wrong_known_admitted": 0
+      },
+      "calibration_model_oov_ids": 7,
+      "gallery_canonical_ids": 78,
+      "heldout_model_oov_ids": 8,
+      "heldout_pose_normal": {
+        "admission_precision": 0.9496402877697842,
+        "correct_admitted": 132,
+        "known": 492,
+        "known_exact_recall": 0.2682926829268293,
+        "known_withheld": 357,
+        "model_oov": 66,
+        "model_oov_admitted": 2,
+        "p95_ms": 3.578496999999999,
+        "procedural_oov": 300,
+        "procedural_oov_admitted": 2,
+        "top1": 375,
+        "top3": 457,
+        "wrong_known_admitted": 3
+      },
+      "heldout_pose_stress": {
+        "admission_precision": 0.9066666666666666,
+        "correct_admitted": 68,
+        "known": 492,
+        "known_exact_recall": 0.13821138211382114,
+        "known_withheld": 420,
+        "model_oov": 66,
+        "model_oov_admitted": 3,
+        "p95_ms": 2.8813535,
+        "procedural_oov": 300,
+        "procedural_oov_admitted": 0,
+        "top1": 269,
+        "top3": 371,
+        "wrong_known_admitted": 4
+      },
+      "low_quality_calibration_queries": 9,
+      "low_quality_normal_queries": 3,
+      "low_quality_stress_queries": 3,
+      "open_set_id_disjoint": true,
+      "template_vectors": 747,
+      "thresholds": [
+        0.92,
+        0.055
+      ]
+    }
+  ],
+  "gallery_views": 315,
+  "heldout_views": 205,
+  "model_files_verified": 105,
+  "predeclared_sha256": "34af1ccd0ce5a91291690906668106ff3e495149ad442389fd3ad2a07822a627",
+  "quality_issues": {
+    "low_quality_render": 7,
+    "missing_pose_track": 5
+  },
+  "scope": "Reference retrieval on same source models, distinct poses and deterministic synthetic backgrounds. No actual match body labels, no game-trained claims. OOV model IDs separated by canonical identifier (forms inherit canonical group). Input crop assumed.",
+  "source_build": "19.2",
+  "source_bytes": 134791140,
+  "total_rendered_views": 520,
+  "usable_heldout_queries_without_gallery_class_per_replication": 3,
+  "usable_heldout_views_without_gallery_class": 1
+}

@@ -1,0 +1,8 @@
+test_blank_and_range (__main__.TestLevel.test_blank_and_range) ... ok
+test_field_scope (__main__.TestLevel.test_field_scope) ... ok
+test_veto (__main__.TestLevel.test_veto) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.021s
+
+OK

@@ -1,0 +1,210 @@
+{
+  "canonical_ids": 8,
+  "experiments": [
+    {
+      "calibration_same_view_transform": {
+        "admission_precision": 1.0,
+        "correct_admitted": 60,
+        "known": 60,
+        "known_withheld": 0,
+        "oov": 100,
+        "oov_false_admitted": 0,
+        "p95_ms": 1.4922795499999992,
+        "top1": 60,
+        "top3": 60,
+        "wrong_known_admitted": 0
+      },
+      "gallery_canonical_ids": 8,
+      "heldout_other_exact_model_ids": 0,
+      "heldout_unseen_view": {
+        "admission_precision": 0.0,
+        "correct_admitted": 0,
+        "known": 38,
+        "known_withheld": 38,
+        "oov": 100,
+        "oov_false_admitted": 0,
+        "p95_ms": 1.22772085,
+        "top1": 38,
+        "top3": 38,
+        "wrong_known_admitted": 0
+      },
+      "heldout_unseen_view_stress": {
+        "admission_precision": 0.0,
+        "correct_admitted": 0,
+        "known": 38,
+        "known_withheld": 38,
+        "oov": 100,
+        "oov_false_admitted": 0,
+        "p95_ms": 3.16611855,
+        "top1": 38,
+        "top3": 38,
+        "wrong_known_admitted": 0
+      },
+      "low_quality_calibration_queries": 0,
+      "low_quality_heldout_queries": 2,
+      "low_quality_stress_queries": 2,
+      "open_set_stress": false,
+      "oracle_alpha": true,
+      "template_vectors": 60,
+      "thresholds": [
+        0.99,
+        0.155
+      ]
+    },
+    {
+      "calibration_same_view_transform": {
+        "admission_precision": 1.0,
+        "correct_admitted": 48,
+        "known": 48,
+        "known_withheld": 0,
+        "oov": 100,
+        "oov_false_admitted": 0,
+        "p95_ms": 1.2865754000000003,
+        "top1": 48,
+        "top3": 48,
+        "wrong_known_admitted": 0
+      },
+      "gallery_canonical_ids": 6,
+      "heldout_other_exact_model_ids": 2,
+      "heldout_unseen_view": {
+        "admission_precision": 0.0,
+        "correct_admitted": 0,
+        "known": 30,
+        "known_withheld": 30,
+        "oov": 108,
+        "oov_false_admitted": 0,
+        "p95_ms": 0.94894755,
+        "top1": 30,
+        "top3": 30,
+        "wrong_known_admitted": 0
+      },
+      "heldout_unseen_view_stress": {
+        "admission_precision": 0.0,
+        "correct_admitted": 0,
+        "known": 30,
+        "known_withheld": 30,
+        "oov": 108,
+        "oov_false_admitted": 0,
+        "p95_ms": 1.0414571500000003,
+        "top1": 30,
+        "top3": 30,
+        "wrong_known_admitted": 0
+      },
+      "low_quality_calibration_queries": 0,
+      "low_quality_heldout_queries": 2,
+      "low_quality_stress_queries": 2,
+      "open_set_stress": true,
+      "oracle_alpha": true,
+      "template_vectors": 48,
+      "thresholds": [
+        0.99,
+        0.195
+      ]
+    },
+    {
+      "calibration_same_view_transform": {
+        "admission_precision": 1.0,
+        "correct_admitted": 296,
+        "known": 300,
+        "known_withheld": 4,
+        "oov": 100,
+        "oov_false_admitted": 0,
+        "p95_ms": 3.863731149999996,
+        "top1": 299,
+        "top3": 300,
+        "wrong_known_admitted": 0
+      },
+      "gallery_canonical_ids": 8,
+      "heldout_other_exact_model_ids": 0,
+      "heldout_unseen_view": {
+        "admission_precision": 0.9732620320855615,
+        "correct_admitted": 182,
+        "known": 190,
+        "known_withheld": 5,
+        "oov": 100,
+        "oov_false_admitted": 2,
+        "p95_ms": 3.286067700000002,
+        "top1": 187,
+        "top3": 190,
+        "wrong_known_admitted": 3
+      },
+      "heldout_unseen_view_stress": {
+        "admission_precision": 0.9263803680981595,
+        "correct_admitted": 151,
+        "known": 190,
+        "known_withheld": 28,
+        "oov": 100,
+        "oov_false_admitted": 1,
+        "p95_ms": 4.299835000000001,
+        "top1": 170,
+        "top3": 189,
+        "wrong_known_admitted": 11
+      },
+      "low_quality_calibration_queries": 0,
+      "low_quality_heldout_queries": 10,
+      "low_quality_stress_queries": 10,
+      "open_set_stress": false,
+      "oracle_alpha": false,
+      "template_vectors": 240,
+      "thresholds": [
+        0.85,
+        0.015
+      ]
+    },
+    {
+      "calibration_same_view_transform": {
+        "admission_precision": 1.0,
+        "correct_admitted": 240,
+        "known": 240,
+        "known_withheld": 0,
+        "oov": 100,
+        "oov_false_admitted": 0,
+        "p95_ms": 4.57854105,
+        "top1": 240,
+        "top3": 240,
+        "wrong_known_admitted": 0
+      },
+      "gallery_canonical_ids": 6,
+      "heldout_other_exact_model_ids": 2,
+      "heldout_unseen_view": {
+        "admission_precision": 0.9125,
+        "correct_admitted": 146,
+        "known": 150,
+        "known_withheld": 4,
+        "oov": 140,
+        "oov_false_admitted": 14,
+        "p95_ms": 1.2546573,
+        "top1": 150,
+        "top3": 150,
+        "wrong_known_admitted": 0
+      },
+      "heldout_unseen_view_stress": {
+        "admission_precision": 0.8389261744966443,
+        "correct_admitted": 125,
+        "known": 150,
+        "known_withheld": 19,
+        "oov": 140,
+        "oov_false_admitted": 18,
+        "p95_ms": 1.3801311500000006,
+        "top1": 138,
+        "top3": 149,
+        "wrong_known_admitted": 6
+      },
+      "low_quality_calibration_queries": 0,
+      "low_quality_heldout_queries": 10,
+      "low_quality_stress_queries": 10,
+      "open_set_stress": true,
+      "oracle_alpha": false,
+      "template_vectors": 192,
+      "thresholds": [
+        0.85,
+        0.025
+      ]
+    }
+  ],
+  "gallery_views": 60,
+  "heldout_views": 40,
+  "rendered_views": 100,
+  "scope": "same source model assets, independent camera/pose reference split, generated backgrounds. Not match footage, no real unit accuracy. Oracle alpha only ideal template reference; real queries lack alpha. No learned classifier or official assets distributed.",
+  "source_models": 10
+}

@@ -1,0 +1,20 @@
+test_backoff_suppresses_extras_but_not_base (test_reserve.Tests.test_backoff_suppresses_extras_but_not_base) ... ok
+test_base_reserve_regular_when_no_triggers (test_reserve.Tests.test_base_reserve_regular_when_no_triggers) ... ok
+test_credit_bound_with_discontinuities (test_reserve.Tests.test_credit_bound_with_discontinuities) ... ok
+test_disjoint_family_ranges (test_reserve.Tests.test_disjoint_family_ranges) ... ok
+test_fresh_outage_packet_digest_and_visibility (test_reserve.Tests.test_fresh_outage_packet_digest_and_visibility) ... ok
+test_independent_midpoints_and_min_spacing (test_reserve.Tests.test_independent_midpoints_and_min_spacing) ... ok
+test_no_gold_required (test_reserve.Tests.test_no_gold_required) ... ok
+test_no_scout_control_invariant_to_scout_values (test_reserve.Tests.test_no_scout_control_invariant_to_scout_values) ... ok
+test_only_selected_recognition_callback (test_reserve.Tests.test_only_selected_recognition_callback) ... ok
+test_prefix_invariance (test_reserve.Tests.test_prefix_invariance) ... ok
+test_unselected_mutation_no_lookahead (test_reserve.Tests.test_unselected_mutation_no_lookahead) ... ok
+test_budget_and_counts (test_reserve_artifacts.ArtifactTests.test_budget_and_counts) ... ok
+test_checkpoint_and_plan_digests (test_reserve_artifacts.ArtifactTests.test_checkpoint_and_plan_digests) ... ok
+test_dev_selection_preregistered (test_reserve_artifacts.ArtifactTests.test_dev_selection_preregistered) ... ok
+test_no_unsafe_or_promoted_causes (test_reserve_artifacts.ArtifactTests.test_no_unsafe_or_promoted_causes) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.263s
+
+OK

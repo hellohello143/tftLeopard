@@ -1,0 +1,201 @@
+{
+  "source_model_sha256": "690ed099a54469cd1183cf06f4db86a0bbce4822d3a68d5bd74681001f5f5e5c",
+  "source_model_threshold": 0.45,
+  "training_frames": 180,
+  "training_seed_start": 2000000,
+  "training_candidates": 9902,
+  "positive": 4125,
+  "negative": 5777,
+  "candidate_mode_counts": {
+    "hint:1": 1551,
+    "hint:0": 584,
+    "fake:0": 840,
+    "edge:1": 1821,
+    "edge:0": 2945,
+    "fixed:0": 1408,
+    "fixed:1": 753
+  },
+  "input_feature_count": 140,
+  "calibration_frames": 55,
+  "calibration_seed_start": 2100000,
+  "calibration_candidates": 4873,
+  "calibration_policy": "max mean(hint visible correct coverage,broad good retention) subject unknown\u2192empty\u22642%, unknown\u2192occupied\u22645%, broad candidate accept precision\u226580%; synthetic only",
+  "calibration_options": [
+    {
+      "threshold": 0.25,
+      "feasible": false,
+      "accepted": 2131,
+      "hint_visible_correct_coverage": 0.8502772643253235,
+      "hint_unknown_to_empty_rate": 0.07425742574257425,
+      "hint_unknown_to_occupied_rate": 0.20544554455445543,
+      "broad_proposal_accept_precision": 0.525390625,
+      "broad_good_retention": 0.9865525672371638,
+      "broad_accepted": 1536
+    },
+    {
+      "threshold": 0.35,
+      "feasible": false,
+      "accepted": 1796,
+      "hint_visible_correct_coverage": 0.8502772643253235,
+      "hint_unknown_to_empty_rate": 0.07425742574257425,
+      "hint_unknown_to_occupied_rate": 0.16831683168316833,
+      "broad_proposal_accept_precision": 0.6381578947368421,
+      "broad_good_retention": 0.9486552567237164,
+      "broad_accepted": 1216
+    },
+    {
+      "threshold": 0.45,
+      "feasible": false,
+      "accepted": 1470,
+      "hint_visible_correct_coverage": 0.8428835489833642,
+      "hint_unknown_to_empty_rate": 0.06683168316831684,
+      "hint_unknown_to_occupied_rate": 0.11386138613861387,
+      "broad_proposal_accept_precision": 0.7693144722524483,
+      "broad_good_retention": 0.8643031784841075,
+      "broad_accepted": 919
+    },
+    {
+      "threshold": 0.5,
+      "feasible": false,
+      "accepted": 1336,
+      "hint_visible_correct_coverage": 0.8373382624768947,
+      "hint_unknown_to_empty_rate": 0.06435643564356436,
+      "hint_unknown_to_occupied_rate": 0.09158415841584158,
+      "broad_proposal_accept_precision": 0.8245614035087719,
+      "broad_good_retention": 0.80440097799511,
+      "broad_accepted": 798
+    },
+    {
+      "threshold": 0.55,
+      "feasible": false,
+      "accepted": 1192,
+      "hint_visible_correct_coverage": 0.8114602587800369,
+      "hint_unknown_to_empty_rate": 0.06188118811881188,
+      "hint_unknown_to_occupied_rate": 0.07178217821782178,
+      "broad_proposal_accept_precision": 0.8703976435935199,
+      "broad_good_retention": 0.7224938875305623,
+      "broad_accepted": 679
+    },
+    {
+      "threshold": 0.6,
+      "feasible": false,
+      "accepted": 1055,
+      "hint_visible_correct_coverage": 0.789279112754159,
+      "hint_unknown_to_empty_rate": 0.0594059405940594,
+      "hint_unknown_to_occupied_rate": 0.05198019801980198,
+      "broad_proposal_accept_precision": 0.911660777385159,
+      "broad_good_retention": 0.6308068459657702,
+      "broad_accepted": 566
+    },
+    {
+      "threshold": 0.65,
+      "feasible": false,
+      "accepted": 922,
+      "hint_visible_correct_coverage": 0.7634011090573013,
+      "hint_unknown_to_empty_rate": 0.04950495049504951,
+      "hint_unknown_to_occupied_rate": 0.022277227722772276,
+      "broad_proposal_accept_precision": 0.9353448275862069,
+      "broad_good_retention": 0.530562347188264,
+      "broad_accepted": 464
+    },
+    {
+      "threshold": 0.7,
+      "feasible": false,
+      "accepted": 769,
+      "hint_visible_correct_coverage": 0.7097966728280961,
+      "hint_unknown_to_empty_rate": 0.04455445544554455,
+      "hint_unknown_to_occupied_rate": 0.012376237623762377,
+      "broad_proposal_accept_precision": 0.9659090909090909,
+      "broad_good_retention": 0.4156479217603912,
+      "broad_accepted": 352
+    },
+    {
+      "threshold": 0.75,
+      "feasible": false,
+      "accepted": 613,
+      "hint_visible_correct_coverage": 0.6284658040665434,
+      "hint_unknown_to_empty_rate": 0.03217821782178218,
+      "hint_unknown_to_occupied_rate": 0.0049504950495049506,
+      "broad_proposal_accept_precision": 0.9839357429718876,
+      "broad_good_retention": 0.2995110024449878,
+      "broad_accepted": 249
+    },
+    {
+      "threshold": 0.8,
+      "feasible": false,
+      "accepted": 456,
+      "hint_visible_correct_coverage": 0.5046210720887245,
+      "hint_unknown_to_empty_rate": 0.022277227722772276,
+      "hint_unknown_to_occupied_rate": 0.0049504950495049506,
+      "broad_proposal_accept_precision": 0.9940119760479041,
+      "broad_good_retention": 0.20293398533007334,
+      "broad_accepted": 167
+    },
+    {
+      "threshold": 0.85,
+      "feasible": true,
+      "accepted": 300,
+      "hint_visible_correct_coverage": 0.34011090573012936,
+      "hint_unknown_to_empty_rate": 0.01485148514851485,
+      "hint_unknown_to_occupied_rate": 0.0024752475247524753,
+      "broad_proposal_accept_precision": 1.0,
+      "broad_good_retention": 0.13202933985330073,
+      "broad_accepted": 108
+    },
+    {
+      "threshold": 0.9,
+      "feasible": true,
+      "accepted": 136,
+      "hint_visible_correct_coverage": 0.14972273567467653,
+      "hint_unknown_to_empty_rate": 0.0024752475247524753,
+      "hint_unknown_to_occupied_rate": 0.0,
+      "broad_proposal_accept_precision": 1.0,
+      "broad_good_retention": 0.06601466992665037,
+      "broad_accepted": 54
+    },
+    {
+      "threshold": 0.95,
+      "feasible": true,
+      "accepted": 16,
+      "hint_visible_correct_coverage": 0.0166358595194085,
+      "hint_unknown_to_empty_rate": 0.0,
+      "hint_unknown_to_occupied_rate": 0.0,
+      "broad_proposal_accept_precision": 1.0,
+      "broad_good_retention": 0.008557457212713936,
+      "broad_accepted": 7
+    },
+    {
+      "threshold": 1.01,
+      "feasible": true,
+      "accepted": 0,
+      "hint_visible_correct_coverage": 0.0,
+      "hint_unknown_to_empty_rate": 0.0,
+      "hint_unknown_to_occupied_rate": 0.0,
+      "broad_proposal_accept_precision": 1.0,
+      "broad_good_retention": 0.0,
+      "broad_accepted": 0
+    }
+  ],
+  "chosen": {
+    "threshold": 0.85,
+    "feasible": true,
+    "accepted": 300,
+    "hint_visible_correct_coverage": 0.34011090573012936,
+    "hint_unknown_to_empty_rate": 0.01485148514851485,
+    "hint_unknown_to_occupied_rate": 0.0024752475247524753,
+    "broad_proposal_accept_precision": 1.0,
+    "broad_good_retention": 0.13202933985330073,
+    "broad_accepted": 108
+  },
+  "hyperparameters": {
+    "n_estimators": 64,
+    "max_depth": 13,
+    "min_samples_leaf": 4,
+    "n_jobs": 2,
+    "random_state": 50289
+  },
+  "native_export_error": 2.220446049250313e-16,
+  "real_pixels_training": 0,
+  "elapsed_s": 85.38579678535461,
+  "sklearn": "1.8.0"
+}
