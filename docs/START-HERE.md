@@ -1,17 +1,21 @@
 # Start here
 
-Choose the smallest exercise that matches what you want to learn. This repository is not a one-command comprehensive gameplay analyzer. Its public code, synthetic checkpoints and evidence formats are useful independently of the private historical assets.
+Run the [Set 19 identity example](../README.md#try-it) with the Python standard library, or use the instructions below to try OCR. The public examples run offline. Historical experiments can require private assets.
+
+```sh
+python scripts/check_public.py --core
+```
 
 ## 1. Public generated OCR demo
 
-From a clone of the repository:
+From the repository root, using Python 3.12:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install numpy Pillow scipy
+python -m pip install -r requirements-public.txt
 python tft-vnext-train/runtime-demo/ocr_runtime.py demo
-python tft-vnext-train/runtime-demo/test_runtime.py
+python scripts/check_public.py
 ```
 
 The command uses the published synthetic tiny stage/level reader and exact two-model agreement for gold. The included checkpoints and runtime code are hash-pinned. A verified local execution of the matching source files generated four text crops: stage 3-2 and gold 10 emitted candidates, level 7 and gold 0 were withheld. A null value is an abstention, not a gold value of zero.
@@ -23,7 +27,7 @@ The runtime prints candidate-only JSON with provenance fields including:
 - selected reader and its model artifact hashes;
 - candidate-only and retrospective flags; no confirmed gameplay fact or authorization to publish.
 
-Five generated runtime smoke tests pass in this matched version. This is not CI status or external real-image validation.
+The full check command also verifies the identity aggregate, HUD audit, inference contracts, matching and temporal scheduling. These checks use public inputs and leave the research results untouched.
 
 ## 2. Unified generated inference
 

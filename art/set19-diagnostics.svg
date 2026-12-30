@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 278" width="800" height="278" role="img" aria-labelledby="title desc">
+  <title id="title">Set 19 diagnostic results by task</title>
+  <desc id="desc">Each square is one reviewed opportunity. Shop cards had 21 correct and 5 withheld. Stage readings had 2 correct and 7 withheld. Staged unit bodies had 0 accepted and 7 withheld. No wrong accepts were reported in these small groups.</desc>
+  <rect width="800" height="278" rx="15" fill="#091a31"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#f3f8ff">
+    <text x="29" y="42" font-size="22" font-weight="bold">Set 19 diagnostics</text>
+    <g font-size="18">
+      <rect x="463" y="26" width="16" height="16" rx="4" fill="#55e5da"/>
+      <text x="490" y="41">Correct</text>
+      <rect x="599" y="27" width="14" height="14" rx="3" stroke="#a6bbd3" stroke-width="2" fill="none"/>
+      <text x="624" y="41">Withheld</text>
+    </g>
+    <path d="M28 65H772" stroke="#30455d"/>
+    <text x="29" y="103" font-size="20">Shop cards</text>
+    <rect x="182" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="201" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="220" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="239" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="258" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="277" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="296" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="315" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="334" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="353" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="372" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="391" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="410" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="429" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="448" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="467" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="486" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="505" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="524" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="543" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="562" y="89" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="581" y="89" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="600" y="89" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="619" y="89" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="638" y="89" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="657" y="89" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <text x="770" y="103" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="bold">21/26</text>
+    <text x="29" y="154" font-size="20">Stage OCR</text>
+    <rect x="182" y="140" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="201" y="140" width="14" height="16" rx="3" fill="#55e5da"/>
+    <rect x="220" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="239" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="258" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="277" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="296" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="315" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="334" y="140" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <text x="770" y="154" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="bold">2/9</text>
+    <text x="29" y="205" font-size="20">Board units</text>
+    <rect x="182" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="201" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="220" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="239" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="258" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="277" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <rect x="296" y="191" width="14" height="16" rx="3" stroke="#a6bbd3" stroke-width="1.8" fill="none"/>
+    <text x="770" y="205" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="bold">0/7</text>
+    <text x="29" y="254" fill="#c3d3e5" font-size="17">Each square represents one case. The three samples are separate.</text>
+  </g>
+</svg>
