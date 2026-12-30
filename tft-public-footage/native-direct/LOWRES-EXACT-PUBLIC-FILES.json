@@ -1,0 +1,35 @@
+{
+  "scope": "Exact speed-only source, generated tests, doc and aggregate; previous lowres economy and guarded HUD dependencies required, no private sources/weights.",
+  "files": [
+    {
+      "path": "LOWRES-EXACT-SPEED.md",
+      "bytes": 2951,
+      "sha256": "6c4a6840b63acae5d7874e29b35eb32a0e7ea33200d76ec7140e88993745fab8"
+    },
+    {
+      "path": "lowres_exact_geometry.py",
+      "bytes": 5756,
+      "sha256": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0"
+    },
+    {
+      "path": "lowres_source_v32_exact.py",
+      "bytes": 3994,
+      "sha256": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645"
+    },
+    {
+      "path": "eval_lowres_exact.py",
+      "bytes": 2970,
+      "sha256": "4a5aafc97e51f63727aeb7e1f9777ddc1b583f2f0050b128de1308615eebe49b"
+    },
+    {
+      "path": "test_lowres_exact_geometry.py",
+      "bytes": 1625,
+      "sha256": "afbad6c5a1d9905ca222031350126143551cac76b1c595d53bcd59d7b7f30c57"
+    },
+    {
+      "path": "lowres-v32-exact-dev-aggregate.json",
+      "bytes": 1697,
+      "sha256": "f8338c53d3cf654d2bf5416364335c251d2433168a119a9ea9cd018a900e5311"
+    }
+  ]
+}

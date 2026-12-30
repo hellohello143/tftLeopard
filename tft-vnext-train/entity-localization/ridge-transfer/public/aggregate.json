@@ -1,0 +1,116 @@
+{
+  "scope": "Eight creator-disjoint (relative to earlier low-res ridge studies) Twitch stills from three new channels: 69 selected visible body boxes. References include source-local rough rail center and coarse color/absence independently frozen before predictions. Bodies matched one-to-one IoU>=.5; visible rail center matched one-to-one within \u00b19px horizontally, \u00b13px vertically. Source-level no identity, no exhaustive corpus or precision, no exact capture patch inferred. Timings are 16 postwarm calls per arm decode through proposals in a shared environment.",
+  "source_video_groups": 8,
+  "source_creators": 3,
+  "reference_sha256": "b90ef8344b0619b9be149fd99480534937050e739194b0dc72c2dd577231d142",
+  "stats": {
+    "prior": {
+      "frames": 8,
+      "proposals": 40,
+      "refs": 69,
+      "matches": 10,
+      "classes": {
+        "green": {
+          "selected_bodies": 44,
+          "body_matched": 10,
+          "rail_point_matched": 17,
+          "matched_rail_projects_to_correct_body": 10
+        },
+        "red": {
+          "selected_bodies": 14,
+          "body_matched": 0,
+          "rail_point_matched": 0,
+          "matched_rail_projects_to_correct_body": 0
+        },
+        "not_observed": {
+          "selected_bodies": 2,
+          "body_matched": 0,
+          "rail_point_matched": 0,
+          "matched_rail_projects_to_correct_body": 0
+        },
+        "dark_or_weak": {
+          "selected_bodies": 9,
+          "body_matched": 0,
+          "rail_point_matched": 2,
+          "matched_rail_projects_to_correct_body": 0
+        }
+      },
+      "missed": 59,
+      "unmatched": 30,
+      "p50_ms": 12.4,
+      "p95_ms": 16.5
+    },
+    "ridge8": {
+      "frames": 8,
+      "proposals": 64,
+      "refs": 69,
+      "matches": 24,
+      "classes": {
+        "green": {
+          "selected_bodies": 44,
+          "body_matched": 17,
+          "rail_point_matched": 29,
+          "matched_rail_projects_to_correct_body": 17
+        },
+        "red": {
+          "selected_bodies": 14,
+          "body_matched": 7,
+          "rail_point_matched": 9,
+          "matched_rail_projects_to_correct_body": 7
+        },
+        "not_observed": {
+          "selected_bodies": 2,
+          "body_matched": 0,
+          "rail_point_matched": 0,
+          "matched_rail_projects_to_correct_body": 0
+        },
+        "dark_or_weak": {
+          "selected_bodies": 9,
+          "body_matched": 0,
+          "rail_point_matched": 2,
+          "matched_rail_projects_to_correct_body": 0
+        }
+      },
+      "missed": 45,
+      "unmatched": 40,
+      "p50_ms": 14.4,
+      "p95_ms": 16.0
+    },
+    "ridge16": {
+      "frames": 8,
+      "proposals": 128,
+      "refs": 69,
+      "matches": 36,
+      "classes": {
+        "green": {
+          "selected_bodies": 44,
+          "body_matched": 28,
+          "rail_point_matched": 42,
+          "matched_rail_projects_to_correct_body": 27
+        },
+        "red": {
+          "selected_bodies": 14,
+          "body_matched": 8,
+          "rail_point_matched": 10,
+          "matched_rail_projects_to_correct_body": 8
+        },
+        "not_observed": {
+          "selected_bodies": 2,
+          "body_matched": 0,
+          "rail_point_matched": 0,
+          "matched_rail_projects_to_correct_body": 0
+        },
+        "dark_or_weak": {
+          "selected_bodies": 9,
+          "body_matched": 0,
+          "rail_point_matched": 5,
+          "matched_rail_projects_to_correct_body": 0
+        }
+      },
+      "missed": 33,
+      "unmatched": 92,
+      "p50_ms": 14.7,
+      "p95_ms": 18.6
+    }
+  }
+}

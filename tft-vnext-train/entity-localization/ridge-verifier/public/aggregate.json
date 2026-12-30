@@ -1,0 +1,101 @@
+{
+  "scope": "Body proposal one-to-one IoU >=0.5 vs selected visible references in 640x360 stills. New four are separate VOD files, not new creators; two neutral rounds deliberately exclude PvE monsters. Zero training on source screenshots. Compare frozen top8 spectral ridge to generated-data verifier reranking top32 and abstaining below synthetic threshold, up to 8. Timing is shared CPU decode + proposals, excludes explicit nonboard control. Full-board precision and identity not measured.",
+  "sets": {
+    "next_4_different_vods": {
+      "ridge8": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 27,
+        "props": 32,
+        "matched": 10,
+        "missed": 17,
+        "unmatched": 22,
+        "p50_ms": 38.1,
+        "p95_ms": 56.0
+      },
+      "verified8": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 27,
+        "props": 21,
+        "matched": 8,
+        "missed": 19,
+        "unmatched": 13,
+        "p50_ms": 58.3,
+        "p95_ms": 104.3
+      }
+    },
+    "earlier_3_board_vods_plus_carousel": {
+      "ridge8": {
+        "frames": 4,
+        "boards": 3,
+        "refs": 25,
+        "props": 24,
+        "matched": 7,
+        "missed": 18,
+        "unmatched": 17,
+        "p50_ms": 36.0,
+        "p95_ms": 40.3
+      },
+      "verified8": {
+        "frames": 4,
+        "boards": 3,
+        "refs": 25,
+        "props": 16,
+        "matched": 1,
+        "missed": 24,
+        "unmatched": 15,
+        "p50_ms": 56.2,
+        "p95_ms": 65.8
+      }
+    },
+    "earlier_3": {
+      "ridge8": {
+        "frames": 3,
+        "boards": 3,
+        "refs": 28,
+        "props": 24,
+        "matched": 12,
+        "missed": 16,
+        "unmatched": 12,
+        "p50_ms": 37.6,
+        "p95_ms": 45.1
+      },
+      "verified8": {
+        "frames": 3,
+        "boards": 3,
+        "refs": 28,
+        "props": 17,
+        "matched": 12,
+        "missed": 16,
+        "unmatched": 5,
+        "p50_ms": 55.0,
+        "p95_ms": 68.4
+      }
+    },
+    "earlier_4": {
+      "ridge8": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 17,
+        "props": 32,
+        "matched": 7,
+        "missed": 10,
+        "unmatched": 25,
+        "p50_ms": 49.0,
+        "p95_ms": 60.3
+      },
+      "verified8": {
+        "frames": 4,
+        "boards": 4,
+        "refs": 17,
+        "props": 11,
+        "matched": 5,
+        "missed": 12,
+        "unmatched": 6,
+        "p50_ms": 72.8,
+        "p95_ms": 81.2
+      }
+    }
+  }
+}

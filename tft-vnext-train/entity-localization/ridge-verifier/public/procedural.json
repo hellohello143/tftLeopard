@@ -1,0 +1,11 @@
+{
+  "training": 3000,
+  "calibration": 900,
+  "test": 900,
+  "scope": "Original generated patches only. Candidate-classification metrics here cannot estimate real-game body localization.",
+  "calibration_retention_target": 0.95,
+  "threshold": 0.6471168122266538,
+  "procedural_precision": 0.9672489082969432,
+  "procedural_recall": 0.930672268907563,
+  "procedural_f1": 0.9486081370449678
+}

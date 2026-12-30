@@ -1,0 +1,63 @@
+{
+  "scope": "Dec30 resumed acquisition sprint. Exact publicly returned static JPEG previews, not native game capture or timestamped sequences. All local original bytes, dimensions and recorded sizes verified. Counts include only distinct SHA256. No publicly republished media, row labels, source URLs, or source group identities; no rights or patch capture inference. Prior baseline BoxBox duplicates excluded. This is diagnostic/source-screening collection, not gated 1000 screenshot benchmark.",
+  "new_distinct_previews": 45,
+  "total_bytes": 4650620,
+  "resolution_counts": {
+    "1280x720": 9,
+    "640x360": 36
+  },
+  "source_video_or_vod_groups_by_resolution": {
+    "1280x720": 7,
+    "640x360": 36
+  },
+  "creator_groups_by_resolution_conservative": {
+    "1280x720": 6,
+    "640x360": 12
+  },
+  "independent_reviewer_agreement": {
+    "640_hud_initial": {
+      "frames": 13,
+      "creators": 5,
+      "reviewed_fields": 39,
+      "agreement": 39,
+      "readable": 35,
+      "hidden": 4
+    },
+    "640_shop": {
+      "frames": 10,
+      "creators": 2,
+      "slots": 50,
+      "agreement": 50,
+      "named_with_price": 42,
+      "visible_empty": 8
+    },
+    "640_followup_shop_hud": {
+      "frames": 8,
+      "creators": 3,
+      "slot_labels": 40,
+      "slot_agreement": 40,
+      "named_with_price": 22,
+      "visible_empty": 3,
+      "hidden_shop_slots": 15,
+      "hud_labels": 24,
+      "hud_agreement": 24,
+      "readable": 18,
+      "hidden": 6
+    },
+    "640_followup_shop_hud_2": {
+      "frames": 5,
+      "creators": 2,
+      "slots": 25,
+      "slot_agreement": 25,
+      "named_with_price": 16,
+      "visible_empty": 4,
+      "hidden_sell_slots": 5,
+      "hud_labels": 15,
+      "readable_hud": 14,
+      "unreadable_overlay_hud": 1,
+      "reviewer_agreement": 15,
+      "card_linked_candidates_post_disclosure_review": 2
+    }
+  },
+  "note": "Cohorts may overlap across tasks; do not count slot/field observers as new images. Some creator identities were present in older corpora. Visible capture patch date is not verified for every still. No exact frame PTS; all tasks retrospective only."
+}

@@ -1,0 +1,257 @@
+{
+  "scope": "Fixed source-blind analytic saliency/shape box refinement only. No real-source training or learned templates. Detector, scores and any returned marker count unchanged between paired arms. Eight unused VODs without replacement from previously seen creators, frozen before predictions. Incomplete source-local body boxes and no unit ID. Body IoU>=.5, phase externally supplied. Shared-CPU decode to candidates, two calls/arm/frame.",
+  "sets": {
+    "new_8_vods": {
+      "fixed8": {
+        "frames": 8,
+        "refs": 81,
+        "proposals": 64,
+        "matches": 19,
+        "missed": 62,
+        "unmatched": 45,
+        "p50_ms": 23.8,
+        "p95_ms": 57.3
+      },
+      "local8": {
+        "frames": 8,
+        "refs": 81,
+        "proposals": 64,
+        "matches": 20,
+        "missed": 61,
+        "unmatched": 44,
+        "p50_ms": 32.4,
+        "p95_ms": 42.2
+      },
+      "fixed16": {
+        "frames": 8,
+        "refs": 81,
+        "proposals": 127,
+        "matches": 26,
+        "missed": 55,
+        "unmatched": 101,
+        "p50_ms": 22.9,
+        "p95_ms": 26.2
+      },
+      "local16": {
+        "frames": 8,
+        "refs": 81,
+        "proposals": 127,
+        "matches": 27,
+        "missed": 54,
+        "unmatched": 100,
+        "p50_ms": 39.6,
+        "p95_ms": 67.2
+      }
+    },
+    "seen_creator_transfer": {
+      "fixed8": {
+        "frames": 8,
+        "refs": 69,
+        "proposals": 64,
+        "matches": 24,
+        "missed": 45,
+        "unmatched": 40,
+        "p50_ms": 34.4,
+        "p95_ms": 50.0
+      },
+      "local8": {
+        "frames": 8,
+        "refs": 69,
+        "proposals": 64,
+        "matches": 21,
+        "missed": 48,
+        "unmatched": 43,
+        "p50_ms": 41.0,
+        "p95_ms": 81.6
+      },
+      "fixed16": {
+        "frames": 8,
+        "refs": 69,
+        "proposals": 128,
+        "matches": 36,
+        "missed": 33,
+        "unmatched": 92,
+        "p50_ms": 28.5,
+        "p95_ms": 56.7
+      },
+      "local16": {
+        "frames": 8,
+        "refs": 69,
+        "proposals": 128,
+        "matches": 33,
+        "missed": 36,
+        "unmatched": 95,
+        "p50_ms": 66.0,
+        "p95_ms": 91.0
+      }
+    },
+    "earlier_4": {
+      "fixed8": {
+        "frames": 4,
+        "refs": 27,
+        "proposals": 32,
+        "matches": 10,
+        "missed": 17,
+        "unmatched": 22,
+        "p50_ms": 20.4,
+        "p95_ms": 21.6
+      },
+      "local8": {
+        "frames": 4,
+        "refs": 27,
+        "proposals": 32,
+        "matches": 11,
+        "missed": 16,
+        "unmatched": 21,
+        "p50_ms": 28.0,
+        "p95_ms": 31.7
+      },
+      "fixed16": {
+        "frames": 4,
+        "refs": 27,
+        "proposals": 64,
+        "matches": 11,
+        "missed": 16,
+        "unmatched": 53,
+        "p50_ms": 21.1,
+        "p95_ms": 25.4
+      },
+      "local16": {
+        "frames": 4,
+        "refs": 27,
+        "proposals": 64,
+        "matches": 12,
+        "missed": 15,
+        "unmatched": 52,
+        "p50_ms": 37.4,
+        "p95_ms": 43.2
+      }
+    },
+    "earlier_3_combat": {
+      "fixed8": {
+        "frames": 3,
+        "refs": 25,
+        "proposals": 24,
+        "matches": 7,
+        "missed": 18,
+        "unmatched": 17,
+        "p50_ms": 22.0,
+        "p95_ms": 32.7
+      },
+      "local8": {
+        "frames": 3,
+        "refs": 25,
+        "proposals": 24,
+        "matches": 8,
+        "missed": 17,
+        "unmatched": 16,
+        "p50_ms": 28.1,
+        "p95_ms": 31.9
+      },
+      "fixed16": {
+        "frames": 3,
+        "refs": 25,
+        "proposals": 48,
+        "matches": 9,
+        "missed": 16,
+        "unmatched": 39,
+        "p50_ms": 20.0,
+        "p95_ms": 21.7
+      },
+      "local16": {
+        "frames": 3,
+        "refs": 25,
+        "proposals": 48,
+        "matches": 12,
+        "missed": 13,
+        "unmatched": 36,
+        "p50_ms": 36.3,
+        "p95_ms": 44.3
+      }
+    },
+    "older_3": {
+      "fixed8": {
+        "frames": 3,
+        "refs": 28,
+        "proposals": 24,
+        "matches": 12,
+        "missed": 16,
+        "unmatched": 12,
+        "p50_ms": 20.5,
+        "p95_ms": 30.8
+      },
+      "local8": {
+        "frames": 3,
+        "refs": 28,
+        "proposals": 24,
+        "matches": 13,
+        "missed": 15,
+        "unmatched": 11,
+        "p50_ms": 30.1,
+        "p95_ms": 47.1
+      },
+      "fixed16": {
+        "frames": 3,
+        "refs": 28,
+        "proposals": 48,
+        "matches": 17,
+        "missed": 11,
+        "unmatched": 31,
+        "p50_ms": 20.5,
+        "p95_ms": 21.0
+      },
+      "local16": {
+        "frames": 3,
+        "refs": 28,
+        "proposals": 48,
+        "matches": 17,
+        "missed": 11,
+        "unmatched": 31,
+        "p50_ms": 35.6,
+        "p95_ms": 41.9
+      }
+    },
+    "older_4": {
+      "fixed8": {
+        "frames": 4,
+        "refs": 17,
+        "proposals": 32,
+        "matches": 7,
+        "missed": 10,
+        "unmatched": 25,
+        "p50_ms": 20.2,
+        "p95_ms": 32.8
+      },
+      "local8": {
+        "frames": 4,
+        "refs": 17,
+        "proposals": 32,
+        "matches": 7,
+        "missed": 10,
+        "unmatched": 25,
+        "p50_ms": 28.6,
+        "p95_ms": 39.8
+      },
+      "fixed16": {
+        "frames": 4,
+        "refs": 17,
+        "proposals": 64,
+        "matches": 7,
+        "missed": 10,
+        "unmatched": 57,
+        "p50_ms": 20.4,
+        "p95_ms": 40.3
+      },
+      "local16": {
+        "frames": 4,
+        "refs": 17,
+        "proposals": 64,
+        "matches": 8,
+        "missed": 9,
+        "unmatched": 56,
+        "p50_ms": 34.8,
+        "p95_ms": 58.4
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "source_manifest_sha256": "dda70c96c529a5a2aa7cd05e6731c1a425825cece9387dea7d741caed6b265e0",
+  "scope": "Equivalence replay of eight already scored native sources ONLY. No novel accuracy estimate or thresholds changed. Both lazy modes exact prior candidate and geometry equality every frame/repeat. All-prices exact prior price equality. Identity-only mode intentionally omits some price observations; skipped is not empty. Warm process CPU, includes all attempted stage costs, excludes image decode/init. No novel heldout opened.",
+  "repetitions": 5,
+  "frames": 8,
+  "logical_equivalence_assertions_passed": true,
+  "counts": {
+    "localized_slots": 25,
+    "identity_price_attempts": 0,
+    "all_price_attempts": 25,
+    "known_price": 22,
+    "original_price_correct": 9,
+    "original_price_wrong": 0,
+    "original_price_withheld": 13,
+    "identity_only_price_correct": 0,
+    "identity_only_price_wrong": 0,
+    "identity_only_price_withheld": 22,
+    "all_prices_price_correct": 9,
+    "all_prices_price_wrong": 0,
+    "all_prices_price_withheld": 13
+  },
+  "timing": {
+    "original": {
+      "all_frames_p50_ms": 65.962721,
+      "all_frames_p95_ms": 170.47052159999996,
+      "visible_shop_p50_ms": 120.639737,
+      "visible_shop_p95_ms": 186.08796059999995,
+      "samples": 40
+    },
+    "identity_only": {
+      "all_frames_p50_ms": 8.0879855,
+      "all_frames_p95_ms": 14.564319449999992,
+      "visible_shop_p50_ms": 9.868385,
+      "visible_shop_p95_ms": 16.68759119999999,
+      "samples": 40
+    },
+    "all_prices": {
+      "all_frames_p50_ms": 71.376112,
+      "all_frames_p95_ms": 163.18360444999996,
+      "visible_shop_p50_ms": 121.465263,
+      "visible_shop_p95_ms": 173.10435619999996,
+      "samples": 40
+    }
+  }
+}

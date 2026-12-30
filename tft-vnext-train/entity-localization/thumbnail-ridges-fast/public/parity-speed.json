@@ -1,0 +1,22 @@
+{
+  "scope": "Paired interleaved wall-clock CPU with same original private thumbs, PIL decode, image processing and full candidate lists. Includes 5 postwarm timing calls per arm per frame at cap 8. For all tested caps complete retained output geometry/ranks/float-rounded score/metadata compared for equality; one carousel outside board timing. No identity head, no proof of bit-equivalence on all possible inputs. No source bytes included.",
+  "distinct_benchmark_boards": 14,
+  "requested_rows": 15,
+  "equal_output_records_by_cap": {
+    "1": 14,
+    "4": 56,
+    "8": 112,
+    "16": 224,
+    "32": 442
+  },
+  "prior": {
+    "samples": 70,
+    "p50_ms": 43.47,
+    "p95_ms": 80.3
+  },
+  "windowed": {
+    "samples": 70,
+    "p50_ms": 24.81,
+    "p95_ms": 45.37
+  }
+}

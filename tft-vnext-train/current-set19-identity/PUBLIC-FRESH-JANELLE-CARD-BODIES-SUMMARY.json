@@ -1,0 +1,18 @@
+{
+  "source_stills": 2,
+  "conservative_source_groups": 1,
+  "native_source_size": [
+    640,
+    360
+  ],
+  "class_count": 94,
+  "top1": 1,
+  "top3": 1,
+  "top10": 1,
+  "warm_crop_p95_ms": 103.3865331,
+  "source_review_manifest_sha256": "546edfc4ad18e86f336053939c1f982bb32a3ba2e4018b44acd4d1216dd7ef3c",
+  "trusted_identity_assignments": 0,
+  "scope": "Two distinct source stills one creator; printed detail-panel names independently verified, body coordinates supplied by first reviewer then second reviewer corroborated visible cyan/white highlight post-disclosure. Strong card-associated diagnostic, not blind independent body truth, exact capture patch/chronology unverified. Original frozen DINO rank, no tuning or crop reselection; native crops only original model preprocessing. Per-source names, crop shapes and results omitted in public summary.",
+  "diagnostic_rank_min": 1,
+  "diagnostic_rank_max": 38
+}

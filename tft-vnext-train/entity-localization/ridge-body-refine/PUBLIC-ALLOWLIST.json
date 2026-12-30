@@ -1,0 +1,30 @@
+{
+  "scope": "Source and aggregate results only; no source media, labels or weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "93901fc81a561cb72e99d18df622baeec0ab2cfbc278a06e13f5a96cea6ca737",
+      "bytes": 1299
+    },
+    {
+      "path": "refine.py",
+      "sha256": "ee9eb7f1c778212ac28c4f538076a981f129df9efe319622da728a5870f4345d",
+      "bytes": 1741
+    },
+    {
+      "path": "eval_refine.py",
+      "sha256": "c2dd0e8284c6f9f38dd2a1f74faf590e045818925bb03b3312cc900c1feeb749",
+      "bytes": 3009
+    },
+    {
+      "path": "test_refine.py",
+      "sha256": "d3c2b5b7796b13cc98cbc994697f5929dfdfa18b86e626f202a050301dd56e75",
+      "bytes": 606
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "33992fa11780083ca62132229b3c3c7435fd64426fbd82ef5ce186da034d624b",
+      "bytes": 5679
+    }
+  ]
+}

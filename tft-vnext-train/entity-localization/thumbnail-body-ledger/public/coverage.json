@@ -1,0 +1,67 @@
+{
+  "scope": "Retrospective union of all non-overlapping prior low-resolution Twitch body cohorts, including earlier development and diagnostic data; not an unexposed locked benchmark. SHA-verified source bytes+all partial reference crops; one externally identified carousel excluded. One-to-one body IoU>=.50, never champion ID/complete-board accuracy. Cluster bootstrap intervals describe variability within ten convenience-sampled creators, not uncertainty on the global playerbase. No per-source data, labels or media provided.",
+  "unique_sources": 31,
+  "board_videos": 30,
+  "omitted_carousels": 1,
+  "creators_with_boards": 10,
+  "actual_reviewed_bodies": 247,
+  "arms": {
+    "prior": {
+      "body_matches": 19,
+      "selected_bodies": 247,
+      "matched_fraction": 0.0769,
+      "missed": 228,
+      "proposals": 124,
+      "unmatched_to_selected": 105,
+      "macro_creator_mean": 0.089,
+      "macro_creator_minmax": [
+        0.0,
+        0.1714
+      ]
+    },
+    "ridge8": {
+      "body_matches": 79,
+      "selected_bodies": 247,
+      "matched_fraction": 0.3198,
+      "missed": 168,
+      "proposals": 240,
+      "unmatched_to_selected": 161,
+      "macro_creator_mean": 0.3483,
+      "macro_creator_minmax": [
+        0.2,
+        0.6364
+      ]
+    },
+    "ridge16": {
+      "body_matches": 106,
+      "selected_bodies": 247,
+      "matched_fraction": 0.4291,
+      "missed": 141,
+      "proposals": 479,
+      "unmatched_to_selected": 373,
+      "macro_creator_mean": 0.4672,
+      "macro_creator_minmax": [
+        0.2462,
+        0.9091
+      ]
+    }
+  },
+  "paired_comparison": {
+    "ridge8_minus_prior_rate": 0.2429,
+    "interval95_within_observed_creators": [
+      0.205,
+      0.302
+    ],
+    "resampled_creator_clusters": 20000,
+    "creator_groups_improved_tied_worse": [
+      10,
+      0,
+      0
+    ],
+    "frames_improved_tied_worse": [
+      23,
+      6,
+      1
+    ]
+  }
+}

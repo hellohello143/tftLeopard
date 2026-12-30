@@ -1,0 +1,21 @@
+{
+  "scope": "Only old development source downsample stress; six correlated complete-token OCR views, no independent OCR proof. No held-source data. No promotion.",
+  "results": {
+    "lanczos": {
+      "known": 16,
+      "correct": 10,
+      "wrong": 0,
+      "withheld": 6,
+      "empty_false": 0,
+      "warm_price_p95_ms": 15.99187515
+    },
+    "box_jpeg45": {
+      "known": 16,
+      "correct": 9,
+      "wrong": 0,
+      "withheld": 7,
+      "empty_false": 0,
+      "warm_price_p95_ms": 19.1480496
+    }
+  }
+}

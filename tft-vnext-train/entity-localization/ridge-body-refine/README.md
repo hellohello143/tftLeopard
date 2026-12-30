@@ -1,0 +1,6 @@
+# Local foreground body-box refinement: no default change
+Uses a soft foreground map (contrast against either side and edge texture) centered below the same thin horizontal ridge, followed by robust weighted extents and shrinkage toward the original box. No fitting, pixel templates or new ridge proposals.
+
+Eight distinct, previously untested 640×360 VOD source files from previously seen streamers, 81 independently frozen selected body references: **19→20/81** body matches at top 8, **26→27/81** at top 16, IoU ≥0.50. On the prior eight-video, three-other-creator set it lost three matches at either cap (24→21/69 and 36→33/69). Across all 30 board stills (247 partial references across ten named channels in the six cohorts) top 8 totals **79→80/247** with the same candidate count. Top 16 **106→109/247** with the same candidate count. The small changes do not establish generalization, and refinement often takes longer. Do not change defaults. Original thumbnails, per-image reference boxes and third-party pixels are excluded.
+
+Run `python -m unittest -v test_refine`; `eval_refine.py` additionally requires the prior locally generated modules and permitted private source assets for the six diagnostic cohorts. Shape review only, no identity, ownership or inventory claims.

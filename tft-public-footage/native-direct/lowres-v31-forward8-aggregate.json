@@ -1,0 +1,153 @@
+{
+  "scope": "Eight newly released actual 640\u00d7360 static source previews after code freeze, two source-only manual-agent reviewers. Explicit desktop-windowed displaced source reported both within all and separate. Original raster dimensions do not establish capture geometry or patch. No prior 13 holdout reread. Warm decoded full-frame timing, six repeats each; not representative promotion gate.",
+  "consensus_manifest_sha256": "f291f6d2c6933a4b21e6a24968e917dd545b6b0c47d707f236e2a6d6b799e902",
+  "independent_root_review_sha256": "1fdca6d99ab5c25100ed8ac864e8f76bbda37e53f24fb4dd125d258bbdbf58d9",
+  "prediction_sha256": "7c5589d3fd19ec819075d817610b1dca24d128224076860368c59c0d3b56f9cd",
+  "reviewed": 24,
+  "agreed": 24,
+  "source_count": 8,
+  "creator_count": 3,
+  "creator_sizes": {
+    "creator_3": 4,
+    "creator_1": 2,
+    "creator_2": 2
+  },
+  "vod_group_count": 8,
+  "windowed_source_count": 1,
+  "models": {
+    "v2": {
+      "model_sha256": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+      "counts": {
+        "all": {
+          "abstain": 10,
+          "correct": 8,
+          "hidden_withheld": 6
+        },
+        "windowed": {
+          "abstain": 2,
+          "correct": 1
+        },
+        "ordinary": {
+          "abstain": 8,
+          "hidden_withheld": 6,
+          "correct": 7
+        }
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 4,
+          "correct": 4
+        },
+        "lobby.level": {
+          "abstain": 4,
+          "hidden_withheld": 3,
+          "correct": 1
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 3,
+          "abstain": 2
+        }
+      },
+      "by_creator": {
+        "creator_3": {
+          "abstain": 5,
+          "correct": 3,
+          "hidden_withheld": 4
+        },
+        "creator_1": {
+          "abstain": 5,
+          "correct": 1
+        },
+        "creator_2": {
+          "correct": 4,
+          "hidden_withheld": 2
+        }
+      },
+      "warm_full_frame_ms": {
+        "all": {
+          "n": 48,
+          "p50": 58.891,
+          "p95_nearest_rank": 134.159
+        },
+        "ordinary": {
+          "n": 42,
+          "p50": 53.854,
+          "p95_nearest_rank": 108.502
+        },
+        "windowed": {
+          "n": 6,
+          "p50": 64.28,
+          "p95_nearest_rank": 170.701
+        }
+      }
+    },
+    "v31": {
+      "model_sha256": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+      "counts": {
+        "all": {
+          "abstain": 5,
+          "correct": 13,
+          "hidden_withheld": 6
+        },
+        "windowed": {
+          "abstain": 1,
+          "correct": 2
+        },
+        "ordinary": {
+          "abstain": 4,
+          "hidden_withheld": 6,
+          "correct": 11
+        }
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 4,
+          "correct": 4
+        },
+        "lobby.level": {
+          "correct": 4,
+          "hidden_withheld": 3,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 5,
+          "hidden_withheld": 3
+        }
+      },
+      "by_creator": {
+        "creator_3": {
+          "abstain": 4,
+          "correct": 4,
+          "hidden_withheld": 4
+        },
+        "creator_1": {
+          "abstain": 1,
+          "correct": 5
+        },
+        "creator_2": {
+          "correct": 4,
+          "hidden_withheld": 2
+        }
+      },
+      "warm_full_frame_ms": {
+        "all": {
+          "n": 48,
+          "p50": 80.413,
+          "p95_nearest_rank": 157.488
+        },
+        "ordinary": {
+          "n": 42,
+          "p50": 80.413,
+          "p95_nearest_rank": 149.658
+        },
+        "windowed": {
+          "n": 6,
+          "p50": 79.263,
+          "p95_nearest_rank": 157.488
+        }
+      }
+    }
+  },
+  "accuracy_gate": false
+}

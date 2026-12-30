@@ -1,0 +1,40 @@
+{
+  "scope": "Original source and aggregate results only. No media, private weights, or per-image references.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "155229452f72014f16b5ff527b18f6853f40fd2c2956d4f787fcdb43a8c9bf26",
+      "bytes": 1374
+    },
+    {
+      "path": "verifier.py",
+      "sha256": "075d9809b3644c1baa63d2e9170e1937bfcadc5768988e4263e2cb008e923712",
+      "bytes": 1512
+    },
+    {
+      "path": "train.py",
+      "sha256": "fcff1dbbed471ef9897e41391cb9a8a5985a6907b13090e837f517834fbb0ee7",
+      "bytes": 3029
+    },
+    {
+      "path": "evaluate_verifier.py",
+      "sha256": "7896b20890a7639fb7db5090b1f0d5255dcb4f8587296c306227682eba9573c2",
+      "bytes": 3148
+    },
+    {
+      "path": "test_verifier.py",
+      "sha256": "9105bc3ffe78a027c812010741aa238b05809009f516327727bcaca40f3594c6",
+      "bytes": 795
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "c8127f47b409a92c9f1653fe6300a9df6cd984aa1e6d5021f8e0fed2474c615f",
+      "bytes": 2473
+    },
+    {
+      "path": "public/procedural.json",
+      "sha256": "d9ebe9facdf24f35b465f9f9836d1d127b000f00c28b2b723e307ca11d125e02",
+      "bytes": 391
+    }
+  ]
+}

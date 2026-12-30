@@ -1,0 +1,22 @@
+{
+  "source_stills": 1,
+  "source_groups": 1,
+  "native_source_size": [
+    640,
+    360
+  ],
+  "native_portrait_size": [
+    50,
+    50
+  ],
+  "visible_printed_name": "Qiyana",
+  "class_count": 94,
+  "printed_name_art_rank": 4,
+  "top1": 0,
+  "top3": 0,
+  "frozen_threshold_would_admit": false,
+  "frozen_threshold_correct_agreement": false,
+  "portrait_comparison_ms": 1.620056,
+  "trusted_identity_assignments": 0,
+  "scope": "Panel portrait only; two reviewers agreed directly visible printed name; exact source and art ROI hash checked. Name not input to art matcher. Portrait includes some trait text overlap. No singular spatial link, exact capture patch, PTS, price or body identity established. Same frozen reference matcher and thresholds; no tuning or source selection based on predictions."
+}

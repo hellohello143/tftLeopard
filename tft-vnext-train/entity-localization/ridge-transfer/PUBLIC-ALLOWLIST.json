@@ -1,0 +1,25 @@
+{
+  "scope": "Original evaluation source, tests and aggregate counts only; no source-media or per-frame labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4e153b19ce78f1c10dee0698fa7cdd903196dff3d06938ea42b21c6ecf7f4e35",
+      "bytes": 1805
+    },
+    {
+      "path": "transfer.py",
+      "sha256": "001d11afd90bbaef8df33e8f7c08b72b4a008dce07da87b50656864edfe61330",
+      "bytes": 4169
+    },
+    {
+      "path": "test_transfer.py",
+      "sha256": "91b5aea26043d56f6660400e59748b880c4a5fd965cb465797e02ef0621f0490",
+      "bytes": 443
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "dbdacef0082674fb9612d5adb2fe8b360fc39f504b80dfa0bbe9d71863bd63bb",
+      "bytes": 3591
+    }
+  ]
+}

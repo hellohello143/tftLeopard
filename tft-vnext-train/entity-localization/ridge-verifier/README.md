@@ -1,0 +1,6 @@
+# Procedural ridge verifier: rejected as a default
+Ranks candidates using 24 local color-ridge, border and sprite-texture descriptors. An ExtraTrees model trained on 3,000 original procedurally generated abstract patches. Separate 900-patch calibration and 900-patch test, with retention chosen on calibration only. **94.9% synthetic candidate F1 is not real-game accuracy.**
+
+At most eight accepted candidates from the top 32. In four new 640×360 source videos from already seen streamers, the simple top-8 ridge baseline matched 10/27 body references from 32 proposals. The verifier reduced the queue to 21 but also reduced matches to 8/27, and increased p95 from 56.0 to 104.3 ms. On three previous combat frames it fell from 7/25 to 1/25. Across 14 boards: baseline 36/97 from 112 proposals; verifier 26/97 from 65. The reduction in unmatched proposals is real but not a general localization improvement. No screenshot-derived training, exact-unit classification or holder mapping. The rule did not replace the baseline.
+
+Run `python -m unittest -v test_verifier`. To regenerate original-proxy training artifact, `python train.py local-generated.joblib report.json`. Do not load untrusted joblib files. Real-source evaluator requires approved private diagnostic manifests and the sibling thumbnail-ridges module. No real image, reference rows or weights included here.

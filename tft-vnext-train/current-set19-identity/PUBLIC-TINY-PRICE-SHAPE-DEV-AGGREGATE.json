@@ -1,0 +1,65 @@
+{
+  "scope": "Old 720p dev stills only, generated downsample views, no native 640 held sources. Fixed local general font templates, no source pixel training, shape score not calibrated. No trusted prices.",
+  "font_count": 4,
+  "template_count": 1440,
+  "results": {
+    "lanczos": {
+      "known": 16,
+      "empty": 4,
+      "shape_p95_ms": 2.128641400000001,
+      "base": {
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 7,
+        "empty_false": 0
+      },
+      "nearest2x": {
+        "correct": 8,
+        "wrong": 0,
+        "withheld": 8,
+        "empty_false": 0
+      },
+      "shape": {
+        "correct": 8,
+        "wrong": 0,
+        "withheld": 8,
+        "empty_false": 0
+      },
+      "corroborated": {
+        "correct": 5,
+        "wrong": 0,
+        "withheld": 11,
+        "empty_false": 0
+      }
+    },
+    "box_jpeg45": {
+      "known": 16,
+      "empty": 4,
+      "shape_p95_ms": 1.16536945,
+      "base": {
+        "correct": 6,
+        "wrong": 2,
+        "withheld": 8,
+        "empty_false": 0
+      },
+      "nearest2x": {
+        "correct": 6,
+        "wrong": 0,
+        "withheld": 10,
+        "empty_false": 0
+      },
+      "shape": {
+        "correct": 3,
+        "wrong": 1,
+        "withheld": 12,
+        "empty_false": 0
+      },
+      "corroborated": {
+        "correct": 1,
+        "wrong": 0,
+        "withheld": 15,
+        "empty_false": 0
+      }
+    }
+  }
+}

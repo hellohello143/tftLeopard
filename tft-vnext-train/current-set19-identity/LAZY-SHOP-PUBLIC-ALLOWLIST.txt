@@ -1,0 +1,8 @@
+LAZY-SHOP-EQUIVALENCE-REPORT.md
+LAZY-SHOP-TRANSFER-FREEZE.json
+fast_shop_geometry.py
+test_fast_shop_geometry.py
+lazy_shop_transfer.py
+test_lazy_shop_transfer.py
+replay_lazy_equivalence.py
+PUBLIC-LAZY-SHOP-EQUIVALENCE-AGGREGATE.json

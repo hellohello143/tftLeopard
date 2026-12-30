@@ -1,0 +1,44 @@
+{
+  "scope": "Five new VODs from two creator groups absent from the prior 30 low-resolution board benchmark (not necessarily absent from unrelated phase sources). No training/tuning on frames and no technique change. Pre-frozen partial body boxes, approximate rail points, and visibly discernible foot contacts, all original 640x360 stills. IoU>=.50 one-to-one. Source-local footpoint residual diagnostic only on true matches with reviewed foot contact; never a cell or ownership prediction. Timing shared CPU 15 postwarm calls per arm, file decode plus full proposals.",
+  "frames": 5,
+  "distinct_source_creators": 2,
+  "selected_bodies": 50,
+  "reviewed_rail_points": 46,
+  "reviewed_visible_contacts": 16,
+  "reference_sha256": "058d86de84855d8f9ce6aada851f32a8c725e22474ae1b9a532e00aaee34e655",
+  "arms": {
+    "prior": {
+      "matches": 7,
+      "proposals": 29,
+      "refs": 50,
+      "matches_with_reviewed_contacts": 3,
+      "bottom_center_to_reviewed_contact_median_px": 15.53,
+      "missed": 43,
+      "unmatched_to_references": 22,
+      "p50_ms": 11.6,
+      "p95_ms": 25.1
+    },
+    "ridge8": {
+      "matches": 25,
+      "proposals": 40,
+      "refs": 50,
+      "matches_with_reviewed_contacts": 11,
+      "bottom_center_to_reviewed_contact_median_px": 5.0,
+      "missed": 25,
+      "unmatched_to_references": 15,
+      "p50_ms": 14.7,
+      "p95_ms": 16.2
+    },
+    "ridge16": {
+      "matches": 33,
+      "proposals": 80,
+      "refs": 50,
+      "matches_with_reviewed_contacts": 13,
+      "bottom_center_to_reviewed_contact_median_px": 5.1,
+      "missed": 17,
+      "unmatched_to_references": 47,
+      "p50_ms": 14.3,
+      "p95_ms": 25.7
+    }
+  }
+}

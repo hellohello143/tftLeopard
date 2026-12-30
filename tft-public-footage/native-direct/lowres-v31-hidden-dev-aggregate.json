@@ -1,0 +1,69 @@
+{
+  "scope": "Earlier two actual development screens, two edited negative controls per economy field and two low-resolution encodings; correlated, not natural hidden gameplay.",
+  "counts": {
+    "v2/lobby.level/numeric_token_erased/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/lobby.level/numeric_token_erased/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/lobby.level/numeric_token_erased/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/lobby.level/numeric_token_erased/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/lobby.level/xp_strip_substituted/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/lobby.level/xp_strip_substituted/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/lobby.level/xp_strip_substituted/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/lobby.level/xp_strip_substituted/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/economy.gold/numeric_token_erased/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/economy.gold/numeric_token_erased/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/economy.gold/numeric_token_erased/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/economy.gold/numeric_token_erased/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/economy.gold/neighbor_ui_substituted/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/economy.gold/neighbor_ui_substituted/downsampled": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v2/economy.gold/neighbor_ui_substituted/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    },
+    "v31/economy.gold/neighbor_ui_substituted/jpeg73": {
+      "shop_eligible": 2,
+      "withheld": 2
+    }
+  }
+}

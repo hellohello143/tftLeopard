@@ -1,0 +1,7 @@
+LAZY-SHOP-INDEPENDENT-TRANSFER-REPORT.md
+evaluate_lazy_future.py
+PUBLIC-LAZY-SHOP-FRESH-TRANSFER-AGGREGATE.json
+evaluate_selected_panel_portrait.py
+PUBLIC-FRESH-SELECTED-PANEL-PORTRAIT-AGGREGATE.json
+evaluate_janelle_card_bodies.py
+PUBLIC-FRESH-JANELLE-CARD-BODIES-SUMMARY.json

@@ -1,0 +1,25 @@
+{
+  "scope": "Original aggregate-only replayer, bootstrap tests and output. No frame identifiers or raw source rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "93b509d5616bd2f6439865764513a229d4114106d8ff7889c5423b2c9503fefc",
+      "bytes": 1430
+    },
+    {
+      "path": "cohort.py",
+      "sha256": "a2144332b13f38558273c4cf1cc69bc8df47df4d2d4aeb17008f953135485cf3",
+      "bytes": 4376
+    },
+    {
+      "path": "test_cohort.py",
+      "sha256": "e8394afb58e27dc25d659c29062f825405b49713265aaa07cb485a72a4c2295e",
+      "bytes": 430
+    },
+    {
+      "path": "public/coverage.json",
+      "sha256": "e62149f29e16504a74a2f33874eb408588802eabed671ecd25f333355f8f5ee6",
+      "bytes": 1917
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "Public-safe original evaluation code, tests, aggregate only; NO owner-only annotation PNG, private renderer result, native competitor list, source assets, frame identifiers or reference row exports.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3ea166531a75105696efab26863023877ec25ce8f604e50b2849c80b0712d94d",
+      "bytes": 1459
+    },
+    {
+      "path": "verify.py",
+      "sha256": "c79794d93a4fb9bdde96062ef1fcd65786abbe562d931ba01c8978ab4b8cbe0d",
+      "bytes": 4232
+    },
+    {
+      "path": "test_matching.py",
+      "sha256": "05649d45e8afa896d5ee3a44e7a0e153e68e15d769fd0d0486c6a47752fc48a1",
+      "bytes": 361
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "76cc27c5a5e20b7a754cd92dd39a8b5d42ae09d7f3f8e872dfc94f23132ce35d",
+      "bytes": 1677
+    }
+  ]
+}

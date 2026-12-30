@@ -1,0 +1,85 @@
+{
+  "scope": "Simulated 640\u00d7360 downsample of four prior 720\u00d71280 development stills only; not native or independent. No fresh Setsuko/Kurumx pixels used. No promotion.",
+  "results": {
+    "lanczos": {
+      "known": 16,
+      "empties": 4,
+      "art_baseline": {
+        "correct": 14,
+        "wrong": 0,
+        "withheld": 2,
+        "empty_false": 0
+      },
+      "art_upper_consensus_candidate": {
+        "correct": 16,
+        "wrong": 0,
+        "withheld": 0,
+        "empty_false": 0
+      },
+      "price_base": {
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 7,
+        "empty_false": 0
+      },
+      "price_nearest2x": {
+        "correct": 8,
+        "wrong": 0,
+        "withheld": 8,
+        "empty_false": 0
+      },
+      "price_synthetic_strict": {
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 16,
+        "empty_false": 0
+      },
+      "price_agreement_rescue": {
+        "correct": 9,
+        "wrong": 0,
+        "withheld": 7,
+        "empty_false": 0
+      }
+    },
+    "box_jpeg45": {
+      "known": 16,
+      "empties": 4,
+      "art_baseline": {
+        "correct": 13,
+        "wrong": 0,
+        "withheld": 3,
+        "empty_false": 0
+      },
+      "art_upper_consensus_candidate": {
+        "correct": 16,
+        "wrong": 0,
+        "withheld": 0,
+        "empty_false": 0
+      },
+      "price_base": {
+        "correct": 6,
+        "wrong": 2,
+        "withheld": 8,
+        "empty_false": 0
+      },
+      "price_nearest2x": {
+        "correct": 6,
+        "wrong": 0,
+        "withheld": 10,
+        "empty_false": 0
+      },
+      "price_synthetic_strict": {
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 16,
+        "empty_false": 0
+      },
+      "price_agreement_rescue": {
+        "correct": 6,
+        "wrong": 2,
+        "withheld": 8,
+        "empty_false": 0
+      }
+    }
+  }
+}

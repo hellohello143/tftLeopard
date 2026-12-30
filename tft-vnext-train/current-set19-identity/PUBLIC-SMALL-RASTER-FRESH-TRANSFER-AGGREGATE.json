@@ -1,0 +1,71 @@
+{
+  "source_manifest_sha256": "dda70c96c529a5a2aa7cd05e6731c1a425825cece9387dea7d741caed6b265e0",
+  "exclusion_manifest_sha256s": [
+    "fd8356c83781dc2cf21590e18616e32f542bdda48157ed4a7fcc28bef9d77ee2",
+    "0637501e7528e261ac94832ce1ca44a5701f82293f1482258bcbd6a89ebc0ae9"
+  ],
+  "native_size": [
+    640,
+    360
+  ],
+  "source_stills": 8,
+  "conservative_source_groups": 3,
+  "slot_opportunities": 40,
+  "known_named": 22,
+  "known_price": 22,
+  "visible_empty": 3,
+  "unknown_or_unmappable_name_nonempty": 15,
+  "unmapped_frozen_names": 0,
+  "baseline": {
+    "art": {
+      "correct": 10,
+      "wrong": 0,
+      "withheld": 12,
+      "empty_false": 0,
+      "unscorable_nonempty_candidates": 0
+    },
+    "fused": {
+      "correct": 10,
+      "wrong": 0,
+      "withheld": 12,
+      "empty_false": 0,
+      "unscorable_nonempty_candidates": 0
+    },
+    "price": {
+      "correct": 11,
+      "wrong": 1,
+      "withheld": 10,
+      "empty_false": 0,
+      "unscorable_nonempty_candidates": 0
+    },
+    "frame_p95_ms": 26.679414399999995,
+    "layout_candidates": 5
+  },
+  "adapted": {
+    "art_upper": {
+      "correct": 15,
+      "wrong": 0,
+      "withheld": 7,
+      "empty_false": 0,
+      "unscorable_nonempty_candidates": 0
+    },
+    "fused": {
+      "correct": 15,
+      "wrong": 0,
+      "withheld": 7,
+      "empty_false": 0,
+      "unscorable_nonempty_candidates": 0
+    },
+    "price": {
+      "correct": 9,
+      "wrong": 0,
+      "withheld": 13,
+      "empty_false": 0,
+      "unscorable_nonempty_candidates": 0
+    },
+    "frame_p95_ms": 128.27983744999997,
+    "layout_candidates": 5
+  },
+  "scope": "Fresh native 640\u00d7360 source-held comparison, independently frozen manual printed truth; prior dev and prior native cohort frames excluded by SHA. Exact capture patch and match IDs may be unverified; no temporal accuracy. Frame warm time includes automatic crop geometry, all price views + art and optional icon rank, excludes loading/decode/init. Candidate agreement, not trusted identity or occupancy. No per-slot rows exported.",
+  "trusted_identity_assignments": 0
+}

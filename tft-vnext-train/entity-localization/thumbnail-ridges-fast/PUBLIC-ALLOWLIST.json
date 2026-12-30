@@ -1,0 +1,35 @@
+{
+  "scope": "Original Python, tests and aggregate evidence only. No private pixels, hashes of source images, weights, or labels included.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b2a3b31930a1b0308f3cd0c9eef1551f839be715a082842253267e0bc030ca5e",
+      "bytes": 1713
+    },
+    {
+      "path": "fast_ridges.py",
+      "sha256": "a495b2d2cf390328c20cfc0cf7e74fec25a56e2e8aba045353b521511300e87c",
+      "bytes": 2679
+    },
+    {
+      "path": "frame.py",
+      "sha256": "a4a09ff48da03c55255b37e13d0e614d2297ac726f85044cf0a31f1bb3c1e89a",
+      "bytes": 1631
+    },
+    {
+      "path": "benchmark.py",
+      "sha256": "e59d642a39fd85cd5c8288287c90ed5ef9f96d7320e0b70ef769d6c044e0fda6",
+      "bytes": 2161
+    },
+    {
+      "path": "test_fast.py",
+      "sha256": "ba1828dba534fcf9cdca6b5f136ef6e521dd1102e3aba1a3e555609a353dd426",
+      "bytes": 1678
+    },
+    {
+      "path": "public/parity-speed.json",
+      "sha256": "ef66fea339bede14d56d4a0999164464a37ed6674019fb749afe1ca934c2826e",
+      "bytes": 771
+    }
+  ]
+}

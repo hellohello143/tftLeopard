@@ -1,0 +1,55 @@
+{
+  "scope": "Prior nine known live dev and 16 staged images downsampled in three correlated encodings plus six generated random frames; no 13/8 source heldout reread. Exact panel candidate dicts, proposal list dicts, and full source-field output except timing/profile ID. Repeated paired timing includes all normal stage/level/gold attempts and guards, no disk decode.",
+  "pins": {
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234"
+  },
+  "audit": {
+    "panel_candidate_lists_exact": 162,
+    "proposal_lists_exact": 243,
+    "full_frame_outputs_exact": 81
+  },
+  "warm_full_frame_ms": {
+    "live_dev/down/v31": {
+      "n": 54,
+      "p50": 54.007,
+      "p95_nearest_rank": 143.049
+    },
+    "live_dev/down/v32_exact": {
+      "n": 54,
+      "p50": 46.022,
+      "p95_nearest_rank": 120.115
+    },
+    "live_dev/jpeg73/v32_exact": {
+      "n": 54,
+      "p50": 40.698,
+      "p95_nearest_rank": 98.252
+    },
+    "live_dev/jpeg73/v31": {
+      "n": 54,
+      "p50": 47.347,
+      "p95_nearest_rank": 106.038
+    },
+    "staged/down/v31": {
+      "n": 96,
+      "p50": 52.327,
+      "p95_nearest_rank": 125.284
+    },
+    "staged/down/v32_exact": {
+      "n": 96,
+      "p50": 42.923,
+      "p95_nearest_rank": 111.033
+    },
+    "staged/jpeg73/v32_exact": {
+      "n": 96,
+      "p50": 30.936,
+      "p95_nearest_rank": 89.678
+    },
+    "staged/jpeg73/v31": {
+      "n": 96,
+      "p50": 43.559,
+      "p95_nearest_rank": 127.852
+    }
+  }
+}
