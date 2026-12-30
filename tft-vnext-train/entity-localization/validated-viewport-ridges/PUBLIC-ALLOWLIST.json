@@ -1,0 +1,30 @@
+{
+  "scope": "Original source and generated test/aggregate results only. No external media or private labels; not genuine 2560 validation.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "318f10a9920c6a915003819fef0323b6acbe0ffd6f36589ae812e2bb2ef97422",
+      "bytes": 2030
+    },
+    {
+      "path": "viewport.py",
+      "sha256": "55a7ef355ced66b6a10f067ecc52f8cb07d1bbc988b453caf30cbe424d4206cf",
+      "bytes": 3689
+    },
+    {
+      "path": "test_viewport.py",
+      "sha256": "33b1140503e2fb9f97ab8fb949cf87b61ef2ed2c3885f9369db30150a04a9724",
+      "bytes": 1708
+    },
+    {
+      "path": "resample_audit.py",
+      "sha256": "666c2c64600bf185abac3e2580710c6e123673d7e7f8277616267f6a45e31a75",
+      "bytes": 2936
+    },
+    {
+      "path": "public/dev-resample.json",
+      "sha256": "a04874405db860d503dc6c49770590e39e11ca97e7ee8e71652bbf40a0880644",
+      "bytes": 996
+    }
+  ]
+}

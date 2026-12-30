@@ -1,0 +1,13 @@
+# Footer context candidate (unverified literal)
+A supplied panel rectangle may contain a delimiter above a colored icon and adjacent single text line. The frozen footer candidate uses this geometry without assigning role. It **never** establishes actual equipped ownership, consumable target, rank, selected-detail header pips, body identity or state. Existing generic outer and adaptive title/number methods unchanged. Two generated interface/shape tests pass, and old unrelated augment hover with body text produces no footer candidate.
+
+## Forward two-source clip evaluation
+One genuinely new Spanish 1280×720 source and one English 2560×1440 still. Two independent source-only reviewers preserved separate pixel bounds. Spanish pixels unseen before freeze; English had already been viewed for an independent body-geometry review and incidental tooltip/damage pixels were visible, but no semantic truth or threshold changes informed this test. Fixed source and SHA verified.
+
+**Spanish:** generic tooltip outer located 1/1 with IoU .802/.810. Automatic fixed title/footer held back; adaptive title read wrong candidate (not admitted), new delimiter-footer finds none inside its automatic outer. Separate reviewer-supplied outer rectangle oracle gives exact accent-sensitive title under both independent bounds, title coverage ≥80%, footer icon region coverage ≥80% for both; printed footer name still withheld. Displayed crafted-item footer and its visible pips do not establish selected-detail panel pips or actual ownership.
+
+**English genuine 2560:** automatic generic tooltip 1/1 IoU .854/.858. Adaptive candidate title read exactly from automatic geometry, title coverage ≥80% for both, fixed comparator output wrong candidate. Icon bounds missed coverage. No footer icon/name candidate: recipe instruction not owner. Seven printed damage rows independently reviewed; frozen damage detector returned three generic row proposals, none matched either review geometry at IoU≥0.50, so numeric readback withheld and no portrait names. Oracle/manual panel supplied gives same English title, not additional sample.
+
+Decode+geometry p95: Spanish tooltip 124.4ms and damage65–69ms on this mix; English tooltip188.3ms/damage65.0ms. OCR and model startup excluded. This is not qualified game-state accuracy/latency and no semantic facts auto admitted.
+
+Run python -m unittest -v test_footer for original generated smoke tests. clip_forward.py accepts approved private reference manifest and source directory; source labels and original pixels not included. Public package source and aggregate only, with no third-party artwork.

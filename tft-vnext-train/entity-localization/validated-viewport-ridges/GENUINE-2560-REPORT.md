@@ -1,0 +1,8 @@
+# First actual 2560×1440 viewport test
+One original high-resolution direct static clip preview, one source, not an upscale derivative. Two independent prior source reviewers confirmed entire raster is visible game viewport and supplied conservative source-local facecam/chat/item-tooltip/damage-list overlay masks. A separate body-geometry reviewer froze six selected visible field silhouettes, all outside known masks; no claim about hidden bench, health, bodies behind overlays or complete inventory. Source/crop SHA verified before unchanged inference.
+
+At cap8, the frozen 2560→640 ridge path found **5/6** selected visible bodies at one-to-one IoU≥0.50 from eight candidates. One missed reference and three unmatched-to-selected candidates. Known occlusion withholding did not suppress any emitted boxes on this source; unknown masked regions, especially bench, remain unknown. Five matches had approximate reviewed base contacts, median projected anchor residual24.4 source pixels, not cell assignment. Zero admitted states or unit/item identities.
+
+Complete local source-read→SHA→image decode→candidate geometry→JSON serialization, eight paired warm calls per arm on shared CPU: with caller masks p50 75.2ms/p95 83.1ms; no mask 75.2/96.6. Geometry unchanged; the timings do not imply masking accelerates inference or generalize to larger video workloads. This is the **first genuine 2560 still evaluation**; one source cannot establish capture-native, game patch, rate, representative accuracy or full-model latency.
+
+The evaluator requires the separately authorized private manifest and source bytes; no screenshot, per-image body labels or original game text are included in this supplement.

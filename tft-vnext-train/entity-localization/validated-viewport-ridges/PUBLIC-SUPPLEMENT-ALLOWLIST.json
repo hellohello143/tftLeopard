@@ -1,0 +1,20 @@
+{
+  "scope": "Separate first genuine 2560 result. Depends on prior exactly frozen validated-viewport-ridges module. Original evaluator, aggregate and docs only, no source media or per-image reference rows. Preserve earlier derivative-only package unchanged.",
+  "files": [
+    {
+      "path": "GENUINE-2560-REPORT.md",
+      "sha256": "c5a4fe1922bf54c4d24f2a86ec97387d3723e9c3de599a9fd944e75a6a21ab57",
+      "bytes": 1714
+    },
+    {
+      "path": "genuine_score.py",
+      "sha256": "a1e8e4dbfd1d88705da716dce492aa49f2321d19308c71a39f155e2c35c1a974",
+      "bytes": 3325
+    },
+    {
+      "path": "public/genuine2560.json",
+      "sha256": "67bf6e6bdcd80c1760ffc52de47255467527986a77df58123529b2091fdcb12b",
+      "bytes": 1525
+    }
+  ]
+}

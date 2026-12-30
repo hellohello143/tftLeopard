@@ -1,0 +1,30 @@
+{
+  "source_manifest_sha256": "7dae06fedfb39307bc23b743aa7892a52143fafde32d16f037f96f694e4a6053",
+  "native_size": [
+    640,
+    360
+  ],
+  "source_stills": 1,
+  "source_groups": 1,
+  "visible_literal_name_labels": 1,
+  "ambiguous_literal_labels": 0,
+  "literal_ocr_attempt_count": 0,
+  "literal_guarded_count": 1,
+  "unique_reference_truth_labels": 1,
+  "portrait_correct_candidate": 0,
+  "portrait_wrong_candidate": 0,
+  "portrait_withheld_unique": 1,
+  "ambiguous_or_unknown_portrait_candidates": 0,
+  "known_positive_pip_labels": 1,
+  "correct_positive_pip_candidates": 0,
+  "wrong_positive_pip_candidates": 1,
+  "withheld_positive_pips": 0,
+  "reviewed_equipment_display_counts": 1,
+  "manual_visible_icon_count_preserved": 1,
+  "complete_equipment_groups": 0,
+  "complete_competitor_sets": 0,
+  "item_appearance_shortlists": 0,
+  "warm_candidate_p95_ms": 1.943897,
+  "trusted_identity_assignments": 0,
+  "scope": "Prospective new native 640 source with independently reviewed region visibility. Literal OCR explicitly not attempted due old dev failures; no canonical identity. Portrait and star count unconfirmed candidates only in complete reviewed regions. Visible equipment count is reviewed input preserved, not automatic recognition or complete inventory. Unknown/partial competitor groups withhold spatial association. No exact patch, unit tier, item ownership, body link or time; no per-source rows exported."
+}

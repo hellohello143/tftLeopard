@@ -1,0 +1,36 @@
+{
+  "scope": "One genuine 2560\u00d71440 source preview, separately verified full-frame game viewport and caller-supplied opaque/chat mask rectangles. Independent source-only six selected visible field bodies, no bench absence, all outside occlusion; exact reference crop hashes verified. Same frozen viewport route unmasked and occlusion withholding, one-to-one IoU>=.5, conditional matched native contact residual. Complete local file-read\u2192SHA\u2192decode\u2192geometry\u2192JSON timing, 8 postwarm interleaved calls per arm; not full model, representative accuracy or native capture guarantee. No hidden occupancy, identity, item, or cell claims.",
+  "reference_sha256": "d09ab04b935a1ec160d19d36af9246ab35c4ae7e38f0e415a290b7eb915fd897",
+  "results": {
+    "unmasked": {
+      "candidates": 8,
+      "matches": 5,
+      "refs": 6,
+      "missed": 1,
+      "unmatched": 3,
+      "withheld": 0,
+      "withheld_box_matches": 0,
+      "contact_matched_count": 5,
+      "contact_median_source_px": 24.4,
+      "full_path_p50_ms": 75.2,
+      "full_path_p95_ms": 96.6,
+      "timed_calls": 8,
+      "state_write": false
+    },
+    "caller_occlusion_withholding": {
+      "candidates": 8,
+      "matches": 5,
+      "refs": 6,
+      "missed": 1,
+      "unmatched": 3,
+      "withheld": 0,
+      "withheld_box_matches": 0,
+      "contact_matched_count": 5,
+      "contact_median_source_px": 24.4,
+      "full_path_p50_ms": 75.2,
+      "full_path_p95_ms": 83.1,
+      "timed_calls": 8,
+      "state_write": false
+    }
+  }
+}

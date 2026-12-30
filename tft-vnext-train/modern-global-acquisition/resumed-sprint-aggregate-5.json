@@ -1,0 +1,19 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 66,
+  "additional_new_distinct_scenes": 3,
+  "distinct_scenes_total": 69,
+  "saved_file_variants_total": 76,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 28,
+    "640x360": 40,
+    "2560x1440": 1
+  },
+  "same_scene_resolution_upgrades": 7,
+  "total_bytes_all_saved_variants": 10650591,
+  "additional_scene_evidence": [
+    "two 640 equipped detail panels, three visible occupied panel slots each, three gold vs two silver header glyphs; overlapping combat no confirmed body link",
+    "one 640 drag-preview selected panel with two silver glyphs, one occupied and two visibly empty equipment slots; direct reviewed cyan-body link but no settled deployment or verified carried body icon group"
+  ],
+  "note": "Distinct current source stills; no raw media/per-source rows public. Clip listing attribution not actual player verification."
+}

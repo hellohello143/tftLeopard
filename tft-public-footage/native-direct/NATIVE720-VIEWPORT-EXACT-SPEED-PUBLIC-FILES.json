@@ -1,0 +1,30 @@
+{
+  "scope": "Exact high-raster source geometry speed original code/docs/generated tests/old-dev aggregate; no private images, rows or weights.",
+  "files": [
+    {
+      "path": "NATIVE720-VIEWPORT-EXACT-SPEED.md",
+      "bytes": 3761,
+      "sha256": "13a25cd255c03cefabc6367e475ed50ced936bcf1342c675b7960834a39ecc4f"
+    },
+    {
+      "path": "native720_viewport_exact.py",
+      "bytes": 4820,
+      "sha256": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e"
+    },
+    {
+      "path": "eval_native720_viewport_exact_speed.py",
+      "bytes": 3332,
+      "sha256": "153c651c1ec18987ebe7294bd7b29daea6320b242395481d68097703a931fa16"
+    },
+    {
+      "path": "test_native720_viewport_exact.py",
+      "bytes": 2166,
+      "sha256": "fac6bd2f092f74508a4bd1e9a555eccdda3ad5aa5f54d9af927b20f6c5233376"
+    },
+    {
+      "path": "native720-viewport-exact-speed-dev-aggregate.json",
+      "bytes": 7456,
+      "sha256": "b8a784b7f8d500ef594edcb9eab3a4a28993ff58b880c87f2a13211f5b22d155"
+    }
+  ]
+}

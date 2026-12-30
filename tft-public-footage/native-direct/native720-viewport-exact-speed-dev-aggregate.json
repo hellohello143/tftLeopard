@@ -1,0 +1,297 @@
+{
+  "scope": "Prior nine live-development and sixteen staged known 1280 sources, generated larger-raster/aspect/matte/desktop/declared and low-raster variants; 12 generated random matte controls. No new source/label access. Original V2 route decisions and source-coordinate outputs identical including complete normalized model output except timing. Same frozen stage-track backend. Separate paired route-only and full warmed decoded-frame timing.",
+  "pins": {
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c"
+  },
+  "audit": {
+    "route_dicts_exact": 262,
+    "whole_source_outputs_exact": 151,
+    "refused_without_model_exact": 111
+  },
+  "route_only_ms": {
+    "live_dev/native_direct/old": {
+      "n": 54,
+      "p50": 11.258,
+      "p95_nearest_rank": 20.894
+    },
+    "live_dev/native_direct/exact": {
+      "n": 54,
+      "p50": 1.002,
+      "p95_nearest_rank": 3.106
+    },
+    "live_dev/scale1600/exact": {
+      "n": 54,
+      "p50": 1.262,
+      "p95_nearest_rank": 2.533
+    },
+    "live_dev/scale1600/old": {
+      "n": 54,
+      "p50": 18.945,
+      "p95_nearest_rank": 46.276
+    },
+    "live_dev/scale1920/old": {
+      "n": 54,
+      "p50": 27.531,
+      "p95_nearest_rank": 60.1
+    },
+    "live_dev/scale1920/exact": {
+      "n": 54,
+      "p50": 1.804,
+      "p95_nearest_rank": 4.227
+    },
+    "live_dev/centered_exact_pixel_matte/exact": {
+      "n": 54,
+      "p50": 24.91,
+      "p95_nearest_rank": 50.286
+    },
+    "live_dev/centered_exact_pixel_matte/old": {
+      "n": 54,
+      "p50": 21.903,
+      "p95_nearest_rank": 39.86
+    },
+    "live_dev/vertical_matte_scaled/old": {
+      "n": 54,
+      "p50": 16.852,
+      "p95_nearest_rank": 40.624
+    },
+    "live_dev/vertical_matte_scaled/exact": {
+      "n": 54,
+      "p50": 6.025,
+      "p95_nearest_rank": 18.395
+    },
+    "live_dev/asymmetric_window/exact": {
+      "n": 54,
+      "p50": 10.622,
+      "p95_nearest_rank": 20.109
+    },
+    "live_dev/asymmetric_window/old": {
+      "n": 54,
+      "p50": 17.995,
+      "p95_nearest_rank": 38.654
+    },
+    "live_dev/explicit_window/old": {
+      "n": 54,
+      "p50": 0.009,
+      "p95_nearest_rank": 0.013
+    },
+    "live_dev/explicit_window/exact": {
+      "n": 54,
+      "p50": 0.008,
+      "p95_nearest_rank": 0.014
+    },
+    "live_dev/one_sided_padding/exact": {
+      "n": 54,
+      "p50": 2.301,
+      "p95_nearest_rank": 5.386
+    },
+    "live_dev/one_sided_padding/old": {
+      "n": 54,
+      "p50": 11.836,
+      "p95_nearest_rank": 19.257
+    },
+    "live_dev/variable_desktop_surround/old": {
+      "n": 54,
+      "p50": 19.435,
+      "p95_nearest_rank": 28.898
+    },
+    "live_dev/variable_desktop_surround/exact": {
+      "n": 54,
+      "p50": 16.69,
+      "p95_nearest_rank": 34.818
+    },
+    "live_dev/unsupported_low_quality/exact": {
+      "n": 54,
+      "p50": 0.003,
+      "p95_nearest_rank": 0.005
+    },
+    "live_dev/unsupported_low_quality/old": {
+      "n": 54,
+      "p50": 0.003,
+      "p95_nearest_rank": 0.004
+    },
+    "staged/native_direct/old": {
+      "n": 96,
+      "p50": 11.468,
+      "p95_nearest_rank": 19.982
+    },
+    "staged/native_direct/exact": {
+      "n": 96,
+      "p50": 1.015,
+      "p95_nearest_rank": 3.405
+    },
+    "staged/scale1600/exact": {
+      "n": 96,
+      "p50": 1.117,
+      "p95_nearest_rank": 4.071
+    },
+    "staged/scale1600/old": {
+      "n": 96,
+      "p50": 18.92,
+      "p95_nearest_rank": 32.553
+    },
+    "staged/scale1920/old": {
+      "n": 96,
+      "p50": 26.882,
+      "p95_nearest_rank": 43.259
+    },
+    "staged/scale1920/exact": {
+      "n": 96,
+      "p50": 1.737,
+      "p95_nearest_rank": 5.986
+    },
+    "staged/centered_exact_pixel_matte/exact": {
+      "n": 96,
+      "p50": 25.695,
+      "p95_nearest_rank": 52.823
+    },
+    "staged/centered_exact_pixel_matte/old": {
+      "n": 96,
+      "p50": 22.348,
+      "p95_nearest_rank": 42.027
+    },
+    "staged/vertical_matte_scaled/old": {
+      "n": 96,
+      "p50": 17.483,
+      "p95_nearest_rank": 47.674
+    },
+    "staged/vertical_matte_scaled/exact": {
+      "n": 96,
+      "p50": 6.607,
+      "p95_nearest_rank": 17.39
+    },
+    "staged/asymmetric_window/exact": {
+      "n": 96,
+      "p50": 10.355,
+      "p95_nearest_rank": 19.815
+    },
+    "staged/asymmetric_window/old": {
+      "n": 96,
+      "p50": 18.458,
+      "p95_nearest_rank": 38.327
+    },
+    "staged/explicit_window/old": {
+      "n": 96,
+      "p50": 0.009,
+      "p95_nearest_rank": 0.014
+    },
+    "staged/explicit_window/exact": {
+      "n": 96,
+      "p50": 0.01,
+      "p95_nearest_rank": 0.015
+    },
+    "staged/one_sided_padding/exact": {
+      "n": 96,
+      "p50": 2.286,
+      "p95_nearest_rank": 5.941
+    },
+    "staged/one_sided_padding/old": {
+      "n": 96,
+      "p50": 11.689,
+      "p95_nearest_rank": 19.092
+    },
+    "staged/variable_desktop_surround/old": {
+      "n": 96,
+      "p50": 19.396,
+      "p95_nearest_rank": 57.84
+    },
+    "staged/variable_desktop_surround/exact": {
+      "n": 96,
+      "p50": 17.78,
+      "p95_nearest_rank": 40.267
+    },
+    "staged/unsupported_low_quality/exact": {
+      "n": 96,
+      "p50": 0.003,
+      "p95_nearest_rank": 0.006
+    },
+    "staged/unsupported_low_quality/old": {
+      "n": 96,
+      "p50": 0.002,
+      "p95_nearest_rank": 0.005
+    },
+    "generated/random_matte/old": {
+      "n": 36,
+      "p50": 22.871,
+      "p95_nearest_rank": 49.187
+    },
+    "generated/random_matte/exact": {
+      "n": 36,
+      "p50": 24.728,
+      "p95_nearest_rank": 54.643
+    },
+    "generated/random_matte_with_nonuniform_edge/exact": {
+      "n": 36,
+      "p50": 9.855,
+      "p95_nearest_rank": 21.278
+    },
+    "generated/random_matte_with_nonuniform_edge/old": {
+      "n": 36,
+      "p50": 18.075,
+      "p95_nearest_rank": 29.748
+    }
+  },
+  "full_frame_ms": {
+    "live_dev/native_direct/old": {
+      "n": 36,
+      "p50": 53.312,
+      "p95_nearest_rank": 99.055
+    },
+    "live_dev/native_direct/exact": {
+      "n": 36,
+      "p50": 38.951,
+      "p95_nearest_rank": 88.148
+    },
+    "live_dev/scale1920/exact": {
+      "n": 36,
+      "p50": 85.532,
+      "p95_nearest_rank": 223.488
+    },
+    "live_dev/scale1920/old": {
+      "n": 36,
+      "p50": 125.148,
+      "p95_nearest_rank": 311.481
+    },
+    "live_dev/centered_exact_pixel_matte/old": {
+      "n": 36,
+      "p50": 64.796,
+      "p95_nearest_rank": 175.086
+    },
+    "live_dev/centered_exact_pixel_matte/exact": {
+      "n": 36,
+      "p50": 59.567,
+      "p95_nearest_rank": 95.588
+    },
+    "staged/native_direct/exact": {
+      "n": 64,
+      "p50": 26.915,
+      "p95_nearest_rank": 103.69
+    },
+    "staged/native_direct/old": {
+      "n": 64,
+      "p50": 41.477,
+      "p95_nearest_rank": 115.353
+    },
+    "staged/scale1920/old": {
+      "n": 64,
+      "p50": 122.559,
+      "p95_nearest_rank": 214.013
+    },
+    "staged/scale1920/exact": {
+      "n": 64,
+      "p50": 82.475,
+      "p95_nearest_rank": 154.605
+    },
+    "staged/centered_exact_pixel_matte/exact": {
+      "n": 64,
+      "p50": 58.466,
+      "p95_nearest_rank": 129.924
+    },
+    "staged/centered_exact_pixel_matte/old": {
+      "n": 64,
+      "p50": 65.76,
+      "p95_nearest_rank": 163.45
+    }
+  }
+}

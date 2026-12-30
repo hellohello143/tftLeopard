@@ -1,0 +1,88 @@
+{
+  "scope": "One genuinely published 2560x1440 public static preview, selected explicitly from multi-source consensus by exact source hash. Two independent source-only manual-agent reviews stage and gold visible, own level hidden by webcam; board capacity and avatar badge are not own level. Original source viewport reviewed full raster; automatic route verified against declared geometry. Both compare same frozen stage-track backend. Twenty paired warm decoded full-frame calls per policy and fifty route-only calls; repeated one source, not representative. No other images in consensus loaded, no earlier holdout rerun or tuning.",
+  "source_size": [
+    2560,
+    1440
+  ],
+  "source_count": 1,
+  "creator_count": 1,
+  "source_sha256": "d80d7ccdb3cf78683034cbaaa16d4aa2669421a26a6614f7fd7596a5f994ca89",
+  "consensus_sha256": "6881f513b5b525e6f6f22f13b38d9008468a7f3f633e91b01ef42945b012a783",
+  "code_pins": {
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "8d05ab15bbe63530dd8ebbe109ab682ac06c0d5bbc3f423dfc2489296e326b8d",
+  "visible_fields": 2,
+  "hidden_fields": 1,
+  "routing_basis": "automatic_full_source_raster",
+  "audit": {
+    "automatic_route_exact": true,
+    "automatic_matches_independent_viewport": true,
+    "declared_route_exact": true,
+    "whole_output_exact": true,
+    "field_output_exact": 3
+  },
+  "models": {
+    "viewport_v2": {
+      "counts": {
+        "correct": 2,
+        "hidden_withheld": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "correct": 1
+        }
+      },
+      "route_reason": "complete_source_raster_aspect",
+      "warm_full_frame_ms": {
+        "n": 20,
+        "p50": 294.653,
+        "p95_nearest_rank": 418.574
+      },
+      "warm_route_only_ms": {
+        "n": 50,
+        "p50": 68.545,
+        "p95_nearest_rank": 98.004
+      }
+    },
+    "viewport_exact": {
+      "counts": {
+        "correct": 2,
+        "hidden_withheld": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "correct": 1
+        }
+      },
+      "route_reason": "complete_source_raster_aspect",
+      "warm_full_frame_ms": {
+        "n": 20,
+        "p50": 185.855,
+        "p95_nearest_rank": 260.164
+      },
+      "warm_route_only_ms": {
+        "n": 50,
+        "p50": 2.884,
+        "p95_nearest_rank": 5.091
+      }
+    }
+  },
+  "accuracy_gate": false
+}

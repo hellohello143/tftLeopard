@@ -1,0 +1,223 @@
+{
+  "scope": "Authorized Spanish 1280 and English 2560 source previews with two blind manual agent reviews. English frame previously viewed for independent body geometry; incidental tooltip/damage pixels visible, but no semantic label consultation or tuning. Spanish pixels unseen before freeze. Existing generic spatial and adaptive title/number rules unchanged; new delimiter-footer rule frozen before independent truth. Outer bbox IoU\u2265.5, icon/title containment \u226580%; exact case/accents. Oracle separately given reviewer panel. Footer literal context never interpreted as selected header pips, actual equipped ownership or body identity. Recipe instruction is not an owner. Damage rows no champion identities. Timing decode+geometry, not OCR. No raw labels/media.",
+  "results": {
+    "spanish1280": {
+      "raster": [
+        1280,
+        720
+      ],
+      "automatic_panel_count": 1,
+      "by_reviewer": {
+        "root": {
+          "outer_matched": true,
+          "outer_iou": 0.802,
+          "automatic": {
+            "adaptive_with_new_footer": {
+              "title_contains80": false,
+              "icon_contains80": false,
+              "title_candidate": "wrong_candidate",
+              "footer_header_candidate": false,
+              "footer_literal_candidate": "withheld",
+              "footer_icon_contains80": false,
+              "footer_relation": "unknown",
+              "ownership": null,
+              "consumable_target": null,
+              "selected_header_pips": null,
+              "world_body": null
+            },
+            "fixed": {
+              "title_contains80": false,
+              "icon_contains80": false,
+              "title_candidate": "withheld",
+              "footer_literal_candidate": "withheld",
+              "footer_relation": "unknown",
+              "owner": null
+            }
+          },
+          "oracle": {
+            "title_contains80": true,
+            "icon_contains80": false,
+            "title_candidate": "exact",
+            "footer_header_candidate": true,
+            "footer_literal_candidate": "withheld",
+            "footer_icon_contains80": true,
+            "footer_relation": "unknown",
+            "ownership": null,
+            "consumable_target": null,
+            "selected_header_pips": null,
+            "world_body": null
+          }
+        },
+        "luna": {
+          "outer_matched": true,
+          "outer_iou": 0.81,
+          "automatic": {
+            "adaptive_with_new_footer": {
+              "title_contains80": false,
+              "icon_contains80": false,
+              "title_candidate": "wrong_candidate",
+              "footer_header_candidate": false,
+              "footer_literal_candidate": "withheld",
+              "footer_icon_contains80": false,
+              "footer_relation": "unknown",
+              "ownership": null,
+              "consumable_target": null,
+              "selected_header_pips": null,
+              "world_body": null
+            },
+            "fixed": {
+              "title_contains80": true,
+              "icon_contains80": false,
+              "title_candidate": "withheld",
+              "footer_literal_candidate": "withheld",
+              "footer_relation": "unknown",
+              "owner": null
+            }
+          },
+          "oracle": {
+            "title_contains80": true,
+            "icon_contains80": true,
+            "title_candidate": "exact",
+            "footer_header_candidate": true,
+            "footer_literal_candidate": "withheld",
+            "footer_icon_contains80": true,
+            "footer_relation": "unknown",
+            "ownership": null,
+            "consumable_target": null,
+            "selected_header_pips": null,
+            "world_body": null
+          }
+        }
+      },
+      "geometry_decode_p50_p95_ms": {
+        "auto_tooltip_geometry": [
+          87.8,
+          124.4
+        ],
+        "damage_geometry": [
+          22.7,
+          69.0
+        ]
+      }
+    },
+    "english2560": {
+      "raster": [
+        2560,
+        1440
+      ],
+      "automatic_panel_count": 1,
+      "by_reviewer": {
+        "root": {
+          "outer_matched": true,
+          "outer_iou": 0.854,
+          "automatic": {
+            "adaptive_with_new_footer": {
+              "title_contains80": true,
+              "icon_contains80": false,
+              "title_candidate": "exact",
+              "footer_header_candidate": false,
+              "footer_literal_candidate": "withheld",
+              "footer_icon_contains80": false,
+              "footer_relation": "unknown",
+              "ownership": null,
+              "consumable_target": null,
+              "selected_header_pips": null,
+              "world_body": null
+            },
+            "fixed": {
+              "title_contains80": true,
+              "icon_contains80": false,
+              "title_candidate": "wrong_candidate",
+              "footer_literal_candidate": "withheld",
+              "footer_relation": "unknown",
+              "owner": null
+            }
+          },
+          "oracle": {
+            "title_contains80": true,
+            "icon_contains80": false,
+            "title_candidate": "exact",
+            "footer_header_candidate": false,
+            "footer_literal_candidate": "withheld",
+            "footer_icon_contains80": false,
+            "footer_relation": "unknown",
+            "ownership": null,
+            "consumable_target": null,
+            "selected_header_pips": null,
+            "world_body": null
+          }
+        },
+        "luna": {
+          "outer_matched": true,
+          "outer_iou": 0.858,
+          "automatic": {
+            "adaptive_with_new_footer": {
+              "title_contains80": true,
+              "icon_contains80": false,
+              "title_candidate": "exact",
+              "footer_header_candidate": false,
+              "footer_literal_candidate": "withheld",
+              "footer_icon_contains80": false,
+              "footer_relation": "unknown",
+              "ownership": null,
+              "consumable_target": null,
+              "selected_header_pips": null,
+              "world_body": null
+            },
+            "fixed": {
+              "title_contains80": true,
+              "icon_contains80": false,
+              "title_candidate": "wrong_candidate",
+              "footer_literal_candidate": "withheld",
+              "footer_relation": "unknown",
+              "owner": null
+            }
+          },
+          "oracle": {
+            "title_contains80": true,
+            "icon_contains80": false,
+            "title_candidate": "exact",
+            "footer_header_candidate": false,
+            "footer_literal_candidate": "withheld",
+            "footer_icon_contains80": false,
+            "footer_relation": "unknown",
+            "ownership": null,
+            "consumable_target": null,
+            "selected_header_pips": null,
+            "world_body": null
+          }
+        }
+      },
+      "damage": {
+        "reference_count": 7,
+        "proposals": 3,
+        "reviewers": {
+          "root_portrait_tight_envelope": {
+            "matches": 0,
+            "printed_exact": 0,
+            "printed_wrong_candidate": 0,
+            "printed_abstained": 0,
+            "portrait_contains80": 0
+          },
+          "luna_row_outer": {
+            "matches": 0,
+            "printed_exact": 0,
+            "printed_wrong_candidate": 0,
+            "printed_abstained": 0,
+            "portrait_contains80": 0
+          }
+        }
+      },
+      "geometry_decode_p50_p95_ms": {
+        "auto_tooltip_geometry": [
+          150.1,
+          188.3
+        ],
+        "damage_geometry": [
+          55.3,
+          65.0
+        ]
+      }
+    }
+  }
+}

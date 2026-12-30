@@ -1,0 +1,22 @@
+{
+  "scope": "All 12 previously scored 1280 body sources, unchanged original vs artificial 2560 bilinear upsample saved in memory PNG. Original real sources were 1280 only; do not count resulting 2560 derivatives or infer capture-native performance. Boxes mapped back to same 1280 reference coords. Same frozen ridge thresholds, partial body IoU>=.50. Timings include PNG/JPEG decode, SHA and JSON serialization, exclude synthetic resize/encoding. No real 2560 labels, no identity or occupancy.",
+  "identical_complete_box_lists": 3,
+  "results": {
+    "original1280": {
+      "frames": 12,
+      "refs": 132,
+      "matches": 48,
+      "proposals": 96,
+      "geometry_plus_sha_serialization_p50_ms": 27.6,
+      "geometry_plus_sha_serialization_p95_ms": 33.4
+    },
+    "artificial2560": {
+      "frames": 12,
+      "refs": 132,
+      "matches": 46,
+      "proposals": 96,
+      "geometry_plus_sha_serialization_p50_ms": 161.4,
+      "geometry_plus_sha_serialization_p95_ms": 225.4
+    }
+  }
+}

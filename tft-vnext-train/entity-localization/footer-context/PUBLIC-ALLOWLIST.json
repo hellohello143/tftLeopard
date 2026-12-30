@@ -1,0 +1,30 @@
+{
+  "scope": "Original source, generated tests and aggregate values only. No source media, source geometry or literal name labels, model artifacts or identities. Prior frozen source dependencies unchanged.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0723ac92ff3ad3138a6b5110b0b8b996924bafef4787018c3c9bbd115d032fe7",
+      "bytes": 2637
+    },
+    {
+      "path": "footer.py",
+      "sha256": "c42012b9cb804e6f188901e3b224ff5da2cf14958e6024d4d82f437359dc4cbf",
+      "bytes": 3215
+    },
+    {
+      "path": "clip_forward.py",
+      "sha256": "4b4970c0324c9e98652ebd28a2cd523be521e53d21d40f62c400125b1623a2d8",
+      "bytes": 6758
+    },
+    {
+      "path": "test_footer.py",
+      "sha256": "2d753e877809cfa91781771713457fcf24742ec68b6a5f7a18878817619b58d6",
+      "bytes": 744
+    },
+    {
+      "path": "public/clip2.json",
+      "sha256": "a95d62c4b688c49990e2d869eae614db8f20a17c10ef4a05bbadf796a374c223",
+      "bytes": 7747
+    }
+  ]
+}

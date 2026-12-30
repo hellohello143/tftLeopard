@@ -1,0 +1,25 @@
+{
+  "scope": "Unpromoted original source/development-only negative aggregate/prose, no private source data or checkpoint.",
+  "files": [
+    {
+      "path": "NATIVE720-HIGHRASTER-TOKEN-NEGATIVE.md",
+      "bytes": 2242,
+      "sha256": "66c0856e24232ec0d77edb270743a54f7792dda23182d9624c0f84aeed913a30"
+    },
+    {
+      "path": "native720_highraster_token_router.py",
+      "bytes": 6227,
+      "sha256": "f4cad9245852c22501a65e32d1d255a60a5a9eedf1efb97fe2115ead7f350bcf"
+    },
+    {
+      "path": "eval_native720_highraster_dev.py",
+      "bytes": 3459,
+      "sha256": "3550a6ab2f8f735efac1f163a01f2bb493d89f282f3ac923dce61d1f7aa9ebb5"
+    },
+    {
+      "path": "native720-highraster-token-dev-aggregate.json",
+      "bytes": 12272,
+      "sha256": "67d70ad1d7ced5d0db1029cd6a533ba1c5d92d5187a0802b99a800468d5d94d8"
+    }
+  ]
+}

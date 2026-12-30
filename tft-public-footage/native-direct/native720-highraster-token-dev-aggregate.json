@@ -1,0 +1,433 @@
+{
+  "scope": "Prior nine known live native-size dev and sixteen staged sources only. Generated high-raster upscales and centered/displaced matte transforms, not actual naturally higher-res footage; correlated generated erased fields. Source-local reread only on unavailable normalized candidates. No prospective source reuse. First-call timings include routing, stage/economy full pipeline and source-local fallback.",
+  "pins": {
+    "native720_highraster_token_router.py": "f4cad9245852c22501a65e32d1d255a60a5a9eedf1efb97fe2115ead7f350bcf",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c"
+  },
+  "audit": {
+    "existing_value_preserved": 114
+  },
+  "counts": {
+    "live_dev/scale1600/viewport_base": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/scale1600/viewport_base/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/scale1600/viewport_base/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/scale1600/viewport_base/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/scale1600/source_native_tokens": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/scale1600/source_native_tokens/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/scale1600/source_native_tokens/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/scale1600/source_native_tokens/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/scale1920/viewport_base": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/scale1920/viewport_base/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/scale1920/viewport_base/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/scale1920/viewport_base/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/scale1920/source_native_tokens": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/scale1920/source_native_tokens/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/scale1920/source_native_tokens/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/scale1920/source_native_tokens/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/centered_matte1600/viewport_base": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/centered_matte1600/viewport_base/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/centered_matte1600/viewport_base/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/centered_matte1600/viewport_base/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/centered_matte1600/source_native_tokens": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/centered_matte1600/source_native_tokens/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/centered_matte1600/source_native_tokens/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/centered_matte1600/source_native_tokens/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/explicit_displaced1600/viewport_base": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/explicit_displaced1600/viewport_base/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/explicit_displaced1600/viewport_base/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/explicit_displaced1600/viewport_base/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/explicit_displaced1600/source_native_tokens": {
+      "correct": 11,
+      "hidden_withheld": 14,
+      "excluded": 1,
+      "abstain": 1
+    },
+    "live_dev/explicit_displaced1600/source_native_tokens/phase.round_raw": {
+      "correct": 8,
+      "excluded": 1
+    },
+    "live_dev/explicit_displaced1600/source_native_tokens/lobby.level": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/explicit_displaced1600/source_native_tokens/economy.gold": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/generated_field_erased/viewport_base": {
+      "hidden_withheld": 12
+    },
+    "live_dev/generated_field_erased/viewport_base/phase.round_raw": {
+      "hidden_withheld": 8
+    },
+    "live_dev/generated_field_erased/source_native_tokens": {
+      "hidden_withheld": 12
+    },
+    "live_dev/generated_field_erased/source_native_tokens/phase.round_raw": {
+      "hidden_withheld": 8
+    },
+    "live_dev/generated_field_erased/viewport_base/lobby.level": {
+      "hidden_withheld": 2
+    },
+    "live_dev/generated_field_erased/source_native_tokens/lobby.level": {
+      "hidden_withheld": 2
+    },
+    "live_dev/generated_field_erased/viewport_base/economy.gold": {
+      "hidden_withheld": 2
+    },
+    "live_dev/generated_field_erased/source_native_tokens/economy.gold": {
+      "hidden_withheld": 2
+    },
+    "staged/scale1600/viewport_base": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/scale1600/viewport_base/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1600/viewport_base/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1600/viewport_base/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1600/source_native_tokens": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/scale1600/source_native_tokens/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1600/source_native_tokens/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1600/source_native_tokens/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1920/viewport_base": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/scale1920/viewport_base/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1920/viewport_base/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1920/viewport_base/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1920/source_native_tokens": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/scale1920/source_native_tokens/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1920/source_native_tokens/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/scale1920/source_native_tokens/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/centered_matte1600/viewport_base": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/centered_matte1600/viewport_base/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/centered_matte1600/viewport_base/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/centered_matte1600/viewport_base/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/centered_matte1600/source_native_tokens": {
+      "hidden_withheld": 30,
+      "correct": 15,
+      "abstain": 3
+    },
+    "staged/centered_matte1600/source_native_tokens/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/centered_matte1600/source_native_tokens/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/centered_matte1600/source_native_tokens/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/explicit_displaced1600/viewport_base": {
+      "hidden_withheld": 30,
+      "correct": 18
+    },
+    "staged/explicit_displaced1600/viewport_base/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/explicit_displaced1600/viewport_base/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/explicit_displaced1600/viewport_base/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/explicit_displaced1600/source_native_tokens": {
+      "hidden_withheld": 30,
+      "correct": 18
+    },
+    "staged/explicit_displaced1600/source_native_tokens/phase.round_raw": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/explicit_displaced1600/source_native_tokens/lobby.level": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/explicit_displaced1600/source_native_tokens/economy.gold": {
+      "hidden_withheld": 10,
+      "correct": 6
+    }
+  },
+  "full_call_ms": {
+    "live_dev/scale1600/viewport_base": {
+      "n": 9,
+      "p50": 152.416,
+      "p95_nearest_rank": 288.098
+    },
+    "live_dev/scale1600/source_native_tokens": {
+      "n": 9,
+      "p50": 157.451,
+      "p95_nearest_rank": 219.845
+    },
+    "live_dev/scale1920/viewport_base": {
+      "n": 9,
+      "p50": 156.252,
+      "p95_nearest_rank": 325.071
+    },
+    "live_dev/scale1920/source_native_tokens": {
+      "n": 9,
+      "p50": 164.091,
+      "p95_nearest_rank": 269.351
+    },
+    "live_dev/centered_matte1600/viewport_base": {
+      "n": 9,
+      "p50": 111.597,
+      "p95_nearest_rank": 191.835
+    },
+    "live_dev/centered_matte1600/source_native_tokens": {
+      "n": 9,
+      "p50": 131.124,
+      "p95_nearest_rank": 268.026
+    },
+    "live_dev/explicit_displaced1600/viewport_base": {
+      "n": 9,
+      "p50": 103.536,
+      "p95_nearest_rank": 179.162
+    },
+    "live_dev/explicit_displaced1600/source_native_tokens": {
+      "n": 9,
+      "p50": 90.081,
+      "p95_nearest_rank": 166.958
+    },
+    "live_dev/generated_field_erased/viewport_base": {
+      "n": 12,
+      "p50": 182.919,
+      "p95_nearest_rank": 318.055
+    },
+    "live_dev/generated_field_erased/source_native_tokens": {
+      "n": 12,
+      "p50": 174.231,
+      "p95_nearest_rank": 334.91
+    },
+    "staged/scale1600/viewport_base": {
+      "n": 16,
+      "p50": 109.602,
+      "p95_nearest_rank": 201.061
+    },
+    "staged/scale1600/source_native_tokens": {
+      "n": 16,
+      "p50": 123.318,
+      "p95_nearest_rank": 217.115
+    },
+    "staged/scale1920/viewport_base": {
+      "n": 16,
+      "p50": 133.813,
+      "p95_nearest_rank": 277.957
+    },
+    "staged/scale1920/source_native_tokens": {
+      "n": 16,
+      "p50": 145.534,
+      "p95_nearest_rank": 213.222
+    },
+    "staged/centered_matte1600/viewport_base": {
+      "n": 16,
+      "p50": 119.393,
+      "p95_nearest_rank": 242.546
+    },
+    "staged/centered_matte1600/source_native_tokens": {
+      "n": 16,
+      "p50": 131.972,
+      "p95_nearest_rank": 280.211
+    },
+    "staged/explicit_displaced1600/viewport_base": {
+      "n": 16,
+      "p50": 102.156,
+      "p95_nearest_rank": 351.646
+    },
+    "staged/explicit_displaced1600/source_native_tokens": {
+      "n": 16,
+      "p50": 116.096,
+      "p95_nearest_rank": 211.733
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "old_repeated_640_sources": 3,
+  "literal_exact": 0,
+  "literal_wrong": 3,
+  "literal_withheld": 0,
+  "portrait_correct_candidate": 3,
+  "portrait_wrong_candidate": 0,
+  "corroborated_correct_candidate": 0,
+  "corroborated_wrong_candidate": 0,
+  "warm_candidate_p95_ms": 13.109395899999999,
+  "trusted_identity_assignments": 0,
+  "scope": "Three old already-used paired 640 previews only. Standard reviewed profile and names previously known; no fresh accuracy. Literal and portrait regions complete for review, header count and equipment not reviewed in this development run and not inferred. No body link, extracted row, raw text or canonical assignment. Generated 640 controls separately."
+}
