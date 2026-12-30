@@ -1,0 +1,102 @@
+{
+  "status": "preregistered_generated_candidate_only",
+  "training": "frozen gap-v2 field model, small causal chain post-verifier fitted from new current-candidate likelihood/support features",
+  "field_train": [
+    [
+      "chain_train_mixed",
+      120
+    ],
+    [
+      "chain_train_stale",
+      140
+    ],
+    [
+      "chain_train_overlay",
+      80
+    ]
+  ],
+  "field_cal": [
+    [
+      "chain_cal_mixed",
+      65
+    ],
+    [
+      "chain_cal_stale",
+      65
+    ],
+    [
+      "chain_cal_overlay",
+      60
+    ]
+  ],
+  "event_train": [
+    [
+      "chain_evt_train_mixed",
+      100
+    ],
+    [
+      "chain_evt_train_stale",
+      100
+    ]
+  ],
+  "event_cal": [
+    [
+      "chain_evt_cal_mixed",
+      60
+    ],
+    [
+      "chain_evt_cal_stale",
+      60
+    ]
+  ],
+  "new_test": [
+    [
+      "chain_test_mixed",
+      75
+    ],
+    [
+      "chain_test_novel_hard",
+      85
+    ]
+  ],
+  "development_only": [
+    "prior gap-v2 hard and prior rich severe results; not reused as evaluation or training rows"
+  ],
+  "field_gate": {
+    "strict_precision": 0.95,
+    "high_precision": 0.975,
+    "min_accepted_per_field_per_calibration_domain": 100,
+    "item_confirmation": "two independent currently visible packets, no visible gap or hard reset for confirmation",
+    "zero_missing_and_ineligible_accepts": true
+  },
+  "event_gate": {
+    "proposal_threshold": 0.45,
+    "proposal_margin": 0.06,
+    "min_two_independent_visible_boundary_packets": true,
+    "max_bracket_ms": 1800,
+    "event_precision_target": 0.9,
+    "robust_precision_target": 0.9,
+    "min_event_accepted_per_calibration_domain": 30,
+    "maximum_verifier_window_ms": 1800,
+    "no_future": true,
+    "no_confirmation_of_causes": true,
+    "sensor_supported_denominator": "Evaluation-only: at least two distinct consecutive visible packets containing old value before change and two distinct visible packets containing new value within four samples afterward, same contiguous shot/phase/view and no gap >1.5s; all human-observable-event recall remains primary."
+  },
+  "tests": "only unseen seed families; report precision, coverage, eligible event counts, matched intervals, recall, median/p95 confirmation latency, unknown/missing emissions, exact duplicate controls",
+  "new_corruption": "stale cached OCR packet repeats across visual state changes, ranking inversion near transitions, high confidence distractor cues, combined with visible missing and overlay cuts; novel severe uses longer freezes and cue conflicts",
+  "new_holdout_note": "Fresh generator offsets 9100 and 9600 are disjoint from pretraining contract smoke at 9000/9500; no holdout metrics inspected before fit.",
+  "field_fit_configuration": {
+    "iterations": 70,
+    "max_leaf_nodes": 20,
+    "learning_rate": 0.1,
+    "min_samples_leaf": 70,
+    "l2": 2.0,
+    "early_stopping": false
+  },
+  "event_fit_configuration": {
+    "classifier": "logistic_regression",
+    "C": 1.0,
+    "max_iter": 300,
+    "score_features": "boundary scores/margins, independent support counts, bracket/confirmation delay, cue evidence/conflict, field type"
+  }
+}

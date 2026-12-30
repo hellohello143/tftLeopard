@@ -1,0 +1,18 @@
+{
+  "prior_fonts": "See inherited sequence-ocr and ocr-resolution-robust manifests/licenses",
+  "new_heldout_test_family": "OSIFONT, not used by any upstream or selector weight fitting",
+  "fonts": [
+    {
+      "name": "osifont.ttf",
+      "sha256": "1459a7c4143932cec1140ea15e765908be184d07ca34d271320958349c9bc9dd",
+      "license_notice_sha256": "713741eab3d21c3daef5bed0396d317b24a926c7e47ade22d2184083a0f11c5d",
+      "scope": "synthetic test only"
+    },
+    {
+      "name": "osifont-italic.ttf",
+      "sha256": "08a0f0d1ee69f95960e55b6ef845f2f4bba79748235f3d5d781a8c41cd2bdda5",
+      "license_notice_sha256": "713741eab3d21c3daef5bed0396d317b24a926c7e47ade22d2184083a0f11c5d",
+      "scope": "synthetic test only"
+    }
+  ]
+}

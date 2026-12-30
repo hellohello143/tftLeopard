@@ -1,0 +1,9 @@
+test_automatic_veto_returns_null_without_load (__main__.SelectorTests.test_automatic_veto_returns_null_without_load) ... ok
+test_blank_candidate_output (__main__.SelectorTests.test_blank_candidate_output) ... ok
+test_invalid_inputs (__main__.SelectorTests.test_invalid_inputs) ... ok
+test_no_truth_argument (__main__.SelectorTests.test_no_truth_argument) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.077s
+
+OK

@@ -1,0 +1,39 @@
+{
+  "scope": "Synthetic challenge broad container ROI localization only, prior approximate slot size from noisy group hints; no real full-frame inference, no candidate count known.",
+  "frames": 60,
+  "groups": 273,
+  "metrics": {
+    "fixed_grid:raw_visible_slot": {
+      "tp": 483,
+      "fp": 795,
+      "fn": 314,
+      "precision": 0.3779342723004695,
+      "recall": 0.6060225846925973,
+      "f1": 0.4655421686746988
+    },
+    "fixed_grid:learned_occupied": {
+      "tp": 321,
+      "fp": 125,
+      "fn": 137,
+      "precision": 0.7197309417040358,
+      "recall": 0.7008733624454149,
+      "f1": 0.7101769911504425
+    },
+    "edge_discovery:raw_visible_slot": {
+      "tp": 696,
+      "fp": 1896,
+      "fn": 101,
+      "precision": 0.26851851851851855,
+      "recall": 0.8732747804265998,
+      "f1": 0.4107406314547064
+    },
+    "edge_discovery:learned_occupied": {
+      "tp": 434,
+      "fp": 727,
+      "fn": 24,
+      "precision": 0.37381567614125755,
+      "recall": 0.9475982532751092,
+      "f1": 0.5361334156886968
+    }
+  }
+}

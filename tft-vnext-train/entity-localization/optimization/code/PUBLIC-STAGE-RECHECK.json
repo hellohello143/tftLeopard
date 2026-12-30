@@ -1,0 +1,66 @@
+{
+  "scope": "independent frozen replay; decoded RGB CPU only, no entity or video decode. Historical source date families overlap and fresh two images are same-era; not new game independence.",
+  "groups": {
+    "historical_locked7": {
+      "frames": 7,
+      "exact_candidate_parity": 7,
+      "timing": {
+        "n": 56,
+        "median_ms": 34.789182499999995,
+        "p95_nearest_rank_ms": 79.455022,
+        "max_ms": 145.078972
+      },
+      "attempted_fields_per_frame": {
+        "3": 56
+      },
+      "metrics": {
+        "correct": 20,
+        "wrong": 0,
+        "abstain": 1,
+        "visible": 21,
+        "hidden_false_accepts": 0,
+        "roi_exact": 21
+      }
+    },
+    "historical_fresh_exact2": {
+      "frames": 2,
+      "exact_candidate_parity": 2,
+      "timing": {
+        "n": 16,
+        "median_ms": 33.428225,
+        "p95_nearest_rank_ms": 35.064803,
+        "max_ms": 35.064803
+      },
+      "attempted_fields_per_frame": {
+        "3": 16
+      },
+      "metrics": {
+        "correct": 5,
+        "wrong": 0,
+        "abstain": 1,
+        "visible": 6,
+        "hidden_false_accepts": 0,
+        "roi_exact": 6
+      }
+    },
+    "native_unsupported3": {
+      "frames": 3,
+      "exact_candidate_parity": 3,
+      "timing": {
+        "n": 24,
+        "median_ms": 35.1497535,
+        "p95_nearest_rank_ms": 45.169649,
+        "max_ms": 52.256932
+      },
+      "attempted_fields_per_frame": {
+        "0": 24
+      },
+      "scope": "unsupported native geometry/profile recognition: all withheld, not successful full inference and no accuracy evaluation"
+    }
+  },
+  "combined_visible": 27,
+  "combined_correct": 25,
+  "gate_met": false,
+  "gate_reason": "combined old legacy replay 25/27 below 95%; tiny fresh sample and all native withheld; independent current-patch full inference not available",
+  "raw_media_exported": false
+}

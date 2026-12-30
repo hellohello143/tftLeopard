@@ -1,0 +1,261 @@
+{
+  "benchmark_scope": "synthetic generated geometry hints only; not automatic full-frame item localization or real item accuracy",
+  "threshold": 0.45,
+  "weight_sha256": "690ed099a54469cd1183cf06f4db86a0bbce4822d3a68d5bd74681001f5f5e5c",
+  "scenes": {
+    "synthetic_iid": {
+      "frames": 100,
+      "heuristic": {
+        "total_slots": 1846,
+        "confusion_matrix": {
+          "empty": {
+            "empty": 465,
+            "occupied": 0,
+            "unknown": 262
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 127,
+            "unknown": 774
+          },
+          "unknown": {
+            "empty": 10,
+            "occupied": 4,
+            "unknown": 204
+          }
+        },
+        "accuracy": 0.4312026002166847,
+        "macro_f1": 0.43322330149445737,
+        "per_state": {
+          "empty": {
+            "tp": 465,
+            "fp": 10,
+            "fn": 262,
+            "precision": 0.9789473684210527,
+            "recall": 0.6396148555708391,
+            "f1": 0.7737104825291181
+          },
+          "occupied": {
+            "tp": 127,
+            "fp": 4,
+            "fn": 774,
+            "precision": 0.9694656488549618,
+            "recall": 0.14095449500554938,
+            "f1": 0.24612403100775193
+          },
+          "unknown": {
+            "tp": 204,
+            "fp": 1036,
+            "fn": 14,
+            "precision": 0.16451612903225807,
+            "recall": 0.9357798165137615,
+            "f1": 0.27983539094650206
+          }
+        },
+        "visible_slots": 1628,
+        "visible_localization_iou50_hits": 1622,
+        "visible_localization_iou50_recall": 0.9963144963144963,
+        "visible_joint_state_and_iou50_hits": 590,
+        "visible_joint_state_and_iou50_recall": 0.36240786240786244,
+        "occupied_mistaken_empty": 0,
+        "unknown_mistaken_empty": 10,
+        "unknown_mistaken_occupied": 4,
+        "owner_evidenced_hints": 748,
+        "owner_candidate_correct": 748,
+        "ambiguous_owner_hints": 191,
+        "ambiguous_owner_assignments": 0,
+        "latency_ms_p50": 33.33575800002109,
+        "latency_ms_p95": 81.41380699998989
+      },
+      "learned": {
+        "total_slots": 1846,
+        "confusion_matrix": {
+          "empty": {
+            "empty": 726,
+            "occupied": 0,
+            "unknown": 1
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 888,
+            "unknown": 13
+          },
+          "unknown": {
+            "empty": 20,
+            "occupied": 10,
+            "unknown": 188
+          }
+        },
+        "accuracy": 0.9761646803900325,
+        "macro_f1": 0.9560655318681106,
+        "per_state": {
+          "empty": {
+            "tp": 726,
+            "fp": 20,
+            "fn": 1,
+            "precision": 0.9731903485254692,
+            "recall": 0.9986244841815681,
+            "f1": 0.9857433808553971
+          },
+          "occupied": {
+            "tp": 888,
+            "fp": 10,
+            "fn": 13,
+            "precision": 0.9888641425389755,
+            "recall": 0.9855715871254163,
+            "f1": 0.9872151195108394
+          },
+          "unknown": {
+            "tp": 188,
+            "fp": 14,
+            "fn": 30,
+            "precision": 0.9306930693069307,
+            "recall": 0.8623853211009175,
+            "f1": 0.8952380952380953
+          }
+        },
+        "visible_slots": 1628,
+        "visible_localization_iou50_hits": 1628,
+        "visible_localization_iou50_recall": 1.0,
+        "visible_joint_state_and_iou50_hits": 1614,
+        "visible_joint_state_and_iou50_recall": 0.9914004914004914,
+        "occupied_mistaken_empty": 0,
+        "unknown_mistaken_empty": 20,
+        "unknown_mistaken_occupied": 10,
+        "owner_evidenced_hints": 748,
+        "owner_candidate_correct": 748,
+        "ambiguous_owner_hints": 191,
+        "ambiguous_owner_assignments": 0,
+        "latency_ms_p50": 60.46105350003472,
+        "latency_ms_p95": 127.18309154998904
+      }
+    },
+    "synthetic_shift": {
+      "frames": 100,
+      "heuristic": {
+        "total_slots": 1767,
+        "confusion_matrix": {
+          "empty": {
+            "empty": 211,
+            "occupied": 0,
+            "unknown": 396
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 102,
+            "unknown": 622
+          },
+          "unknown": {
+            "empty": 10,
+            "occupied": 5,
+            "unknown": 421
+          }
+        },
+        "accuracy": 0.4153933220147142,
+        "macro_f1": 0.4014052890121325,
+        "per_state": {
+          "empty": {
+            "tp": 211,
+            "fp": 10,
+            "fn": 396,
+            "precision": 0.9547511312217195,
+            "recall": 0.34761120263591433,
+            "f1": 0.5096618357487923
+          },
+          "occupied": {
+            "tp": 102,
+            "fp": 5,
+            "fn": 622,
+            "precision": 0.9532710280373832,
+            "recall": 0.1408839779005525,
+            "f1": 0.24548736462093862
+          },
+          "unknown": {
+            "tp": 421,
+            "fp": 1018,
+            "fn": 15,
+            "precision": 0.2925642807505212,
+            "recall": 0.9655963302752294,
+            "f1": 0.44906666666666667
+          }
+        },
+        "visible_slots": 1331,
+        "visible_localization_iou50_hits": 995,
+        "visible_localization_iou50_recall": 0.7475582268970699,
+        "visible_joint_state_and_iou50_hits": 261,
+        "visible_joint_state_and_iou50_recall": 0.1960931630353118,
+        "occupied_mistaken_empty": 0,
+        "unknown_mistaken_empty": 10,
+        "unknown_mistaken_occupied": 5,
+        "owner_evidenced_hints": 683,
+        "owner_candidate_correct": 683,
+        "ambiguous_owner_hints": 280,
+        "ambiguous_owner_assignments": 0,
+        "latency_ms_p50": 28.690169500123375,
+        "latency_ms_p95": 46.400050050124264
+      },
+      "learned": {
+        "total_slots": 1767,
+        "confusion_matrix": {
+          "empty": {
+            "empty": 551,
+            "occupied": 0,
+            "unknown": 56
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 688,
+            "unknown": 36
+          },
+          "unknown": {
+            "empty": 28,
+            "occupied": 24,
+            "unknown": 384
+          }
+        },
+        "accuracy": 0.9185059422750425,
+        "macro_f1": 0.9098320754796281,
+        "per_state": {
+          "empty": {
+            "tp": 551,
+            "fp": 28,
+            "fn": 56,
+            "precision": 0.9516407599309153,
+            "recall": 0.9077429983525536,
+            "f1": 0.9291736930860034
+          },
+          "occupied": {
+            "tp": 688,
+            "fp": 24,
+            "fn": 36,
+            "precision": 0.9662921348314607,
+            "recall": 0.9502762430939227,
+            "f1": 0.958217270194986
+          },
+          "unknown": {
+            "tp": 384,
+            "fp": 92,
+            "fn": 52,
+            "precision": 0.8067226890756303,
+            "recall": 0.8807339449541285,
+            "f1": 0.8421052631578947
+          }
+        },
+        "visible_slots": 1331,
+        "visible_localization_iou50_hits": 1256,
+        "visible_localization_iou50_recall": 0.9436513899323816,
+        "visible_joint_state_and_iou50_hits": 1202,
+        "visible_joint_state_and_iou50_recall": 0.9030803906836965,
+        "occupied_mistaken_empty": 0,
+        "unknown_mistaken_empty": 28,
+        "unknown_mistaken_occupied": 24,
+        "owner_evidenced_hints": 683,
+        "owner_candidate_correct": 683,
+        "ambiguous_owner_hints": 280,
+        "ambiguous_owner_assignments": 0,
+        "latency_ms_p50": 51.89500799997404,
+        "latency_ms_p95": 75.50407884988316
+      }
+    }
+  }
+}

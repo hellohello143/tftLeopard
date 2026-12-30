@@ -1,0 +1,73 @@
+{
+  "real_diagnostic_scope": "selected visually plausible or negative icon-like crops only; no complete slot/owner ground truth, no accuracy or recall claim. Real source examples private and not training/calibration.",
+  "images": 9,
+  "hints": 14,
+  "all_production_outputs_abstained": true,
+  "state_suggestions_by_manual_kind": {
+    "choice_art_not_equipped_slot": {
+      "hints": 1,
+      "heuristic": {
+        "occupied": 1
+      },
+      "learned": {
+        "unknown": 1
+      }
+    },
+    "choice_card_art_not_equipped_slot": {
+      "hints": 1,
+      "heuristic": {
+        "occupied": 1
+      },
+      "learned": {
+        "unknown": 1
+      }
+    },
+    "pile_not_verified_slot": {
+      "hints": 3,
+      "heuristic": {
+        "occupied": 3
+      },
+      "learned": {
+        "occupied": 3
+      }
+    },
+    "shop_card_art_not_equipped_slot": {
+      "hints": 1,
+      "heuristic": {
+        "unknown": 1
+      },
+      "learned": {
+        "empty": 1
+      }
+    },
+    "uncertain_scouted_icon_like": {
+      "hints": 1,
+      "heuristic": {
+        "occupied": 1
+      },
+      "learned": {
+        "occupied": 1
+      }
+    },
+    "uncertain_small_icon_like": {
+      "hints": 2,
+      "heuristic": {
+        "unknown": 2
+      },
+      "learned": {
+        "occupied": 2
+      }
+    },
+    "visible_item_like_icon": {
+      "hints": 5,
+      "heuristic": {
+        "unknown": 2,
+        "occupied": 3
+      },
+      "learned": {
+        "unknown": 2,
+        "occupied": 3
+      }
+    }
+  }
+}

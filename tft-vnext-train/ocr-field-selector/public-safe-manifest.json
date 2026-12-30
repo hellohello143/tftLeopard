@@ -1,0 +1,90 @@
+{
+  "scope": "synthetic-only weights and aggregate results; no private calibration predictions/labels or raw pixels",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3396,
+      "sha256": "d9fccbc3c5c653eba2a735cf92ce78dd496c44b639cbd4a33aab4da2844fb5ae"
+    },
+    {
+      "path": "train_selector.py",
+      "bytes": 9339,
+      "sha256": "52bd85f9b38d2558247795b1f31a66fc9b2a74ac7f02f7774cc62333e4e0fb36"
+    },
+    {
+      "path": "selector_predictor.py",
+      "bytes": 3258,
+      "sha256": "65f2938bb4a82a8412a249f715f0fdc7239c6a1e409be24659c913e2717e86d2"
+    },
+    {
+      "path": "audit_real_calibration.py",
+      "bytes": 3015,
+      "sha256": "199d26e889008b375058626a39f4c24841927a96fafb615e774d3192818a012c"
+    },
+    {
+      "path": "test_selector_api.py",
+      "bytes": 1216,
+      "sha256": "0d5a6a7af35dbb7363490f69ae3d666ea92851ad2c7f72da2e9a2241e975612e"
+    },
+    {
+      "path": "api-tests.log",
+      "bytes": 460,
+      "sha256": "8d04c446a6f0d16e0c5c17ae3016b453bc12af9325418e94f06462b90982a9c9"
+    },
+    {
+      "path": "new-font-manifest.json",
+      "bytes": 736,
+      "sha256": "edcf1c599b0543ac27e9c9285b118ca3449ede4d8d4b5cebacf01884e8510120"
+    },
+    {
+      "path": "font-licenses/fonts-osifont.txt",
+      "bytes": 2386,
+      "sha256": "713741eab3d21c3daef5bed0396d317b24a926c7e47ade22d2184083a0f11c5d"
+    },
+    {
+      "path": "train.log",
+      "bytes": 2796,
+      "sha256": "97a88941cccbddaf0f6def7d1e1f6fb0857c420442a5f7337086557da8ab0cc1"
+    },
+    {
+      "path": "aggregate-summary.json",
+      "bytes": 60762,
+      "sha256": "c5ea01699e09605f9df32d03c7e2a17b711f0260508851f1d9b7f5ac16cfe0bc"
+    },
+    {
+      "path": "PUBLIC-SAFE-results.md",
+      "bytes": 1353,
+      "sha256": "884d88dc1be49b930fb1504dbd2bf78229f01c6e09dc9bfbf46b22eb5efe15c9"
+    },
+    {
+      "path": "stage-selector.npz",
+      "bytes": 3224,
+      "sha256": "cf38a439f008b3ff9776e93fa2f1b331c90950ebaf743858c229982d7b7bd78a"
+    },
+    {
+      "path": "stage-selector-metrics.json",
+      "bytes": 19647,
+      "sha256": "a6cc1669f1358d6bbdf6a7e1800992a1e0299da6c27d558a234bc99e6d7de1a0"
+    },
+    {
+      "path": "level-selector.npz",
+      "bytes": 3153,
+      "sha256": "872383ffd56ae17a1b85d571abd9939ff95d16d35d3b32fe94cf6bd3bec5838f"
+    },
+    {
+      "path": "level-selector-metrics.json",
+      "bytes": 19620,
+      "sha256": "b66ed9177c36a941870af953a5894fb5a7e77a4f92c0458a49ca0cf606a4a5e2"
+    },
+    {
+      "path": "gold-selector.npz",
+      "bytes": 3272,
+      "sha256": "cd97f1481b18e31faf96963054d9e6e424bc4029318672303759db6ad9dd8aaf"
+    },
+    {
+      "path": "gold-selector-metrics.json",
+      "bytes": 19661,
+      "sha256": "982dfe46952fea82c3cea6995cf21a99c8437ead8b29bc5e343b3f21d8c98849"
+    }
+  ]
+}

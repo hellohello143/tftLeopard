@@ -1,0 +1,12 @@
+test_discovery_hints_stay_unverified (test_items.TestItemSlots.test_discovery_hints_stay_unverified) ... ok
+test_invalid_hint_fails_closed (test_items.TestItemSlots.test_invalid_hint_fails_closed) ... ok
+test_iou (test_items.TestItemSlots.test_iou) ... ok
+test_no_real_training (test_items.TestItemSlots.test_no_real_training) ... ok
+test_ownership_and_no_canonical_fields (test_items.TestItemSlots.test_ownership_and_no_canonical_fields) ... ok
+test_synthetic_reproducible (test_items.TestItemSlots.test_synthetic_reproducible) ... ok
+test_unverified_geometry_no_occupancy (test_items.TestItemSlots.test_unverified_geometry_no_occupancy) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.608s
+
+OK

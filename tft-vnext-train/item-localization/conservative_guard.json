@@ -1,0 +1,146 @@
+{
+  "scope": "New synthetic calibration seeds only; review priority policy, NOT validated production occupancy; original weights unchanged.",
+  "calibration_seed_start": 1500000,
+  "calibration_frames": 80,
+  "criteria": "unknown mistaken empty<=2%, unknown mistaken occupied<=5% in synthetic calibration; maximize three-state macro F1 among feasible guard settings",
+  "guard": {
+    "empty_min": 0.9,
+    "occupied_min": 0.65,
+    "unknown_max": 0.32
+  },
+  "calibration_result": {
+    "confusion": {
+      "empty": {
+        "empty": 388,
+        "occupied": 0,
+        "unknown": 165
+      },
+      "occupied": {
+        "empty": 0,
+        "occupied": 551,
+        "unknown": 61
+      },
+      "unknown": {
+        "empty": 2,
+        "occupied": 5,
+        "unknown": 259
+      }
+    },
+    "slots": 1431,
+    "macro_f1": 0.8187152583467189,
+    "accuracy": 0.8371767994409504,
+    "unknown_to_empty_rate": 0.007518796992481203,
+    "unknown_to_occupied_rate": 0.018796992481203006,
+    "visible_correct": 0.8060085836909872
+  },
+  "test": {
+    "fresh_iid": {
+      "seed_start": 1600000,
+      "frames": 60,
+      "original": {
+        "confusion": {
+          "empty": {
+            "empty": 409,
+            "occupied": 0,
+            "unknown": 3
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 458,
+            "unknown": 5
+          },
+          "unknown": {
+            "empty": 11,
+            "occupied": 3,
+            "unknown": 110
+          }
+        },
+        "slots": 999,
+        "macro_f1": 0.9612019924519924,
+        "accuracy": 0.977977977977978,
+        "unknown_to_empty_rate": 0.08870967741935484,
+        "unknown_to_occupied_rate": 0.024193548387096774,
+        "visible_correct": 0.9908571428571429
+      },
+      "guarded": {
+        "confusion": {
+          "empty": {
+            "empty": 353,
+            "occupied": 0,
+            "unknown": 59
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 452,
+            "unknown": 11
+          },
+          "unknown": {
+            "empty": 2,
+            "occupied": 0,
+            "unknown": 122
+          }
+        },
+        "slots": 999,
+        "macro_f1": 0.8935331339860024,
+        "accuracy": 0.9279279279279279,
+        "unknown_to_empty_rate": 0.016129032258064516,
+        "unknown_to_occupied_rate": 0.0,
+        "visible_correct": 0.92
+      }
+    },
+    "fresh_shift": {
+      "seed_start": 1700000,
+      "frames": 60,
+      "original": {
+        "confusion": {
+          "empty": {
+            "empty": 320,
+            "occupied": 0,
+            "unknown": 39
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 419,
+            "unknown": 28
+          },
+          "unknown": {
+            "empty": 18,
+            "occupied": 17,
+            "unknown": 207
+          }
+        },
+        "slots": 1048,
+        "macro_f1": 0.8898613003013773,
+        "accuracy": 0.9026717557251909,
+        "unknown_to_empty_rate": 0.0743801652892562,
+        "unknown_to_occupied_rate": 0.07024793388429752,
+        "visible_correct": 0.9168734491315137
+      },
+      "guarded": {
+        "confusion": {
+          "empty": {
+            "empty": 155,
+            "occupied": 0,
+            "unknown": 204
+          },
+          "occupied": {
+            "empty": 0,
+            "occupied": 383,
+            "unknown": 64
+          },
+          "unknown": {
+            "empty": 3,
+            "occupied": 6,
+            "unknown": 233
+          }
+        },
+        "slots": 1048,
+        "macro_f1": 0.7143560582653934,
+        "accuracy": 0.7356870229007634,
+        "unknown_to_empty_rate": 0.012396694214876033,
+        "unknown_to_occupied_rate": 0.024793388429752067,
+        "visible_correct": 0.6674937965260546
+      }
+    }
+  }
+}

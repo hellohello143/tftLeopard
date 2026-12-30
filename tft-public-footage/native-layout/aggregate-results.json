@@ -1,0 +1,669 @@
+{
+  "freeze": {
+    "sha256": "967a911b825dc43def31486d967bf149f87a7fc113224cd61c1c1f40a893e8e1",
+    "train_images": 35,
+    "calibration_images": 7,
+    "calibration_perturbation_seed_start": 800000,
+    "test_perturbation_seed_start": 900000,
+    "score_thresholds": {
+      "phase.round_raw": {
+        "correct_accepted": 21,
+        "wrong_or_hidden_accepted": 0,
+        "threshold": 0.632773518562317,
+        "margin_threshold": 0.0,
+        "opportunities": 28,
+        "manual_or_transformed_visible": 21
+      },
+      "lobby.level": {
+        "correct_accepted": 16,
+        "wrong_or_hidden_accepted": 0,
+        "threshold": 0.5,
+        "margin_threshold": 0.08,
+        "opportunities": 28,
+        "manual_or_transformed_visible": 18
+      },
+      "economy.gold": {
+        "correct_accepted": 18,
+        "wrong_or_hidden_accepted": 0,
+        "threshold": 0.5,
+        "margin_threshold": 0.015,
+        "opportunities": 28,
+        "manual_or_transformed_visible": 18
+      }
+    },
+    "template_mask": "entire central text ROI removed; source context templates private",
+    "status": "frozen before test source inference",
+    "calibration_elapsed_seconds": 5.072
+  },
+  "test": {
+    "bottom": {
+      "phase.round_raw": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 0.9723
+      },
+      "lobby.level": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 1.0
+      },
+      "economy.gold": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 1.0
+      },
+      "all": {
+        "n": 21,
+        "visible": 21,
+        "hidden": 0,
+        "accepted": 21,
+        "diagnostic_iou_ge_0_5": 21,
+        "accepted_iou_ge_0_5": 21,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 0.9908
+      }
+    },
+    "identity": {
+      "phase.round_raw": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 0.989
+      },
+      "lobby.level": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 1.0
+      },
+      "economy.gold": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 1.0
+      },
+      "all": {
+        "n": 21,
+        "visible": 21,
+        "hidden": 0,
+        "accepted": 21,
+        "diagnostic_iou_ge_0_5": 21,
+        "accepted_iou_ge_0_5": 21,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 0.9963
+      }
+    },
+    "occluded": {
+      "phase.round_raw": {
+        "n": 7,
+        "visible": 0,
+        "hidden": 7,
+        "accepted": 0,
+        "hidden_accept": 0,
+        "mean_iou": null
+      },
+      "lobby.level": {
+        "n": 7,
+        "visible": 0,
+        "hidden": 7,
+        "accepted": 0,
+        "hidden_accept": 0,
+        "mean_iou": null
+      },
+      "economy.gold": {
+        "n": 7,
+        "visible": 0,
+        "hidden": 7,
+        "accepted": 0,
+        "hidden_accept": 0,
+        "mean_iou": null
+      },
+      "all": {
+        "n": 21,
+        "visible": 0,
+        "hidden": 21,
+        "accepted": 0,
+        "hidden_accept": 0,
+        "mean_iou": null
+      }
+    },
+    "top": {
+      "phase.round_raw": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 0.9686
+      },
+      "lobby.level": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 1.0
+      },
+      "economy.gold": {
+        "n": 7,
+        "visible": 7,
+        "hidden": 0,
+        "accepted": 7,
+        "diagnostic_iou_ge_0_5": 7,
+        "accepted_iou_ge_0_5": 7,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 1.0
+      },
+      "all": {
+        "n": 21,
+        "visible": 21,
+        "hidden": 0,
+        "accepted": 21,
+        "diagnostic_iou_ge_0_5": 21,
+        "accepted_iou_ge_0_5": 21,
+        "accepted_wrong_iou": 0,
+        "visible_withheld": 0,
+        "mean_iou": 0.9895
+      }
+    }
+  },
+  "test_elapsed_seconds": 4.275,
+  "native_seen_engineering_examples": {
+    "phase.round_raw": {
+      "n": 3,
+      "visible": 3,
+      "hidden": 0,
+      "diagnostic_iou_ge_0_5": 3,
+      "accepted_iou_ge_0_5": 3,
+      "hidden_accept": 0,
+      "accepted_wrong_iou": 0
+    },
+    "lobby.level": {
+      "n": 3,
+      "visible": 1,
+      "hidden": 2,
+      "diagnostic_iou_ge_0_5": 0,
+      "accepted_iou_ge_0_5": 0,
+      "hidden_accept": 0,
+      "accepted_wrong_iou": 1
+    },
+    "economy.gold": {
+      "n": 3,
+      "visible": 1,
+      "hidden": 2,
+      "diagnostic_iou_ge_0_5": 0,
+      "accepted_iou_ge_0_5": 0,
+      "hidden_accept": 1,
+      "accepted_wrong_iou": 0
+    }
+  },
+  "native_duration_seconds": 1.099,
+  "scope": "Controlled synthetic panel relocations/scales on private source stills, no new real games. Native 3 Copilot seen diagnostic prior profile failed; coarse geometry only, no numeric OCR / production support claim. Visibility anchors do not prove text readable.",
+  "coarse_to_fine_replay": {
+    "scope": "same heldout source and transformations already evaluated by full search; implementation equivalence, not fresh quality",
+    "frozen_thresholds_reused": true,
+    "equivalence": {
+      "opportunities": 84,
+      "same_acceptance": 84,
+      "same_exact_diagnostic_roi": 83,
+      "same_accepted_roi": 84
+    },
+    "test": {
+      "bottom": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9723
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "all": {
+          "n": 21,
+          "visible": 21,
+          "hidden": 0,
+          "accepted": 21,
+          "diagnostic_iou_ge_0_5": 21,
+          "accepted_iou_ge_0_5": 21,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9908
+        }
+      },
+      "identity": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.989
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "all": {
+          "n": 21,
+          "visible": 21,
+          "hidden": 0,
+          "accepted": 21,
+          "diagnostic_iou_ge_0_5": 21,
+          "accepted_iou_ge_0_5": 21,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9963
+        }
+      },
+      "occluded": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 0,
+          "hidden": 7,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 0,
+          "hidden": 7,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 0,
+          "hidden": 7,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        },
+        "all": {
+          "n": 21,
+          "visible": 0,
+          "hidden": 21,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        }
+      },
+      "top": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9686
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "all": {
+          "n": 21,
+          "visible": 21,
+          "hidden": 0,
+          "accepted": 21,
+          "diagnostic_iou_ge_0_5": 21,
+          "accepted_iou_ge_0_5": 21,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9895
+        }
+      }
+    },
+    "timing_ms": {
+      "full_search": {
+        "p50": 140.776,
+        "p95": 194.471,
+        "max": 613.963
+      },
+      "fast_search": {
+        "p50": 99.599,
+        "p95": 137.02,
+        "max": 290.072
+      }
+    }
+  },
+  "cached_fft_replay": {
+    "scope": "same heldout source and transformations already evaluated; implementation equivalence only",
+    "equivalence": {
+      "opportunities": 84,
+      "same_acceptance": 84,
+      "same_exact_diagnostic_roi": 84,
+      "same_accepted_roi": 84
+    },
+    "test": {
+      "bottom": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9723
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "all": {
+          "n": 21,
+          "visible": 21,
+          "hidden": 0,
+          "accepted": 21,
+          "diagnostic_iou_ge_0_5": 21,
+          "accepted_iou_ge_0_5": 21,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9908
+        }
+      },
+      "identity": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.989
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "all": {
+          "n": 21,
+          "visible": 21,
+          "hidden": 0,
+          "accepted": 21,
+          "diagnostic_iou_ge_0_5": 21,
+          "accepted_iou_ge_0_5": 21,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9963
+        }
+      },
+      "occluded": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 0,
+          "hidden": 7,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 0,
+          "hidden": 7,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 0,
+          "hidden": 7,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        },
+        "all": {
+          "n": 21,
+          "visible": 0,
+          "hidden": 21,
+          "accepted": 0,
+          "hidden_accept": 0,
+          "mean_iou": null
+        }
+      },
+      "top": {
+        "phase.round_raw": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9686
+        },
+        "lobby.level": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "economy.gold": {
+          "n": 7,
+          "visible": 7,
+          "hidden": 0,
+          "accepted": 7,
+          "diagnostic_iou_ge_0_5": 7,
+          "accepted_iou_ge_0_5": 7,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 1.0
+        },
+        "all": {
+          "n": 21,
+          "visible": 21,
+          "hidden": 0,
+          "accepted": 21,
+          "diagnostic_iou_ge_0_5": 21,
+          "accepted_iou_ge_0_5": 21,
+          "accepted_wrong_iou": 0,
+          "visible_withheld": 0,
+          "mean_iou": 0.9895
+        }
+      }
+    },
+    "timing_ms": {
+      "reference": {
+        "p50": 182.198,
+        "p95": 329.058,
+        "max": 337.661
+      },
+      "cached_exact": {
+        "p50": 116.995,
+        "p95": 208.343,
+        "max": 271.183
+      }
+    }
+  },
+  "stage_only_seen_native": {
+    "source_count": 3,
+    "matches_exact_prior": 3,
+    "fast_matches_exact": 3,
+    "timing": {
+      "normalization": {
+        "p50_ms": 21.044,
+        "p95_ms": 37.698,
+        "max_ms": 52.343
+      },
+      "cached_exact_stage_only": {
+        "p50_ms": 30.655,
+        "p95_ms": 38.795,
+        "max_ms": 51.001
+      },
+      "coarse_refine_stage_only": {
+        "p50_ms": 36.921,
+        "p95_ms": 49.563,
+        "max_ms": 64.301
+      },
+      "normalize_plus_cached": {
+        "p50_ms": 52.298,
+        "p95_ms": 80.894,
+        "max_ms": 90.901
+      },
+      "normalize_plus_coarse": {
+        "p50_ms": 57.307,
+        "p95_ms": 85.643,
+        "max_ms": 88.358
+      }
+    },
+    "repeated_samples": 24,
+    "scope": "one field localization only, no OCR or stage visibility on native or scene; 3 already inspected engineering examples; not full HUD timing"
+  }
+}

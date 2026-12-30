@@ -1,0 +1,16 @@
+{
+  "source_scope": "historical_seen_engineering_and_two_fresh_exact_diagnostic",
+  "readable_fields": 27,
+  "correct_fields": 25,
+  "incorrect_fields": 0,
+  "abstained_readable_fields": 2,
+  "hidden_fields": 0,
+  "hidden_false_accepts": 0,
+  "timed_frames": 56,
+  "p95_warm_full_frame_hud_ms": 59.882,
+  "independent_match_creator_split_verified": false,
+  "model_and_truth_frozen_before_evaluation": true,
+  "full_frame_scene_layout_ocr_fusion_timed": true,
+  "representative_target_layout_and_patch_verified": false,
+  "note": "Descriptive combined historic 7+2 tests, not independent modern match benchmark. Timing 56 repeated historical runs, not all nine sources. No 1000 collection started."
+}

@@ -1,0 +1,77 @@
+{
+  "training_frames": 360,
+  "train_seed_start": 1000000,
+  "training_slot_examples": 6424,
+  "training_class_counts": {
+    "empty": 2643,
+    "occupied": 3044,
+    "unknown": 737
+  },
+  "regression_training_visible_slots": 5687,
+  "calibration_frames": 80,
+  "calibration_seed_start": 1100000,
+  "calibration_examples": 1469,
+  "calibration": [
+    {
+      "threshold": 0.34,
+      "macro_f1": 0.941040710502551
+    },
+    {
+      "threshold": 0.4,
+      "macro_f1": 0.941040710502551
+    },
+    {
+      "threshold": 0.45,
+      "macro_f1": 0.941040710502551
+    },
+    {
+      "threshold": 0.5,
+      "macro_f1": 0.9392716928867784
+    },
+    {
+      "threshold": 0.55,
+      "macro_f1": 0.9343430350600977
+    },
+    {
+      "threshold": 0.6,
+      "macro_f1": 0.9281098662398976
+    },
+    {
+      "threshold": 0.65,
+      "macro_f1": 0.922342614650307
+    },
+    {
+      "threshold": 0.7,
+      "macro_f1": 0.9106572650057697
+    },
+    {
+      "threshold": 0.8,
+      "macro_f1": 0.8687561473238672
+    },
+    {
+      "threshold": 0.9,
+      "macro_f1": 0.7821417915210841
+    }
+  ],
+  "threshold": 0.45,
+  "features": 115,
+  "classes": [
+    "empty",
+    "occupied",
+    "unknown"
+  ],
+  "hyperparameters": {
+    "n_estimators": 64,
+    "max_depth": 14,
+    "min_samples_leaf": 3,
+    "n_jobs": 2,
+    "random_state": 32831
+  },
+  "real_source_pixels_used_for_training": 0,
+  "export_max_abs_errors": {
+    "classifier": 1.1102230246251565e-16,
+    "regressor": 4.440892098500626e-16
+  },
+  "elapsed_s": 89.35463309288025,
+  "sklearn_version": "1.8.0"
+}

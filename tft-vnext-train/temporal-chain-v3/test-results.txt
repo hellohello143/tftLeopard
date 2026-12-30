@@ -1,0 +1,23 @@
+test_cut_breaks (test_chain.Tests.test_cut_breaks) ... ok
+test_event_duplicate_not_confirmation (test_chain.Tests.test_event_duplicate_not_confirmation) ... ok
+test_event_no_bridge_visible_missing (test_chain.Tests.test_event_no_bridge_visible_missing) ... ok
+test_event_two_distinct_visible_boundary_packets (test_chain.Tests.test_event_two_distinct_visible_boundary_packets) ... ok
+test_exact_duplicate_never_two_packets (test_chain.Tests.test_exact_duplicate_never_two_packets) ... ok
+test_first_item_abstains_second_distinct_visible_support (test_chain.Tests.test_first_item_abstains_second_distinct_visible_support) ... ok
+test_generator_original_valid_digest (test_chain.Tests.test_generator_original_valid_digest) ... ok
+test_hidden_breaks (test_chain.Tests.test_hidden_breaks) ... ok
+test_label_free_chain_features_identical (test_chain.Tests.test_label_free_chain_features_identical) ... ok
+test_prefix_invariance (test_chain.Tests.test_prefix_invariance) ... ok
+test_sensor_eligibility_requires_distinct (test_chain.Tests.test_sensor_eligibility_requires_distinct) ... ok
+test_source_ranges_disjoint (test_chain.Tests.test_source_ranges_disjoint) ... ok
+test_unknown_patch_blocks_current_candidate (test_chain.Tests.test_unknown_patch_blocks_current_candidate) ... ok
+test_value_never_inserted_from_old (test_chain.Tests.test_value_never_inserted_from_old) ... ok
+test_visible_gap_breaks_current_confirmation (test_chain.Tests.test_visible_gap_breaks_current_confirmation) ... ok
+test_checkpoint_digests_and_splits (test_chain_artifacts.ArtifactTests.test_checkpoint_digests_and_splits) ... ok
+test_demo_label_free_repeat (test_chain_artifacts.ArtifactTests.test_demo_label_free_repeat) ... ok
+test_no_unsafe_or_confirmed (test_chain_artifacts.ArtifactTests.test_no_unsafe_or_confirmed) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.260s
+
+OK
