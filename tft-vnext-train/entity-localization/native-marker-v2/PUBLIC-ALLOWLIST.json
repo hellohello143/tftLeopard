@@ -1,0 +1,35 @@
+{
+  "scope": "Only original source/docs and aggregate parity/timings. No raw captures, per-row labels, or compiled binaries.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2359,
+      "sha256": "e17c2839472b733260624c51104994b5b4a7a0b4109f45044355093e11d7a5c9"
+    },
+    {
+      "path": "marker_parts.c",
+      "bytes": 2297,
+      "sha256": "e999566bee201ac0a9ebb0cc9c65d1d674f6ae3aeeefaaf29c91908b5e2c441a"
+    },
+    {
+      "path": "backend.py",
+      "bytes": 2581,
+      "sha256": "34ce4737651734005333576fd9bd7a1fa6221c19523d063a0cceb77a9c04dea8"
+    },
+    {
+      "path": "benchmark.py",
+      "bytes": 5605,
+      "sha256": "1d970f2d864dfd9312450e6f32c2816acee5dda59395fc5b5c4541d528673ce0"
+    },
+    {
+      "path": "native_frame.py",
+      "bytes": 888,
+      "sha256": "54e4034c3f1468bffb1772fa27064c5bdb3229281350fd1593f8d9cec47a0a0d"
+    },
+    {
+      "path": "public/parity.json",
+      "bytes": 6267,
+      "sha256": "8bc3a7538748ba9d927d4bc088fab47c7f466703baeed8d87467e839c9922338"
+    }
+  ]
+}

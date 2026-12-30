@@ -1,0 +1,25 @@
+{
+  "scope": "Four previously screened non-carousel sources. Correct caller-supplied scene disables this module; bypassing that requirement produces false detections. This is not an automatic phase classifier.",
+  "rows": [
+    {
+      "noncarousel_screening": "augment_choice",
+      "with_correct_gate": 0,
+      "forced_wrong_scene_top16_proposals": 0
+    },
+    {
+      "noncarousel_screening": "board_scout_combat_no_shop",
+      "with_correct_gate": 0,
+      "forced_wrong_scene_top16_proposals": 1
+    },
+    {
+      "noncarousel_screening": "board_scout_combat_no_shop",
+      "with_correct_gate": 0,
+      "forced_wrong_scene_top16_proposals": 1
+    },
+    {
+      "noncarousel_screening": "own_shop_visible",
+      "with_correct_gate": 0,
+      "forced_wrong_scene_top16_proposals": 0
+    }
+  ]
+}

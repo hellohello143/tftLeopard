@@ -1,0 +1,5 @@
+{
+ "scope":"Frozen pre-prediction experiment, source-separated recent 3 stills. Manual exact trait text and printed price as independent reviewed context; printed names only evaluation truth. Art recognizer frozen, no training, no lowered threshold. No promotion. No exact patch/match capture verified.",
+ "rule":"Existing frozen art admission unchanged. If art abstains, require two distinct non-variable uniquely mapped localized printed traits and visible exact printed cost; intersect catalog units with both traits and actual shop price. Rescue only if a unique remaining unit equals art top1. Never infer ownership/board/bench identity. Ambiguous/missing/contradictory context abstains. Source-local context must carry matching screenshot hash and evidence references; no unrelated team trait counts.",
+ "metrics":"Per source correct, wrong, unanswered, false positives on empty, number of independently reviewed context calls, warm art and art+context latency but excludes human verification. Compare art vs fusion; report all 15 reviewed slots. Oracle context, not end-to-end performance."
+}

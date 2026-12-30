@@ -1,0 +1,220 @@
+{
+  "scope": "Distinct private stills, exact references are original frozen NumPy marker features and detection, not accuracy labels. No model or geometry changes. All frames have bit-identical complete feature matrices and equal complete candidate dictionaries across three arms and repeated runs. Timings alternate all three arms, decoded file to proposal output, model load excluded, shared CPU. Small per-source percentiles unstable. No identity, game-state or full HUD claim.",
+  "source_sha256": "e999566bee201ac0a9ebb0cc9c65d1d674f6ae3aeeefaaf29c91908b5e2c441a",
+  "weight_sha256": "139fba08a04d422c79a38c59cf0b2ff1773ab5b27120dd0687d5f41f33f08c39",
+  "synthetic_cases": 12,
+  "synthetic_components": 3283,
+  "repeat": 4,
+  "cohorts": {
+    "development18": {
+      "frames": 18,
+      "components": 1655,
+      "output_proposals": 155,
+      "exact_feature_matrix_frames": 18,
+      "exact_output_frames": 18,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 72,
+          "p50_ms": 134.391133,
+          "p95_ms": 312.069647,
+          "cpu_p50_ms": 134.38774,
+          "cpu_p95_ms": 312.02777
+        },
+        "region_native": {
+          "warmed_calls": 72,
+          "p50_ms": 83.724419,
+          "p95_ms": 162.05018,
+          "cpu_p50_ms": 83.6995,
+          "cpu_p95_ms": 160.893259
+        },
+        "native_v2": {
+          "warmed_calls": 72,
+          "p50_ms": 50.492581,
+          "p95_ms": 125.883676,
+          "cpu_p50_ms": 50.498603,
+          "cpu_p95_ms": 125.889987
+        }
+      }
+    },
+    "penguin_dev5": {
+      "frames": 5,
+      "components": 506,
+      "output_proposals": 38,
+      "exact_feature_matrix_frames": 5,
+      "exact_output_frames": 5,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 20,
+          "p50_ms": 58.508264,
+          "p95_ms": 147.065584,
+          "cpu_p50_ms": 58.478731,
+          "cpu_p95_ms": 147.073147
+        },
+        "region_native": {
+          "warmed_calls": 20,
+          "p50_ms": 42.281702,
+          "p95_ms": 51.441745,
+          "cpu_p50_ms": 42.288097,
+          "cpu_p95_ms": 51.448794
+        },
+        "native_v2": {
+          "warmed_calls": 20,
+          "p50_ms": 24.575064,
+          "p95_ms": 69.809532,
+          "cpu_p50_ms": 24.582479,
+          "cpu_p95_ms": 64.155434
+        }
+      }
+    },
+    "ggfactory4": {
+      "frames": 4,
+      "components": 513,
+      "output_proposals": 14,
+      "exact_feature_matrix_frames": 4,
+      "exact_output_frames": 4,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 16,
+          "p50_ms": 230.688663,
+          "p95_ms": 470.750277,
+          "cpu_p50_ms": 230.670351,
+          "cpu_p95_ms": 470.776887
+        },
+        "region_native": {
+          "warmed_calls": 16,
+          "p50_ms": 158.725664,
+          "p95_ms": 371.712665,
+          "cpu_p50_ms": 158.629226,
+          "cpu_p95_ms": 371.627903
+        },
+        "native_v2": {
+          "warmed_calls": 16,
+          "p50_ms": 109.72501,
+          "p95_ms": 239.559141,
+          "cpu_p50_ms": 109.713331,
+          "cpu_p95_ms": 239.481345
+        }
+      }
+    },
+    "fresh_previous4": {
+      "frames": 4,
+      "components": 291,
+      "output_proposals": 23,
+      "exact_feature_matrix_frames": 4,
+      "exact_output_frames": 4,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 16,
+          "p50_ms": 120.864724,
+          "p95_ms": 378.306324,
+          "cpu_p50_ms": 120.839734,
+          "cpu_p95_ms": 351.713577
+        },
+        "region_native": {
+          "warmed_calls": 16,
+          "p50_ms": 74.493688,
+          "p95_ms": 128.265274,
+          "cpu_p50_ms": 74.507853,
+          "cpu_p95_ms": 128.231626
+        },
+        "native_v2": {
+          "warmed_calls": 16,
+          "p50_ms": 48.027822,
+          "p95_ms": 79.922145,
+          "cpu_p50_ms": 47.963847,
+          "cpu_p95_ms": 79.096614
+        }
+      }
+    },
+    "boxbox2": {
+      "frames": 2,
+      "components": 168,
+      "output_proposals": 1,
+      "exact_feature_matrix_frames": 2,
+      "exact_output_frames": 2,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 8,
+          "p50_ms": 113.549378,
+          "p95_ms": 158.618855,
+          "cpu_p50_ms": 113.558087,
+          "cpu_p95_ms": 158.615536
+        },
+        "region_native": {
+          "warmed_calls": 8,
+          "p50_ms": 91.313113,
+          "p95_ms": 217.933142,
+          "cpu_p50_ms": 91.315104,
+          "cpu_p95_ms": 201.828525
+        },
+        "native_v2": {
+          "warmed_calls": 8,
+          "p50_ms": 51.923098,
+          "p95_ms": 63.166461,
+          "cpu_p50_ms": 51.931457,
+          "cpu_p95_ms": 63.172442
+        }
+      }
+    },
+    "korea2": {
+      "frames": 2,
+      "components": 201,
+      "output_proposals": 23,
+      "exact_feature_matrix_frames": 2,
+      "exact_output_frames": 2,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 8,
+          "p50_ms": 133.669303,
+          "p95_ms": 171.380226,
+          "cpu_p50_ms": 133.65255,
+          "cpu_p95_ms": 171.33397
+        },
+        "region_native": {
+          "warmed_calls": 8,
+          "p50_ms": 79.910941,
+          "p95_ms": 176.168698,
+          "cpu_p50_ms": 79.920141,
+          "cpu_p95_ms": 176.131898
+        },
+        "native_v2": {
+          "warmed_calls": 8,
+          "p50_ms": 54.911041,
+          "p95_ms": 86.487134,
+          "cpu_p50_ms": 54.917976,
+          "cpu_p95_ms": 86.496777
+        }
+      }
+    },
+    "keane2": {
+      "frames": 2,
+      "components": 140,
+      "output_proposals": 8,
+      "exact_feature_matrix_frames": 2,
+      "exact_output_frames": 2,
+      "timings": {
+        "numpy": {
+          "warmed_calls": 8,
+          "p50_ms": 160.668721,
+          "p95_ms": 240.849218,
+          "cpu_p50_ms": 160.623588,
+          "cpu_p95_ms": 229.953883
+        },
+        "region_native": {
+          "warmed_calls": 8,
+          "p50_ms": 85.320991,
+          "p95_ms": 196.19044,
+          "cpu_p50_ms": 85.326303,
+          "cpu_p95_ms": 191.155474
+        },
+        "native_v2": {
+          "warmed_calls": 8,
+          "p50_ms": 52.879478,
+          "p95_ms": 137.07137,
+          "cpu_p50_ms": 52.88579,
+          "cpu_p95_ms": 124.939983
+        }
+      }
+    }
+  }
+}

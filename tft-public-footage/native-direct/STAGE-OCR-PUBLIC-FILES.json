@@ -1,0 +1,55 @@
+{
+  "scope": "V3.6-3.7 source and aggregates only, requires public COIN-HUD release code and existing OCR project modules. Real-input private sources/weights intentionally omitted. Generated tests need no private files.",
+  "files": [
+    {
+      "path": "STAGE-OCR-RESEARCH.md",
+      "bytes": 3800,
+      "sha256": "88444170de6a4d2036a1da21ea7c62b2214ca46774d5c2f9f5dd6ca4f4fa3f04"
+    },
+    {
+      "path": "stage_crosscheck_predictor.py",
+      "bytes": 2477,
+      "sha256": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2"
+    },
+    {
+      "path": "compact_pp_worker.py",
+      "bytes": 2050,
+      "sha256": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+    },
+    {
+      "path": "eval_stage_crosscheck.py",
+      "bytes": 6267,
+      "sha256": "191c8b3e86c91c98a2623a255e5210d80e1dbe8bd27292d8e84fc285f520ddec"
+    },
+    {
+      "path": "eval_compact_pp.py",
+      "bytes": 5054,
+      "sha256": "5213c1822e5cdfe2dc4acce0bec7684da8aef64921072e05aad9355f6472ec9b"
+    },
+    {
+      "path": "replay_stage_forward.py",
+      "bytes": 2805,
+      "sha256": "cdeb0d21ea233610d228e876d08b87bcc5f5a0f8fbc2740df896d18bba3a6b00"
+    },
+    {
+      "path": "test_stage_compact_regression.py",
+      "bytes": 2779,
+      "sha256": "a95cfd86b82f708ed950e25c36c283e67904f002c3f9e57ba94d6280c90dec15"
+    },
+    {
+      "path": "v36-stage-crosscheck-dev-aggregate.json",
+      "bytes": 3288,
+      "sha256": "34f48ce5825ce41dd554e6ea57578dd531468ffb1e4a5c0d639e739e88553b31"
+    },
+    {
+      "path": "v36-one-forward-19-2b-aggregate.json",
+      "bytes": 1800,
+      "sha256": "819c402c159252cced13f2710543c9a6bd7611277c11f6bfa713d7af60936f40"
+    },
+    {
+      "path": "v37-compact-pp-dev-aggregate.json",
+      "bytes": 2380,
+      "sha256": "04630f89f2894776a1c55b60e7fcace2241b47e9b7b312ce1b423d03c1b77b65"
+    }
+  ]
+}

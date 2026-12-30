@@ -1,0 +1,45 @@
+{
+  "scope": "Original experimental grid source, local click editor, generated tests, source-free diagnostic. Automatic test did not meet predeclared geometric gate. Exclude private/, all gameplay pixels, per-source profiles, anchors, predictions and caches.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3787,
+      "sha256": "be7cf69c72b69d3c45ee68ff801fc9ce8edf6c1e3750b84290d099d8bfe1b94c"
+    },
+    {
+      "path": "detect_visible_grid.py",
+      "bytes": 9921,
+      "sha256": "2a91251afab3a6dd64f0b8d789cb3f573c56d8c98ff06bf83d112a3c4a126bf6"
+    },
+    {
+      "path": "test_visible_grid.py",
+      "bytes": 1936,
+      "sha256": "2925bf13d15373d9c7f169fec34bf005915ec46d7dfac699bb8633de39a7d5aa"
+    },
+    {
+      "path": "VISIBLE-GRID-DIAGNOSTIC.json",
+      "bytes": 3917,
+      "sha256": "f777faeb929671d6ab818767154a41bde0d92001401dfd88e7331569d93172e1"
+    },
+    {
+      "path": "calibrate_clicks.html",
+      "bytes": 11326,
+      "sha256": "b2dd5cc04feea694c25f96adbe2677622e1c07d126affa724a574bd949cae9e8"
+    },
+    {
+      "path": "validate_clicked_profile.py",
+      "bytes": 2127,
+      "sha256": "ef9ceac9a02aa22199f5b791b995e41177489118de05d1d06f1057c1f4b87de5"
+    },
+    {
+      "path": "smoke_click_workflow.py",
+      "bytes": 2958,
+      "sha256": "1d8e310dccfa6550297f28aff858f120622b7fc5e1788cfcf3ec3acfe2db5ffc"
+    },
+    {
+      "path": "smoke_picker_logic.cjs",
+      "bytes": 3540,
+      "sha256": "9f660213c359751e53f3bb62d847cc2aac21eca1fc6c156a0ee626c6eb7a95de"
+    }
+  ]
+}

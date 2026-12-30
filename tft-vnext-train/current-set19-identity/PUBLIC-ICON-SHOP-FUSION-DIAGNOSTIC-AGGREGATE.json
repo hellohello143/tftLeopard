@@ -1,0 +1,80 @@
+{
+  "source_stills": 4,
+  "conservative_source_groups": 3,
+  "results": {
+    "shurkou": {
+      "named": 3,
+      "empty": 2,
+      "art": {
+        "correct_agreement": 3,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 2.7640446
+      },
+      "art_icon_and_reviewed_price": {
+        "correct_agreement": 3,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 2.7653124
+      }
+    },
+    "korean-source-1": {
+      "named": 4,
+      "empty": 1,
+      "art": {
+        "correct_agreement": 4,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 1.579858
+      },
+      "art_icon_and_reviewed_price": {
+        "correct_agreement": 4,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 1.581204
+      }
+    },
+    "korean-source-2": {
+      "named": 5,
+      "empty": 0,
+      "art": {
+        "correct_agreement": 3,
+        "wrong": 0,
+        "withheld_named": 2,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 1.0585974
+      },
+      "art_icon_and_reviewed_price": {
+        "correct_agreement": 5,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 1.8441304
+      }
+    },
+    "emily": {
+      "named": 4,
+      "empty": 1,
+      "art": {
+        "correct_agreement": 4,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 1.7062959999999998
+      },
+      "art_icon_and_reviewed_price": {
+        "correct_agreement": 4,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_agreement": 0,
+        "warm_roi_p95_ms": 1.7070949999999998
+      }
+    }
+  },
+  "scope": "Post-hoc composition on previously reviewed art/icon diagnostic corpus, no fresh holdout. Ranked icon evidence is uncalibrated, price separately manually reviewed, fixed manual card boxes. No accepted new identity or board ownership evidence; future genuinely separated source required. No manual trait strings used to predict.",
+  "trusted_new_identity_assignments": 0
+}

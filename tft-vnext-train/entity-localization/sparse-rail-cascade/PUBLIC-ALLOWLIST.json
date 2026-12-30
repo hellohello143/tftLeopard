@@ -1,0 +1,30 @@
+{
+  "scope": "Source-only failed experiment and aggregate results. No source media or per-image reference coordinates.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1515,
+      "sha256": "3fb485a321cfb978711b9e9a9561b3bbb800798227f571765b7b2c8e1c18c851"
+    },
+    {
+      "path": "cascade.py",
+      "bytes": 751,
+      "sha256": "cfb2b046f1361b6cda031f35ad2822528da2f24db780312b802cee7bbb111300"
+    },
+    {
+      "path": "evaluate_cascade.py",
+      "bytes": 3463,
+      "sha256": "a5497b8edc347f2224598f70ae81d82c10a7599aac485321feae9a9e6cb304e8"
+    },
+    {
+      "path": "test_cascade.py",
+      "bytes": 754,
+      "sha256": "82d1b269fd4e30cecdbaef8b6b510e6bfd24170b846851e817b9ab01be687389"
+    },
+    {
+      "path": "public/aggregate.json",
+      "bytes": 5124,
+      "sha256": "f523a5363ebbd4023be8b5eb1421d56d860ab9ecf0e519b36a2571c486878d84"
+    }
+  ]
+}

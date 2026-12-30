@@ -1,0 +1,40 @@
+{
+  "scope": "Exact original source and aggregate counts; no source media or per-source reference geometries. No private dir, caches, derived binaries or dark-asset templates.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f5ad0882c1e540aa675b122ac7ac904ae496cdc929ea0bff0ed23e93960624b3",
+      "bytes": 2255
+    },
+    {
+      "path": "offer_badges.py",
+      "sha256": "b4207e673a3eb93dc746443d00fb8291ffad5301cea7f35b6049c0d439ae6b7f",
+      "bytes": 2990
+    },
+    {
+      "path": "test_offers.py",
+      "sha256": "7036aaa4ad1553d3131b15e59e3e49a941e52d2dbd77955fb2979b7abfd9e457",
+      "bytes": 1104
+    },
+    {
+      "path": "evaluate.py",
+      "sha256": "328a9478adf44d817a340fb07d92b171848f89229aedf594286686830f4f7f2b",
+      "bytes": 2547
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "1ec2d4bf32b5be78589ea8a15e990d2f645b047e30bf8622f6b49bb09d2e04fc",
+      "bytes": 1317
+    },
+    {
+      "path": "public/validation.json",
+      "sha256": "a3f6ee76e8d5394128d9ce44f453dbdb98cb13a2ddc6b1cbf038fa5a5e4a7dc0",
+      "bytes": 1315
+    },
+    {
+      "path": "public/negative-controls.json",
+      "sha256": "9f05a9c32d7b35da42d11477fbe41178c21538a258d7bc33b4ef54578c00988d",
+      "bytes": 806
+    }
+  ]
+}

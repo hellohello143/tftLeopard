@@ -1,0 +1,76 @@
+{
+  "source_stills": 3,
+  "source_groups_conservative": 2,
+  "source_group_note": "Two Korean stills may depict the same streamer/account; distinct video stills not independent verified matches. English 1, Korean 2. Capture build and match IDs unverified. Oracle-reviewed context computational time excludes human review. Shop identity only; not confirmed board/bench ownership or end-to-end trait recognition.",
+  "art_threshold": {
+    "margin": 0.095,
+    "score": 0.79
+  },
+  "frozen_labels_sha256": "857bc3d7908752187188b581b0fedd1f45e9d7aa210212ecf3b60159ecfbb0db",
+  "results": {
+    "shurkou": {
+      "named": 3,
+      "empty": 2,
+      "context_rescues": 0,
+      "context_calls": 2,
+      "unique_context_candidates_when_called": 0,
+      "art": {
+        "correct": 3,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_admissions": 0,
+        "warm_roi_p95_ms": 1.6905006
+      },
+      "fused": {
+        "correct": 3,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_admissions": 0,
+        "warm_roi_p95_ms": 1.6940058
+      }
+    },
+    "korean-source-1": {
+      "named": 4,
+      "empty": 1,
+      "context_rescues": 0,
+      "context_calls": 1,
+      "unique_context_candidates_when_called": 0,
+      "art": {
+        "correct": 4,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_admissions": 0,
+        "warm_roi_p95_ms": 1.1501678
+      },
+      "fused": {
+        "correct": 4,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_admissions": 0,
+        "warm_roi_p95_ms": 1.153845
+      }
+    },
+    "korean-source-2": {
+      "named": 5,
+      "empty": 0,
+      "context_rescues": 2,
+      "context_calls": 2,
+      "unique_context_candidates_when_called": 2,
+      "art": {
+        "correct": 3,
+        "wrong": 0,
+        "withheld_named": 2,
+        "empty_false_admissions": 0,
+        "warm_roi_p95_ms": 0.9033329999999999
+      },
+      "fused": {
+        "correct": 5,
+        "wrong": 0,
+        "withheld_named": 0,
+        "empty_false_admissions": 0,
+        "warm_roi_p95_ms": 0.93072
+      }
+    }
+  },
+  "promotion": false
+}

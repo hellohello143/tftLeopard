@@ -1,0 +1,57 @@
+{
+  "version": "carousel-offer-badges/0.1",
+  "frame_count": 4,
+  "distinct_source_groups": 4,
+  "distinct_creators": 4,
+  "pre_prediction_reference_sha256": "311e133267a202267db398f0b9c4df620039d6d593544de208233b62c3cdfc66",
+  "evaluation": "One-to-one upper carousel UI badge center match within 8px at original 1280x720, selected visible positives only. Not exhaustive, no precision/identity/holder/occupancy or scene detection claims.",
+  "results_by_top_k": {
+    "8": {
+      "selected_reference": 28,
+      "proposals": 29,
+      "matched": 23,
+      "selected_positive_recall": 0.8214,
+      "missed": 5,
+      "unmatched_to_partial_references": 6
+    },
+    "16": {
+      "selected_reference": 28,
+      "proposals": 34,
+      "matched": 24,
+      "selected_positive_recall": 0.8571,
+      "missed": 4,
+      "unmatched_to_partial_references": 10
+    },
+    "32": {
+      "selected_reference": 28,
+      "proposals": 34,
+      "matched": 24,
+      "selected_positive_recall": 0.8571,
+      "missed": 4,
+      "unmatched_to_partial_references": 10
+    }
+  },
+  "per_source_counts_only": [
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      6,
+      8
+    ]
+  ],
+  "decode_plus_locator_latency_ms": {
+    "samples": 12,
+    "p50": 26.3,
+    "p95": 43.3
+  }
+}

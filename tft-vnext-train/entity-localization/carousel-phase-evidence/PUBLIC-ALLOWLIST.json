@@ -1,0 +1,30 @@
+{
+  "scope": "Original sources and aggregate counts only; no visual media or private adjudication rows. Depends on released sibling carousel-offers source.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "cb4adc2f4093f2750cff12cbb7abfe3dbb332271817e99abab4dbc422525dc22",
+      "bytes": 1556
+    },
+    {
+      "path": "routing.py",
+      "sha256": "21cba12f87006b0abb4d0c19b99a2605ebf64f71178832ee95d72e2b548180c9",
+      "bytes": 895
+    },
+    {
+      "path": "evaluate_phase.py",
+      "sha256": "b07d4c179653e6efbe3435dfd01c1711d26b9ce5570c951bcecccab9936da15c",
+      "bytes": 1836
+    },
+    {
+      "path": "test_routing.py",
+      "sha256": "ef4188ad8a496e81f234089e59bee4e2695f1c8c36d4cd114edb685505ddcfe1",
+      "bytes": 888
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "b08e7b6b512b98dac0fdf677307b91d3f12e5563dae0088b41d4af92389113f4",
+      "bytes": 1144
+    }
+  ]
+}

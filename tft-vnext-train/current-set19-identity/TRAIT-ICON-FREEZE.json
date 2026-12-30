@@ -1,0 +1,4 @@
+{
+ "method":"Template shape rank on source-local printed trait icons. Reference official Riot 16.24.1 RGBA alpha channel. Query 14px square around common native shop row centers, luminance from min RGB and desaturated bright pixels. Trim threshold bounding box, preserve aspect at 16x16 centered, vector cosine. Fixed 2 query rows at y665,682; third row y648 only if manually reviewed visible. For exact two named trait rows per slot use rank order top1; no training and no threshold tuning. Price still reviewed context, name only truth. Shape rank results are diagnostics, not automatic accepted trait labels.",
+ "source":"Three earlier reviewed native 1280×720 stills. Fourth independently sourced Emily screenshot is separately frozen before any icon predictions; labels read directly. New source transfer check; independent game/patch identity unknown. Score positive rows and explicit empty slots; no derived pixels exported."
+}

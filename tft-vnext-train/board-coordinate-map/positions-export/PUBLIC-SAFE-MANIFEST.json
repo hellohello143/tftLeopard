@@ -1,0 +1,25 @@
+{
+  "scope": "Original offline position+Atlas export source, generated tests and source-free aggregate. Depends on manual mapper, arena-registration, and Atlas still-evidence package. Exclude private/, raw screenshots, templates, profiles, per-frame labels and __pycache__.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5000,
+      "sha256": "04dbe652724859c1b0e87253a3d655a425a86c44e6821ad90fc585c1eb388d3d"
+    },
+    {
+      "path": "export_positions.py",
+      "bytes": 18636,
+      "sha256": "95881986918660d3c9c3029a64a1b6fd7363a295b5c1859fb1e8ef53de89ed13"
+    },
+    {
+      "path": "test_export_positions.py",
+      "bytes": 6362,
+      "sha256": "8c7c0b829b7ff5f543684694edea7070f1c0f8288cb480cd9c4cef5944def7a7"
+    },
+    {
+      "path": "EXPORT-DIAGNOSTIC.json",
+      "bytes": 3865,
+      "sha256": "4ea461b5c5dfe70d9f540fa5854f36a8d368ae8839a234fe38837a5ba3e44d7a"
+    }
+  ]
+}

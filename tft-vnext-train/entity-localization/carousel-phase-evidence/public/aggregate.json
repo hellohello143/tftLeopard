@@ -1,0 +1,29 @@
+{
+  "rule": "At least four ranked, distributed eye-badge candidates spanning >=12% frame width and >=7% frame height. Threshold predeclared; only suggests manual review, never asserts game state or phase.",
+  "frames": 76,
+  "distinct_source_video_groups": 31,
+  "review_sha256": "b40a56574074eb5537b286f88462b1a150ea7678de2f94a9501f59cd37b6ad2a",
+  "counts": {
+    "other_screen": {
+      "abstained": 64,
+      "suggested_offer_badge_field": 0,
+      "source_video_groups": 31
+    },
+    "visible_carousel_offer_badges": {
+      "abstained": 1,
+      "suggested_offer_badge_field": 5,
+      "source_video_groups": 6
+    },
+    "carousel_arena_without_visible_badge_field": {
+      "abstained": 6,
+      "suggested_offer_badge_field": 0,
+      "source_video_groups": 6
+    }
+  },
+  "decode_plus_evidence_ms": {
+    "samples": 76,
+    "p50": 31.2,
+    "p95": 61.5
+  },
+  "scope": "Excludes the eight known source creators previously used for badge-localization development and holdout evaluation; visual adjudication before phase predictions, incomplete convenience sample and limited positive count. This is not a general phase classifier."
+}

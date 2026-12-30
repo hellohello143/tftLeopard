@@ -1,0 +1,14 @@
+INNOVATION-ROADMAP.md
+TRAIT-SHOP-FUSION-FREEZE.json
+trait_shop_fusion.py
+test_trait_shop_fusion.py
+PUBLIC-TRAIT-SHOP-FUSION-AGGREGATE.json
+PUBLIC-TRAIT-SHOP-FUSION-BOUND-AGGREGATE.json
+TRAIT-ICON-FREEZE.json
+trait_icon_diagnostic.py
+PUBLIC-TRAIT-ICON-DIAGNOSTIC-AGGREGATE.json
+fetch_trait_locale.py
+fetch_trait_icons.py
+ICON-SHOP-FUSION-FREEZE.json
+icon_shop_fusion_diagnostic.py
+PUBLIC-ICON-SHOP-FUSION-DIAGNOSTIC-AGGREGATE.json

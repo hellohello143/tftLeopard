@@ -1,0 +1,104 @@
+{
+  "scope": "Compared isolated same-weight dynamic-width versus existing 320-padded reader under unchanged V3.6 policy. Nine known live-dev and 16 staged images; 24 correlated JPEG, blur and erasure controls score stage only. No new six/three/Emily or sealed Penguin sources. Shape may change numeric predictions. Warm full-frame calls timed inside dedicated CPU worker; IPC, file and video decode excluded.",
+  "code_sha256": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+  "counts": {
+    "blur": {
+      "v36": {
+        "abstain": 5,
+        "correct": 3
+      },
+      "v37_compact": {
+        "abstain": 5,
+        "correct": 3
+      }
+    },
+    "erased": {
+      "v36": {
+        "hidden_withheld": 8
+      },
+      "v37_compact": {
+        "hidden_withheld": 8
+      }
+    },
+    "jpeg": {
+      "v36": {
+        "correct": 5,
+        "abstain": 3
+      },
+      "v37_compact": {
+        "correct": 5,
+        "abstain": 3
+      }
+    },
+    "live_dev": {
+      "v36": {
+        "correct": 12,
+        "hidden_withheld": 14,
+        "excluded": 1
+      },
+      "v37_compact": {
+        "correct": 12,
+        "hidden_withheld": 14,
+        "excluded": 1
+      }
+    },
+    "staged": {
+      "v36": {
+        "hidden_withheld": 30,
+        "correct": 18
+      },
+      "v37_compact": {
+        "hidden_withheld": 30,
+        "correct": 18
+      }
+    }
+  },
+  "paired_transitions": {
+    "blur": {
+      "abstain -> abstain": 5,
+      "correct -> correct": 3
+    },
+    "erased": {
+      "hidden_withheld -> hidden_withheld": 8
+    },
+    "jpeg": {
+      "correct -> correct": 5,
+      "abstain -> abstain": 3
+    },
+    "live_dev": {
+      "correct -> correct": 12,
+      "hidden_withheld -> hidden_withheld": 14,
+      "excluded -> excluded": 1
+    },
+    "staged": {
+      "hidden_withheld -> hidden_withheld": 30,
+      "correct -> correct": 18
+    }
+  },
+  "full_frame_ms": {
+    "live_dev": {
+      "v36": {
+        "n": 54,
+        "p50": 65.648,
+        "p95_nearest_rank": 129.088
+      },
+      "v37_compact": {
+        "n": 54,
+        "p50": 55.391,
+        "p95_nearest_rank": 105.151
+      }
+    },
+    "staged": {
+      "v37_compact": {
+        "n": 96,
+        "p50": 39.803,
+        "p95_nearest_rank": 120.265
+      },
+      "v36": {
+        "n": 96,
+        "p50": 46.064,
+        "p95_nearest_rank": 183.207
+      }
+    }
+  }
+}

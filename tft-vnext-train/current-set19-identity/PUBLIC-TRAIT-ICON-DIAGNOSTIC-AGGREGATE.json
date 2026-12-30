@@ -1,0 +1,44 @@
+{
+  "source_stills": 4,
+  "reference_templates": 50,
+  "source_group_note": "3 conservative groups; two earlier Korean stills may be same account, new Emily source separate. Exact game/patch unknown. Manual slot positions and number of visible icon rows; no automatic geometry. Rank-only diagnostics, no trusted icon or shop decisions. No threshold selection from this cohort.",
+  "groups": {
+    "shurkou": {
+      "visible_trait_icons": 6,
+      "top1": 5,
+      "top3": 5,
+      "no_descriptor": 0,
+      "p95_ms": 0.489715,
+      "explicit_empty_icon_rois": 4,
+      "empty_nonzero_descriptors": 0
+    },
+    "korean-source-1": {
+      "visible_trait_icons": 8,
+      "top1": 7,
+      "top3": 8,
+      "no_descriptor": 0,
+      "p95_ms": 2.3338581999999986,
+      "explicit_empty_icon_rois": 2,
+      "empty_nonzero_descriptors": 0
+    },
+    "korean-source-2": {
+      "visible_trait_icons": 10,
+      "top1": 9,
+      "top3": 10,
+      "no_descriptor": 0,
+      "p95_ms": 0.44415269999999996,
+      "explicit_empty_icon_rois": 0,
+      "empty_nonzero_descriptors": 0
+    },
+    "emily": {
+      "visible_trait_icons": 9,
+      "top1": 8,
+      "top3": 9,
+      "no_descriptor": 0,
+      "p95_ms": 0.8026821999999998,
+      "explicit_empty_icon_rois": 2,
+      "empty_nonzero_descriptors": 0
+    }
+  },
+  "promotion": false
+}

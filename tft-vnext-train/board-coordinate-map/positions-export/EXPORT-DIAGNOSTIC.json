@@ -1,0 +1,152 @@
+{
+  "schema_version": "tft-positions-export-diagnostic/0.1.0",
+  "scope": "exact-source current gameplay diagnostic stills from one development family; no held-out or end-to-end recognition accuracy",
+  "real_cases": [
+    {
+      "position_slots": 37,
+      "position_observations": 12,
+      "confirmed_slots": 6,
+      "possible_slots": 6,
+      "unknown_slots": 25,
+      "counts": [
+        {
+          "region": "board",
+          "status": "confirmed",
+          "count": 5
+        },
+        {
+          "region": "board",
+          "status": "possible",
+          "count": 5
+        },
+        {
+          "region": "board",
+          "status": "unknown",
+          "count": 18
+        },
+        {
+          "region": "near_bench",
+          "status": "confirmed",
+          "count": 1
+        },
+        {
+          "region": "near_bench",
+          "status": "possible",
+          "count": 1
+        },
+        {
+          "region": "near_bench",
+          "status": "unknown",
+          "count": 7
+        }
+      ],
+      "atlas_claims": 42,
+      "atlas_evidence": 57,
+      "admitted_machine_facts": 0,
+      "mode": "manual",
+      "position_jsonl_rows": 50,
+      "panel_adapter_positions": 12,
+      "panel_reviewed_board_cells": 5
+    },
+    {
+      "position_slots": 37,
+      "position_observations": 7,
+      "confirmed_slots": 0,
+      "possible_slots": 6,
+      "unknown_slots": 31,
+      "counts": [
+        {
+          "region": "board",
+          "status": "possible",
+          "count": 6
+        },
+        {
+          "region": "board",
+          "status": "unknown",
+          "count": 22
+        },
+        {
+          "region": "near_bench",
+          "status": "unknown",
+          "count": 9
+        }
+      ],
+      "atlas_claims": 44,
+      "atlas_evidence": 48,
+      "admitted_machine_facts": 0,
+      "mode": "registered",
+      "position_jsonl_rows": 45,
+      "panel_adapter_positions": 7,
+      "panel_reviewed_board_cells": 0
+    }
+  ],
+  "validation": [
+    "source hashes and raster dimensions verified by CLI",
+    "position JSONL exact roundtrip and Atlas SQLite roundtrip",
+    "slot claim/evidence and still foreign keys verified",
+    "real panel_body_track.from_geometry adapter exercised",
+    "all machine-origin records remain non-known; no timestamps, identities or empty tiles fabricated"
+  ],
+  "source_separated_manual_calibration_extra": {
+    "position_slots": 37,
+    "position_observations": 20,
+    "confirmed_slots": 9,
+    "possible_slots": 12,
+    "unknown_slots": 16,
+    "counts": [
+      {
+        "region": "board",
+        "status": "confirmed",
+        "count": 5
+      },
+      {
+        "region": "board",
+        "status": "possible",
+        "count": 10
+      },
+      {
+        "region": "board",
+        "status": "unknown",
+        "count": 13
+      },
+      {
+        "region": "near_bench",
+        "status": "confirmed",
+        "count": 4
+      },
+      {
+        "region": "near_bench",
+        "status": "possible",
+        "count": 2
+      },
+      {
+        "region": "near_bench",
+        "status": "unknown",
+        "count": 3
+      }
+    ],
+    "atlas_claims": 46,
+    "atlas_evidence": 65,
+    "admitted_machine_facts": 0,
+    "contacts_expected": 9,
+    "correct": 9,
+    "abstained": 0,
+    "wrong_accepted": 0,
+    "expected_no_deployment": 2,
+    "withheld_no_deployment": 2,
+    "mode": "source_separated_current_720p_public_preview_manual_only",
+    "frame_size": [
+      1280,
+      720
+    ],
+    "reviewed_exact_capture_patch": false,
+    "positions_are_diagnostic_not_auto_end_to_end": true,
+    "position_jsonl_rows": 58,
+    "match_time_and_ocr_not_claimed": true,
+    "codebook_source_from_distinct_creator": true,
+    "fit_centers": 10,
+    "withheld_centers": 11,
+    "withheld_reprojection_rmse_px": 2.682709789432866
+  },
+  "generated_tests_passed": 8
+}

@@ -1,0 +1,199 @@
+{
+  "scope": "Diagnostic bounded fallback on reviewed board frames only. Per-box one-to-one IoU>=0.5 against partial source-local references. Incomplete annotations do not establish precision; fresh test sample four 640x360 same-game previews from separate creators/VODs (unknown capture patch) and old developer sets, not unit identities or overall accuracy. One Keane carousel intentionally excluded. Decode+complete localization calls timed.",
+  "protocol_sha": "cfb2b046f1361b6cda031f35ad2822528da2f24db780312b802cee7bbb111300",
+  "reference_sha": "c553ba8f5918b1c570bddd73fcb3475f7c126438ec6df76ea15199b63c908c06",
+  "sets": {
+    "predeclared_BoxBox_two_VOD_groups": {
+      "prior": {
+        "frames": 2,
+        "ref": 5,
+        "proposals": 1,
+        "matched": 0,
+        "rail_calls": 0,
+        "misses": 5,
+        "unmatched_to_partial_references": 1,
+        "p50_ms": 66.0,
+        "p95_ms": 82.4
+      },
+      "capped_lazy_fallback": {
+        "frames": 2,
+        "ref": 5,
+        "proposals": 5,
+        "matched": 2,
+        "rail_calls": 2,
+        "misses": 3,
+        "unmatched_to_partial_references": 3,
+        "p50_ms": 149.8,
+        "p95_ms": 171.1
+      }
+    },
+    "previous_four_diagnostic": {
+      "prior": {
+        "frames": 4,
+        "ref": 34,
+        "proposals": 23,
+        "matched": 2,
+        "rail_calls": 0,
+        "misses": 32,
+        "unmatched_to_partial_references": 21,
+        "p50_ms": 49.4,
+        "p95_ms": 67.2
+      },
+      "capped_lazy_fallback": {
+        "frames": 4,
+        "ref": 34,
+        "proposals": 26,
+        "matched": 4,
+        "rail_calls": 1,
+        "misses": 30,
+        "unmatched_to_partial_references": 22,
+        "p50_ms": 74.3,
+        "p95_ms": 154.3
+      }
+    },
+    "development18": {
+      "prior": {
+        "frames": 18,
+        "ref": 221,
+        "proposals": 155,
+        "matched": 30,
+        "rail_calls": 0,
+        "misses": 191,
+        "unmatched_to_partial_references": 125,
+        "p50_ms": 53.6,
+        "p95_ms": 68.4
+      },
+      "capped_lazy_fallback": {
+        "frames": 18,
+        "ref": 221,
+        "proposals": 155,
+        "matched": 30,
+        "rail_calls": 0,
+        "misses": 191,
+        "unmatched_to_partial_references": 125,
+        "p50_ms": 51.0,
+        "p95_ms": 107.8
+      }
+    },
+    "penguin_dev5": {
+      "prior": {
+        "frames": 5,
+        "ref": 55,
+        "proposals": 38,
+        "matched": 12,
+        "rail_calls": 0,
+        "misses": 43,
+        "unmatched_to_partial_references": 26,
+        "p50_ms": 27.1,
+        "p95_ms": 35.2
+      },
+      "capped_lazy_fallback": {
+        "frames": 5,
+        "ref": 55,
+        "proposals": 38,
+        "matched": 12,
+        "rail_calls": 0,
+        "misses": 43,
+        "unmatched_to_partial_references": 26,
+        "p50_ms": 27.0,
+        "p95_ms": 33.6
+      }
+    },
+    "ggfactory_crops4": {
+      "prior": {
+        "frames": 4,
+        "ref": 19,
+        "proposals": 14,
+        "matched": 11,
+        "rail_calls": 0,
+        "misses": 8,
+        "unmatched_to_partial_references": 3,
+        "p50_ms": 107.8,
+        "p95_ms": 203.2
+      },
+      "capped_lazy_fallback": {
+        "frames": 4,
+        "ref": 19,
+        "proposals": 19,
+        "matched": 11,
+        "rail_calls": 2,
+        "misses": 8,
+        "unmatched_to_partial_references": 8,
+        "p50_ms": 145.4,
+        "p95_ms": 176.9
+      }
+    },
+    "official_staged_3": {
+      "prior": {
+        "frames": 3,
+        "ref": 22,
+        "proposals": 8,
+        "matched": 4,
+        "rail_calls": 0,
+        "misses": 18,
+        "unmatched_to_partial_references": 4,
+        "p50_ms": 70.4,
+        "p95_ms": 114.2
+      },
+      "capped_lazy_fallback": {
+        "frames": 3,
+        "ref": 22,
+        "proposals": 12,
+        "matched": 4,
+        "rail_calls": 2,
+        "misses": 18,
+        "unmatched_to_partial_references": 8,
+        "p50_ms": 156.2,
+        "p95_ms": 203.0
+      }
+    },
+    "earlier_contextual_3": {
+      "prior": {
+        "frames": 3,
+        "ref": 24,
+        "proposals": 16,
+        "matched": 4,
+        "rail_calls": 0,
+        "misses": 20,
+        "unmatched_to_partial_references": 12,
+        "p50_ms": 50.6,
+        "p95_ms": 54.3
+      },
+      "capped_lazy_fallback": {
+        "frames": 3,
+        "ref": 24,
+        "proposals": 20,
+        "matched": 4,
+        "rail_calls": 1,
+        "misses": 20,
+        "unmatched_to_partial_references": 16,
+        "p50_ms": 57.5,
+        "p95_ms": 179.2
+      }
+    },
+    "fresh_4_lowres_twitch_boards": {
+      "prior": {
+        "frames": 4,
+        "ref": 17,
+        "proposals": 9,
+        "matched": 0,
+        "rail_calls": 0,
+        "misses": 17,
+        "unmatched_to_partial_references": 9,
+        "p50_ms": 12.8,
+        "p95_ms": 21.0
+      },
+      "capped_lazy_fallback": {
+        "frames": 4,
+        "ref": 17,
+        "proposals": 14,
+        "matched": 0,
+        "rail_calls": 2,
+        "misses": 17,
+        "unmatched_to_partial_references": 14,
+        "p50_ms": 61.7,
+        "p95_ms": 112.6
+      }
+    }
+  }
+}

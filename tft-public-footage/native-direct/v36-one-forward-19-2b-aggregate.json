@@ -1,0 +1,61 @@
+{
+  "prediction_sha256": "7929f29919b9fc4e2d4d83e8475d77bf980de11f6deb4fa3b9cddf7ae703e704",
+  "reviewer_sha256": [
+    "99cecf6695c26ec82c7d036b646573479e3449a461c028d03886fc37666fb0c4",
+    "7b42c09ef5172531a77c834707834d7e46c2d1f69a1af6518d9b8de3cd033a49"
+  ],
+  "reviewed": 3,
+  "agreed": 3,
+  "excluded": 0,
+  "models": {
+    "v35": {
+      "model_sha256": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046",
+      "counts": {
+        "correct": 3
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1
+        },
+        "lobby.level": {
+          "correct": 1
+        },
+        "economy.gold": {
+          "correct": 1
+        }
+      },
+      "timing_ms": {
+        "n": 20,
+        "p50": 83.118,
+        "p95_nearest_rank": 125.8
+      }
+    },
+    "v36": {
+      "model_sha256": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+      "counts": {
+        "correct": 3
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1
+        },
+        "lobby.level": {
+          "correct": 1
+        },
+        "economy.gold": {
+          "correct": 1
+        }
+      },
+      "timing_ms": {
+        "n": 20,
+        "p50": 91.105,
+        "p95_nearest_rank": 136.672
+      }
+    }
+  },
+  "scope": "One fresh public static 1280x720 preview after candidate freeze, two manual agent readers independently agreed on 3 readable HUD fields. Creator present in earlier corpus, distinct new video. Creator-reported patch, not verified native capture. Full frame timings are repeated decoded-frame CPU observations, not representative p95. No hidden reference opportunities, no tuning, not a promotion gate.",
+  "previously_seen_creator": true,
+  "unique_video_groups": 1,
+  "source_count": 1,
+  "accuracy_gate": false
+}

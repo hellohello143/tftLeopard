@@ -1,0 +1,139 @@
+{
+  "scope": "Only prior nine real preview development sources and 16 staged official illustrations, plus correlated edits on eight known live stage tokens. Not a new lockbox. Erased digits and overwritten similar digits are fabricated controls, not real hidden frames. All-context PP audit is a candidate-level, nonindependent diagnostic, not part of operational timing. Timings include all normal stage/level/gold and panel work; no disk/video decode. No new three/six images or reserved Penguin sources opened.",
+  "code_sha256": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+  "results": {
+    "live_dev": {
+      "v35": {
+        "correct": 8,
+        "excluded": 1
+      },
+      "v36": {
+        "correct": 8,
+        "excluded": 1
+      }
+    },
+    "correlated_jpeg_q44": {
+      "v35": {
+        "correct": 5,
+        "abstain": 2,
+        "wrong": 1
+      },
+      "v36": {
+        "correct": 5,
+        "abstain": 3
+      }
+    },
+    "correlated_subtle_blur": {
+      "v35": {
+        "abstain": 5,
+        "correct": 3
+      },
+      "v36": {
+        "abstain": 5,
+        "correct": 3
+      }
+    },
+    "correlated_contrast_low": {
+      "v35": {
+        "correct": 8
+      },
+      "v36": {
+        "correct": 8
+      }
+    },
+    "first_digit_removed": {
+      "v35": {
+        "hidden_withheld": 8
+      },
+      "v36": {
+        "hidden_withheld": 8
+      }
+    },
+    "synthetic_similar_digits": {
+      "v35": {
+        "correct": 34,
+        "abstain": 6
+      },
+      "v36": {
+        "correct": 34,
+        "abstain": 6
+      }
+    },
+    "staged": {
+      "v35": {
+        "hidden_withheld": 10,
+        "correct": 6
+      },
+      "v36": {
+        "hidden_withheld": 10,
+        "correct": 6
+      }
+    }
+  },
+  "paired_transitions": {
+    "live_dev": {
+      "correct -> correct": 8,
+      "excluded -> excluded": 1
+    },
+    "correlated_jpeg_q44": {
+      "correct -> correct": 5,
+      "abstain -> abstain": 2,
+      "wrong -> abstain": 1
+    },
+    "correlated_subtle_blur": {
+      "abstain -> abstain": 5,
+      "correct -> correct": 3
+    },
+    "correlated_contrast_low": {
+      "correct -> correct": 8
+    },
+    "first_digit_removed": {
+      "hidden_withheld -> hidden_withheld": 8
+    },
+    "synthetic_similar_digits": {
+      "correct -> correct": 34,
+      "abstain -> abstain": 6
+    },
+    "staged": {
+      "hidden_withheld -> hidden_withheld": 10,
+      "correct -> correct": 6
+    }
+  },
+  "all_context_ocr_audit": {
+    "all_eligible_contexts": 213,
+    "independent_pp_correct": 84,
+    "independent_pp_abstain": 109,
+    "fast_family_contexts": 146,
+    "fast_abstain_pp_abstain": 70,
+    "fast_correct_pp_correct": 57,
+    "independent_pp_hidden_withheld": 20,
+    "fast_abstain_pp_correct": 11,
+    "fast_wrong_pp_abstain": 8
+  },
+  "full_frame_timing_ms": {
+    "live_dev": {
+      "v35": {
+        "n": 36,
+        "p50": 74.685,
+        "p95_nearest_rank": 181.412
+      },
+      "v36": {
+        "n": 36,
+        "p50": 78.751,
+        "p95_nearest_rank": 207.245
+      }
+    },
+    "staged": {
+      "v35": {
+        "n": 64,
+        "p50": 41.026,
+        "p95_nearest_rank": 153.769
+      },
+      "v36": {
+        "n": 64,
+        "p50": 40.905,
+        "p95_nearest_rank": 146.925
+      }
+    }
+  }
+}
