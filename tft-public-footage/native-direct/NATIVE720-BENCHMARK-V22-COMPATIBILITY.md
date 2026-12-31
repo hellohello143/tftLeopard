@@ -1,0 +1,5 @@
+# Exact native viewport route, frozen V2.2 benchmark adapter
+
+The exact native720 route emits `unsupported_source_viewport` for unsupported raster geometry. Frozen HUD V2.2 accepts `unsupported_viewport` instead, so an unsupported 640×360 generated input previously raised before it could count toward the abstention denominator. This opt-in adapter translates only the explicit refusal after validating null state, all three absent field values/ROIs, zero attempts and unchanged source reason. Eligible predictions and already-canonical statuses pass through unchanged. The adapter retains source_route; the frozen benchmark signature stores the mapped model_status and unchanged raw reason, not the original alias enum or source_route. It does not infer visibility or hidden truth.
+
+Four generated contract tests exercise the actual router and frozen benchmark signature, including rejection of nine malformed refusals and stub-backend eligible output. No gameplay, training, model accuracy, default change or benchmark-gate claim. Freeze and pin this adapter explicitly if using it in a new run.

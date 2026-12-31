@@ -1,0 +1,25 @@
+{
+  "scope": "Opt-in compatibility adapter; generated-only, no model/default change",
+  "files": [
+    {
+      "path": "native720_benchmark_v22_entry.py",
+      "bytes": 1542,
+      "sha256": "98a75878b100b2ef661335747eb6f818b70da4bc1770060476391e32f2fbeb47"
+    },
+    {
+      "path": "test_native720_benchmark_v22_entry.py",
+      "bytes": 2899,
+      "sha256": "f843e36621b52bdea5b4238d9ab92f1fd14807494122b766a792eb7f952136dd"
+    },
+    {
+      "path": "NATIVE720-BENCHMARK-V22-COMPATIBILITY.md",
+      "bytes": 1100,
+      "sha256": "e48f49f21fc5eb99402059d58ddb9c6730efa0c333cb7c3f6fc89171c1a0c782"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "tft-public-footage/native-direct/native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "tft-progress/local_hud_benchmark_v22.py": "f147c9f9b45391b3b2e644e5d223b90355f26e25b5f6b6667d27627abf0f15de"
+  }
+}

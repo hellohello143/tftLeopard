@@ -1,0 +1,23 @@
+{
+  "scope": "Opt-in request context envelope, source and generated tests, no default change",
+  "files": [
+    {
+      "path": "envelope.py",
+      "bytes": 2458,
+      "sha256": "cb68c864224068479346a5e45991ee8f1096a52b4952eefcfb51b47942bd9ddb"
+    },
+    {
+      "path": "test_envelope.py",
+      "bytes": 2901,
+      "sha256": "514f4151adc9631c88f2712ccad936af8ee788ed46a02f47eeab0c2623f5fae5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 854,
+      "sha256": "7f9e34de8941237d15455fced0d1c716c1c1100b65ec4f9abfe863ee0ac2b6d7"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-intelligence/current-static-relationships/relationships.py": "873c1dcc2b2f6cd4a47c8d3a6274d4d8c38f95cc9105bf84d9059f4271693232"
+  }
+}
