@@ -1,0 +1,40 @@
+{
+  "scope": "Original frozen source-support island candidate code, generated tests, old disclosed diagnostic aggregate and immutable hashes. No actual media, private reference rows or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "98f2d52f7731250e1784e89ca1151f3f054fc0207f4839ad926bd929e6462305",
+      "bytes": 3072
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "363b83213d71e7a8f7564c95302f882fc350191457a0b2c55feab7ea6812475a",
+      "bytes": 2355
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "e9d45339e2c219d778c0320c8f3a9fbae477af3cedda0cc93e8ccdf536bbfadd",
+      "bytes": 604
+    },
+    {
+      "path": "islands.py",
+      "sha256": "380cae6f9da0ee5619df133ec5880f0e25b25b898af049cc319fc995dd9ec3e2",
+      "bytes": 1800
+    },
+    {
+      "path": "audit.py",
+      "sha256": "42a59ec180e416f15d5bd9884f79f9a62d2a48d5ec46fc311ed042d9862ca4f8",
+      "bytes": 3887
+    },
+    {
+      "path": "test_islands.py",
+      "sha256": "1c0cb0c9774e93cf12a694fab9a6c3698c409a5d7dbb7641ee20e0651e78cdf4",
+      "bytes": 1215
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "706b4faae8dd0089df7d13ddb869c3835095d118c5dcddc413576781dae26c5d",
+      "bytes": 8140
+    }
+  ]
+}

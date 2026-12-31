@@ -1,0 +1,64 @@
+{
+  "scope": "Generated canonical pose/raster-only diagnostic; no real labeled current identity crop or gameplay claim",
+  "dependency_pins": {
+    "DENSE-PREDECLARED.json": "ef3b5845bcaa53e3d0f6fb84a3765970742418ba2ac2db8105b89149ba022bc8",
+    "3D-REFERENCE-CATALOG.json": "96cdc72eba739955e17764b7135ede1bca642f51851c94f989ea3baffc42f077",
+    "board_3d_reference_eval.py": "fa41f72985a64353cf77d0e46db85ac053024a498ddf7bb24092e6c09d48f5be",
+    "private/3d-full-manifest.json": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427",
+    "render_manifest_list_sha256": "2ac4acd07f2b5011595f69ac1bbbb48261032f6f362b7e1a8979e8c5b9d781b2"
+  },
+  "prior_id_split": "DENSE-PREDECLARED.json source_ood_gallery_ids/calibration_ids/heldout_ids, no class crossover",
+  "selected_views": {
+    "gallery": [
+      [
+        "gallery",
+        "bind",
+        0
+      ],
+      [
+        "gallery",
+        "idle",
+        45
+      ]
+    ],
+    "dev": [
+      "heldout",
+      "idle",
+      15
+    ],
+    "test": [
+      "heldout",
+      "attack",
+      205
+    ]
+  },
+  "selection": "lexicographically first model key per canonical ID with all four usable independently pinned render views, source GLB digest, original alpha quality gate; no score-based selection; exactly two gallery references/class; reject incomplete classes before ranking",
+  "input": "original RGBA crop alpha>20, >=120 pixels, each dimension >=8, center aspect-preserving compose into same 80x80 generated noisy background and no oracle mask passed to existing descriptor; fixed baseline reference size40, matched gallery native size24/32/48 then both feature size40 bilinear. Same rendered reference, pixel scene/color seeds and lookup class labels in both arms; native sizes are controlled simulation.",
+  "sizes": [
+    24,
+    32,
+    48
+  ],
+  "query_generation": "same heldout pose and native RGB pixels for both arms; fixed dev/test seeds, 3 native sizes per pose, independent generated background/noise and small geometric/brightness jitter; no augmented test in gallery",
+  "dev_score_grid": [
+    0.75,
+    0.85,
+    0.9,
+    0.95,
+    0.98
+  ],
+  "dev_gap_grid": [
+    0.005,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "dev_gate": "eligibility: distinct class max cosine and best different class, both finite; accept iff score >= threshold and margin >= gap. Choose highest correct/ALL known with unknown false/ALL unknown <=0.05, tie fewer wrong-known then unknown false then larger score and gap. Report 95/5 target not met; if no feasible threshold, all-withhold; freeze before test inference.",
+  "warm_timing": "separate paired query feature on native crop + exact retrieval, already loaded banks, one untimed warmup per arm; two rotated timed repeats/case on CPU, no video decode/detection/feature bank build; not production speed",
+  "seeds": {
+    "gallery": 19381,
+    "dev": 59313,
+    "test": 73019
+  },
+  "publication": "public aggregate only; selected source/path croppings and IDs kept in private freeze; no raw media/weights"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "Independent visual/provenance disposition of eleven previously retained pending unit static assets; aggregate only; no new acquisition, labels, predictions or real training",
+  "raster_files": 11,
+  "excluded_derivative_montages": 1,
+  "delivered_dimensions": {"1280x720": 9, "1000x563": 2},
+  "layout_exclusions": {"vertical_reformatted_facecam_caption_sidefill": 6, "carousel": 2, "tactician_closeup": 1, "previous_fanstanza_prelaunch_pc_layout": 2},
+  "apparent_video_groups": 3,
+  "verified_video_creators_or_upload_dates": 0,
+  "verified_current_live_patch": 0,
+  "verified_native_capture_size": 0,
+  "new_independent_eligible_source_groups": 0,
+  "duplicates": {"prior_local_rasters_screened": 663, "decode_errors": 0, "exact_matches_prior_local_files": 0, "near_matches_prior_dhash256_le12": 0, "minimum_nearest_prior_dhash256_distance": 59, "minimum_pending_pair_dhash256_distance": 52, "prior_fanstanza_exact_metadata_records": 2},
+  "eligible_body_annotation_sources": 0,
+  "new_body_labels": 0,
+  "predictions_run": 0,
+  "training_admitted": 0,
+  "qualifying_evaluation": 0,
+  "raw_uploads": 0
+}

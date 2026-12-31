@@ -1,0 +1,57 @@
+{
+  "scope": "Frozen generic measured complete source1024x576 stage-only diagnostic. Synthetic transforms only, no disclosed editorial regression or historical footage opened. No raw source data, weights, qualification or default promotion.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2838,
+      "sha256": "a9af91928765c8e3073bfd6ff344317f8c69c44a0b04f9c90aa90d6dfd37d440"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5103,
+      "sha256": "aac6baab2bc437a9b36fc69ef5a689e395272dfa63316efadc0edd5319aa17c8"
+    },
+    {
+      "path": "route1024.py",
+      "bytes": 13661,
+      "sha256": "c35c1e4f46169bc5228637e46f03635604a9afdb4b5c6f2cad9e1947927e572e"
+    },
+    {
+      "path": "fixtures.py",
+      "bytes": 1810,
+      "sha256": "517af76d5e01c4e6a7acc0876f02e54fab402d35dd59040a1323b81fc1b5c2b1"
+    },
+    {
+      "path": "test_route.py",
+      "bytes": 3320,
+      "sha256": "cdc6ecf9a1d407353d0ef3bb8d5f0a6bddb5b4792a3a2a08057136744efd2afd"
+    },
+    {
+      "path": "evaluate_generated.py",
+      "bytes": 2645,
+      "sha256": "a5089924f05a1c86c127cd28de9f9e780d7ad80e729c944babd718c7f8b039e9"
+    },
+    {
+      "path": "generated.json",
+      "bytes": 958,
+      "sha256": "8e1879202716956c6d6b28c0a3b8ff8a76d9ead9bc44a77529f0fdb83b3e814b"
+    },
+    {
+      "path": "replicate.json",
+      "bytes": 958,
+      "sha256": "e6283d0af2742da46634cdbf39725343883207d76f65bd30976e9ab3e2ed5dc6"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "tft-public-footage/native-direct/native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "tft-public-footage/native-direct/lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "tft-public-footage/native-direct/native_direct_predictor.py": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+    "tft-public-footage/native-direct/test_native720_stage_track.py": "1351aa4d303c36be0d595094f077486000098f69de394170689f2f1bc100c3d3",
+    "tft-public-footage/native-highres/predictor_v2.py": "68a946bbb84fc3d2e6194d8f77fd1fcc49268a4c9a8afc369ec80ffd4106c997",
+    "tft-public-footage/native-highres/predictor.py": "bbfce09aa2d3e7a0a9345ec68fbf5ab98b22ac5b131df227682bc4371e8e4737",
+    "tft-progress/hud-layout-compatibility/diagnostic_gate.py": "649a2b5d9c4226c2fae89ee55af9df8472397a1b956d2c208eb2293a4a177e68",
+    "tft-vnext-train/sequence-ocr/font-licenses/fonts-dejavu-core.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+  },
+  "fixture_font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+}

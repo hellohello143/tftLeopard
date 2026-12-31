@@ -1,0 +1,15 @@
+{
+  "scope": "Aggregate source suitability disposition and public publisher link only; no actual images, private source file paths, coordinates, model outputs or raw identifiers.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "8c6f5a7a29803151104a38eb1d5ba508e767c32ed4f351e1bf3624010c363535",
+      "bytes": 3196
+    },
+    {
+      "path": "aggregate.json",
+      "sha256": "c1503b8d7215be0e144a41e269973d848ae587ee46ee7586bc57ef281a1ee7f4",
+      "bytes": 1121
+    }
+  ]
+}

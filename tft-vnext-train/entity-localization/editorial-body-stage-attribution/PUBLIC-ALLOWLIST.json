@@ -1,0 +1,35 @@
+{
+  "scope": "Old-development editorial stage attribution aggregate, original tracing/test code and immutable hash pins only. No real source assets, raw coordinate rows or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3f1f652b050c3be0049b8daa1ed5d884935f683843958feb4299c2382f32aa2c",
+      "bytes": 3800
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "8285f3af4886a415dd406cd286530fcfe44e460212801414729dfe735e1fa681",
+      "bytes": 2201
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "ec1c8c3fa3754b8942d2df6d86a06a6ac7aaebb1301f0ef724a52ed8e4d184ba",
+      "bytes": 656
+    },
+    {
+      "path": "audit.py",
+      "sha256": "bb7d8a7c0b62e66eb8babf2b30aca091317aed14619410ee2efd37855d18a982",
+      "bytes": 5134
+    },
+    {
+      "path": "test_audit.py",
+      "sha256": "cbbf7131abc2e3fbb3c91e30552d2ebe2c933f3d4b50dc4041549842b28f57d3",
+      "bytes": 636
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "d5dc9882423dd559797c82f993f470085d744ba6193257748d42b04c65fa57ca",
+      "bytes": 8154
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Original code/protocol/tests and aggregate-only generated canonical pose/raster diagnostic; negative result. No source imagery, weights, features, private rows, actual gameplay claim or promotion.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5968,
+      "sha256": "20abfb9ca5d81c01318abc81f18632bda42170838a2109b759fc6b1ef51f1426"
+    },
+    {
+      "path": "PLAN.json",
+      "bytes": 3024,
+      "sha256": "d28bfa12c5ac34a9438bef0073b422e56fa74c11e813df1f3f48e19037866517"
+    },
+    {
+      "path": "experiment.py",
+      "bytes": 13568,
+      "sha256": "7b39aa393e12949844828e60cc433f1e89e1c2fed0dd36623d5105aee3f31887"
+    },
+    {
+      "path": "test_experiment.py",
+      "bytes": 1286,
+      "sha256": "98a532aa80ec91535ae8341b2ef81ece118324b98adb99009671da380075b005"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 6716,
+      "sha256": "b0f4e8611fd0039ccc459ce579cb4b572ca43c5bcd6788595bbae533ca416f6c"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-set19-identity/board_3d_reference_eval.py": "fa41f72985a64353cf77d0e46db85ac053024a498ddf7bb24092e6c09d48f5be"
+  }
+}

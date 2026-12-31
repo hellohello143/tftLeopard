@@ -1,0 +1,35 @@
+{
+  "scope": "16 purely generated transformed source plates, eight exact displaced pairs; source stage geometry and original-pixel local OCR only, no real input labels/held-out/qualification or level/gold support.",
+  "counts": {
+    "positive": {
+      "cases": 8,
+      "candidate_attempts": 20,
+      "correct": 8,
+      "other_fields_explicitly_withheld": 16
+    },
+    "hidden": {
+      "cases": 2,
+      "candidate_attempts": 0,
+      "hidden_withheld": 2,
+      "other_fields_explicitly_withheld": 4
+    },
+    "fake_world": {
+      "cases": 2,
+      "candidate_attempts": 0,
+      "hidden_withheld": 2,
+      "other_fields_explicitly_withheld": 4
+    },
+    "malformed": {
+      "cases": 4,
+      "candidate_attempts": 12,
+      "hidden_withheld": 4,
+      "other_fields_explicitly_withheld": 8
+    }
+  },
+  "displaced_case_pairs_exact": 8,
+  "decoded_stage_only_route_warm_ms": {
+    "n": 96,
+    "p50": 15.412,
+    "p95_nearest_rank": 22.203
+  }
+}

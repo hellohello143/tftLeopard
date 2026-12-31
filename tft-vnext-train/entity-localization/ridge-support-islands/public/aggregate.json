@@ -1,0 +1,261 @@
+{
+  "scope": "One predeclared score-support-island selection vs old frozen peak/suppression; ten previous disclosed dev sources only. Same cap, old score/ROI/threshold/box geometry, no actual body identity or completeness. Partial reference matching separate IoU and center, unknown unmatched. Five warm calls per arm/corpus/cap, decode+geometry only.",
+  "corpora": {
+    "arena-skin-review": {
+      "partial_refs": 58,
+      "frames": 5,
+      "arms": {
+        "old": {
+          "raw": {
+            "proposals": 844,
+            "iou_matches": 27,
+            "center_matches": 34,
+            "overlap_pairs_iou_gt50": 311,
+            "iou_missed": 31,
+            "iou_unmatched_unknown": 817,
+            "center_missed": 24,
+            "center_unmatched_unknown": 810
+          },
+          "uncapped": {
+            "proposals": 529,
+            "iou_matches": 23,
+            "center_matches": 31,
+            "overlap_pairs_iou_gt50": 16,
+            "iou_missed": 35,
+            "iou_unmatched_unknown": 506,
+            "center_missed": 27,
+            "center_unmatched_unknown": 498
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 10,
+            "center_matches": 12,
+            "overlap_pairs_iou_gt50": 0,
+            "p50_ms": 10.462,
+            "p95_ms": 12.033,
+            "warmed_calls": 5,
+            "iou_missed": 48,
+            "iou_unmatched_unknown": 30,
+            "center_missed": 46,
+            "center_unmatched_unknown": 28
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 13,
+            "center_matches": 17,
+            "overlap_pairs_iou_gt50": 0,
+            "p50_ms": 10.363,
+            "p95_ms": 12.053,
+            "warmed_calls": 5,
+            "iou_missed": 45,
+            "iou_unmatched_unknown": 67,
+            "center_missed": 41,
+            "center_unmatched_unknown": 63
+          },
+          "cap40": {
+            "proposals": 193,
+            "iou_matches": 18,
+            "center_matches": 24,
+            "overlap_pairs_iou_gt50": 4,
+            "p50_ms": 10.374,
+            "p95_ms": 12.095,
+            "warmed_calls": 5,
+            "iou_missed": 40,
+            "iou_unmatched_unknown": 175,
+            "center_missed": 34,
+            "center_unmatched_unknown": 169
+          }
+        },
+        "island": {
+          "raw": {
+            "proposals": 517,
+            "iou_matches": 30,
+            "center_matches": 36,
+            "overlap_pairs_iou_gt50": 107,
+            "iou_missed": 28,
+            "iou_unmatched_unknown": 487,
+            "center_missed": 22,
+            "center_unmatched_unknown": 481
+          },
+          "uncapped": {
+            "proposals": 407,
+            "iou_matches": 27,
+            "center_matches": 32,
+            "overlap_pairs_iou_gt50": 3,
+            "iou_missed": 31,
+            "iou_unmatched_unknown": 380,
+            "center_missed": 26,
+            "center_unmatched_unknown": 375
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 10,
+            "center_matches": 12,
+            "overlap_pairs_iou_gt50": 0,
+            "p50_ms": 11.12,
+            "p95_ms": 12.315,
+            "warmed_calls": 5,
+            "iou_missed": 48,
+            "iou_unmatched_unknown": 30,
+            "center_missed": 46,
+            "center_unmatched_unknown": 28
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 14,
+            "center_matches": 18,
+            "overlap_pairs_iou_gt50": 0,
+            "p50_ms": 11.326,
+            "p95_ms": 12.605,
+            "warmed_calls": 5,
+            "iou_missed": 44,
+            "iou_unmatched_unknown": 66,
+            "center_missed": 40,
+            "center_unmatched_unknown": 62
+          },
+          "cap40": {
+            "proposals": 196,
+            "iou_matches": 18,
+            "center_matches": 23,
+            "overlap_pairs_iou_gt50": 2,
+            "p50_ms": 10.916,
+            "p95_ms": 12.735,
+            "warmed_calls": 5,
+            "iou_missed": 40,
+            "iou_unmatched_unknown": 178,
+            "center_missed": 35,
+            "center_unmatched_unknown": 173
+          }
+        }
+      }
+    },
+    "fresh-board-review": {
+      "partial_refs": 50,
+      "frames": 5,
+      "arms": {
+        "old": {
+          "raw": {
+            "proposals": 362,
+            "iou_matches": 36,
+            "center_matches": 41,
+            "overlap_pairs_iou_gt50": 57,
+            "iou_missed": 14,
+            "iou_unmatched_unknown": 326,
+            "center_missed": 9,
+            "center_unmatched_unknown": 321
+          },
+          "uncapped": {
+            "proposals": 275,
+            "iou_matches": 34,
+            "center_matches": 39,
+            "overlap_pairs_iou_gt50": 9,
+            "iou_missed": 16,
+            "iou_unmatched_unknown": 241,
+            "center_missed": 11,
+            "center_unmatched_unknown": 236
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 25,
+            "center_matches": 27,
+            "overlap_pairs_iou_gt50": 0,
+            "p50_ms": 9.964,
+            "p95_ms": 11.522,
+            "warmed_calls": 5,
+            "iou_missed": 25,
+            "iou_unmatched_unknown": 15,
+            "center_missed": 23,
+            "center_unmatched_unknown": 13
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "overlap_pairs_iou_gt50": 2,
+            "p50_ms": 9.934,
+            "p95_ms": 11.333,
+            "warmed_calls": 5,
+            "iou_missed": 17,
+            "iou_unmatched_unknown": 47,
+            "center_missed": 14,
+            "center_unmatched_unknown": 44
+          },
+          "cap40": {
+            "proposals": 160,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "overlap_pairs_iou_gt50": 3,
+            "p50_ms": 9.944,
+            "p95_ms": 13.334,
+            "warmed_calls": 5,
+            "iou_missed": 17,
+            "iou_unmatched_unknown": 127,
+            "center_missed": 14,
+            "center_unmatched_unknown": 124
+          }
+        },
+        "island": {
+          "raw": {
+            "proposals": 385,
+            "iou_matches": 37,
+            "center_matches": 42,
+            "overlap_pairs_iou_gt50": 75,
+            "iou_missed": 13,
+            "iou_unmatched_unknown": 348,
+            "center_missed": 8,
+            "center_unmatched_unknown": 343
+          },
+          "uncapped": {
+            "proposals": 316,
+            "iou_matches": 35,
+            "center_matches": 41,
+            "overlap_pairs_iou_gt50": 4,
+            "iou_missed": 15,
+            "iou_unmatched_unknown": 281,
+            "center_missed": 9,
+            "center_unmatched_unknown": 275
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 25,
+            "center_matches": 27,
+            "overlap_pairs_iou_gt50": 0,
+            "p50_ms": 9.719,
+            "p95_ms": 10.819,
+            "warmed_calls": 5,
+            "iou_missed": 25,
+            "iou_unmatched_unknown": 15,
+            "center_missed": 23,
+            "center_unmatched_unknown": 13
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "overlap_pairs_iou_gt50": 1,
+            "p50_ms": 10.742,
+            "p95_ms": 11.998,
+            "warmed_calls": 5,
+            "iou_missed": 17,
+            "iou_unmatched_unknown": 47,
+            "center_missed": 14,
+            "center_unmatched_unknown": 44
+          },
+          "cap40": {
+            "proposals": 166,
+            "iou_matches": 34,
+            "center_matches": 37,
+            "overlap_pairs_iou_gt50": 3,
+            "p50_ms": 10.689,
+            "p95_ms": 13.132,
+            "warmed_calls": 5,
+            "iou_missed": 16,
+            "iou_unmatched_unknown": 132,
+            "center_missed": 13,
+            "center_unmatched_unknown": 129
+          }
+        }
+      }
+    }
+  }
+}
