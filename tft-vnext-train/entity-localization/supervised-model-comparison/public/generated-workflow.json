@@ -1,0 +1,12 @@
+{
+  "scope": "All actual training, calibration and locked stages used six original generated tiny fixtures only. Same sealed splits, one optimizer update per arm, one fixed seed. No measured gameplay accuracy or model selection.",
+  "generated_frames": 6,
+  "arm_count": 3,
+  "locked_completed": 3,
+  "updates_per_arm": 1,
+  "receipt_pinned": true,
+  "calibration_barrier_verified": true,
+  "all_architecture_receipts_pinned": true,
+  "no_model_selection": true,
+  "actual_gameplay_sources": 0
+}

@@ -1,0 +1,1012 @@
+{
+  "schema_version": 1,
+  "ontology_sha256": "2268d9ede9ec0ca69d80668f8427e5cdf200de9367d9321f3ecfca8c30cd2200",
+  "fields": [
+    {
+      "field_id": "phase.round_raw",
+      "pack": "core_ui",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review original HUD crops at the exact native layout; include visible known labels and hidden/ambiguous cases separately.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one POV interval, round transition or overlay"
+    },
+    {
+      "field_id": "phase.phase_kind",
+      "pack": "core_ui",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review original HUD crops at the exact native layout; include visible known labels and hidden/ambiguous cases separately.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one POV interval, round transition or overlay"
+    },
+    {
+      "field_id": "lobby.level",
+      "pack": "core_ui",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review original HUD crops at the exact native layout; include visible known labels and hidden/ambiguous cases separately.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player slot or team in a completed match snapshot"
+    },
+    {
+      "field_id": "lobby.tactician_hp",
+      "pack": "core_ui",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review original HUD crops at the exact native layout; include visible known labels and hidden/ambiguous cases separately.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player slot or team in a completed match snapshot"
+    },
+    {
+      "field_id": "economy.gold",
+      "pack": "economy",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review own counter or tooltip with exact native ROI; preserve zero and explicitly unavailable panels; do not substitute terminal gold.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player HUD or tooltip snapshot"
+    },
+    {
+      "field_id": "economy.xp_current",
+      "pack": "economy",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review own counter or tooltip with exact native ROI; preserve zero and explicitly unavailable panels; do not substitute terminal gold.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player HUD or tooltip snapshot"
+    },
+    {
+      "field_id": "economy.xp_required",
+      "pack": "economy",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review own counter or tooltip with exact native ROI; preserve zero and explicitly unavailable panels; do not substitute terminal gold.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player HUD or tooltip snapshot"
+    },
+    {
+      "field_id": "economy.reroll_price",
+      "pack": "economy",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review own counter or tooltip with exact native ROI; preserve zero and explicitly unavailable panels; do not substitute terminal gold.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player HUD or tooltip snapshot"
+    },
+    {
+      "field_id": "economy.board_capacity",
+      "pack": "economy",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout"
+      ],
+      "collect": "Review own counter or tooltip with exact native ROI; preserve zero and explicitly unavailable panels; do not substitute terminal gold.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player HUD or tooltip snapshot"
+    },
+    {
+      "field_id": "board.geometry_id",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "board.orientation",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "board.camera_transform_id",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "board.row",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "board.column",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "board.occupancy",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "board.visibility",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one player's board or bench slot visibility at tick"
+    },
+    {
+      "field_id": "unit.hex_row",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.hex_col",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "board_geometry_reviewed",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review camera transform/owner orientation and visible legal slot grid; annotate per-cell occupancy and canonical row/column; no hidden-slot empties.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.archetype_id",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Independently review visible body and identity/star evidence at native coordinates; exclude ambiguous identity instead of using predicted label.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.star_level",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Independently review visible body and identity/star evidence at native coordinates; exclude ambiguous identity instead of using predicted label.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.screen_bbox",
+      "pack": "board",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Independently review visible body and identity/star evidence at native coordinates; exclude ambiguous identity instead of using predicted label.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.bench_slot",
+      "pack": "bench",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed",
+        "board_geometry_reviewed"
+      ],
+      "collect": "Review visible native bench cells and unit-to-cell association; record explicit negative only when legal cell fully visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.zone",
+      "pack": "bench",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed",
+        "board_geometry_reviewed"
+      ],
+      "collect": "Review visible native bench cells and unit-to-cell association; record explicit negative only when legal cell fully visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "unit.track_id",
+      "pack": "bench",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review source-local instance correspondences before and after transitions; preserve appearance/occlusion gaps and duplicate copies.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one persistent unit track or combat-only object"
+    },
+    {
+      "field_id": "shop.slot_index",
+      "pack": "shop",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review all visible offer slots with cost, identity and lock state; explicit no-offer only where the slot is visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.slot_occupied",
+      "pack": "shop",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review all visible offer slots with cost, identity and lock state; explicit no-offer only where the slot is visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.offer_entity_id",
+      "pack": "shop",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review all visible offer slots with cost, identity and lock state; explicit no-offer only where the slot is visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.displayed_cost",
+      "pack": "shop",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review all visible offer slots with cost, identity and lock state; explicit no-offer only where the slot is visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.lock_active",
+      "pack": "shop",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review all visible offer slots with cost, identity and lock state; explicit no-offer only where the slot is visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.shop_visible",
+      "pack": "shop",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "slot_coverage_reviewed"
+      ],
+      "collect": "Review all visible offer slots with cost, identity and lock state; explicit no-offer only where the slot is visible.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.revision_id",
+      "pack": "shop",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed"
+      ],
+      "collect": "Review consecutive shop revisions bracketing a visible refresh; do not infer purchases or refresh from repeated stills.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "shop.refresh_kind",
+      "pack": "shop",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed"
+      ],
+      "collect": "Review consecutive shop revisions bracketing a visible refresh; do not infer purchases or refresh from repeated stills.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one shop revision / offer at one slot of a participant"
+    },
+    {
+      "field_id": "item_view.catalog_id",
+      "pack": "items",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible item icon/tooltip, holder and slot; preserve unknown item or holder where hidden; no inferred inventory.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "item_view.holder_unit_id",
+      "pack": "items",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible item icon/tooltip, holder and slot; preserve unknown item or holder where hidden; no inferred inventory.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "item_view.zone",
+      "pack": "items",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible item icon/tooltip, holder and slot; preserve unknown item or holder where hidden; no inferred inventory.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "item_view.slot_index",
+      "pack": "items",
+      "source_kinds": [
+        "still",
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible item icon/tooltip, holder and slot; preserve unknown item or holder where hidden; no inferred inventory.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "item_view.instance_id",
+      "pack": "items",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed",
+        "contiguous_context_reviewed",
+        "before_after_reviewed"
+      ],
+      "collect": "Review item instance transitions with before/after evidence; distinguish combine, transfer, temporary form and unidentified events.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "item_view.lifecycle_event",
+      "pack": "items",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed",
+        "contiguous_context_reviewed",
+        "before_after_reviewed"
+      ],
+      "collect": "Review item instance transitions with before/after evidence; distinguish combine, transfer, temporary form and unidentified events.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "item_view.component_input_ids",
+      "pack": "items",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "identity_and_geometry_reviewed",
+        "contiguous_context_reviewed",
+        "before_after_reviewed"
+      ],
+      "collect": "Review item instance transitions with before/after evidence; distinguish combine, transfer, temporary form and unidentified events.",
+      "ontology_method": "hud",
+      "ontology_role": "input",
+      "ontology_grain": "one item instance or offer snapshot; detailed ledger lives in item workstream"
+    },
+    {
+      "field_id": "combat.battle_id",
+      "pack": "combat",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "event_interval_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible combat segment and actor/target evidence; bound earliest/latest time, keep observation gaps and unknown actors.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one visible battle segment or atomic visual event"
+    },
+    {
+      "field_id": "combat.kind",
+      "pack": "combat",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "event_interval_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible combat segment and actor/target evidence; bound earliest/latest time, keep observation gaps and unknown actors.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one visible battle segment or atomic visual event"
+    },
+    {
+      "field_id": "combat.event_interval",
+      "pack": "combat",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "event_interval_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible combat segment and actor/target evidence; bound earliest/latest time, keep observation gaps and unknown actors.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one visible battle segment or atomic visual event"
+    },
+    {
+      "field_id": "combat.actor_unit_id",
+      "pack": "combat",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "event_interval_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible combat segment and actor/target evidence; bound earliest/latest time, keep observation gaps and unknown actors.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one visible battle segment or atomic visual event"
+    },
+    {
+      "field_id": "combat.target_unit_id",
+      "pack": "combat",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "event_interval_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible combat segment and actor/target evidence; bound earliest/latest time, keep observation gaps and unknown actors.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one visible battle segment or atomic visual event"
+    },
+    {
+      "field_id": "combat.open_observation_gap",
+      "pack": "combat",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "event_interval_reviewed",
+        "identity_and_geometry_reviewed"
+      ],
+      "collect": "Review visible combat segment and actor/target evidence; bound earliest/latest time, keep observation gaps and unknown actors.",
+      "ontology_method": "annotation",
+      "ontology_role": "input",
+      "ontology_grain": "one visible battle segment or atomic visual event"
+    },
+    {
+      "field_id": "action.verb",
+      "pack": "actions",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed",
+        "event_interval_reviewed"
+      ],
+      "collect": "Review pre/post transition and action interval; leave actor or cause unknown if unobserved; do not infer unseen clicks.",
+      "ontology_method": "annotation",
+      "ontology_role": "target",
+      "ontology_grain": "one candidate action transition in completed game"
+    },
+    {
+      "field_id": "action.earliest_latest_ms",
+      "pack": "actions",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed",
+        "event_interval_reviewed"
+      ],
+      "collect": "Review pre/post transition and action interval; leave actor or cause unknown if unobserved; do not infer unseen clicks.",
+      "ontology_method": "annotation",
+      "ontology_role": "target",
+      "ontology_grain": "one candidate action transition in completed game"
+    },
+    {
+      "field_id": "action.pre_observation_ids",
+      "pack": "actions",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed",
+        "event_interval_reviewed"
+      ],
+      "collect": "Review pre/post transition and action interval; leave actor or cause unknown if unobserved; do not infer unseen clicks.",
+      "ontology_method": "annotation",
+      "ontology_role": "target",
+      "ontology_grain": "one candidate action transition in completed game"
+    },
+    {
+      "field_id": "action.post_observation_ids",
+      "pack": "actions",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed",
+        "event_interval_reviewed"
+      ],
+      "collect": "Review pre/post transition and action interval; leave actor or cause unknown if unobserved; do not infer unseen clicks.",
+      "ontology_method": "annotation",
+      "ontology_role": "target",
+      "ontology_grain": "one candidate action transition in completed game"
+    },
+    {
+      "field_id": "action.intervening_gap",
+      "pack": "actions",
+      "source_kinds": [
+        "video"
+      ],
+      "required_conditions": [
+        "own_pov_confirmed",
+        "surface_visible",
+        "exact_native_layout",
+        "contiguous_context_reviewed",
+        "before_after_reviewed",
+        "event_interval_reviewed"
+      ],
+      "collect": "Review pre/post transition and action interval; leave actor or cause unknown if unobserved; do not infer unseen clicks.",
+      "ontology_method": "annotation",
+      "ontology_role": "target",
+      "ontology_grain": "one candidate action transition in completed game"
+    },
+    {
+      "field_id": "summary.placement",
+      "pack": "terminal",
+      "source_kinds": [
+        "terminal_api"
+      ],
+      "required_conditions": [
+        "exact_terminal_receipt_reviewed",
+        "completed_game_link_reviewed"
+      ],
+      "collect": "Review authorized completed-game terminal receipt and exact field availability; final roster/economy only, no earlier board/shop/event reconstruction.",
+      "ontology_method": "api",
+      "ontology_role": "target",
+      "ontology_grain": "one post-match authorized record, terminal only"
+    },
+    {
+      "field_id": "summary.level",
+      "pack": "terminal",
+      "source_kinds": [
+        "terminal_api"
+      ],
+      "required_conditions": [
+        "exact_terminal_receipt_reviewed",
+        "completed_game_link_reviewed"
+      ],
+      "collect": "Review authorized completed-game terminal receipt and exact field availability; final roster/economy only, no earlier board/shop/event reconstruction.",
+      "ontology_method": "api",
+      "ontology_role": "target",
+      "ontology_grain": "one post-match authorized record, terminal only"
+    },
+    {
+      "field_id": "summary.gold_left",
+      "pack": "terminal",
+      "source_kinds": [
+        "terminal_api"
+      ],
+      "required_conditions": [
+        "exact_terminal_receipt_reviewed",
+        "completed_game_link_reviewed"
+      ],
+      "collect": "Review authorized completed-game terminal receipt and exact field availability; final roster/economy only, no earlier board/shop/event reconstruction.",
+      "ontology_method": "api",
+      "ontology_role": "target",
+      "ontology_grain": "one post-match authorized record, terminal only"
+    },
+    {
+      "field_id": "summary.unit_archetype_ids",
+      "pack": "terminal",
+      "source_kinds": [
+        "terminal_api"
+      ],
+      "required_conditions": [
+        "exact_terminal_receipt_reviewed",
+        "completed_game_link_reviewed"
+      ],
+      "collect": "Review authorized completed-game terminal receipt and exact field availability; final roster/economy only, no earlier board/shop/event reconstruction.",
+      "ontology_method": "api",
+      "ontology_role": "target",
+      "ontology_grain": "one post-match authorized record, terminal only"
+    },
+    {
+      "field_id": "summary.unit_item_ids",
+      "pack": "terminal",
+      "source_kinds": [
+        "terminal_api"
+      ],
+      "required_conditions": [
+        "exact_terminal_receipt_reviewed",
+        "completed_game_link_reviewed"
+      ],
+      "collect": "Review authorized completed-game terminal receipt and exact field availability; final roster/economy only, no earlier board/shop/event reconstruction.",
+      "ontology_method": "api",
+      "ontology_role": "target",
+      "ontology_grain": "one post-match authorized record, terminal only"
+    },
+    {
+      "field_id": "summary.last_round_raw",
+      "pack": "terminal",
+      "source_kinds": [
+        "terminal_api"
+      ],
+      "required_conditions": [
+        "exact_terminal_receipt_reviewed",
+        "completed_game_link_reviewed"
+      ],
+      "collect": "Review authorized completed-game terminal receipt and exact field availability; final roster/economy only, no earlier board/shop/event reconstruction.",
+      "ontology_method": "api",
+      "ontology_role": "target",
+      "ontology_grain": "one post-match authorized record, terminal only"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "first-party terminal/static metadata alignment feasibility planner, generated tests and aggregate metadata only; no entity or terminal rows",
+  "existing_dependency_pins": [
+    {
+      "path": "../agent-preflight/preflight.py",
+      "sha256": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191",
+      "bytes": 7835
+    },
+    {
+      "path": "../query_v2.py",
+      "sha256": "9dd8da6c0f1e5134cc3ce7a645b3faf2974405e610c2f6ab53d6acbe24926720",
+      "bytes": 16486
+    },
+    {
+      "path": "../test_query_v2.py",
+      "sha256": "1fbdb5ceee0db4232c7ef61a07cd49b382030cfc2cc2b025e00c38982e51930b",
+      "bytes": 8105
+    }
+  ],
+  "files": [
+    {
+      "path": "align.py",
+      "sha256": "5915b60b0ce0a5a9cd80e3bb2265383e43024058ff9320691001c1c81f6fed10",
+      "bytes": 10846
+    },
+    {
+      "path": "test_align.py",
+      "sha256": "8323ec3903083a2ee194fd22e4169a6986c2ee2cebddbda4315e703484aba761",
+      "bytes": 6070
+    },
+    {
+      "path": "README.md",
+      "sha256": "0cfb4f849d9171d6fce1c2975ac5e50b88520bbc72e2ddfcd94ecaf213cb99c3",
+      "bytes": 5722
+    },
+    {
+      "path": "LOCAL-CHECK.json",
+      "sha256": "4e8c43ea3f424392f1faf692dbb1e17522c0e58ac5470f3d6e6f0918a740a8ae",
+      "bytes": 2303
+    }
+  ]
+}

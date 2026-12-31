@@ -1,0 +1,35 @@
+{
+  "scope": "Private comparison software, generated fixture invocation/tests and aggregate generated workflow status only. No source images, models, calibration scores, private receipts or logs.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3fad745dbdd1ca33a33c48c83eb0362a1c7186f9af134b404c8d1facc230f269",
+      "bytes": 5956
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "0fa6aa726dc18100a2f9dce348995f663734fec76b18af932e65c747ec988a0f",
+      "bytes": 1104
+    },
+    {
+      "path": "compare.py",
+      "sha256": "5c7b7532a23fa21cbf054e7246a456b890075cc5a468d087f76df0c652ec461e",
+      "bytes": 14361
+    },
+    {
+      "path": "smoke.py",
+      "sha256": "e2d14ff937842923b02fc98b1ae1814854c367beff8cb6f2213e03e4f072fb1d",
+      "bytes": 1646
+    },
+    {
+      "path": "test_compare.py",
+      "sha256": "ca1668a413deccdbf8de74d1600bd1555f1aac58dce60aea5c9acbd79d76cbfe",
+      "bytes": 3000
+    },
+    {
+      "path": "public/generated-workflow.json",
+      "sha256": "94bcb424e9e17d48d558d1acde7b66723f4b45cd3b1f67736ab82dd22dea283c",
+      "bytes": 496
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Generated-only geometric loss safety protocol, test code and aggregate simple tensor gradients. No source data, models, pseudo labels or training results.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "ee934780f046e3ac4e47ecc2e4391eb9541581db37c29b91caa5395267f36962",
+      "bytes": 4569
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "4f657a808d519d07ba316a766f5cb5cf177a9a6f2540159a430540000ed4f8ba",
+      "bytes": 1999
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "c646d5ab1ee17268dba8c2a6d710e7ca17770ae7ac0d0ae79890a6969c6fe166",
+      "bytes": 588
+    },
+    {
+      "path": "masked_targets.py",
+      "sha256": "f6b97ddcac6f1a09f69be273d43d7c22fc8b9c4c08ffbf30397bb8436d8aa893",
+      "bytes": 2957
+    },
+    {
+      "path": "gradients.py",
+      "sha256": "828651d215cb0e25cc7e67b5aac6b1f513585cc280f9626bf6050d86e22e9f56",
+      "bytes": 2954
+    },
+    {
+      "path": "test_mask.py",
+      "sha256": "8d3f15393c6156d21ff09b30cc7309e9c38b5194cacdf97f1c19ffbf28e76364",
+      "bytes": 2549
+    },
+    {
+      "path": "public/gradient-audit.json",
+      "sha256": "505b804925b9bf2d19988062d99c9e8f7bbf481e76820a887f43bd59a82cf578",
+      "bytes": 6991
+    }
+  ]
+}

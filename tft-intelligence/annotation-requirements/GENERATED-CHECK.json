@@ -1,0 +1,19 @@
+{
+  "dataset_class": "synthetic",
+  "curated_fields": 56,
+  "packs": 9,
+  "selected_fields": 57,
+  "synthetic_receipts": 6,
+  "readiness_counts": {
+    "no_source_metadata_declared": 50,
+    "compatible_source_declared_labels_missing": 1,
+    "no_compatible_authorized_source_metadata": 1,
+    "compatible_positive_review_metadata_attested": 2,
+    "review_metadata_unavailable_only": 1,
+    "positive_review_metadata_conditions_missing": 1,
+    "intentionally_unobservable": 1
+  },
+  "actual_evidence_validated": false,
+  "source_rows_read": 0,
+  "rights_verified": false
+}

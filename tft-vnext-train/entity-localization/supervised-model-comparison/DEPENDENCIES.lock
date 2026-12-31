@@ -1,0 +1,10 @@
+0cb1817f490b16d65efbaeb6503cf0411f37c07e5e37b70194b95a0e6b910c07  ../supervised-body-anchor-ablation/detector.py
+4c6b68234f6f94adcfad0cbcb2a591a1dfd660f19d6d6f7b230935842d660d61  ../supervised-body-anchor-ablation/anchor_profile.py
+c80b28f7da07a9a01349c6af88d0ce2d61a3ed5aa76e07f73671f1cc5c6bf2e1  ../supervised-body-anchor-ablation/smoke.py
+c34d2ce16c3e18c95da3230988d853ab811cc3767d436c6ed850c681b1a26805  ../supervised-center-head/detector.py
+094b7ccdea8b93edcf74d8a9ed9bf30e92d0999337d333d3a882ba57f7ed8a79  ../supervised-center-head/center_head.py
+f87e7b8d6aeee022b50668e102f8dd0e7dbc9bb31aabd7e99c5950c5d164ec42  ../supervised-body-detector-v2/detector.py
+488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e  ../supervised-body-detector-v2/prepare.py
+396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c  ../supervised-body-detector-v2/metrics.py
+57f36f83bf393b0328242df7ee78908bafd32999d7d0d22018311971c2a34425  ../supervised-body-detector-v2/requirements-core.txt
+7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f  ../body-training-contract-v2/contract.py

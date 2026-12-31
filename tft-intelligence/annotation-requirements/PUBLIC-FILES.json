@@ -1,0 +1,37 @@
+{
+  "scope": "first-party acquisition requirement recipes and metadata-only planner, generated tests and docs; no private observations or media",
+  "existing_dependency_pins": [
+    {
+      "path": "../workstreams/ontology/fields.json",
+      "sha256": "2268d9ede9ec0ca69d80668f8427e5cdf200de9367d9321f3ecfca8c30cd2200",
+      "bytes": 105771
+    }
+  ],
+  "files": [
+    {
+      "path": "planner.py",
+      "sha256": "e50c0d19410ee68d1cddfbf38b997392bad211f8773ad6c30ae44785bb562533",
+      "bytes": 9082
+    },
+    {
+      "path": "packs.json",
+      "sha256": "4baba62dc851c710d7c73f2e5718727ba2a5b4caa0ceed27352f00d44f422b31",
+      "bytes": 34480
+    },
+    {
+      "path": "test_planner.py",
+      "sha256": "cc4fa29b7380be304f733c8ac6a79d7b05261c174922dbed7bc7f58441b17b71",
+      "bytes": 5148
+    },
+    {
+      "path": "README.md",
+      "sha256": "39f04da23cf66f73592f53145c9192a43ebd31368feb0c8fe97111e11bb10509",
+      "bytes": 5371
+    },
+    {
+      "path": "GENERATED-CHECK.json",
+      "sha256": "c4985da89ef8db11a3ffc2cca9e6f0e8fe606fb8fcb831d2000f56450470f769",
+      "bytes": 575
+    }
+  ]
+}

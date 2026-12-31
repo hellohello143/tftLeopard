@@ -1,0 +1,73 @@
+{
+  "scope": "five illustrative metadata-only planning requests, not observed gameplay version membership",
+  "requests": [
+    {
+      "case": "old_terminal",
+      "corpus": "ranked2020",
+      "requested_static_version": "9.24.1",
+      "source_metadata_available": true,
+      "static_snapshot_metadata_available": false,
+      "reasons": [
+        "exact_snapshot_recorded_unavailable",
+        "exact_namespace_adapter_not_curated",
+        "source_game_version_unavailable",
+        "independent_build_and_namespace_bridge_required"
+      ],
+      "status": "blocked"
+    },
+    {
+      "case": "fates_terminal",
+      "corpus": "set4_2021",
+      "requested_static_version": "10.24.1",
+      "source_metadata_available": true,
+      "static_snapshot_metadata_available": false,
+      "reasons": [
+        "exact_snapshot_recorded_unavailable",
+        "exact_namespace_adapter_not_curated",
+        "independent_build_and_namespace_bridge_required"
+      ],
+      "status": "blocked"
+    },
+    {
+      "case": "set65_terminal",
+      "corpus": "set65_2022",
+      "requested_static_version": "12.23.1",
+      "source_metadata_available": true,
+      "static_snapshot_metadata_available": false,
+      "reasons": [
+        "exact_snapshot_recorded_unavailable",
+        "exact_namespace_adapter_not_curated",
+        "source_game_version_unavailable",
+        "independent_build_and_namespace_bridge_required"
+      ],
+      "status": "blocked"
+    },
+    {
+      "case": "filename_build_exact_static_unavailable",
+      "corpus": "ranked2022",
+      "requested_static_version": "12.23.1",
+      "source_metadata_available": true,
+      "static_snapshot_metadata_available": false,
+      "reasons": [
+        "exact_snapshot_recorded_unavailable",
+        "independent_build_and_namespace_bridge_required"
+      ],
+      "status": "blocked"
+    },
+    {
+      "case": "later_snapshot_not_a_bridge",
+      "corpus": "ranked2022",
+      "requested_static_version": "13.1.1",
+      "source_metadata_available": true,
+      "static_snapshot_metadata_available": true,
+      "reasons": [
+        "independent_build_and_namespace_bridge_required"
+      ],
+      "status": "blocked"
+    }
+  ],
+  "terminal_rows_read": 0,
+  "entity_rows_read": 0,
+  "entity_matches_verified": 0,
+  "joins_executed": 0
+}

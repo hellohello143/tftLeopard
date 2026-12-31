@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated tests only. No private video, frames, contact/anonymous links or review artifacts.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9789,
+      "sha256": "e2e48a93259f2fbd332c78d8b3f9f63d8c2b90cddddc038ee4336607d8a4a802"
+    },
+    {
+      "path": "contact_transition.py",
+      "bytes": 9666,
+      "sha256": "bbde2d73d027e865752328ded64c7311c72754cac8bc72608169c22b10026e02"
+    },
+    {
+      "path": "test_contact_transition.py",
+      "bytes": 10834,
+      "sha256": "d12c8fcd05b74167c11c3de1ff58ff473cd2d9b973ab7399feaa2e628eb0db98"
+    }
+  ]
+}

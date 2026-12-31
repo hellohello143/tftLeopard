@@ -1,0 +1,275 @@
+{
+  "scope": "Fictional geometry and zero-valued leaf tensor logits; intentional missing-label comparison; exact existing center-head loss_for; no optimizer, model training, real imagery or accuracy.",
+  "torch": "2.6.0+cpu",
+  "native_hw": [
+    33,
+    41
+  ],
+  "padded_feature_hw": [
+    6,
+    6
+  ],
+  "cases": {
+    "complete_correct": {
+      "cells": {
+        "visible_positive": {
+          "center_gradient": -0.14914339780807495,
+          "offset_gradient": [
+            -0.01953125,
+            0.03125
+          ],
+          "log_size_gradient": [
+            -0.07961343228816986,
+            -0.10136628150939941
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": true
+        },
+        "omitted_body": {
+          "center_gradient": -0.14914339780807495,
+          "offset_gradient": [
+            -0.015625,
+            -0.015625
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": true
+        },
+        "ignored_background": {
+          "center_gradient": 0.14914339780807495,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "verified_background": {
+          "center_gradient": 0.14914339780807495,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "unreviewed_background": {
+          "center_gradient": 0.14914339780807495,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "padding_only": {
+          "center_gradient": 0.0,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": false,
+          "reviewed_positive": false
+        }
+      },
+      "valid_center_cells": 30,
+      "positive_cells": 2,
+      "all_invalid_center_gradients_zero": true,
+      "all_nonpositive_offset_gradients_zero": true,
+      "all_nonpositive_size_gradients_zero": true
+    },
+    "unsafe_omission_treated_complete": {
+      "cells": {
+        "visible_positive": {
+          "center_gradient": -0.2982867956161499,
+          "offset_gradient": [
+            -0.0390625,
+            0.0625
+          ],
+          "log_size_gradient": [
+            -0.15922686457633972,
+            -0.20273256301879883
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": true
+        },
+        "omitted_body": {
+          "center_gradient": 0.2982867956161499,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "ignored_background": {
+          "center_gradient": 0.2982867956161499,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "verified_background": {
+          "center_gradient": 0.2982867956161499,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "unreviewed_background": {
+          "center_gradient": 0.2982867956161499,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "padding_only": {
+          "center_gradient": 0.0,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": false,
+          "reviewed_positive": false
+        }
+      },
+      "valid_center_cells": 30,
+      "positive_cells": 1,
+      "all_invalid_center_gradients_zero": true,
+      "all_nonpositive_offset_gradients_zero": true,
+      "all_nonpositive_size_gradients_zero": true
+    },
+    "explicit_partial_review_mask": {
+      "cells": {
+        "visible_positive": {
+          "center_gradient": -0.2982867956161499,
+          "offset_gradient": [
+            -0.0390625,
+            0.0625
+          ],
+          "log_size_gradient": [
+            -0.15922686457633972,
+            -0.20273256301879883
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": true
+        },
+        "omitted_body": {
+          "center_gradient": 0.0,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": false,
+          "reviewed_positive": false
+        },
+        "ignored_background": {
+          "center_gradient": 0.0,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": false,
+          "reviewed_positive": false
+        },
+        "verified_background": {
+          "center_gradient": 0.2982867956161499,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": true,
+          "reviewed_positive": false
+        },
+        "unreviewed_background": {
+          "center_gradient": 0.0,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": false,
+          "reviewed_positive": false
+        },
+        "padding_only": {
+          "center_gradient": 0.0,
+          "offset_gradient": [
+            0.0,
+            0.0
+          ],
+          "log_size_gradient": [
+            0.0,
+            0.0
+          ],
+          "center_loss_valid": false,
+          "reviewed_positive": false
+        }
+      },
+      "valid_center_cells": 8,
+      "positive_cells": 1,
+      "all_invalid_center_gradients_zero": true,
+      "all_nonpositive_offset_gradients_zero": true,
+      "all_nonpositive_size_gradients_zero": true
+    }
+  }
+}
