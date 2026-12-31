@@ -1,0 +1,603 @@
+{
+  "base_checker": "tft-intelligence/tool-discovery/discover.py",
+  "base_registry": "tft-intelligence/tool-discovery/registry.json",
+  "baseline_commit": "5bd233458099223bd52ac965b2c4e7a47781c9eb",
+  "pins": {
+    "tft-intelligence/AGENT_GUIDE.md": {
+      "bytes": 4227,
+      "git_blob_sha1": "70484ee011b84ea0e98b8f5eeccb4cd836afb0de",
+      "provenance": "published_baseline",
+      "sha256": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1"
+    },
+    "tft-intelligence/agent_catalog.py": {
+      "bytes": 4524,
+      "git_blob_sha1": "7b10048d329fe89b4b1b5647c4e528eb661985d0",
+      "provenance": "published_baseline",
+      "sha256": "132640d01c122abc9d059d462b451aa807ff97a3e2c1a8c30187c251c4ad9d9b"
+    },
+    "tft-intelligence/release-preflight-v2/README.md": {
+      "bytes": 4566,
+      "git_blob_sha1": "877ae43c3a4be00653e7965e544171eb9799f40f",
+      "provenance": "pending_dependency",
+      "sha256": "a387088752d6062cd1eb2525b2b1bae2a0119c2b9d8c1cde43a5a502fa442c6a"
+    },
+    "tft-intelligence/release-preflight-v2/verify_packages_v2.py": {
+      "bytes": 11452,
+      "git_blob_sha1": "79585595e410ce62823542d38b9fee8afda6ee93",
+      "provenance": "pending_dependency",
+      "sha256": "72249c9ab79604e2dbbad5dbe196108f5608c63e1ef17e957c28f18f1a28b064"
+    },
+    "tft-intelligence/release-preflight/README.md": {
+      "bytes": 5763,
+      "git_blob_sha1": "e2381b9a59a2f135a61c9862c401b6040ec1528c",
+      "provenance": "published_baseline",
+      "sha256": "1958e6544fa489ae6b401ddcc8026c77e444ed1ac0417a1276d3d81ec93005bc"
+    },
+    "tft-intelligence/release-preflight/verify_packages.py": {
+      "bytes": 13674,
+      "git_blob_sha1": "ecdac6e0ee2ac2f003189d892d836214affe1483",
+      "provenance": "published_baseline",
+      "sha256": "fe762f3f827d8e1c19b83c06d7e441b8331835ed6036b4568be94dda12200d25"
+    },
+    "tft-intelligence/tool-discovery/discover.py": {
+      "bytes": 7504,
+      "git_blob_sha1": "d453a7ddb0a4e2d3295fe23516193ae879583532",
+      "provenance": "published_baseline",
+      "sha256": "366e197050e74a87f08883454206be03b02e81144fc7023ba77a2b7cd67685b3"
+    },
+    "tft-intelligence/tool-discovery/registry.json": {
+      "bytes": 16926,
+      "git_blob_sha1": "431d2588896dbe01ea84968b5715fd9e581e6aa4",
+      "provenance": "published_baseline",
+      "sha256": "4249800c7ccdef4ad45c2422fb014938cd83c8c6de588a088bd1aae22cbc5dfd"
+    },
+    "tft-intelligence/workstreams/schema/agent-tools.json": {
+      "bytes": 1249,
+      "git_blob_sha1": "dcf79bfe05511f67046958ff513b03c28155afa1",
+      "provenance": "published_baseline",
+      "sha256": "bce892228b3aab719e51084e64a5291ae3656ae0d0da5075b71ece197aec89e7"
+    },
+    "tft-intelligence/workstreams/schema/field-availability/README.md": {
+      "bytes": 5203,
+      "git_blob_sha1": "54231f3410ead898064ca7a3948c86e9e6fbd7b4",
+      "provenance": "published_baseline",
+      "sha256": "8142a9a90940de0f4e42763d9a49b07fb7e6732f8b950cc6dd81e4da23b2501e"
+    },
+    "tft-intelligence/workstreams/schema/field-availability/availability.py": {
+      "bytes": 9894,
+      "git_blob_sha1": "58fc81df5db4ba074c3a92ace80f1fbea540a569",
+      "provenance": "published_baseline",
+      "sha256": "0ba7a887f77464eb39bd84e9721a9405f7e66096de426742ab750c984fb9c4d7"
+    },
+    "tft-intelligence/workstreams/schema/tftdb.py": {
+      "bytes": 11281,
+      "git_blob_sha1": "bc45a9f83e6554761d27fa598f9513fd854f9492",
+      "provenance": "published_baseline",
+      "sha256": "1967dfd6e0e1b4063289a15c1548864a0b1cc421a0849ce6d61a5c1868d41770"
+    },
+    "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/README.md": {
+      "bytes": 4862,
+      "git_blob_sha1": "5ac2a097e2679b4022d421ba9f1eb84d98d73109",
+      "provenance": "published_baseline",
+      "sha256": "7b609512947e07b92f3c65c2f1d07e9398fa467380d636518a4e32e7680d6567"
+    },
+    "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/frame_reader.py": {
+      "bytes": 3882,
+      "git_blob_sha1": "1d2de17dc9b8f82217108fd8fe2b4b147d0007ff",
+      "provenance": "published_baseline",
+      "sha256": "6d772ba0c08aca2577d0ccedaf3aebd4fa2944b136acb3fd287e65df3557088c"
+    },
+    "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/README.md": {
+      "bytes": 3356,
+      "git_blob_sha1": "4da339f2a291de25eceb281f750ff350f6950f2a",
+      "provenance": "published_baseline",
+      "sha256": "41a8684b7ee5e74574139437bdb7e99c864874df949ec17f388d00fadc12d17b"
+    },
+    "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/recovery_reader.py": {
+      "bytes": 2130,
+      "git_blob_sha1": "c51096653ef59bd074599efa860d0b92d0227156",
+      "provenance": "published_baseline",
+      "sha256": "009141445bb0e103026cbbe6ddea4cc3501b034127604c360d16e84b0e8aafb3"
+    },
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/README.md": {
+      "bytes": 5457,
+      "git_blob_sha1": "631f5797c486d99a333e1a4daccad528596fafb5",
+      "provenance": "published_baseline",
+      "sha256": "75fb2b5764dd3fbe3d68da72c7adbc2e5f71d2cbd28c585e290079c9b79ff0d0"
+    },
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py": {
+      "bytes": 6163,
+      "git_blob_sha1": "19ec4ed65a0b1ca63d73bfad4080fae9413c7005",
+      "provenance": "published_baseline",
+      "sha256": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8"
+    },
+    "tft-vision-next/text-stockpile/STOCKPILE-QUERY-V2-REPORT.md": {
+      "bytes": 6109,
+      "git_blob_sha1": "c392e536ac116dce76cbcd2e5b45b773783536a8",
+      "provenance": "published_baseline",
+      "sha256": "f9143998d60cc98df97e42da4bc46a02f67d40bcfcfca0c29312a06ca32aec87"
+    },
+    "tft-vision-next/text-stockpile/agent-preflight/README.md": {
+      "bytes": 4798,
+      "git_blob_sha1": "7533bf3dd3c5bc5662b048808e624b5959a8799f",
+      "provenance": "published_baseline",
+      "sha256": "3db806750dea1cbfdd55361703865915b71b0c061219fa52e1348ce28ba82f1f"
+    },
+    "tft-vision-next/text-stockpile/agent-preflight/preflight.py": {
+      "bytes": 7835,
+      "git_blob_sha1": "e0933606284fd0c833cb095ead0ec807f7a72919",
+      "provenance": "published_baseline",
+      "sha256": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191"
+    },
+    "tft-vision-next/text-stockpile/query_v2.py": {
+      "bytes": 16486,
+      "git_blob_sha1": "34cf1e193d23fdd37f82c1cb381f78511aaa4d9d",
+      "provenance": "published_baseline",
+      "sha256": "9dd8da6c0f1e5134cc3ce7a645b3faf2974405e610c2f6ab53d6acbe24926720"
+    },
+    "tft-vnext-train/entity-localization/body-anchor-profile-audit/README.md": {
+      "bytes": 3738,
+      "git_blob_sha1": "cbe60ee3290bb7d6dcbc2692369adc25019b31eb",
+      "provenance": "published_baseline",
+      "sha256": "f131df63cbbd43cd1f613dd7a2a25ecf3167d5e93608eb0449751a7973dba10b"
+    },
+    "tft-vnext-train/entity-localization/body-anchor-profile-audit/audit.py": {
+      "bytes": 5657,
+      "git_blob_sha1": "156c3a7e93317ccf413d1ea4e66825a97d00152a",
+      "provenance": "published_baseline",
+      "sha256": "1d602049f47bcf748db63dc89c2287ed6ac8dc5c32ff3f43e8aa11a307a624d8"
+    },
+    "tft-vnext-train/entity-localization/body-anchor-profile-audit/profiles.py": {
+      "bytes": 1000,
+      "git_blob_sha1": "211efe58ff9be0828bbfff81061e35c2c3c91e62",
+      "provenance": "published_baseline",
+      "sha256": "dd06d3725552f89fb5ccbf15862d2a0aecedfd833899082879fd3454a8acb497"
+    },
+    "tft-vnext-train/entity-localization/body-center-stride-audit/README.md": {
+      "bytes": 4029,
+      "git_blob_sha1": "e13c5ff5e65da53d3f2fab0546969876461d8587",
+      "provenance": "published_baseline",
+      "sha256": "81a904f822df0ec464f2a8e181e02c37c77ea3710e17fe16c86d986a2941dfe1"
+    },
+    "tft-vnext-train/entity-localization/body-center-stride-audit/audit.py": {
+      "bytes": 5212,
+      "git_blob_sha1": "77671f24a9ff2c3c8fa268d5c65ab48dee7fef59",
+      "provenance": "published_baseline",
+      "sha256": "9be098ec3b8d5927cdc5c9eba1c205d12106332598a89b7910107bd46b908816"
+    },
+    "tft-vnext-train/entity-localization/body-center-stride-audit/targets.py": {
+      "bytes": 1874,
+      "git_blob_sha1": "4e5d2ad320446f77ceed897c049eeb312e590f3f",
+      "provenance": "published_baseline",
+      "sha256": "1966f9bb8a65f1edd50700fb7f580c9302c30052b861cf5c702db12de72aad2f"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/README.md": {
+      "bytes": 6138,
+      "git_blob_sha1": "993eded65a8cfc04cd130b4a4c2f896e19a32e54",
+      "provenance": "published_baseline",
+      "sha256": "b98b2c999a1b825aa0171a0f756260c0fa2a67a280ec71308654698698cbeb17"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/editor.css": {
+      "bytes": 3455,
+      "git_blob_sha1": "1b95adb10634bdce49bbaacad273891dadd39ad3",
+      "provenance": "published_baseline",
+      "sha256": "d211a0888f9981c7e885a1064215d6f5f337e4af3b97102a0ef436159f7eb24a"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/editor.js": {
+      "bytes": 10544,
+      "git_blob_sha1": "fc68bda7384e7b1129a04ae7c0f0752cd9491c10",
+      "provenance": "published_baseline",
+      "sha256": "3e21b8a65b41dba2dc4b3e8e0e6594e512da38d0c1dcc43402119a5c79868188"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/geometry.js": {
+      "bytes": 9572,
+      "git_blob_sha1": "2de3fd370bd6cae29c299d1557c048c70c6feb2a",
+      "provenance": "published_baseline",
+      "sha256": "83c7dbb16a084329ba82d79d2fdc7596b128ae6d6008f38ad3ac8d9e6ee304eb"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/index.html": {
+      "bytes": 5150,
+      "git_blob_sha1": "7e012cd7a0edac24bb0aa87a57796ff1da041018",
+      "provenance": "published_baseline",
+      "sha256": "10cdcef6c8668778849e2e8e0b77b5cec8b375dd717597abaa5d7cad56b8b246"
+    },
+    "tft-vnext-train/entity-localization/body-review-triage/README.md": {
+      "bytes": 5784,
+      "git_blob_sha1": "0f0433a2c85f11ed174014e5fb51df4202094d7d",
+      "provenance": "published_baseline",
+      "sha256": "570e3690a80d013677fd1af246fb018e6bc956ee38846d65c109121a563f3946"
+    },
+    "tft-vnext-train/entity-localization/body-review-triage/triage.py": {
+      "bytes": 8187,
+      "git_blob_sha1": "ed37484c368f8586b92af7fe6e0b6fda87c08512",
+      "provenance": "published_baseline",
+      "sha256": "8bc4e7ba07c60cc337979f34e82f1e135f425a26ef9613d22b4808750fcd6773"
+    },
+    "tft-vnext-train/entity-localization/radial-anchor-audit/README.md": {
+      "bytes": 3168,
+      "git_blob_sha1": "3fa761f10b21482436b1036044499b405e3825e3",
+      "provenance": "published_baseline",
+      "sha256": "f6303c6f2808a6d9b0ea8193f57207a2df9e65dd8e23df605adbb77ee2b811bb"
+    },
+    "tft-vnext-train/entity-localization/radial-anchor-audit/audit.py": {
+      "bytes": 4360,
+      "git_blob_sha1": "e33be3dab78a387141be01af280f1b72afab2049",
+      "provenance": "published_baseline",
+      "sha256": "64cf40cd6f32bcfcd2694dc389ab5e87fec7e31361dbada312c3c3ae89417b5f"
+    },
+    "tft-vnext-train/entity-localization/radial-anchor-audit/radial.py": {
+      "bytes": 3366,
+      "git_blob_sha1": "63b28809b0ce5ad06c339471b5d21456b6a469f4",
+      "provenance": "published_baseline",
+      "sha256": "7673a321c0162f02b25678d374eadabf634f9497b415104224976f055c4506dd"
+    },
+    "tft-vnext-train/entity-localization/spatial-rank-audit/README.md": {
+      "bytes": 2087,
+      "git_blob_sha1": "1a325fae88614fb3f549026775d43160f0f02f73",
+      "provenance": "published_baseline",
+      "sha256": "da9f9b183996a8cb93a8102f79aff29c07f9acee74c2e7a8ac0f89b5e469ca4e"
+    },
+    "tft-vnext-train/entity-localization/spatial-rank-audit/audit.py": {
+      "bytes": 3119,
+      "git_blob_sha1": "6cdc18f58d85b84c565c9adbc27c408add79da98",
+      "provenance": "published_baseline",
+      "sha256": "0b919136843c0d059c1881db4b2016222e719b44a0219857e7cc8e5daeeccb72"
+    },
+    "tft-vnext-train/entity-localization/spatial-rank-audit/routing.py": {
+      "bytes": 840,
+      "git_blob_sha1": "580aaa72e08257366ee0ec6cbf0016dafe3f7e6a",
+      "provenance": "published_baseline",
+      "sha256": "401db081a1114002c78324f0071e0eb0b91457c9fd5b82e33618f6693ae9b202"
+    },
+    "tft-vnext-train/paired-component-audit/README.md": {
+      "bytes": 9167,
+      "git_blob_sha1": "b4de297e289acb51576a8cdf09cf7d4e4c3659e5",
+      "provenance": "published_baseline",
+      "sha256": "c8c92013580d2c419e6e85ca23c785ac75f6d4f322add4f60e10fedf04e32332"
+    },
+    "tft-vnext-train/paired-component-audit/paired_eval.py": {
+      "bytes": 12572,
+      "git_blob_sha1": "bb1d07f3d2c773200d12c37860a27078bf341f85",
+      "provenance": "published_baseline",
+      "sha256": "bb1eab89045626173979e44fe12a7390718ccb1df822da4cbfc16ab44d5b01d5"
+    },
+    "tft-vnext-train/temporal-body-intake/README.md": {
+      "bytes": 6998,
+      "git_blob_sha1": "be866c58ebeda2a0af98240d80d132a3b0f9846e",
+      "provenance": "published_baseline",
+      "sha256": "734ccf24a43f0d5af023e7a472278a6f1daed88fb6e0a1955f3b8423d7c19468"
+    },
+    "tft-vnext-train/temporal-body-intake/body_intake_bridge.py": {
+      "bytes": 11250,
+      "git_blob_sha1": "e933d90d470b03349da1a2ed54380d6beb18e6eb",
+      "provenance": "published_baseline",
+      "sha256": "639a3f7f610be9bb2059c2d09e85c0ec3ba60bf3cd87e30a5ba87fa782d85395"
+    },
+    "tft-vnext-train/temporal-frame-shards/README.md": {
+      "bytes": 5962,
+      "git_blob_sha1": "7b0faaaf8f9638fdc5904eb848cb2c046476e831",
+      "provenance": "published_baseline",
+      "sha256": "7d5da4c0eb73bfa87527c0a0b4990b836721c2c85e2c563c2bcb38e4eedc029a"
+    },
+    "tft-vnext-train/temporal-frame-shards/frame_shards.py": {
+      "bytes": 11284,
+      "git_blob_sha1": "9b31cda199f5fe096427ab914583493cd9e839ff",
+      "provenance": "published_baseline",
+      "sha256": "76f935806c5300929c50c4dd487e36600d6cdb851fed1de5028943e80953edc1"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge/README.md": {
+      "bytes": 6206,
+      "git_blob_sha1": "ef2fe6f7c2adc688caf4c8582d1fe2117c846127",
+      "provenance": "published_baseline",
+      "sha256": "24f5e4aa71881f1f8b9d6fb50e4b30b8090963fe68469915a3da3602b7232c8c"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge/native_frame_bridge.py": {
+      "bytes": 11713,
+      "git_blob_sha1": "49b0fe285a0ef4131892fec78a84840e6075af34",
+      "provenance": "published_baseline",
+      "sha256": "3a30c1bd9b80ed06b43f23b8d43828d8796a2e68ebd48fd0320768fe8ce595a8"
+    },
+    "tft-vnext-train/temporal-review-brackets/README.md": {
+      "bytes": 6115,
+      "git_blob_sha1": "662aa12aa42519f73f3fc2c3d56bca2079415523",
+      "provenance": "published_baseline",
+      "sha256": "dc9b8d78f3ad9c51fc5a16b68187e062fc682a0367fffda5d256bad40fbf72b3"
+    },
+    "tft-vnext-train/temporal-review-brackets/review_brackets.py": {
+      "bytes": 9302,
+      "git_blob_sha1": "7a7c50e888840333f4f1e64d2669480e91388c64",
+      "provenance": "published_baseline",
+      "sha256": "ccf64c9627d19bd1029dee9cab389051d772be672235a1962dc7f55d23c52ea9"
+    },
+    "tft-vnext-train/temporal-track-audit/README.md": {
+      "bytes": 7897,
+      "git_blob_sha1": "877452ebde4429142fd8fa2dbc411fc0f32e5b30",
+      "provenance": "published_baseline",
+      "sha256": "49abb9a79d6c3df32e166739737a9d10dccbd8c2f2d0bf6b8a6439bd5af0b21d"
+    },
+    "tft-vnext-train/temporal-track-audit/track_audit.py": {
+      "bytes": 10585,
+      "git_blob_sha1": "7adafeb1b07e473cdc7ab6efe003118a367e65f6",
+      "provenance": "published_baseline",
+      "sha256": "b7839672bbab802238877c1d3e1c1d0956655f6c14c7d3c8452463013b2e91e7"
+    },
+    "tft-vnext-train/terminal-roster-audit/README.md": {
+      "bytes": 7551,
+      "git_blob_sha1": "1425f6a73241c7c53a415b68070b4eb1eaf79c62",
+      "provenance": "published_baseline",
+      "sha256": "d720cdcc830bcafdde901b8ab94025a04921961152e10012c243a1f0e559c33b"
+    },
+    "tft-vnext-train/terminal-roster-audit/roster_audit.py": {
+      "bytes": 10691,
+      "git_blob_sha1": "10d15c5dae813fbea4dd09c11a59db24014756df",
+      "provenance": "published_baseline",
+      "sha256": "1b55173a7fb660e93c18ae4e3b96de372696482026de4a2ef648bdb2e5b48b23"
+    }
+  },
+  "schema_version": 2,
+  "tools": [
+    {
+      "access": "read_local",
+      "depends_on": [
+        "atlas-verify"
+      ],
+      "evidence": "generated_software_tests",
+      "id": "atlas-field-availability",
+      "limitations": "Exact release-declared digest, run/config, patch/version/class/split aggregate only. Recorded dispositions and absent assertions are distinct; no canonical values or authorization. Tests use generated example.",
+      "permission": "authorized_local_database",
+      "read_only_argv_template": [
+        "python",
+        "tft-intelligence/workstreams/schema/field-availability/availability.py",
+        "{authorized_atlas_sqlite}"
+      ],
+      "required_inputs": [
+        "authorized_atlas_sqlite",
+        "exact_typed_scope_request_stdin"
+      ],
+      "source_files": [
+        "tft-intelligence/workstreams/schema/field-availability/availability.py",
+        "tft-intelligence/workstreams/schema/field-availability/README.md"
+      ],
+      "status": "supported",
+      "task": "validate_evidence"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "source_pin_and_generated_tests",
+      "id": "release-preflight",
+      "limitations": "Source-only byte/hash/blob validation, no execution or upload; full success requires complete trusted tree and resolved dependencies. No rights/content approval.",
+      "permission": "trusted_source_checkout",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "trusted_checkout",
+        "explicit_package_manifests",
+        "independently_trusted_complete_git_tree_for_full_verification"
+      ],
+      "source_files": [
+        "tft-intelligence/release-preflight/verify_packages.py",
+        "tft-intelligence/release-preflight/README.md"
+      ],
+      "status": "supported",
+      "task": "verify_source_release"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [
+        "release-preflight"
+      ],
+      "evidence": "source_pin_and_generated_tests",
+      "id": "release-preflight-v2",
+      "limitations": "Pending companion source not found at pinned baseline. Adds workspace dependencies, unchecked external fonts/private ledgers, strict reviewed-lock pins; never runs or publishes.",
+      "permission": "trusted_source_checkout",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "trusted_checkout",
+        "explicit_package_manifests",
+        "independently_trusted_complete_git_tree_for_full_verification",
+        "explicit_reviewed_protocol_lock_hashes_if_present"
+      ],
+      "source_files": [
+        "tft-intelligence/release-preflight-v2/verify_packages_v2.py",
+        "tft-intelligence/release-preflight-v2/README.md"
+      ],
+      "status": "pending_dependency",
+      "task": "verify_source_release"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "generated_software_tests",
+      "id": "paired-hud-audit",
+      "limitations": "Paired scalar retrospective diagnostic with transitive dependence groups. Not qualification, an accuracy certificate, model or temporal metric.",
+      "permission": "independently_reviewed_local_cohort",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "precommitted_cohort_plan_and_hash",
+        "independent_gold",
+        "exact_frozen_baseline_trace_and_hash",
+        "exact_frozen_candidate_trace_and_hash"
+      ],
+      "source_files": [
+        "tft-vnext-train/paired-component-audit/paired_eval.py",
+        "tft-vnext-train/paired-component-audit/README.md"
+      ],
+      "status": "diagnostic_only",
+      "task": "evaluate_hud"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [
+        "native-frame-review"
+      ],
+      "evidence": "generated_software_tests",
+      "id": "temporal-track-audit",
+      "limitations": "Sparse source-local association audit, not global identities, validated timeline or game-wide tracking qualification.",
+      "permission": "exact_active_analysis_grant",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "completed_game_native_export_and_hash",
+        "active_matching_grant",
+        "local_registry",
+        "frozen_tracker_trace",
+        "independent_blind_correspondence_review"
+      ],
+      "source_files": [
+        "tft-vnext-train/temporal-track-audit/track_audit.py",
+        "tft-vnext-train/temporal-track-audit/README.md"
+      ],
+      "status": "diagnostic_only",
+      "task": "evaluate_association"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "generated_software_tests",
+      "id": "terminal-roster-audit",
+      "limitations": "Completed post-match cross-view consistency audit, not recognition or identity/timing inference; no external API call.",
+      "permission": "authorized_local_media_and_terminal_receipt",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "sealed_local_match_payload_and_receipt",
+        "linked_results_image",
+        "independent_reviewed_cards",
+        "capture_link",
+        "capture_evidence"
+      ],
+      "source_files": [
+        "tft-vnext-train/terminal-roster-audit/roster_audit.py",
+        "tft-vnext-train/terminal-roster-audit/README.md"
+      ],
+      "status": "diagnostic_only",
+      "task": "validate_evidence"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [
+        "body-intake"
+      ],
+      "evidence": "generated_software_tests",
+      "id": "body-review-triage",
+      "limitations": "Private steward review scheduling only; hints are unverified, independent reviewers remain blind. No training, negative truth, labels, rights or split change.",
+      "permission": "authorized_local_media",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "authorized_body_intake",
+        "private_source_root",
+        "optional_source_bound_hint_sidecar",
+        "independent_grouped_partitions",
+        "private_review_plan_destination"
+      ],
+      "source_files": [
+        "tft-vnext-train/entity-localization/body-review-triage/triage.py",
+        "tft-vnext-train/entity-localization/body-review-triage/README.md"
+      ],
+      "status": "draft_workflow",
+      "task": "prepare_annotation"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "generated_diagnostic_experiment",
+      "id": "level-lexical-oracle",
+      "limitations": "Generated multilingual level-label oracle isolates lexical visibility; not actual HUD admission/accuracy or speed qualification. No promotion to default.",
+      "permission": "local_generated_engineering",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "pinned_tiny_and_medium_ocr_prerequisites",
+        "pinned_cjk_typefaces",
+        "generated_artificial_canvases"
+      ],
+      "source_files": [
+        "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py",
+        "tft-public-footage/native-direct/level-lexical-oracle-audit/README.md"
+      ],
+      "status": "diagnostic_only",
+      "task": "evaluate_hud"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "retained_diagnostic_stills",
+      "id": "body-anchor-profile-audit",
+      "limitations": "Static overlap feasibility on ten retained partial frames and generated RPN timing. Not detection performance; default unchanged.",
+      "permission": "independently_reviewed_local_cohort",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "pinned_frozen_v2_detector_geometry",
+        "authorized_private_partial_body_references",
+        "predeclared_anchor_profiles"
+      ],
+      "source_files": [
+        "tft-vnext-train/entity-localization/body-anchor-profile-audit/audit.py",
+        "tft-vnext-train/entity-localization/body-anchor-profile-audit/README.md",
+        "tft-vnext-train/entity-localization/body-anchor-profile-audit/profiles.py"
+      ],
+      "status": "diagnostic_only",
+      "task": "evaluate_body_geometry"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "retained_diagnostic_stills",
+      "id": "spatial-rank-audit",
+      "limitations": "Negative reranking experiment, worse at frozen budgets on both retained cohorts; archive only, not recommended.",
+      "permission": "independently_reviewed_local_cohort",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "pinned_ridge_pool",
+        "authorized_private_partial_body_references",
+        "predeclared_reranking_budget"
+      ],
+      "source_files": [
+        "tft-vnext-train/entity-localization/spatial-rank-audit/routing.py",
+        "tft-vnext-train/entity-localization/spatial-rank-audit/README.md",
+        "tft-vnext-train/entity-localization/spatial-rank-audit/audit.py"
+      ],
+      "status": "rejected_experiment",
+      "task": "evaluate_body_geometry"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "retained_diagnostic_stills",
+      "id": "radial-anchor-audit",
+      "limitations": "Retained partial-box radial proposal audit. Non-budget-equivalent union is not a fair improvement claim, not detector qualification.",
+      "permission": "independently_reviewed_local_cohort",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "pinned_ridge_pool",
+        "authorized_private_partial_body_references",
+        "predeclared_radial_proposal_parameters"
+      ],
+      "source_files": [
+        "tft-vnext-train/entity-localization/radial-anchor-audit/radial.py",
+        "tft-vnext-train/entity-localization/radial-anchor-audit/README.md",
+        "tft-vnext-train/entity-localization/radial-anchor-audit/audit.py"
+      ],
+      "status": "diagnostic_only",
+      "task": "evaluate_body_geometry"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "retained_diagnostic_stills",
+      "id": "body-center-stride-audit",
+      "limitations": "Static center/stride target feasibility on retained partial references. No learned causality, performance proof or promotion.",
+      "permission": "independently_reviewed_local_cohort",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "pinned_frozen_v2_detector",
+        "authorized_private_partial_body_references",
+        "predeclared_target_geometry"
+      ],
+      "source_files": [
+        "tft-vnext-train/entity-localization/body-center-stride-audit/targets.py",
+        "tft-vnext-train/entity-localization/body-center-stride-audit/README.md",
+        "tft-vnext-train/entity-localization/body-center-stride-audit/audit.py"
+      ],
+      "status": "diagnostic_only",
+      "task": "evaluate_body_geometry"
+    }
+  ]
+}

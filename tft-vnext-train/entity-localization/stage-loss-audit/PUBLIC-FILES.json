@@ -1,0 +1,25 @@
+{
+  "scope": "Original source, documentation, generated fixture adapter and tests only. No private rasters, proposals, identities or review artifacts.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10113,
+      "sha256": "05cef1d2ac722427d3faf6b55692f30b404d06c4e8d454aaeeb5cb693551869c"
+    },
+    {
+      "path": "stage_audit.py",
+      "bytes": 12302,
+      "sha256": "b9abb626d9cec7790272711783612eaa8fda6c768c879a7c64a34591a6e0bd6a"
+    },
+    {
+      "path": "fixture_adapter.py",
+      "bytes": 2457,
+      "sha256": "aa42b8590c533d0c8ab94bf63e5595e4598ec52dcd8e79516ed48c3104702d70"
+    },
+    {
+      "path": "test_stage_audit.py",
+      "bytes": 10093,
+      "sha256": "b57b06b9095d407d4041ddb26e76807657b4c671b1b8129abc86ea87da628dc7"
+    }
+  ]
+}

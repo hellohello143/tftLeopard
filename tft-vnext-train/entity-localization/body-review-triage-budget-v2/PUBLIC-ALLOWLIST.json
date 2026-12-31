@@ -1,0 +1,45 @@
+{
+  "scope": "Original local scheduler, generated fixture code, fictional examples and aggregate synthetic allocation only. No private sources, labels, model predictions or license data.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5f5b291fdd78bd3ab7bcbd766287dd1c318335ea91bd95cde0d7072c933f57f3",
+      "bytes": 5021
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "32efc636eb1ab3abffaad754aa05d46a11550a90b216530b68f640cd1939a61d",
+      "bytes": 310
+    },
+    {
+      "path": "budget_triage.py",
+      "sha256": "fadd52f9875ef6841e3f61f81c6cedfc77e652a0ff596798ff2152ebafc7a4a7",
+      "bytes": 7824
+    },
+    {
+      "path": "fixtures.py",
+      "sha256": "a114bd5d8bf74d5ecd692ae035225d9433ff52aecde2782a81b093dbe8df60ab",
+      "bytes": 1908
+    },
+    {
+      "path": "bench.py",
+      "sha256": "ea733318f9020e0a427a6a0a896717b80de47dfa28b0b291d02472da838d15c9",
+      "bytes": 960
+    },
+    {
+      "path": "test_budget.py",
+      "sha256": "ac9c0e84ff9520c90971fd902decb700554d78d0f09feef021173c8bf9f60f88",
+      "bytes": 3110
+    },
+    {
+      "path": "hint-example.json",
+      "sha256": "6bbf31b6ff7cffd203a01b2c3f49aa2ef0f9071a2c0ce011632e0d882fdbdd74",
+      "bytes": 865
+    },
+    {
+      "path": "public/generated-queue-comparison.json",
+      "sha256": "1538f7dc17aa58243e4c87ce10a101d0ef70680ccccd0232a2ca6b9854b22f59",
+      "bytes": 8487
+    }
+  ]
+}

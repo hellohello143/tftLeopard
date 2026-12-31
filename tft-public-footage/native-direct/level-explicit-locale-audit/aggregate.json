@@ -1,0 +1,196 @@
+{
+  "scope": "Generated-label substitutions on two previously designated live development backgrounds, seven old hidden regression scenes with artificially bound JA metadata. 63 correlated cases, no heldout/new source, training or promotion. Two balanced warmed full-frame calls per case per arm, input already decoded; all other fields exact, default unchanged.",
+  "counts": {
+    "old_hidden": {
+      "cases": 7,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_known_ja": 7,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_fields_exact": 14
+    },
+    "en": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "en_wrong_ja": {
+      "cases": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "route_known_ja": 6,
+      "old_abstain": 5,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "old_correct": 1
+    },
+    "tw": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "tw_wrong_ja": {
+      "cases": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "route_known_ja": 6,
+      "old_abstain": 5,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "old_correct": 1
+    },
+    "jp": {
+      "cases": 6,
+      "v5_lexical_reads": 12,
+      "digit_attempts": 0,
+      "candidate_rows": 4,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "jp_missing": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_original": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "original_record_exact": 6
+    },
+    "generated_negative": {
+      "cases": 20,
+      "v5_lexical_reads": 39,
+      "digit_attempts": 0,
+      "candidate_rows": 13,
+      "route_known_ja": 20,
+      "old_hidden_withheld": 20,
+      "new_hidden_withheld": 20,
+      "other_fields_exact": 40
+    }
+  },
+  "warm_full_frame_ms": {
+    "old_hidden/routed": {
+      "n": 14,
+      "p50": 30.174,
+      "p95_nearest_rank": 58.546
+    },
+    "known_ja/routed": {
+      "n": 90,
+      "p50": 84.853,
+      "p95_nearest_rank": 111.384
+    },
+    "old_hidden/original": {
+      "n": 14,
+      "p50": 29.251,
+      "p95_nearest_rank": 52.439
+    },
+    "known_ja/original": {
+      "n": 90,
+      "p50": 59.543,
+      "p95_nearest_rank": 81.284
+    },
+    "en/original": {
+      "n": 12,
+      "p50": 65.301,
+      "p95_nearest_rank": 99.278
+    },
+    "original/original": {
+      "n": 36,
+      "p50": 65.301,
+      "p95_nearest_rank": 80.212
+    },
+    "en/routed": {
+      "n": 12,
+      "p50": 62.471,
+      "p95_nearest_rank": 69.779
+    },
+    "original/routed": {
+      "n": 36,
+      "p50": 64.931,
+      "p95_nearest_rank": 77.521
+    },
+    "en_wrong_ja/routed": {
+      "n": 12,
+      "p50": 86.415,
+      "p95_nearest_rank": 96.2
+    },
+    "en_wrong_ja/original": {
+      "n": 12,
+      "p50": 62.216,
+      "p95_nearest_rank": 69.6
+    },
+    "tw/original": {
+      "n": 12,
+      "p50": 66.263,
+      "p95_nearest_rank": 71.313
+    },
+    "tw/routed": {
+      "n": 12,
+      "p50": 66.206,
+      "p95_nearest_rank": 71.696
+    },
+    "tw_wrong_ja/routed": {
+      "n": 12,
+      "p50": 90.859,
+      "p95_nearest_rank": 115.806
+    },
+    "tw_wrong_ja/original": {
+      "n": 12,
+      "p50": 65.441,
+      "p95_nearest_rank": 80.87
+    },
+    "jp/original": {
+      "n": 12,
+      "p50": 63.993,
+      "p95_nearest_rank": 79.367
+    },
+    "jp/routed": {
+      "n": 12,
+      "p50": 98.728,
+      "p95_nearest_rank": 110.306
+    },
+    "jp_missing/routed": {
+      "n": 12,
+      "p50": 64.441,
+      "p95_nearest_rank": 80.735
+    },
+    "jp_missing/original": {
+      "n": 12,
+      "p50": 64.187,
+      "p95_nearest_rank": 80.212
+    },
+    "generated_negative/original": {
+      "n": 40,
+      "p50": 58.888,
+      "p95_nearest_rank": 88.563
+    },
+    "generated_negative/routed": {
+      "n": 40,
+      "p50": 86.489,
+      "p95_nearest_rank": 116.116
+    }
+  }
+}

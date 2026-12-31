@@ -1,0 +1,18 @@
+{
+  "manifests": 2,
+  "public_payload_files": 19,
+  "public_dependency_pins": 8,
+  "local_hashes_match": true,
+  "dependency_locks_individually_reviewed": 2,
+  "lock_reference_count_before_dedup": 13,
+  "unresolved_upstream_dependencies": 6,
+  "trusted_complete_tree_supplied": false,
+  "full_source_verification_passed": false,
+  "runtime_prerequisites_verified": false,
+  "independent_published_compact_anchor_blob_verification": {
+    "baseline": "112623f43c1e7cc19dcada1d8cc837d11f27f18b",
+    "payload_and_dependency_blobs": 16,
+    "matched": 16,
+    "complete_tree_not_fetched": true
+  }
+}

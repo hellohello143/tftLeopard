@@ -1,0 +1,50 @@
+{
+  "scope": "Additive source, generated test generators, dependency hashes, generated-only smoke and resource aggregates. No checkpoints, private sources/rows, fixture assets or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a16d66aaf38844120dface74ae93525f47ba6af13d7adc82f18d07b481f73a63",
+      "bytes": 5737
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "df06fd4adeeae23b7e15ba3c1eb5a914f87ac2168c637ff270422e735c7a92e1",
+      "bytes": 783
+    },
+    {
+      "path": "center_head.py",
+      "sha256": "094b7ccdea8b93edcf74d8a9ed9bf30e92d0999337d333d3a882ba57f7ed8a79",
+      "bytes": 4773
+    },
+    {
+      "path": "detector.py",
+      "sha256": "c34d2ce16c3e18c95da3230988d853ab811cc3767d436c6ed850c681b1a26805",
+      "bytes": 18731
+    },
+    {
+      "path": "smoke.py",
+      "sha256": "ca3366d26917efedd2c8b8fb16cc13db6aea964d527b7dfcd52f51f36a776271",
+      "bytes": 4959
+    },
+    {
+      "path": "test_center.py",
+      "sha256": "74bb3bfa4d070edc781d1ce4efaf7304dcf533999ab29f14b2715e449632486b",
+      "bytes": 2532
+    },
+    {
+      "path": "resource.py",
+      "sha256": "22e3af202519532b067e098f2329408641db64993aecba6c10d882a9f6ab1603",
+      "bytes": 2816
+    },
+    {
+      "path": "public/smoke.json",
+      "sha256": "884035041fad34cc0d2432ce7b4f9688cdddea22b7f9847a52c63d88d6c95588",
+      "bytes": 1186
+    },
+    {
+      "path": "public/resource.json",
+      "sha256": "35647153745971145da424cb9da349ed69059dcba87860d7d86a281d305b544d",
+      "bytes": 2881
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "first-party versioned agent tool discovery extension, source pins, docs and tests; no private data or gameplay",
+  "existing_workspace_dependencies": {
+    "tft-intelligence/AGENT_GUIDE.md": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1",
+    "tft-intelligence/agent_catalog.py": "132640d01c122abc9d059d462b451aa807ff97a3e2c1a8c30187c251c4ad9d9b",
+    "tft-intelligence/release-preflight-v2/README.md": "a387088752d6062cd1eb2525b2b1bae2a0119c2b9d8c1cde43a5a502fa442c6a",
+    "tft-intelligence/release-preflight-v2/verify_packages_v2.py": "72249c9ab79604e2dbbad5dbe196108f5608c63e1ef17e957c28f18f1a28b064",
+    "tft-intelligence/release-preflight/README.md": "1958e6544fa489ae6b401ddcc8026c77e444ed1ac0417a1276d3d81ec93005bc",
+    "tft-intelligence/release-preflight/verify_packages.py": "fe762f3f827d8e1c19b83c06d7e441b8331835ed6036b4568be94dda12200d25",
+    "tft-intelligence/tool-discovery/discover.py": "366e197050e74a87f08883454206be03b02e81144fc7023ba77a2b7cd67685b3",
+    "tft-intelligence/tool-discovery/registry.json": "4249800c7ccdef4ad45c2422fb014938cd83c8c6de588a088bd1aae22cbc5dfd",
+    "tft-intelligence/workstreams/schema/agent-tools.json": "bce892228b3aab719e51084e64a5291ae3656ae0d0da5075b71ece197aec89e7",
+    "tft-intelligence/workstreams/schema/field-availability/README.md": "8142a9a90940de0f4e42763d9a49b07fb7e6732f8b950cc6dd81e4da23b2501e",
+    "tft-intelligence/workstreams/schema/field-availability/availability.py": "0ba7a887f77464eb39bd84e9721a9405f7e66096de426742ab750c984fb9c4d7",
+    "tft-intelligence/workstreams/schema/tftdb.py": "1967dfd6e0e1b4063289a15c1548864a0b1cc421a0849ce6d61a5c1868d41770",
+    "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/README.md": "7b609512947e07b92f3c65c2f1d07e9398fa467380d636518a4e32e7680d6567",
+    "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/frame_reader.py": "6d772ba0c08aca2577d0ccedaf3aebd4fa2944b136acb3fd287e65df3557088c",
+    "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/README.md": "41a8684b7ee5e74574139437bdb7e99c864874df949ec17f388d00fadc12d17b",
+    "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/recovery_reader.py": "009141445bb0e103026cbbe6ddea4cc3501b034127604c360d16e84b0e8aafb3",
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/README.md": "75fb2b5764dd3fbe3d68da72c7adbc2e5f71d2cbd28c585e290079c9b79ff0d0",
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8",
+    "tft-vision-next/text-stockpile/STOCKPILE-QUERY-V2-REPORT.md": "f9143998d60cc98df97e42da4bc46a02f67d40bcfcfca0c29312a06ca32aec87",
+    "tft-vision-next/text-stockpile/agent-preflight/README.md": "3db806750dea1cbfdd55361703865915b71b0c061219fa52e1348ce28ba82f1f",
+    "tft-vision-next/text-stockpile/agent-preflight/preflight.py": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191",
+    "tft-vision-next/text-stockpile/query_v2.py": "9dd8da6c0f1e5134cc3ce7a645b3faf2974405e610c2f6ab53d6acbe24926720",
+    "tft-vnext-train/entity-localization/body-anchor-profile-audit/README.md": "f131df63cbbd43cd1f613dd7a2a25ecf3167d5e93608eb0449751a7973dba10b",
+    "tft-vnext-train/entity-localization/body-anchor-profile-audit/audit.py": "1d602049f47bcf748db63dc89c2287ed6ac8dc5c32ff3f43e8aa11a307a624d8",
+    "tft-vnext-train/entity-localization/body-anchor-profile-audit/profiles.py": "dd06d3725552f89fb5ccbf15862d2a0aecedfd833899082879fd3454a8acb497",
+    "tft-vnext-train/entity-localization/body-center-stride-audit/README.md": "81a904f822df0ec464f2a8e181e02c37c77ea3710e17fe16c86d986a2941dfe1",
+    "tft-vnext-train/entity-localization/body-center-stride-audit/audit.py": "9be098ec3b8d5927cdc5c9eba1c205d12106332598a89b7910107bd46b908816",
+    "tft-vnext-train/entity-localization/body-center-stride-audit/targets.py": "1966f9bb8a65f1edd50700fb7f580c9302c30052b861cf5c702db12de72aad2f",
+    "tft-vnext-train/entity-localization/body-label-editor/README.md": "b98b2c999a1b825aa0171a0f756260c0fa2a67a280ec71308654698698cbeb17",
+    "tft-vnext-train/entity-localization/body-label-editor/editor.css": "d211a0888f9981c7e885a1064215d6f5f337e4af3b97102a0ef436159f7eb24a",
+    "tft-vnext-train/entity-localization/body-label-editor/editor.js": "3e21b8a65b41dba2dc4b3e8e0e6594e512da38d0c1dcc43402119a5c79868188",
+    "tft-vnext-train/entity-localization/body-label-editor/geometry.js": "83c7dbb16a084329ba82d79d2fdc7596b128ae6d6008f38ad3ac8d9e6ee304eb",
+    "tft-vnext-train/entity-localization/body-label-editor/index.html": "10cdcef6c8668778849e2e8e0b77b5cec8b375dd717597abaa5d7cad56b8b246",
+    "tft-vnext-train/entity-localization/body-review-triage/README.md": "570e3690a80d013677fd1af246fb018e6bc956ee38846d65c109121a563f3946",
+    "tft-vnext-train/entity-localization/body-review-triage/triage.py": "8bc4e7ba07c60cc337979f34e82f1e135f425a26ef9613d22b4808750fcd6773",
+    "tft-vnext-train/entity-localization/radial-anchor-audit/README.md": "f6303c6f2808a6d9b0ea8193f57207a2df9e65dd8e23df605adbb77ee2b811bb",
+    "tft-vnext-train/entity-localization/radial-anchor-audit/audit.py": "64cf40cd6f32bcfcd2694dc389ab5e87fec7e31361dbada312c3c3ae89417b5f",
+    "tft-vnext-train/entity-localization/radial-anchor-audit/radial.py": "7673a321c0162f02b25678d374eadabf634f9497b415104224976f055c4506dd",
+    "tft-vnext-train/entity-localization/spatial-rank-audit/README.md": "da9f9b183996a8cb93a8102f79aff29c07f9acee74c2e7a8ac0f89b5e469ca4e",
+    "tft-vnext-train/entity-localization/spatial-rank-audit/audit.py": "0b919136843c0d059c1881db4b2016222e719b44a0219857e7cc8e5daeeccb72",
+    "tft-vnext-train/entity-localization/spatial-rank-audit/routing.py": "401db081a1114002c78324f0071e0eb0b91457c9fd5b82e33618f6693ae9b202",
+    "tft-vnext-train/paired-component-audit/README.md": "c8c92013580d2c419e6e85ca23c785ac75f6d4f322add4f60e10fedf04e32332",
+    "tft-vnext-train/paired-component-audit/paired_eval.py": "bb1eab89045626173979e44fe12a7390718ccb1df822da4cbfc16ab44d5b01d5",
+    "tft-vnext-train/temporal-body-intake/README.md": "734ccf24a43f0d5af023e7a472278a6f1daed88fb6e0a1955f3b8423d7c19468",
+    "tft-vnext-train/temporal-body-intake/body_intake_bridge.py": "639a3f7f610be9bb2059c2d09e85c0ec3ba60bf3cd87e30a5ba87fa782d85395",
+    "tft-vnext-train/temporal-frame-shards/README.md": "7d5da4c0eb73bfa87527c0a0b4990b836721c2c85e2c563c2bcb38e4eedc029a",
+    "tft-vnext-train/temporal-frame-shards/frame_shards.py": "76f935806c5300929c50c4dd487e36600d6cdb851fed1de5028943e80953edc1",
+    "tft-vnext-train/temporal-native-frame-bridge/README.md": "24f5e4aa71881f1f8b9d6fb50e4b30b8090963fe68469915a3da3602b7232c8c",
+    "tft-vnext-train/temporal-native-frame-bridge/native_frame_bridge.py": "3a30c1bd9b80ed06b43f23b8d43828d8796a2e68ebd48fd0320768fe8ce595a8",
+    "tft-vnext-train/temporal-review-brackets/README.md": "dc9b8d78f3ad9c51fc5a16b68187e062fc682a0367fffda5d256bad40fbf72b3",
+    "tft-vnext-train/temporal-review-brackets/review_brackets.py": "ccf64c9627d19bd1029dee9cab389051d772be672235a1962dc7f55d23c52ea9",
+    "tft-vnext-train/temporal-track-audit/README.md": "49abb9a79d6c3df32e166739737a9d10dccbd8c2f2d0bf6b8a6439bd5af0b21d",
+    "tft-vnext-train/temporal-track-audit/track_audit.py": "b7839672bbab802238877c1d3e1c1d0956655f6c14c7d3c8452463013b2e91e7",
+    "tft-vnext-train/terminal-roster-audit/README.md": "d720cdcc830bcafdde901b8ab94025a04921961152e10012c243a1f0e559c33b",
+    "tft-vnext-train/terminal-roster-audit/roster_audit.py": "1b55173a7fb660e93c18ae4e3b96de372696482026de4a2ef648bdb2e5b48b23"
+  },
+  "files": [
+    {
+      "path": "extension.json",
+      "bytes": 26882,
+      "sha256": "1d32fce2d9ac368600b228a1989e5fca02f53040c24b8fa0040881e3f10eed01"
+    },
+    {
+      "path": "discover_v2.py",
+      "bytes": 10155,
+      "sha256": "1b37005599b1bf519ae797568ba282caec26c07a593a0b0681c7093c89c1884e"
+    },
+    {
+      "path": "test_discover_v2.py",
+      "bytes": 3587,
+      "sha256": "c4a3a9656d4c82d09f6c5a79b19cff579c815cb97eb4d7e58d53e38934114e4b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3808,
+      "sha256": "5c36268b971dec702d4a569e4700aec8a3ec5419024e8923d1dce8cf2a07c66d"
+    }
+  ]
+}

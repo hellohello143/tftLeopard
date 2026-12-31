@@ -1,0 +1,28 @@
+{
+  "version":"tft-body-budget-triage-hints/2.0",
+  "rows":[
+    {
+      "source_id":"fictional-training-example",
+      "source_sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind":"prelabel_observation_hint",
+      "estimated_minutes":8,
+      "scene_hint":"gameplay",
+      "crowding_hint":"crowded",
+      "scale_hint":"small",
+      "zone_hint":"mixed",
+      "empty_control_hint":"unknown",
+      "model_disagreement":"high",
+      "zero_prediction":"yes",
+      "miss_suspicion":"high"
+    },
+    {
+      "source_id":"fictional-heldout-example",
+      "source_sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "kind":"prelabel_observation_hint",
+      "estimated_minutes":5,
+      "scene_hint":"carousel",
+      "crowding_hint":"unknown",
+      "empty_control_hint":"candidate"
+    }
+  ]
+}

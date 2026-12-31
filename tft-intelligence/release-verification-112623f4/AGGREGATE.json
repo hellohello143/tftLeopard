@@ -1,0 +1,47 @@
+{
+  "baseline_commit": "112623f43c1e7cc19dcada1d8cc837d11f27f18b",
+  "trusted_tree_sha": "3a190e1118f2e5728f11fa23f03b3813c24564d9",
+  "trusted_tree_entries": 2140,
+  "tree_truncated": false,
+  "selected_manifest_count": 6,
+  "selected_manifests": [
+    {
+      "id": "tft-vnext-train/entity-localization/supervised-body-anchor-ablation/PUBLIC-ALLOWLIST.json",
+      "sha256": "afec05b24cc4afec498a72a853f1bbcfd2dcdf5b9d229a186d900217bc7857a4"
+    },
+    {
+      "id": "tft-vnext-train/entity-localization/supervised-center-head/PUBLIC-ALLOWLIST.json",
+      "sha256": "5b7674e49e3d94d52e53415156be067e32aa6452bdb89d89fa01c84ffc1d7628"
+    },
+    {
+      "id": "tft-vnext-train/entity-localization/body-review-triage-budget-v2/PUBLIC-ALLOWLIST.json",
+      "sha256": "bc5b069700c22d3396cfa9d19477eae2e4c7ed1694b230d4782d4e1ca2063191"
+    },
+    {
+      "id": "tft-intelligence/tool-discovery-v2/PUBLIC-FILES.json",
+      "sha256": "abec0f5716ca3d4b64c203db1afd9f485195ebbb0d3cf3ebf92b2a0447c9afc2"
+    },
+    {
+      "id": "tft-intelligence/release-preflight-v3/PUBLIC-FILES.json",
+      "sha256": "8746c71b447ddd73762bce71c035336ad16747d1caf86c9babcf1ec927934462"
+    },
+    {
+      "id": "tft-public-footage/native-direct/level-lexical-oracle-audit/PUBLIC-FILES.json",
+      "sha256": "42eeaccbc9a3fb777eb39b4284f023edf0fd5a1aa7b1350c5d521d114ebbbe45"
+    }
+  ],
+  "locally_reviewed_dependency_lock_count": 3,
+  "lock_reference_count": 16,
+  "source_payload_files": 41,
+  "new_paths_absent_in_tree": 25,
+  "published_identical_payload_files": 16,
+  "distinct_public_dependencies": 71,
+  "dependencies_identical_in_trusted_tree": 67,
+  "dependencies_selected_in_packages": 4,
+  "unresolved_public_dependencies": 0,
+  "external_font_pins_unchecked": 2,
+  "verified_against_tree_and_dependencies": true,
+  "command_exit_code": 0,
+  "runtime_prerequisites_verified": false,
+  "publication_authorized": false
+}

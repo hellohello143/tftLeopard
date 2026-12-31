@@ -1,0 +1,57 @@
+{
+  "scope": "Rejected explicit JA source-locale routing experiment. Source, artificial/mocked tests, aggregate only. No raw source pixels, private labels/predictions, weights/config, model promotion or new qualification data.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2510,
+      "sha256": "7172892a45e1161d1022ca4b57860a646db0afcb84701d55f6714dc28a701c2d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5296,
+      "sha256": "204a0a5a550d5bc6777be14984c27bf0cd51d8659252865b52bd4e09dcaa15d6"
+    },
+    {
+      "path": "locale_route.py",
+      "bytes": 3679,
+      "sha256": "65b5bf60dbc2ed8695f8db218529a449b5a2fcc3eb9b96b3109bf89dedce413f"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 4626,
+      "sha256": "7c6f885dba8b43e3ece617f32c6156e16fa55dac7667b5e47b5ffeae335d0a52"
+    },
+    {
+      "path": "probe_import.py",
+      "bytes": 168,
+      "sha256": "ef527e618f26c78c5105033f242403be688822b451e9efa596cc01d57da5fc69"
+    },
+    {
+      "path": "test_locale.py",
+      "bytes": 2695,
+      "sha256": "3dc1aa259c3c6553170c8ba10a6495c2086a4f72d38ee978bf5f8ea6308f4f99"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 4602,
+      "sha256": "325a184835fde1f34165a6f046cba8b55ceebcb09c7146142c7e53a5a8bd16e3"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 4611,
+      "sha256": "25d54f82e0c47695c5e5975c11c29569052d761c1a6a14826500ceebc8695407"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/lowres_level_semantic_guard_v2.py": "2ba1e5e8398c7984dd80bba0e10ebcddb4db3ca7224d73422880478a5688e25c",
+    "tft-public-footage/native-direct/lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "tft-public-footage/native-direct/lowres_source_v3.py": "45ec51262287ef4c0649637983837b9ea981d8e8955ab472e96d9ad772c8b0c5",
+    "tft-public-footage/native-direct/lowres_localized_level_candidate.py": "6017f18c7a9563c940da7c20e57370ca7f0a35f5ab25b7d47a0cd2349983e68f",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-direct/eval_lowres_level_semantic_v2_dev.py": "5b022f8ed710f7bbaaf8fe6e2cd3f5cd0e1dc4e8d3f6e6d615a235767256622a",
+    "tft-public-footage/native-direct/eval_stage_crosscheck.py": "191c8b3e86c91c98a2623a255e5210d80e1dbe8bd27292d8e84fc285f520ddec",
+    "tft-public-footage/native-direct/eval_lowres_dev.py": "23b19cf4f9471a6442a9b7b4d8dfb10d5d694dc21056220bd47b0b170f6f6ee1",
+    "tft-public-footage/native-direct/eval_lowres_level_semantic_v2_negatives.py": "6a35f4e25884b280ee3e6d39a78d1ec81d9d5d1e9533fb98ecbf8eff8f46efe7",
+    "tft-public-footage/native-direct/level-ppv5-mobile-audit/v5_reader.py": "3a40f840cc41b9fbae0e2e6950ad48498a4c5b136316f4cda913528068389b4e"
+  }
+}

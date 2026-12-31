@@ -1,0 +1,22 @@
+{
+  "scope": "historical aggregate source-only verification and reproduction notes; no raw tree or runtime data",
+  "existing_dependency_pins": [
+    {
+      "path": "../release-preflight-v3/verify_packages_v3.py",
+      "sha256": "f6609f82de15d1d8ac7bd3d7e42f3e7138aedc3e4219f36621ede859a58bec7f",
+      "bytes": 8231
+    }
+  ],
+  "files": [
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "362392048b1eb51ef449c2f77ccce7ac1f8e1566c27ae6f41995713ff1114901",
+      "bytes": 1908
+    },
+    {
+      "path": "README.md",
+      "sha256": "a97cc171d35bfc679aaeea655b0afe54fcdf5799ab741f420da0508d14b0d2a7",
+      "bytes": 2052
+    }
+  ]
+}

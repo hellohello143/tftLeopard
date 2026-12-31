@@ -1,0 +1,144 @@
+{
+  "scope": "One 640x360 generated zero tensor; fresh random parameters; CPU one thread; 2 warmup then 3 timed calls each, interleaved. Timing includes tensor preprocessing, architecture forward, candidate postprocess (proposal/NMS path for anchors, heatmap peak decode for center); no file decode, SHA/OCR/identity; not directly comparable for accuracy, input resampling or architecture. Raw head bytes only, not peak memory.",
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "models": {
+    "center_stride8": {
+      "params": 94645,
+      "model_input_hw": [
+        368,
+        640
+      ],
+      "raw_output_shapes": {
+        "center_logits": [
+          1,
+          1,
+          46,
+          80
+        ],
+        "offset_logits": [
+          1,
+          2,
+          46,
+          80
+        ],
+        "log_size": [
+          1,
+          2,
+          46,
+          80
+        ]
+      },
+      "raw_head_float32_bytes": 73600,
+      "calls": 3,
+      "generated_candidate_path_p50_ms": 18.654,
+      "generated_candidate_path_max_ms": 19.228
+    },
+    "original": {
+      "params": 18954629,
+      "model_input_hw": [
+        640,
+        1152
+      ],
+      "raw_output_shapes": {
+        "objectness": [
+          [
+            1,
+            15,
+            20,
+            36
+          ],
+          [
+            1,
+            15,
+            20,
+            36
+          ],
+          [
+            1,
+            15,
+            10,
+            18
+          ]
+        ],
+        "box_delta": [
+          [
+            1,
+            60,
+            20,
+            36
+          ],
+          [
+            1,
+            60,
+            20,
+            36
+          ],
+          [
+            1,
+            60,
+            10,
+            18
+          ]
+        ]
+      },
+      "raw_head_float32_bytes": 486000,
+      "calls": 3,
+      "generated_candidate_path_p50_ms": 410.953,
+      "generated_candidate_path_max_ms": 450.396
+    },
+    "compact_level_half_octave": {
+      "params": 18946919,
+      "model_input_hw": [
+        640,
+        1152
+      ],
+      "raw_output_shapes": {
+        "objectness": [
+          [
+            1,
+            9,
+            20,
+            36
+          ],
+          [
+            1,
+            9,
+            20,
+            36
+          ],
+          [
+            1,
+            9,
+            10,
+            18
+          ]
+        ],
+        "box_delta": [
+          [
+            1,
+            36,
+            20,
+            36
+          ],
+          [
+            1,
+            36,
+            20,
+            36
+          ],
+          [
+            1,
+            36,
+            10,
+            18
+          ]
+        ]
+      },
+      "raw_head_float32_bytes": 291600,
+      "calls": 3,
+      "generated_candidate_path_p50_ms": 460.773,
+      "generated_candidate_path_max_ms": 660.216
+    }
+  }
+}

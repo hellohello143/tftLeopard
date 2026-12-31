@@ -1,0 +1,351 @@
+{
+  "scope": "48 original generated noise fixtures and fictional caller cost/observation estimates. Compare equal person-minute budget on the same source candidates, seed and group-balance policy. No human reviews, no labels, no measured annotation cost or savings, no media admitted to training.",
+  "seed": 20261231,
+  "budgets": {
+    "train": 80,
+    "calibration": 50,
+    "locked_test": 50
+  },
+  "generated_fixture_count": 48,
+  "stratified": {
+    "train": {
+      "budget_minutes": 80,
+      "estimated_spent_minutes": 79,
+      "unspent_minutes": 1,
+      "reserved_minutes": {
+        "seeded_random": 16,
+        "possible_empty_control": 16,
+        "hard_train": 16
+      },
+      "spent_minutes_by_stratum": {
+        "seeded_random": 16,
+        "possible_empty_control": 16,
+        "hard_train": 16,
+        "coverage": 31
+      },
+      "selected_by_stratum": {
+        "seeded_random": 2,
+        "possible_empty_control": 3,
+        "hard_train": 3,
+        "coverage": 5
+      },
+      "reserved_unspent_minutes": {
+        "seeded_random": 0,
+        "possible_empty_control": 0,
+        "hard_train": 0
+      },
+      "chosen_requests": 13,
+      "unique_groups": {
+        "creator_group": 6,
+        "video_group": 6,
+        "match_group": 6,
+        "duplicate_group": 6
+      },
+      "hint_counts": {
+        "scene_hint": {
+          "gameplay": 7,
+          "other": 6
+        },
+        "crowding_hint": {
+          "moderate": 3,
+          "sparse": 2,
+          "unknown": 6,
+          "crowded": 2
+        },
+        "scale_hint": {
+          "medium": 3,
+          "large": 2,
+          "unknown": 6,
+          "small": 2
+        },
+        "zone_hint": {
+          "bench": 3,
+          "field": 2,
+          "unknown": 6,
+          "mixed": 2
+        },
+        "empty_control_hint": {
+          "unknown": 7,
+          "candidate": 6
+        }
+      },
+      "possible_empty_control_candidates": 6,
+      "hard_hint_requests": 5,
+      "zero_prediction_hint_requests": 3,
+      "miss_suspicion_hint_requests": 3,
+      "eligible_with_cost": 24
+    },
+    "calibration": {
+      "budget_minutes": 50,
+      "estimated_spent_minutes": 49,
+      "unspent_minutes": 1,
+      "reserved_minutes": {
+        "seeded_random": 10,
+        "possible_empty_control": 10,
+        "hard_train": 0
+      },
+      "spent_minutes_by_stratum": {
+        "seeded_random": 8,
+        "possible_empty_control": 8,
+        "coverage": 33
+      },
+      "selected_by_stratum": {
+        "seeded_random": 1,
+        "possible_empty_control": 1,
+        "coverage": 5
+      },
+      "reserved_unspent_minutes": {
+        "seeded_random": 2,
+        "possible_empty_control": 2,
+        "hard_train": 0
+      },
+      "chosen_requests": 7,
+      "unique_groups": {
+        "creator_group": 3,
+        "video_group": 3,
+        "match_group": 3,
+        "duplicate_group": 3
+      },
+      "hint_counts": {
+        "scene_hint": {
+          "gameplay": 6,
+          "other": 1
+        },
+        "crowding_hint": {
+          "sparse": 2,
+          "unknown": 1,
+          "crowded": 2,
+          "moderate": 2
+        },
+        "scale_hint": {
+          "large": 2,
+          "unknown": 1,
+          "small": 2,
+          "medium": 2
+        },
+        "zone_hint": {
+          "field": 2,
+          "unknown": 1,
+          "mixed": 2,
+          "bench": 2
+        },
+        "empty_control_hint": {
+          "unknown": 6,
+          "candidate": 1
+        }
+      },
+      "possible_empty_control_candidates": 1,
+      "eligible_with_cost": 12
+    },
+    "locked_test": {
+      "budget_minutes": 50,
+      "estimated_spent_minutes": 50,
+      "unspent_minutes": 0,
+      "reserved_minutes": {
+        "seeded_random": 10,
+        "possible_empty_control": 10,
+        "hard_train": 0
+      },
+      "spent_minutes_by_stratum": {
+        "seeded_random": 10,
+        "possible_empty_control": 8,
+        "coverage": 32
+      },
+      "selected_by_stratum": {
+        "seeded_random": 2,
+        "possible_empty_control": 1,
+        "coverage": 6
+      },
+      "reserved_unspent_minutes": {
+        "seeded_random": 0,
+        "possible_empty_control": 2,
+        "hard_train": 0
+      },
+      "chosen_requests": 9,
+      "unique_groups": {
+        "creator_group": 3,
+        "video_group": 3,
+        "match_group": 3,
+        "duplicate_group": 3
+      },
+      "hint_counts": {
+        "scene_hint": {
+          "gameplay": 6,
+          "other": 3
+        },
+        "crowding_hint": {
+          "sparse": 1,
+          "unknown": 3,
+          "moderate": 3,
+          "crowded": 2
+        },
+        "scale_hint": {
+          "large": 1,
+          "unknown": 3,
+          "medium": 3,
+          "small": 2
+        },
+        "zone_hint": {
+          "field": 1,
+          "unknown": 3,
+          "bench": 3,
+          "mixed": 2
+        },
+        "empty_control_hint": {
+          "unknown": 6,
+          "candidate": 3
+        }
+      },
+      "possible_empty_control_candidates": 3,
+      "eligible_with_cost": 12
+    }
+  },
+  "group_random_control": {
+    "train": {
+      "budget_minutes": 80,
+      "estimated_spent_minutes": 78,
+      "unspent_minutes": 2,
+      "reserved_minutes": {},
+      "spent_minutes_by_stratum": {
+        "seeded_random": 78
+      },
+      "selected_by_stratum": {
+        "seeded_random": 12
+      },
+      "reserved_unspent_minutes": {},
+      "chosen_requests": 12,
+      "unique_groups": {
+        "creator_group": 6,
+        "video_group": 6,
+        "match_group": 6,
+        "duplicate_group": 6
+      },
+      "hint_counts": {
+        "scene_hint": {
+          "gameplay": 6,
+          "other": 6
+        },
+        "crowding_hint": {
+          "moderate": 2,
+          "sparse": 2,
+          "crowded": 2,
+          "unknown": 6
+        },
+        "scale_hint": {
+          "medium": 2,
+          "large": 2,
+          "small": 2,
+          "unknown": 6
+        },
+        "zone_hint": {
+          "bench": 2,
+          "field": 2,
+          "mixed": 2,
+          "unknown": 6
+        },
+        "empty_control_hint": {
+          "unknown": 6,
+          "candidate": 6
+        }
+      },
+      "possible_empty_control_candidates": 6,
+      "hard_hint_requests": 4,
+      "zero_prediction_hint_requests": 2,
+      "miss_suspicion_hint_requests": 2
+    },
+    "calibration": {
+      "budget_minutes": 50,
+      "estimated_spent_minutes": 48,
+      "unspent_minutes": 2,
+      "reserved_minutes": {},
+      "spent_minutes_by_stratum": {
+        "seeded_random": 48
+      },
+      "selected_by_stratum": {
+        "seeded_random": 6
+      },
+      "reserved_unspent_minutes": {},
+      "chosen_requests": 6,
+      "unique_groups": {
+        "creator_group": 3,
+        "video_group": 3,
+        "match_group": 3,
+        "duplicate_group": 3
+      },
+      "hint_counts": {
+        "scene_hint": {
+          "gameplay": 6
+        },
+        "crowding_hint": {
+          "sparse": 3,
+          "crowded": 2,
+          "moderate": 1
+        },
+        "scale_hint": {
+          "large": 3,
+          "small": 2,
+          "medium": 1
+        },
+        "zone_hint": {
+          "field": 3,
+          "mixed": 2,
+          "bench": 1
+        },
+        "empty_control_hint": {
+          "unknown": 6
+        }
+      },
+      "possible_empty_control_candidates": 0
+    },
+    "locked_test": {
+      "budget_minutes": 50,
+      "estimated_spent_minutes": 50,
+      "unspent_minutes": 0,
+      "reserved_minutes": {},
+      "spent_minutes_by_stratum": {
+        "seeded_random": 50
+      },
+      "selected_by_stratum": {
+        "seeded_random": 9
+      },
+      "reserved_unspent_minutes": {},
+      "chosen_requests": 9,
+      "unique_groups": {
+        "creator_group": 3,
+        "video_group": 3,
+        "match_group": 3,
+        "duplicate_group": 3
+      },
+      "hint_counts": {
+        "scene_hint": {
+          "gameplay": 6,
+          "other": 3
+        },
+        "crowding_hint": {
+          "sparse": 1,
+          "unknown": 3,
+          "moderate": 3,
+          "crowded": 2
+        },
+        "scale_hint": {
+          "large": 1,
+          "unknown": 3,
+          "medium": 3,
+          "small": 2
+        },
+        "zone_hint": {
+          "field": 1,
+          "unknown": 3,
+          "bench": 3,
+          "mixed": 2
+        },
+        "empty_control_hint": {
+          "unknown": 6,
+          "candidate": 3
+        }
+      },
+      "possible_empty_control_candidates": 3
+    }
+  },
+  "training_admitted": 0
+}
