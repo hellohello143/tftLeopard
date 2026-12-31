@@ -1,0 +1,225 @@
+{
+  "scope": "Exploratory generated canonical-pose contrast. Same already disclosed 3D assets; fresh pose roles/seeds for this experiment, not independently new source-family or real gameplay accuracy.",
+  "plan_sha256": "b5dacc605813ddbc82afaa27ac7c8d94b761b583614d8ab2eec00df226c228e1",
+  "source_selection_sha256": "a74fcd43aed9fda2bab635646313c6199e053b6cd94d34c296fb30a082fe687e",
+  "threshold_freeze_sha256": "6e16b14797bb232dae1777b555af5a8ce7503f4bcc2cedf09ddb5afd69cfcc4c",
+  "source_asset_manifest_sha256": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427",
+  "render_manifest_collection_sha256": "2ac4acd07f2b5011595f69ac1bbbb48261032f6f362b7e1a8979e8c5b9d781b2",
+  "selected_canonical_class_counts": {
+    "known": 75,
+    "dev_oov": 7,
+    "test_oov": 8
+  },
+  "excluded_before_scores": {
+    "known": 3,
+    "dev_oov": 1
+  },
+  "gallery_ref_count_per_arm": 150,
+  "feature_dimensions": {
+    "palette": 137,
+    "palette_gradient": 265
+  },
+  "feature_matrix_bytes": {
+    "palette": 82200,
+    "palette_gradient": 159000
+  },
+  "dev": {
+    "palette": {
+      "known": 225,
+      "invalid_support": 0,
+      "known_withheld": 194,
+      "top1_correct": 118,
+      "top3_correct": 166,
+      "correct_accepted": 26,
+      "wrong_known_accepted": 5,
+      "unknown": 21,
+      "unknown_withheld": 20,
+      "unknown_false_accept": 1,
+      "known_correct_accept_fraction": 0.11555555555555555,
+      "hard_unknown_false_accept_fraction": 0.047619047619047616
+    },
+    "palette_gradient": {
+      "known": 225,
+      "invalid_support": 0,
+      "known_withheld": 204,
+      "top1_correct": 118,
+      "top3_correct": 167,
+      "correct_accepted": 20,
+      "wrong_known_accepted": 1,
+      "unknown": 21,
+      "unknown_withheld": 20,
+      "unknown_false_accept": 1,
+      "known_correct_accept_fraction": 0.08888888888888889,
+      "hard_unknown_false_accept_fraction": 0.047619047619047616
+    }
+  },
+  "thresholds": {
+    "palette": [
+      0.9,
+      0.05
+    ],
+    "palette_gradient": [
+      0.75,
+      0.1
+    ]
+  },
+  "dev_95_5_target": {
+    "palette": false,
+    "palette_gradient": false
+  },
+  "locked_test": {
+    "palette": {
+      "known": 225,
+      "invalid_support": 0,
+      "known_withheld": 189,
+      "top1_correct": 134,
+      "top3_correct": 170,
+      "correct_accepted": 35,
+      "wrong_known_accepted": 1,
+      "unknown": 24,
+      "unknown_withheld": 24,
+      "unknown_false_accept": 0,
+      "known_correct_accept_fraction": 0.15555555555555556,
+      "hard_unknown_false_accept_fraction": 0.0
+    },
+    "palette_gradient": {
+      "known": 225,
+      "invalid_support": 0,
+      "known_withheld": 216,
+      "top1_correct": 123,
+      "top3_correct": 161,
+      "correct_accepted": 9,
+      "unknown": 24,
+      "unknown_withheld": 24,
+      "wrong_known_accepted": 0,
+      "unknown_false_accept": 0,
+      "known_correct_accept_fraction": 0.04,
+      "hard_unknown_false_accept_fraction": 0.0
+    }
+  },
+  "locked_test_95_5_pilot_target": {
+    "palette": false,
+    "palette_gradient": false
+  },
+  "test_per_native_crop_side": {
+    "24": {
+      "palette": {
+        "known": 75,
+        "invalid_support": 0,
+        "known_withheld": 68,
+        "top1_correct": 30,
+        "top3_correct": 46,
+        "correct_accepted": 7,
+        "unknown": 8,
+        "unknown_withheld": 8,
+        "wrong_known_accepted": 0,
+        "unknown_false_accept": 0,
+        "known_correct_accept_fraction": 0.09333333333333334,
+        "hard_unknown_false_accept_fraction": 0.0
+      },
+      "palette_gradient": {
+        "known": 75,
+        "invalid_support": 0,
+        "known_withheld": 74,
+        "top1_correct": 31,
+        "top3_correct": 46,
+        "correct_accepted": 1,
+        "unknown": 8,
+        "unknown_withheld": 8,
+        "wrong_known_accepted": 0,
+        "unknown_false_accept": 0,
+        "known_correct_accept_fraction": 0.013333333333333334,
+        "hard_unknown_false_accept_fraction": 0.0
+      }
+    },
+    "32": {
+      "palette": {
+        "known": 75,
+        "invalid_support": 0,
+        "known_withheld": 64,
+        "top1_correct": 47,
+        "top3_correct": 61,
+        "correct_accepted": 11,
+        "unknown": 8,
+        "unknown_withheld": 8,
+        "wrong_known_accepted": 0,
+        "unknown_false_accept": 0,
+        "known_correct_accept_fraction": 0.14666666666666667,
+        "hard_unknown_false_accept_fraction": 0.0
+      },
+      "palette_gradient": {
+        "known": 75,
+        "invalid_support": 0,
+        "known_withheld": 72,
+        "top1_correct": 44,
+        "top3_correct": 56,
+        "correct_accepted": 3,
+        "unknown": 8,
+        "unknown_withheld": 8,
+        "wrong_known_accepted": 0,
+        "unknown_false_accept": 0,
+        "known_correct_accept_fraction": 0.04,
+        "hard_unknown_false_accept_fraction": 0.0
+      }
+    },
+    "48": {
+      "palette": {
+        "known": 75,
+        "invalid_support": 0,
+        "correct_accepted": 17,
+        "top1_correct": 57,
+        "top3_correct": 63,
+        "known_withheld": 57,
+        "wrong_known_accepted": 1,
+        "unknown": 8,
+        "unknown_withheld": 8,
+        "unknown_false_accept": 0,
+        "known_correct_accept_fraction": 0.22666666666666666,
+        "hard_unknown_false_accept_fraction": 0.0
+      },
+      "palette_gradient": {
+        "known": 75,
+        "invalid_support": 0,
+        "known_withheld": 70,
+        "top1_correct": 48,
+        "top3_correct": 59,
+        "correct_accepted": 5,
+        "unknown": 8,
+        "unknown_withheld": 8,
+        "wrong_known_accepted": 0,
+        "unknown_false_accept": 0,
+        "known_correct_accept_fraction": 0.06666666666666667,
+        "hard_unknown_false_accept_fraction": 0.0
+      }
+    }
+  },
+  "paired_flips": {
+    "known_withheld->known_withheld": 186,
+    "top1_1->1": 110,
+    "correct_accepted->known_withheld": 29,
+    "correct_accepted->correct_accepted": 6,
+    "top1_0->0": 78,
+    "top1_1->0": 24,
+    "known_withheld->correct_accepted": 3,
+    "top1_0->1": 13,
+    "wrong_known_accepted->known_withheld": 1,
+    "unknown_withheld->unknown_withheld": 24
+  },
+  "warm_decoded_crop_feature_plus_exact_lookup_ms": {
+    "palette": {
+      "calls": 498,
+      "p50_ms": 1.1646394999999998,
+      "p95_ms": 4.600593
+    },
+    "palette_gradient": {
+      "calls": 498,
+      "p50_ms": 1.7582445,
+      "p95_ms": 6.395556
+    }
+  },
+  "real_gameplay_crops": 0,
+  "trusted_visual_identities": 0,
+  "real_identity_accuracy_measured": false,
+  "qualification_claimed": false,
+  "default_changed": false
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Source, contract tests and unlinked failure-reason counts only; no images, truth, raw token text, source names/paths or model weights. No promotion.",
+  "files": [
+    {
+      "path": "trace.py",
+      "bytes": 4450,
+      "sha256": "67a93d52cd4835588c1f156e6e26d40b1239a2209a6460dbb7d5e016fafbcb99"
+    },
+    {
+      "path": "test_trace.py",
+      "bytes": 703,
+      "sha256": "7a2e00d78088611e3c2e62a58c153ffbf53e419e605e501b60063cb1cf659e5b"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 1293,
+      "sha256": "d5cb718313d9d72b8dca8e827ff7ca36799d6bc0ddd4e342f35b2b48a9a6056b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2273,
+      "sha256": "1a9bc731749ea76f92caa8c2f639fe294ea1d01dd490bb6f2963a5ce437cd9c2"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/modern-hud-qa/frozen-roi-recovery/replay.py": "96e2b46c5f337a25bdf3bf04da66178800c7234012bc7b99e41b97a194506f56",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/replay.py": "5bcd0442d33a9a6402637cb08135dad11f0ebd9e52a99e2e9d659ddf7bb5fc34"
+  }
+}

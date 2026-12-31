@@ -1,0 +1,66 @@
+{
+  "scope": "Exploratory generated canonical-pose contrast. Same already disclosed 3D assets; fresh pose roles/seeds for this experiment, not independently new source-family or real gameplay accuracy.",
+  "dependency_pins": {
+    "DENSE-PREDECLARED.json": "ef3b5845bcaa53e3d0f6fb84a3765970742418ba2ac2db8105b89149ba022bc8",
+    "3D-REFERENCE-CATALOG.json": "96cdc72eba739955e17764b7135ede1bca642f51851c94f989ea3baffc42f077",
+    "board_3d_reference_eval.py": "fa41f72985a64353cf77d0e46db85ac053024a498ddf7bb24092e6c09d48f5be",
+    "private/3d-full-manifest.json": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427",
+    "resolution-matched-reference-audit/experiment.py": "7b39aa393e12949844828e60cc433f1e89e1c2fed0dd36623d5105aee3f31887",
+    "render_manifest_list_sha256": "2ac4acd07f2b5011595f69ac1bbbb48261032f6f362b7e1a8979e8c5b9d781b2"
+  },
+  "prior_id_split": "same established disjoint class OOV calibration/locked split, no class leakage to gallery",
+  "selected_views": {
+    "gallery": [
+      [
+        "gallery",
+        "bind",
+        180
+      ],
+      [
+        "gallery",
+        "idle",
+        225
+      ]
+    ],
+    "dev": [
+      "gallery",
+      "attack",
+      210
+    ],
+    "test": [
+      "heldout",
+      "idle",
+      280
+    ]
+  },
+  "prior_experiment_exclusion": "No use of prior audit gallery bind0/idle45, prior dev idle15, or prior locked attack205; new pose roles within previously available dense bank. Never tune on prior locked results.",
+  "selection": "lexicographically first model per canonical ID satisfying four pinned distinct views and prior alpha quality gate, source GLB hash; equal 2 refs/classes, no score-based selection",
+  "baseline": "existing fixed 40px HSV/palette+spatial descriptor feature(rgb,None), uniform 40px rendered references",
+  "candidate": "exact baseline vector with fixed 0.8 coefficient concatenated with unit-normalized 128-dim 4x4x8 unsigned masked luminance gradient histogram vector with fixed 0.6 coefficient; normalize concat; same raw reference scene and query pixels. Center/border contrast mask same formula as existing palette. No oracle segmentation.",
+  "sizes": [
+    24,
+    32,
+    48
+  ],
+  "seeds": {
+    "gallery": 66317,
+    "dev": 21183,
+    "test": 90673
+  },
+  "dev_score_grid": [
+    0.75,
+    0.85,
+    0.9,
+    0.95,
+    0.98
+  ],
+  "dev_gap_grid": [
+    0.005,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "dev_gate": "exact max cosine per distinct class, best different class gap; fixed small grid per descriptor on dev only, maximize known correct accepted/ALL known subject to unknown false accepted/ALL unknown<=5%, ties fewer wrong known/unknown then larger thresholds; all-withhold fallback if none. Report 95/5 pilot target honestly; freeze before test.",
+  "timing": "two rotated warm calls per already-decoded query case per arm, full descriptor + exact lookup; no asset/image loading, detector or video. Same input queries.",
+  "publication": "public source/protocol/generated tests/aggregate only; no raw imagery, features/weights, class-level or per-case rows or identities; no promotion."
+}

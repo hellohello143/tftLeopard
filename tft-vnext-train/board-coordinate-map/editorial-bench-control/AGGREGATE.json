@@ -1,0 +1,99 @@
+{
+  "board_accuracy": null,
+  "board_gate_results": {
+    "withheld:no_matching_broad_dark_lower_panel_context": 4
+  },
+  "board_reference_eligible": 0,
+  "heldout_interior_pads": 7,
+  "manual_contacts": 7,
+  "manual_fit_endpads": 2,
+  "manual_grid_oracle": null,
+  "max_center_err_px": 1.688,
+  "max_corner_err_px": 2.75,
+  "mean_abs_center_err_px": 1.054,
+  "qualification": false,
+  "radius_curves": {
+    "body_box_center_proxy:manual_quads:r12": {
+      "correct_screen_pad": 1,
+      "other_pad": 0,
+      "withheld": 6
+    },
+    "body_box_center_proxy:manual_quads:r16": {
+      "correct_screen_pad": 0,
+      "other_pad": 0,
+      "withheld": 7
+    },
+    "body_box_center_proxy:manual_quads:r4": {
+      "correct_screen_pad": 6,
+      "other_pad": 0,
+      "withheld": 1
+    },
+    "body_box_center_proxy:manual_quads:r8": {
+      "correct_screen_pad": 4,
+      "other_pad": 0,
+      "withheld": 3
+    },
+    "body_box_center_proxy:two_endpoint_interpolation:r12": {
+      "correct_screen_pad": 1,
+      "other_pad": 0,
+      "withheld": 6
+    },
+    "body_box_center_proxy:two_endpoint_interpolation:r16": {
+      "correct_screen_pad": 0,
+      "other_pad": 0,
+      "withheld": 7
+    },
+    "body_box_center_proxy:two_endpoint_interpolation:r4": {
+      "correct_screen_pad": 6,
+      "other_pad": 0,
+      "withheld": 1
+    },
+    "body_box_center_proxy:two_endpoint_interpolation:r8": {
+      "correct_screen_pad": 4,
+      "other_pad": 0,
+      "withheld": 3
+    },
+    "manual_support:manual_quads:r12": {
+      "correct_screen_pad": 5,
+      "other_pad": 0,
+      "withheld": 2
+    },
+    "manual_support:manual_quads:r16": {
+      "correct_screen_pad": 1,
+      "other_pad": 0,
+      "withheld": 6
+    },
+    "manual_support:manual_quads:r4": {
+      "correct_screen_pad": 7,
+      "other_pad": 0,
+      "withheld": 0
+    },
+    "manual_support:manual_quads:r8": {
+      "correct_screen_pad": 7,
+      "other_pad": 0,
+      "withheld": 0
+    },
+    "manual_support:two_endpoint_interpolation:r12": {
+      "correct_screen_pad": 5,
+      "other_pad": 0,
+      "withheld": 2
+    },
+    "manual_support:two_endpoint_interpolation:r16": {
+      "correct_screen_pad": 1,
+      "other_pad": 0,
+      "withheld": 6
+    },
+    "manual_support:two_endpoint_interpolation:r4": {
+      "correct_screen_pad": 7,
+      "other_pad": 0,
+      "withheld": 0
+    },
+    "manual_support:two_endpoint_interpolation:r8": {
+      "correct_screen_pad": 7,
+      "other_pad": 0,
+      "withheld": 0
+    }
+  },
+  "scope": "development only: four correlated 1024x576 prelaunch stills; one bench overlay; partial non-exhaustive manual support",
+  "switch_default": false
+}

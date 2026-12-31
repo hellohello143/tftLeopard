@@ -1,0 +1,31 @@
+{
+  "scope": "Separate optional current source1024 stage-only paired diagnostic harness adapter, generated receipt tests only. No real source pixels/labels/predictor, default changes or qualification.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 1031,
+      "sha256": "c37d47b3161fa8d1ba377250f0938ad4878c8f433c96cd34b746eeb2b98e9391"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5810,
+      "sha256": "1afb31459a093d024fb7c91eaae57de78974020300b5ab0b3abec2076eef8f98"
+    },
+    {
+      "path": "adapter.py",
+      "bytes": 11880,
+      "sha256": "72f76571ed530fc2e44c8a026313a02bd31a19110a7ec870135e9d18870a1233"
+    },
+    {
+      "path": "test_adapter.py",
+      "bytes": 6313,
+      "sha256": "9f4277d2936db79a8c3fcb20b7347f12ec61eefef62c197982bfdafa35989389"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-screenshot-diagnostic/diagnostic.py": "96e8635cb74f049dc4f9d1b8c91f8aedd47f7889d8bd7b2aaf9ead86dbb0403f",
+    "tft-vnext-train/current-screenshot-diagnostic/PUBLIC-FILES.json": "2674f7c46454510e31bf55f98aa0b7ffd0dc6fb0fb9ea09c70b3ddb74ad5d882",
+    "tft-public-footage/native-direct/source1024-stage-diagnostic/PUBLIC-FILES.json": "ad57f17c6d0e478eb41178a90fc46978b6394442d08dda25ea40d0e50e9f5572",
+    "tft-public-footage/native-direct/source1024-stage-diagnostic/route1024.py": "c35c1e4f46169bc5228637e46f03635604a9afdb4b5c6f2cad9e1947927e572e"
+  }
+}

@@ -78,6 +78,11 @@ benchmark. No extrapolation from 10 seconds temporal completeness or source
 independence. Single-pass timings are predecoded per-frame only, not warmed
 representative throughput, and exclude capture/decoding/cropping/resizing.
 
-Source-safe tests exercise fictional solid-color receipt fixtures only, **no real
-or generated prediction runs**; model inputs, outputs and screenshots stay private.
-Pinned existing code/model loader is required on an approved local installation.
+The receipt tests use fictional solid-color fixtures. The runtime regression adds two
+generated 640×360 canvases through the actual private prediction subprocess. It
+checks that runtime helper digests agree with the published manifest, that the
+prediction file is bound to the returned aggregate, and that accuracy is null
+with no readable field. This is a loader/plumbing test, not evidence from
+gameplay. Run from this package on the approved pinned local installation:
+`python -B -m unittest -v test_diagnostic test_predict_smoke`. All generated
+pixels, source manifests, labels and prediction rows are temporary and private.

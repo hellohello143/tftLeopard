@@ -1,0 +1,70 @@
+{
+  "schema": "tftleopard-public-aggregate-pins/1",
+  "coverage": "curated recent result artifacts; not a complete historical ledger",
+  "sources": {
+    "historical_short": {
+      "manifest_path": "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json",
+      "manifest_bytes": 1028,
+      "manifest_sha256": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+      "aggregate_relative_path": "PUBLIC-HISTORICAL-SHORT-VIDEO-AGGREGATE.json",
+      "aggregate_bytes": 4333,
+      "aggregate_sha256": "bc2689b9a38ca77419ae5761cb8df8b09cdc7e6d738760e65637aaf24676a541"
+    },
+    "historical_dense": {
+      "manifest_path": "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json",
+      "manifest_bytes": 1028,
+      "manifest_sha256": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+      "aggregate_relative_path": "PUBLIC-HISTORICAL-DENSE-THROUGHPUT.json",
+      "aggregate_bytes": 1098,
+      "aggregate_sha256": "7e278c671b9895543fc8875556ba8121d5eb515832b3a4bfc92f4c7ed3a02e17"
+    },
+    "prelaunch_editorial": {
+      "manifest_path": "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/PUBLIC-FILES.json",
+      "manifest_bytes": 3105,
+      "manifest_sha256": "7955f43fedc0ce8c71b72e46fe397fa2d42902317e3db19c66f9f7758ce82209",
+      "aggregate_relative_path": "aggregate.json",
+      "aggregate_bytes": 4297,
+      "aggregate_sha256": "9ac354b7323597ddcc7bdf06935e73b9368242372f5a33616c3354f83fa7b70b"
+    },
+    "generated_body": {
+      "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+      "manifest_bytes": 1598,
+      "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+      "aggregate_relative_path": "public/generated-learning.json",
+      "aggregate_bytes": 6721,
+      "aggregate_sha256": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506"
+    },
+    "generated_resource": {
+      "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+      "manifest_bytes": 1598,
+      "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+      "aggregate_relative_path": "public/resource.json",
+      "aggregate_bytes": 2516,
+      "aggregate_sha256": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab"
+    },
+    "batch_parity": {
+      "manifest_path": "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json",
+      "manifest_bytes": 3596,
+      "manifest_sha256": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+      "aggregate_relative_path": "compare.json",
+      "aggregate_bytes": 3424,
+      "aggregate_sha256": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f"
+    },
+    "generated_identity": {
+      "manifest_path": "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-FILES.json",
+      "manifest_bytes": 1161,
+      "manifest_sha256": "6c779d3d88d3326d60059125b3c204387c3fcd6ca850c0d87733eac7cc3a1ee5",
+      "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+      "aggregate_bytes": 6716,
+      "aggregate_sha256": "b0f4e8611fd0039ccc459ce579cb4b572ca43c5bcd6788595bbae533ca416f6c"
+    },
+    "generated_gradient": {
+      "manifest_path": "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-FILES.json",
+      "manifest_bytes": 1315,
+      "manifest_sha256": "6e8ba0a51cee40bbbee85114584557bbbf5d1cc926a6811201140a1c56021c95",
+      "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+      "aggregate_bytes": 6575,
+      "aggregate_sha256": "62613444eac216b8b23e5700191c68b9eb87154836f339d89dc0a87f3911b4c3"
+    }
+  }
+}

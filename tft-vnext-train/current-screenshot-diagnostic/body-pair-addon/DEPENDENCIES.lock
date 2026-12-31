@@ -1,0 +1,5 @@
+96e8635cb74f049dc4f9d1b8c91f8aedd47f7889d8bd7b2aaf9ead86dbb0403f  ../diagnostic.py
+a495b2d2cf390328c20cfc0cf7e74fec25a56e2e8aba045353b521511300e87c  ../../entity-localization/thumbnail-ridges-fast/fast_ridges.py
+380cae6f9da0ee5619df133ec5880f0e25b25b898af049cc319fc995dd9ec3e2  ../../entity-localization/ridge-support-islands/islands.py
+3cc967aadd84d8a8dab706e1a65e65875ca3958d6cabc6b3074db79808e1ab91  ../../entity-localization/ridge-stage-loss-audit/trace_ridges.py
+36ede30688127bb5829553006e911892502995427b25437fe2e080d87a06f3c3  ../../entity-localization/ridge-stage-loss-audit/audit.py

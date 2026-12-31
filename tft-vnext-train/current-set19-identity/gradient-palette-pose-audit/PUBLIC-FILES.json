@@ -1,0 +1,34 @@
+{
+  "scope": "Original source/protocol/generated tests and aggregate-only negative controlled canonical pose result; no private media, vectors, weights, case labels, actual gameplay or promotion.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4981,
+      "sha256": "1763e8ef1457b2b600a75ebeb0904def4b1a0f6d287d3b757a1566aa5209e28f"
+    },
+    {
+      "path": "PLAN.json",
+      "bytes": 3109,
+      "sha256": "b5dacc605813ddbc82afaa27ac7c8d94b761b583614d8ab2eec00df226c228e1"
+    },
+    {
+      "path": "experiment_gradient.py",
+      "bytes": 6086,
+      "sha256": "9aca1176e9de27db0716b4ea26cbb1df29f51af539a7be41e40046eca7084661"
+    },
+    {
+      "path": "test_gradient.py",
+      "bytes": 1403,
+      "sha256": "27439b44adaef2db9c6b46256678d601ff0a6f1661e0beb40af7aae8dd55a43e"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 6575,
+      "sha256": "62613444eac216b8b23e5700191c68b9eb87154836f339d89dc0a87f3911b4c3"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-set19-identity/board_3d_reference_eval.py": "fa41f72985a64353cf77d0e46db85ac053024a498ddf7bb24092e6c09d48f5be",
+    "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/experiment.py": "7b39aa393e12949844828e60cc433f1e89e1c2fed0dd36623d5105aee3f31887"
+  }
+}

@@ -1,0 +1,603 @@
+{
+  "schema": "tftleopard-public-benchmark-result-registry/1",
+  "scope": "selected frozen public aggregate artifacts only, not exhaustive",
+  "total_indexed_records": 11,
+  "actual_current_live_records_indexed": 0,
+  "qualifying_records_indexed": 0,
+  "records": [
+    {
+      "id": "historical_video_hud",
+      "evidence_class": "historical_real_video",
+      "metric_family": "hud_exact",
+      "sample_count": 12,
+      "sample_unit": "selected_native_rendition_pts",
+      "source_group_count": 1,
+      "source_group_basis": "one historical clip, not independent games",
+      "arms": {
+        "frozen_native720": {
+          "role": "frozen_research_baseline_not_production",
+          "hud": {
+            "visible_fields": 36,
+            "correct_fields": 0,
+            "wrong_accepted_fields": 12,
+            "abstained_visible_fields": 24,
+            "visible_exact_fraction": 0.0,
+            "hidden_fields": 0,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "timing": {
+            "timed_calls": 11,
+            "p50": 58.239188,
+            "p95": 153.868543,
+            "unit": "ms_per_call",
+            "scope": "warm decoded three-field HUD calls, excludes extraction"
+          },
+          "throughput": {
+            "value": 14.459026198321617,
+            "unit": "sampled_decoded_frames_per_second",
+            "scope": "prediction_loop_only"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "2020 historic layout, constant HUD values, not current-set accuracy; one visual review before prediction.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 1028,
+        "manifest_sha256": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+        "aggregate_relative_path": "PUBLIC-HISTORICAL-SHORT-VIDEO-AGGREGATE.json",
+        "aggregate_bytes": 4333,
+        "aggregate_sha256": "bc2689b9a38ca77419ae5761cb8df8b09cdc7e6d738760e65637aaf24676a541"
+      },
+      "public_source_commitments": {
+        "source_asset_sha256": "06a52ef2c3ea46f10c78dda4df7993c3bd812a65538a55ae03c883f1d3eab569",
+        "frozen_model_entry_sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c",
+        "sample_receipt_sha256": "0eebf381240d20280965a16ff0ee9a5531ea485587e295173ca6a95ddc448b3f"
+      }
+    },
+    {
+      "id": "historical_video_speed",
+      "evidence_class": "historical_real_video",
+      "metric_family": "latency_only",
+      "sample_count": 45,
+      "sample_unit": "selected_native_rendition_pts",
+      "source_group_count": 1,
+      "source_group_basis": "same historic clip as historical_video_hud",
+      "arms": {
+        "frozen_native720": {
+          "role": "frozen_research_baseline_not_production",
+          "timing": {
+            "timed_calls": 44,
+            "p50": 55.882244,
+            "p95": 64.069318,
+            "unit": "ms_per_call",
+            "scope": "warm decoded HUD calls"
+          },
+          "throughput": {
+            "value": 17.578614873423312,
+            "unit": "sampled_decoded_frames_per_second",
+            "scope": "prediction_loop_only"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Overlapping dense samples; speed-only; no new accuracy denominator or source-frame-rate claim.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 1028,
+        "manifest_sha256": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+        "aggregate_relative_path": "PUBLIC-HISTORICAL-DENSE-THROUGHPUT.json",
+        "aggregate_bytes": 1098,
+        "aggregate_sha256": "7e278c671b9895543fc8875556ba8121d5eb515832b3a4bfc92f4c7ed3a02e17"
+      },
+      "public_source_commitments": {
+        "source_asset_sha256": "06a52ef2c3ea46f10c78dda4df7993c3bd812a65538a55ae03c883f1d3eab569",
+        "frozen_model_entry_sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c",
+        "sample_receipt_sha256": "38b44161fbd887ac14f4adf48c774984ebad50cf0e6ed591163f4a4832080d00"
+      }
+    },
+    {
+      "id": "prelaunch_editorial_resize",
+      "evidence_class": "prelaunch_real_stills",
+      "metric_family": "hud_exact",
+      "sample_count": 4,
+      "sample_unit": "publisher_resized_stills",
+      "source_group_count": 1,
+      "source_group_basis": "one conservative creator family",
+      "arms": {
+        "raw": {
+          "role": "unchanged_research_route",
+          "hud": {
+            "visible_fields": 9,
+            "correct_fields": 0,
+            "wrong_accepted_fields": 0,
+            "abstained_visible_fields": 9,
+            "visible_exact_fraction": 0.0,
+            "hidden_fields": 3,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "timing": {
+            "timed_calls": 4,
+            "median": 0.016,
+            "max": 0.037,
+            "unit": "ms_per_single_decoded_frame_call",
+            "scope": "not_warmed; raw unsupported refusals not inference throughput"
+          }
+        },
+        "transformed": {
+          "role": "unchanged_research_route",
+          "hud": {
+            "visible_fields": 9,
+            "correct_fields": 6,
+            "wrong_accepted_fields": 0,
+            "abstained_visible_fields": 3,
+            "visible_exact_fraction": 0.6666666666666666,
+            "hidden_fields": 3,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "timing": {
+            "timed_calls": 4,
+            "median": 45.235,
+            "max": 59.82,
+            "unit": "ms_per_single_decoded_frame_call",
+            "scope": "not_warmed; raw unsupported refusals not inference throughput"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Raw source 1024x576 unsupported; separate explicit 640x360 transform, not native; no measured current-live patch/identity.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 3105,
+        "manifest_sha256": "7955f43fedc0ce8c71b72e46fe397fa2d42902317e3db19c66f9f7758ce82209",
+        "aggregate_relative_path": "aggregate.json",
+        "aggregate_bytes": 4297,
+        "aggregate_sha256": "9ac354b7323597ddcc7bdf06935e73b9368242372f5a33616c3354f83fa7b70b"
+      },
+      "public_source_commitments": {
+        "raw_review_sha256": "fd2c1722b67c7e9464e72d5ca9f90e408b715d008f41fc54e55a088bf6ea0988",
+        "transformed_review_sha256": "7af78552273e99a0c3ca02d92a20841544ede7a5c2ff9fd5fe607bfe06274137"
+      }
+    },
+    {
+      "id": "generated_body_common",
+      "evidence_class": "generated",
+      "metric_family": "body_detection",
+      "sample_count": 16,
+      "sample_unit": "locked_generated_frames",
+      "source_group_count": null,
+      "source_group_basis": "generated fixtures, no real creator/match grouping",
+      "arms": {
+        "v1": {
+          "role": "generated_trained_candidate",
+          "geometry": {
+            "reference_boxes": 33,
+            "tp": 33,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "ap50": 1.0,
+            "ap75": 0.30990099009900984
+          },
+          "threshold": 0.1
+        },
+        "v2": {
+          "role": "generated_trained_candidate",
+          "geometry": {
+            "reference_boxes": 33,
+            "tp": 29,
+            "fp": 4,
+            "fn": 4,
+            "precision": 0.8787878787878788,
+            "recall": 0.8787878787878788,
+            "f1": 0.8787878787878788,
+            "ap50": 0.9409841729514564,
+            "ap75": 0.2035189896698648
+          },
+          "threshold": 0.5
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Original generated abstract geometry; crowd has no admissible v1 comparison; no actual body or identity accuracy.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/generated-learning.json",
+        "aggregate_bytes": 6721,
+        "aggregate_sha256": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506"
+      },
+      "public_source_commitments": {}
+    },
+    {
+      "id": "generated_body_crowd",
+      "evidence_class": "generated",
+      "metric_family": "body_detection",
+      "sample_count": 16,
+      "sample_unit": "locked_generated_frames",
+      "source_group_count": null,
+      "source_group_basis": "generated fixtures, no real creator/match grouping",
+      "arms": {
+        "v2": {
+          "role": "generated_trained_candidate",
+          "geometry": {
+            "reference_boxes": 60,
+            "tp": 52,
+            "fp": 11,
+            "fn": 8,
+            "precision": 0.8253968253968254,
+            "recall": 0.8666666666666667,
+            "f1": 0.8455284552845529,
+            "ap50": 0.8389518568523462,
+            "ap75": 0.42269845034437137
+          },
+          "threshold": 0.3
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Original generated abstract geometry; crowd has no admissible v1 comparison; no actual body or identity accuracy.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/generated-learning.json",
+        "aggregate_bytes": 6721,
+        "aggregate_sha256": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506"
+      },
+      "public_source_commitments": {}
+    },
+    {
+      "id": "generated_detector_resource_1152x640",
+      "evidence_class": "generated",
+      "metric_family": "latency_only",
+      "sample_count": 10,
+      "sample_unit": "warm_calls_per_arm",
+      "source_group_count": null,
+      "source_group_basis": "synthetic noise inputs, not source groups",
+      "arms": {
+        "v1": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 36.863,
+            "p95": 44.324,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 400136,
+            "unit": "KiB_process_peak_RSS"
+          }
+        },
+        "v2": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 43.727,
+            "p95": 48.58,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 406568,
+            "unit": "KiB_process_peak_RSS"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "No scene, identity, file decode or gameplay throughput; fresh process memory includes model/runtime.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/resource.json",
+        "aggregate_bytes": 2516,
+        "aggregate_sha256": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab"
+      },
+      "public_source_commitments": {}
+    },
+    {
+      "id": "generated_detector_resource_1280x720",
+      "evidence_class": "generated",
+      "metric_family": "latency_only",
+      "sample_count": 10,
+      "sample_unit": "warm_calls_per_arm",
+      "source_group_count": null,
+      "source_group_basis": "synthetic noise inputs, not source groups",
+      "arms": {
+        "v1": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 44.891,
+            "p95": 102.731,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 420700,
+            "unit": "KiB_process_peak_RSS"
+          }
+        },
+        "v2": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 43.599,
+            "p95": 51.047,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 428532,
+            "unit": "KiB_process_peak_RSS"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "No scene, identity, file decode or gameplay throughput; fresh process memory includes model/runtime.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/resource.json",
+        "aggregate_bytes": 2516,
+        "aggregate_sha256": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab"
+      },
+      "public_source_commitments": {}
+    },
+    {
+      "id": "reader_batch_generated",
+      "evidence_class": "generated",
+      "metric_family": "reader_parity",
+      "sample_count": 188,
+      "sample_unit": "exact_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "not independent gameplay observations",
+      "arms": {
+        "seq": {
+          "role": "unchanged_reader_baseline",
+          "timing": {
+            "timed_calls": 376,
+            "p50": 39.21,
+            "p95": 53.448,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          }
+        },
+        "same_width_batch3": {
+          "role": "opt_in_engineering_candidate",
+          "timing": {
+            "timed_calls": 376,
+            "p50": 37.64,
+            "p95": 51.58,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          },
+          "parity": {
+            "posterior_bitwise_matched": 564,
+            "posterior_denominator": 564,
+            "guard_matched": 188,
+            "guard_denominator": 188
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Paired implementation parity only, not recognition correctness; no promotion; retained crops reused previous diagnostics.",
+      "artifact": {
+        "manifest_path": "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 3596,
+        "manifest_sha256": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+        "aggregate_relative_path": "compare.json",
+        "aggregate_bytes": 3424,
+        "aggregate_sha256": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f"
+      },
+      "public_source_commitments": {}
+    },
+    {
+      "id": "reader_batch_retained_diagnostic",
+      "evidence_class": "retained_development_diagnostic",
+      "metric_family": "reader_parity",
+      "sample_count": 60,
+      "sample_unit": "exact_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "not independent gameplay observations",
+      "arms": {
+        "seq": {
+          "role": "unchanged_reader_baseline",
+          "timing": {
+            "timed_calls": 120,
+            "p50": 27.746,
+            "p95": 32.487,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          }
+        },
+        "same_width_batch3": {
+          "role": "opt_in_engineering_candidate",
+          "timing": {
+            "timed_calls": 120,
+            "p50": 26.12,
+            "p95": 31.888,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          },
+          "parity": {
+            "posterior_bitwise_matched": 180,
+            "posterior_denominator": 180,
+            "guard_matched": 60,
+            "guard_denominator": 60
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Paired implementation parity only, not recognition correctness; no promotion; retained crops reused previous diagnostics.",
+      "artifact": {
+        "manifest_path": "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 3596,
+        "manifest_sha256": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+        "aggregate_relative_path": "compare.json",
+        "aggregate_bytes": 3424,
+        "aggregate_sha256": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f"
+      },
+      "public_source_commitments": {}
+    },
+    {
+      "id": "generated_resolution_matched_identity",
+      "evidence_class": "generated",
+      "metric_family": "identity_retrieval",
+      "sample_count": 255,
+      "sample_unit": "locked_generated_pose_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "same canonical reference assets, disjoint hard-OOV classes; not real source groups",
+      "arms": {
+        "uniform": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 231,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 103,
+            "known_top3_correct": 158,
+            "known_correct_accepted": 24,
+            "known_wrong_accepted": 2,
+            "known_withheld": 205,
+            "hard_unknown_false_accepted": 1,
+            "known_correct_accept_fraction": 0.1038961038961039,
+            "hard_unknown_false_accept_fraction": 0.041666666666666664
+          },
+          "timing": {
+            "timed_calls": 510,
+            "p50": 0.6268039999999999,
+            "p95": 0.78418,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        },
+        "matched": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 231,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 105,
+            "known_top3_correct": 156,
+            "known_correct_accepted": 23,
+            "known_wrong_accepted": 4,
+            "known_withheld": 204,
+            "hard_unknown_false_accepted": 2,
+            "known_correct_accept_fraction": 0.09956709956709957,
+            "hard_unknown_false_accept_fraction": 0.08333333333333333
+          },
+          "timing": {
+            "timed_calls": 510,
+            "p50": 0.6296235,
+            "p95": 0.854277,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Negative controlled generated pose/raster result. Uniform and matched gallery both fail 95/5 pilot; no trusted actual identity, no promotion.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 1161,
+        "manifest_sha256": "6c779d3d88d3326d60059125b3c204387c3fcd6ca850c0d87733eac7cc3a1ee5",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 6716,
+        "aggregate_sha256": "b0f4e8611fd0039ccc459ce579cb4b572ca43c5bcd6788595bbae533ca416f6c"
+      },
+      "public_source_commitments": {
+        "source_selection_sha256": "0ef063a867fc00d2ff1496b45f053850d16a36c5d73fc7dcc39bd8521799ec17",
+        "threshold_freeze_sha256": "e3c47aa6c11e32b0c467d9f8130aa07f75c32c9d97f17cf4d35b083639337086",
+        "source_asset_manifest_sha256": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427"
+      }
+    },
+    {
+      "id": "generated_gradient_palette_identity",
+      "evidence_class": "generated",
+      "metric_family": "identity_retrieval",
+      "sample_count": 249,
+      "sample_unit": "locked_generated_pose_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "same canonical reference assets, disjoint hard-OOV classes; not real source groups",
+      "arms": {
+        "palette": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 225,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 134,
+            "known_top3_correct": 170,
+            "known_correct_accepted": 35,
+            "known_wrong_accepted": 1,
+            "known_withheld": 189,
+            "hard_unknown_false_accepted": 0,
+            "known_correct_accept_fraction": 0.15555555555555556,
+            "hard_unknown_false_accept_fraction": 0.0
+          },
+          "timing": {
+            "timed_calls": 498,
+            "p50": 1.1646394999999998,
+            "p95": 4.600593,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        },
+        "palette_gradient": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 225,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 123,
+            "known_top3_correct": 161,
+            "known_correct_accepted": 9,
+            "known_wrong_accepted": 0,
+            "known_withheld": 216,
+            "hard_unknown_false_accepted": 0,
+            "known_correct_accept_fraction": 0.04,
+            "hard_unknown_false_accept_fraction": 0.0
+          },
+          "timing": {
+            "timed_calls": 498,
+            "p50": 1.7582445,
+            "p95": 6.395556,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Negative exploratory generated pose contrast. Both fixed descriptors fail 95/5 pilot; no trusted actual identity, no promotion.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 1315,
+        "manifest_sha256": "6e8ba0a51cee40bbbee85114584557bbbf5d1cc926a6811201140a1c56021c95",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 6575,
+        "aggregate_sha256": "62613444eac216b8b23e5700191c68b9eb87154836f339d89dc0a87f3911b4c3"
+      },
+      "public_source_commitments": {
+        "source_selection_sha256": "a74fcd43aed9fda2bab635646313c6199e053b6cd94d34c296fb30a082fe687e",
+        "threshold_freeze_sha256": "6e16b14797bb232dae1777b555af5a8ce7503f4bcc2cedf09ddb5afd69cfcc4c",
+        "source_asset_manifest_sha256": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427"
+      }
+    }
+  ],
+  "cross_scope_ranking_or_pooling_performed": false
+}

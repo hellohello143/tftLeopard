@@ -1,0 +1,224 @@
+{
+  "layout": {
+    "native": {
+      "unsupported_native_size": 4
+    },
+    "resized": {
+      "divider_support_withheld": 2,
+      "localized_profile_candidate": 2
+    }
+  },
+  "metrics": {
+    "native_default": {
+      "by_review_status": {
+        "hidden": {
+          "name_unscorable": 5,
+          "price_unscorable": 5,
+          "slots": 5
+        },
+        "partial": {
+          "name_unscorable": 1,
+          "price_opportunities": 1,
+          "price_withheld": 1,
+          "slots": 1
+        },
+        "visible_empty": {
+          "name_unscorable": 2,
+          "price_unscorable": 2,
+          "slots": 2
+        },
+        "visible_occupied": {
+          "name_opportunities": 12,
+          "name_withheld": 12,
+          "price_opportunities": 12,
+          "price_withheld": 12,
+          "slots": 12
+        }
+      },
+      "totals": {
+        "name_exact": 0,
+        "name_grounded_exact": 0,
+        "name_opportunities": 12,
+        "name_withheld": 12,
+        "name_wrong": 0,
+        "pair_exact": 0,
+        "pair_grounded_exact": 0,
+        "pair_opportunities": 12,
+        "price_exact": 0,
+        "price_grounded_exact": 0,
+        "price_opportunities": 13,
+        "price_withheld": 13,
+        "price_wrong": 0
+      }
+    },
+    "resized_art_upper": {
+      "by_review_status": {
+        "hidden": {
+          "name_unscorable": 5,
+          "price_unscorable": 5,
+          "slots": 5
+        },
+        "partial": {
+          "name_unscorable": 1,
+          "price_opportunities": 1,
+          "price_withheld": 1,
+          "slots": 1
+        },
+        "visible_empty": {
+          "name_unscorable": 2,
+          "price_unscorable": 2,
+          "slots": 2
+        },
+        "visible_occupied": {
+          "name_opportunities": 12,
+          "name_withheld": 12,
+          "price_opportunities": 12,
+          "price_withheld": 12,
+          "slots": 12
+        }
+      },
+      "totals": {
+        "name_exact": 0,
+        "name_grounded_exact": 0,
+        "name_opportunities": 12,
+        "name_withheld": 12,
+        "name_wrong": 0,
+        "pair_exact": 0,
+        "pair_grounded_exact": 0,
+        "pair_opportunities": 12,
+        "price_exact": 0,
+        "price_grounded_exact": 0,
+        "price_opportunities": 13,
+        "price_withheld": 13,
+        "price_wrong": 0
+      }
+    },
+    "resized_fused": {
+      "by_review_status": {
+        "hidden": {
+          "name_unscorable": 5,
+          "price_unscorable": 5,
+          "slots": 5
+        },
+        "partial": {
+          "name_unscorable": 1,
+          "price_opportunities": 1,
+          "price_withheld": 1,
+          "slots": 1
+        },
+        "visible_empty": {
+          "name_unscorable": 2,
+          "price_unscorable": 2,
+          "slots": 2
+        },
+        "visible_occupied": {
+          "name_opportunities": 12,
+          "name_withheld": 12,
+          "price_opportunities": 12,
+          "price_withheld": 12,
+          "slots": 12
+        }
+      },
+      "totals": {
+        "name_exact": 0,
+        "name_grounded_exact": 0,
+        "name_opportunities": 12,
+        "name_withheld": 12,
+        "name_wrong": 0,
+        "pair_exact": 0,
+        "pair_grounded_exact": 0,
+        "pair_opportunities": 12,
+        "price_exact": 0,
+        "price_grounded_exact": 0,
+        "price_opportunities": 13,
+        "price_withheld": 13,
+        "price_wrong": 0
+      }
+    },
+    "reviewed_card_single_art_and_price": {
+      "by_review_status": {
+        "hidden": {
+          "name_unscorable": 5,
+          "price_unscorable": 5,
+          "slots": 5
+        },
+        "partial": {
+          "name_unscorable": 1,
+          "price_exact": 1,
+          "price_opportunities": 1,
+          "slots": 1
+        },
+        "visible_empty": {
+          "name_unscorable": 2,
+          "price_unscorable": 2,
+          "slots": 2
+        },
+        "visible_occupied": {
+          "name_exact": 6,
+          "name_opportunities": 12,
+          "name_withheld": 6,
+          "price_exact": 10,
+          "price_opportunities": 12,
+          "price_withheld": 2,
+          "slots": 12
+        }
+      },
+      "totals": {
+        "name_exact": 6,
+        "name_grounded_exact": 6,
+        "name_opportunities": 12,
+        "name_withheld": 6,
+        "name_wrong": 0,
+        "pair_exact": 6,
+        "pair_grounded_exact": 6,
+        "pair_opportunities": 12,
+        "price_exact": 11,
+        "price_grounded_exact": 11,
+        "price_opportunities": 13,
+        "price_withheld": 2,
+        "price_wrong": 0
+      }
+    }
+  },
+  "oracle_regions_rejected_outside_card": {
+    "art": 0,
+    "price": 0
+  },
+  "private_input_pins": {
+    "blind-manual-v1": "fd2c1722b67c7e9464e72d5ca9f90e408b715d008f41fc54e55a088bf6ea0988",
+    "manifest": "081ecb0d13a776409b6fde0486f09b32e8f9556c73173ef015e222475cce7af8",
+    "transform-visibility-v1": "7af78552273e99a0c3ca02d92a20841544ede7a5c2ff9fd5fe607bfe06274137"
+  },
+  "qualification": false,
+  "resized_layout_accepted_types": {
+    "has_visible_shop": 1,
+    "hidden": 1
+  },
+  "sample": {
+    "manual_original_labels": "one independent reviewer, fixed before model; same source family as prior development",
+    "printed_names_unmapped": 0,
+    "reference": "19.2 / Data Dragon 16.24.1; exact capture build unknown",
+    "slots": 20,
+    "source_families": 1,
+    "stills": 4
+  },
+  "timing_ms_four_frames": {
+    "resized_decode_resize_engine": {
+      "max": 52.001,
+      "median": 30.842
+    },
+    "resized_initialized_engine": {
+      "max": 30.994,
+      "median": 10.481
+    },
+    "reviewed_card_initialized_engine": {
+      "max": 39.771,
+      "median": 26.548
+    },
+    "source_native_adapter": {
+      "max": 14.264,
+      "median": 11.878
+    }
+  },
+  "trusted_claims": 0
+}

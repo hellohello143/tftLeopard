@@ -1,0 +1,47 @@
+{
+  "scope": "Four disclosed prelaunch 2026 publisher stills, one source group; oracle localization, NOT current live/qualifying or training. Not causal: recognizer pipeline changes along with field rectangles.",
+  "visible": 9,
+  "hidden": 3,
+  "by_field": {
+    "baseline": {
+      "stage": {
+        "exact": 2,
+        "visible_abstain": 2
+      },
+      "level": {
+        "visible_abstain": 1,
+        "hidden_withheld": 2,
+        "exact": 1
+      },
+      "gold": {
+        "exact": 3,
+        "hidden_withheld": 1
+      }
+    },
+    "manual_roi": {
+      "stage": {
+        "visible_abstain": 4
+      },
+      "level": {
+        "visible_abstain": 2,
+        "hidden_withheld": 2
+      },
+      "gold": {
+        "visible_abstain": 2,
+        "hidden_withheld": 1,
+        "exact": 1
+      }
+    }
+  },
+  "paired_transitions": {
+    "exact -> visible_abstain": 5,
+    "visible_abstain -> visible_abstain": 3,
+    "hidden_withheld -> hidden_withheld": 3,
+    "exact -> exact": 1
+  },
+  "recognition_wall_ms_all_12": 352.307,
+  "timing_context": "one sequential run, excludes preprocessing/loading, not end-to-end or steady-state",
+  "publish_row_data": false,
+  "default_changed": false,
+  "n_source1024_runs": 0
+}

@@ -1,0 +1,20 @@
+# Where shop recognition breaks on four prelaunch gameplay stills
+
+Run on 20 slots across four genuine 1024×576 editorial stills. Three scenes show a shop; the fourth shows a cashout overlay instead. One independent reviewer froze the source-raster slot coordinates and visible names/prices before these experiments. Twelve complete named/cost pairs, one partially obscured slot with legible price only, two empty slots, five hidden. Same November 2026 prelaunch article/source family; match, region and precise game build unverified. It is not the blind full-game or current-live benchmark. Scoring only uses printed shop offers, not on-board unit identity or any player's ownership.
+
+| Arm | Names: exact / wrong / withheld (12) | Prices: exact / wrong / withheld (13) | Both on fully visible cards (12) |
+| --- | --- | --- | --- |
+| Existing native source router, 1024 | 0 / 0 / 12 | 0 / 0 / 13 | 0 |
+| Full frame LANCZOS 640×360, frozen low-resolution art/upper branch | 0 / 0 / 12 | 0 / 0 / 13 | 0 |
+| Same call, final art/upper/traits/price fusion | 0 / 0 / 12 | 0 / 0 / 13 | 0 |
+| Original pixels, supplied whole-card rectangles, frozen single art/price recognizers | **6 / 0 / 6** | **11 / 0 / 2** | **6** |
+
+The native router correctly refuses this unsupported input size. After full-frame resizing, two scenes failed divider support. The automatic geometry accepted one of the three partially/fully visible shops and also the cashout screen, yet emitted no identities/prices anywhere. Empty/hidden controls produced zero identity or price candidates in all arms; that does **not** mean the engine correctly recognized them as empty/hidden. The reviewed-box arm correctly read the partial slot's price, made no claim about its name, and read ten of twelve fully visible prices. All six of its exact identity–price pairs were grounded inside the reviewed rectangle under the prespecified center rule; this is not a tight subregion IoU measure.
+
+**Interpretation:** The supplied-box result shows there is useful signal in these original gameplay pixels. It is **not** deployable end-to-end accuracy, and the difference between arms cannot be attributed solely to localization: the raster, crop geometry, mappings, and branch policies also differ. Six visible names still abstained even with supplied geometry. The reference vocabulary/asset catalog is 19.2 (Data Dragon 16.24.1); this is not the source build. No new thresholds/weights, no promotion, no trusted state, and these images are not for training. No audiovisual file, source row or weights ship.
+
+**Timing:** Four scenes, model initialized once, one call/arm/scene, no timing warmup loop. Full-frame lower-resolution recognition median 10.481 ms (max 30.994); including decode/resize 30.842 ms (max 52.001). Reviewed original-card recognition 26.548 ms (max 39.771), excluding human localization, startup and decode. Native rejection adapter 11.878 ms median (max 14.264) includes source load and validation. No throughput claim for videos.
+
+**Replay:** Existing local project reference assets and the exact approved four private source files/frozen manual receipts are required. Run with Pillow 13.0.0, NumPy, system libtesseract + English data. Set OMP_THREAD_LIMIT=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1, run experiment.py with the acquisition directory and a new output JSON; four frozen inference calls per arm (art-upper and fused share the same call). Protocol and reference hashes are verified before use, source byte and transform RGB hashes bind inputs. The evaluator does not accept a scene-specific ROI override or use truth to adjust thresholds. Five tests check score accounting, withheld/hidden/partial cases, scope and geometry guards.
+
+**Next test:** Use an unseen current-build source with manually frozen shop-presence and card-rectangle annotations, including no-shop scenes. Measure direct geometry with and without a viewport offset on separate development sources before retesting recognizers. Split by source family (not adjacent frames); do not use these four to tune and claim a new independent result.

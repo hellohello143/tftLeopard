@@ -1,0 +1,46 @@
+{
+  "scope": "Original registry, generated contract tests, eight existing individually manifested public aggregate pins and selected derived aggregate-only registry; legacy unpublished-manifest entries omitted. No private rows, raw source data, qualification or promotion.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5572,
+      "sha256": "431de6c1565fcc258b20fcbecc64a9a5cec5a37d7b83a1ce36a9dcacc03ea363"
+    },
+    {
+      "path": "PINNED-AGGREGATES.json",
+      "bytes": 3740,
+      "sha256": "2e555de0c2710628d7f1d59658b724aa5330bbfeb835b5a16660dbcd9e0e548b"
+    },
+    {
+      "path": "registry.py",
+      "bytes": 14768,
+      "sha256": "9db1fa9b4f05894f8faee2ebd07523393c3863c355114b554a480bd246b9c906"
+    },
+    {
+      "path": "test_registry.py",
+      "bytes": 2919,
+      "sha256": "000ac259f70a21f3c5abe5a529c1b1be54035fcfd0371602b5152f017a80fa90"
+    },
+    {
+      "path": "REGISTRY.json",
+      "bytes": 24115,
+      "sha256": "3ca8ed4f3f861cfa9a122d15c1e5048dad677e476095d3935cb6d11f74189577"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+    "tft-vnext-train/first-video-diagnostic/PUBLIC-HISTORICAL-SHORT-VIDEO-AGGREGATE.json": "bc2689b9a38ca77419ae5761cb8df8b09cdc7e6d738760e65637aaf24676a541",
+    "tft-vnext-train/first-video-diagnostic/PUBLIC-HISTORICAL-DENSE-THROUGHPUT.json": "7e278c671b9895543fc8875556ba8121d5eb515832b3a4bfc92f4c7ed3a02e17",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/PUBLIC-FILES.json": "7955f43fedc0ce8c71b72e46fe397fa2d42902317e3db19c66f9f7758ce82209",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/aggregate.json": "9ac354b7323597ddcc7bdf06935e73b9368242372f5a33616c3354f83fa7b70b",
+    "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+    "tft-vnext-train/entity-localization/center-multislot-generated-comparison/public/generated-learning.json": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506",
+    "tft-vnext-train/entity-localization/center-multislot-generated-comparison/public/resource.json": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab",
+    "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+    "tft-public-footage/native-direct/v5-exact-width-batch-audit/compare.json": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f",
+    "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-FILES.json": "6c779d3d88d3326d60059125b3c204387c3fcd6ca850c0d87733eac7cc3a1ee5",
+    "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-AGGREGATE.json": "b0f4e8611fd0039ccc459ce579cb4b572ca43c5bcd6788595bbae533ca416f6c",
+    "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-FILES.json": "6e8ba0a51cee40bbbee85114584557bbbf5d1cc926a6811201140a1c56021c95",
+    "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-AGGREGATE.json": "62613444eac216b8b23e5700191c68b9eb87154836f339d89dc0a87f3911b4c3"
+  }
+}

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "diagnostic.py",
-      "bytes": 18434,
-      "sha256": "509646b0fff0b9a7794f556a4e1927bbee97895bc17cef422e6adadb8c2643d4"
+      "bytes": 18444,
+      "sha256": "96e8635cb74f049dc4f9d1b8c91f8aedd47f7889d8bd7b2aaf9ead86dbb0403f"
     },
     {
       "path": "test_diagnostic.py",
@@ -13,8 +13,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 5464,
-      "sha256": "0a2f6e0385c64af7a16cff5811484727aa40ca811e5b8164bde7b6c33aecc758"
+      "bytes": 5847,
+      "sha256": "b40a967095669ac610d960ac85984dafd3f49c13c77853d64c06e4f2d0a03873"
+    },
+    {
+      "path": "test_predict_smoke.py",
+      "bytes": 2445,
+      "sha256": "518574a38fda5b2b5a0ecc5ab0fa9e1e87a3338c8d7598a6d027a51a4d787f17"
     }
   ],
   "existing_workspace_dependencies": {

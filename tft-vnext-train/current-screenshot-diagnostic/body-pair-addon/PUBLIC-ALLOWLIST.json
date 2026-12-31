@@ -1,0 +1,25 @@
+{
+  "scope": "Current screenshot body-pair source-only adapter, existing dependencies, generated contract tests and instructions only. No actual sample images, source rows, references, predictions or qualification.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e7ddde9a9fbd8c04eba78217f9cec1907b057b2751f27371069b2cca76cc580d",
+      "bytes": 5089
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "92645218f2817563301d8784718414cfa9af1edbc7d35a2767f4eb79f86e1863",
+      "bytes": 592
+    },
+    {
+      "path": "body_pair.py",
+      "sha256": "95fbf36b06bfdebecb22cd738680e629fed299103cc6b5dcae026f1e767c5458",
+      "bytes": 12723
+    },
+    {
+      "path": "test_body_pair.py",
+      "sha256": "546df8b2127cbd4781b1ca328b43b94c01334014c00ba6680bbb815bcf49995a",
+      "bytes": 4245
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Disclosed 3 baseline visible misses among 4 prelaunch editorial stills, not a new benchmark.",
+  "view_score_tolerance": 1e-07,
+  "gate_unchanged": true,
+  "no_search_or_tuning": true,
+  "source1024_or_current_video_scored": false,
+  "all_replays_matched_frozen_acceptance_and_score": 15,
+  "miss_archetypes": [
+    {
+      "field": "level",
+      "proposals": 3,
+      "proposals_inside_approximate_manual_field": 2,
+      "single_view_reasons": {
+        "correct_below_gate": 3,
+        "wrong_below_gate": 2
+      },
+      "proposals_with_correct_passing_view_but_not_confirmed": 0,
+      "proposals_passing_consensus": 0
+    },
+    {
+      "field": "stage",
+      "proposals": 4,
+      "proposals_inside_approximate_manual_field": 1,
+      "single_view_reasons": {
+        "correct_passes_gate": 1,
+        "correct_below_gate": 1,
+        "invalid_grammar": 3
+      },
+      "proposals_with_correct_passing_view_but_not_confirmed": 1,
+      "proposals_passing_consensus": 0
+    },
+    {
+      "field": "stage",
+      "proposals": 5,
+      "proposals_inside_approximate_manual_field": 2,
+      "single_view_reasons": {
+        "invalid_grammar": 5
+      },
+      "proposals_with_correct_passing_view_but_not_confirmed": 0,
+      "proposals_passing_consensus": 0
+    }
+  ]
+}

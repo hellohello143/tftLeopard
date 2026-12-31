@@ -1,0 +1,30 @@
+{
+  "scope": "Source-only, tests, aggregate prior-dev diagnostic; no images, source URLs, raw strings, private rows or model binaries. No qualification or promotion.",
+  "files": [
+    {
+      "path": "replay.py",
+      "bytes": 5482,
+      "sha256": "96e2b46c5f337a25bdf3bf04da66178800c7234012bc7b99e41b97a194506f56"
+    },
+    {
+      "path": "test_replay.py",
+      "bytes": 708,
+      "sha256": "ac0eae15071890e12b4338f1a63fdd2c6e150bbf6c76c1cb4b83553b48d0eefc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1920,
+      "sha256": "2dcc76062229c44df19f56f61a0654af99fe2665dbfb71375fec85ad05700c99"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 1223,
+      "sha256": "ec3bac0a5353dd346f43819202f94cd47c4b2afaaa4dd0a1cc745ef7395cec5b"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5",
+    "tft-vnext-train/pretrained-ocr/adapter.py": "e7aad85cf9817768874401773549787037bdf1800eb3d93fef7c0e83808d16ff",
+    "tft-vnext-train/pretrained-ocr/adapter_fixed085.py": "f160b1826c52e4b11a29e43e934645d4e1e578eec694921b1abf2c0f632d0fbc"
+  }
+}
