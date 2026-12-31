@@ -12,7 +12,7 @@ def generate(out):
     out.mkdir(parents=True,exist_ok=True)
     fpath='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
     try:font=ImageFont.truetype(fpath,44)
-    except OSError:raise SystemExit('Fixture generation needs DejaVu Sans Bold; included fixture is ready to run.')
+    except OSError:raise SystemExit('Fixture generation needs DejaVu Sans Bold. Install fonts-dejavu-core.')
     icons={}
     for name,color,shape in [('shape_triangle',(0,160,200),'tri'),('shape_square',(225,99,0),'sqr')]:
         im=Image.new('RGB',(64,64),'white'); d=ImageDraw.Draw(im)
@@ -35,7 +35,8 @@ def generate(out):
         subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','1','-i',str(tmp/'list.txt'),'-fps_mode','vfr','-c:v','ffv1','-threads','1',str(out/'fixture.mkv')],check=True)
     probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','frame=pts_time','-of','json',str(out/'fixture.mkv')]))
     actual=[round(float(f['pts_time'])*1_000_000) for f in probe['frames']]
-    assert actual==[0,120000,400000,600000,760000,1160000,1360000],actual
+    if actual != [0,120000,400000,600000,760000,1160000,1360000]:
+        raise ValueError(f"Unexpected generated frame timestamps: {actual}")
     fields=[{'field':'fixture.counter_text','kind':'ocr','rect':norm(digit_box),'pattern':'[0-9]{2}','min_score':.55},
             {'field':'fixture.shape_id','kind':'template','rect':norm(icon_box),'templates':{k:k+'.png' for k in icons},'min_score':.95,'min_margin':.05},
             {'field':'fixture.board','kind':'region','rect':norm((210,170,400,250))}]

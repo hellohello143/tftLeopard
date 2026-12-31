@@ -3,20 +3,38 @@
 import copy,json,subprocess,sys,tempfile,unittest
 from pathlib import Path
 from normalize import build,filehash
-from vision import decode
+from replay_demo import run_demo
 BASE=Path(__file__).resolve().parent; SCHEMA=BASE.parent/'schema'/'tftdb.py'
 def cmd(*a):return json.loads(subprocess.check_output([sys.executable,str(SCHEMA),*map(str,a)]))
 class Integration(unittest.TestCase):
     @classmethod
     def setUpClass(c):
-        c.rows=[json.loads(l) for l in (BASE/'checks/fixture-observations.jsonl').read_text().splitlines()]
-        c.m=json.loads((BASE/'fixture/mapping.json').read_text())
+        tmp = tempfile.TemporaryDirectory()
+        c.addClassCleanup(tmp.cleanup)
+        c.root = Path(tmp.name)
+        c.summary = run_demo(c.root)
+        c.obs_path = c.root / 'results/observations.jsonl'
+        c.map_path = c.root / 'fixture/mapping.json'
+        c.rows = [json.loads(line) for line in c.obs_path.read_text().splitlines()]
+        c.m = json.loads(c.map_path.read_text())
+
+    def test_timeline_and_evidence_chains(self):
+        self.assertEqual(self.summary['dataset_class'], 'synthetic')
+        self.assertEqual(self.summary['samples'], 7)
+        self.assertEqual(self.summary['observations'], 15)
+        self.assertEqual(self.summary['evidence_chains'], 5)
+        timeline = self.summary['timeline']
+        self.assertEqual(timeline[2]['candidates'], {})
+        self.assertEqual(timeline[4]['withheld']['fixture.counter_text'], 'declared_occlusion')
+        self.assertEqual(timeline[5]['candidates']['fixture.counter_text'], '57')
+        self.assertEqual(len((self.root / 'results/tracklets.jsonl').read_text().splitlines()), 5)
+
     def test_release_to_agent_query(self):
-        d=build(self.rows,self.m,filehash(BASE/'fixture/mapping.json'),filehash(BASE/'checks/fixture-observations.jsonl'))
+        d=build(self.rows,self.m,filehash(self.map_path),filehash(self.obs_path))
         with tempfile.TemporaryDirectory() as t:
             folder=Path(t); p=folder/'release.json';p.write_text(json.dumps(d));db=folder/'release.db'
             self.assertEqual(cmd('validate',p)['counts']['facts'],15)
-            self.assertEqual(cmd('verify-sources',p,'--root',BASE)['sources'][0]['status'],'match')
+            self.assertEqual(cmd('verify-sources',p,'--root',self.root)['sources'][0]['status'],'match')
             self.assertEqual(cmd('build',p,db)['counts']['evidence'],15)
             report=cmd('verify',db);self.assertTrue(report)
             fid=next(f['id'] for f in d['facts'] if f['field'].endswith('counter_text') and f['value']=='42')

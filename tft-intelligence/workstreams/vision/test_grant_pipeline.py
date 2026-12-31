@@ -2,11 +2,12 @@
 import json,subprocess,sys,tempfile,unittest
 from pathlib import Path
 from pipeline import run
-BASE=Path(__file__).resolve().parent; D=BASE/'fixture'
+from replay_demo import prepare_inputs
+BASE=Path(__file__).resolve().parent
 class GrantTest(unittest.TestCase):
  def test_lifecycle(self):
     with tempfile.TemporaryDirectory() as tmp:
-        t=Path(tmp);db=t/'policy.sqlite';cmd=[sys.executable,str(BASE.parent/'acquisition'/'ingest.py'),'--db',str(db)]
+        t=Path(tmp);D=prepare_inputs(t);db=t/'policy.sqlite';cmd=[sys.executable,str(BASE.parent/'acquisition'/'ingest.py'),'--db',str(db)]
         subprocess.run(cmd+['register','--media',str(D/'fixture.mkv'),'--grant',str(D/'grant.json'),'--evidence',str(D/'permission.txt')],check=True,capture_output=True)
         def go(path,inc):return run(D/'fixture.mkv',db,'vision-fixture-grant-1',D/'calibration.json',D/'mapping.json',t/path,.04,inc)
         with self.assertRaisesRegex(ValueError,'No active'):go('denied',False)

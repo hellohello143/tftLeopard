@@ -4,7 +4,7 @@ import argparse, json, hashlib
 from pathlib import Path
 
 def track(frames,max_gap_us=1500000):
-    if not isinstance(max_gap_us,int) or max_gap_us<=0:raise ValueError('max_gap_us must be positive integer')
+    if type(max_gap_us) is not int or max_gap_us<=0:raise ValueError('max_gap_us must be positive integer')
     open_={};last=None;last_key=None;folded=[]
     def close(k,why):
         t=open_.pop(k); t['end_reason']=why
@@ -18,11 +18,19 @@ def track(frames,max_gap_us=1500000):
             for k in list(open_):close(k,reason)
         seen=set()
         for o in r['observations']:
-            k=o['field'];seen.add(k)
+            k = o['field']
+            if k in seen:
+                raise ValueError('Repeated field at a single timestamp')
+            seen.add(k)
             if o['status']!='machine_candidate' or o['value'] is None:
                 if k in open_:close(k,'unobserved')
                 continue
-            if k in open_ and open_[k]['value']!=o['value']:close(k,'candidate_value_changed')
+            if k in open_:
+                previous = open_[k]
+                if previous['evidence'][-1]['bbox_xyxy_px'] != o['bbox_xyxy_px']:
+                    close(k, 'region_changed')
+                elif type(previous['value']) is not type(o['value']) or previous['value'] != o['value']:
+                    close(k, 'candidate_value_changed')
             if k not in open_:
                 h=hashlib.sha256(json.dumps([key,k,t],separators=(',',':')).encode()).hexdigest()[:24]
                 open_[k]={'id':'trk_'+h,'source_class':r['source_class'],'asset_sha256':r['asset_sha256'],'segment_id':r['segment_id'],'view':r['view'],'field':k,'value':o['value'],'first_seen_us':t,'evidence':[],'interpretation':'same_roi_candidate_at_listed_samples_only'}

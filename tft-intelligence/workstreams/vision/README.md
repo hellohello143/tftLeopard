@@ -2,24 +2,34 @@
 
 A working **offline evidence layer**, not a trained TFT observer. It turns a cleared, completed local recording into timestamped observations, source-pixel evidence and a queryable database. A calibration is specific to one exact recording. With no reviewed screen layout, the decoder emits timestamps and scene-change candidates, **not game labels**.
 
-**Included material is an original silent geometric test scene, not gameplay.** The two shapes and counter are invented. There are zero real gameplay clips, zero TFT recognition benchmarks and zero learned model weights in this workstream. The repository's separate real reference labels are not temporal games.
+The demo creates an original silent scene with shapes and a counter. Use it to check timestamp alignment, masking and evidence retrieval. Measuring TFT recognition accuracy requires separately reviewed gameplay.
 
 ## Run the complete path
 
-Python 3.10+, NumPy, Pillow, FFmpeg/FFprobe with FFV1, and Tesseract with English data. No GPU, network, paid service or assets from Riot are required. From this directory, using fresh output names:
+Use Python 3.12 with NumPy and Pillow from the repository's `requirements-public.txt`. On Ubuntu or Debian, install FFmpeg with FFprobe, Tesseract with English data and the DejaVu fonts. Run these commands from this directory with a fresh output name.
 
-```bash
-python ../acquisition/ingest.py --db registry.sqlite register \
-  --media fixture/fixture.mkv --grant fixture/grant.json --evidence fixture/permission.txt
-python pipeline.py --media fixture/fixture.mkv --registry registry.sqlite \
-  --grant-id vision-fixture-grant-1 --profile fixture/calibration.json \
-  --mapping fixture/mapping.json --include-fixtures --interval 0.04 --out first-run
-python ../schema/tftdb.py verify first-run/release.sqlite
-python ../schema/tftdb.py export first-run/release.sqlite facts
-python ../schema/tftdb.py evidence first-run/release.sqlite fact "$(python -c 'import json;print(json.load(open("first-run/release.json"))["facts"][0]["id"])')"
+```sh
+sudo apt-get install -y ffmpeg tesseract-ocr tesseract-ocr-eng fonts-dejavu-core
+python replay_demo.py --out demo-run
+python ../schema/tftdb.py verify demo-run/results/release.sqlite
+python ../schema/tftdb.py verify-sources demo-run/results/release.json --root demo-run
+python ../schema/tftdb.py export demo-run/results/release.sqlite facts
 ```
 
-The output directory holds `observations.jsonl`, `release.json`, `release.sqlite`, and `verification.json`. No video, audio or thumbnails are copied. The registry must contain a reviewed and unexpired `analyze_local` grant for the **exact media hash**, with matching family key and dataset class. Real captures require a completed game. The worker rechecks the grant and media before accepting output. This only authorizes local analysis: no training or publication occurs. Revocation blocks future processing; authorized custodians also need a purge policy for prior artifacts. The grant proof, registry and private recordings do not belong in a public repository. A capability to parse an accessible file is not permission to train on it.
+The demo prints a timeline. Without `--out`, it removes the temporary files when it exits. It accepts no external recordings and requires no downloads after setup.
+
+| Inside `demo-run/` | What to inspect |
+| --- | --- |
+| `fixture/` | Generated clip, expected readings, templates, exact source calibration, clock mapping and synthetic grant |
+| `registry.sqlite` | Local registration for that clip |
+| `results/observations.jsonl` | Seven displayed timestamps, source regions, raw readings and reasons for withholding values |
+| `results/tracklets.jsonl` | Five chains of observations with consistent values and screen regions |
+| `results/release.json` and `results/release.sqlite` | Fifteen normalized records and their evidence pointers |
+| `results/verification.json` | Integrity checks and record counts |
+
+## Using private recordings
+
+The registry must contain a reviewed and unexpired `analyze_local` grant for the **exact media hash**, with matching family key and dataset class. Real captures require a completed game. The worker rechecks the grant and media before accepting output. This only authorizes local analysis: no training or publication occurs. Revocation blocks future processing; authorized custodians also need a purge policy for prior artifacts. The grant proof, registry and private recordings do not belong in a public repository. A capability to parse an accessible file is not permission to train on it.
 
 The fixture is opt-in and excluded from train/dev/test. The identity marked “game” in this fixture is merely the record required by the canonical schema, not a historical TFT match. Normative fields do not assert hidden phase or outcomes.
 
@@ -62,23 +72,20 @@ The fixture is opt-in and excluded from train/dev/test. The identity marked “g
 
 **Fast baseline limits:** global luminance-difference is a shot-change heuristic, not a calibrated segmenter. Fixed ROIs are manual, referenced by source hash; no automatic camera/view recovery, no gameplay-trained item detector and no per-unit motion/re-ID model. Unreviewed gameplay can change scale, UI skin or overlay mid-span; models should abstain rather than interpolate. The pipeline performs sequential full decode so wall-clock cost grows with footage duration even for sparse samples; distributed operation should partition by source/PTS and dedup overlapping boundaries.
 
-## Private review desk
+## Inspect a track
 
-Open `checks/fixture-review.html` directly for a ready-to-use sample. Draw a box or enter exact XYXY, add a field/value or unknown status, assign reviewer pseudonym and export JSONL before closing. The page works without a server. **It embeds thumbnails**; do not send a real review sheet outside its authorized audience. Local preview/export:
+Each row in `results/tracklets.jsonl` contains the timestamps and crop hashes that support one chain. The counter is covered at 760 ms. The square remains visible. A changed screen region, missing reading, changed value, camera cut or view change closes the chain. To try a shorter gap limit, run the following in this directory.
 
-```bash
-python review.py fixture/fixture.mkv --start-us 0 --interval .04 --limit 7 \
-  --allow-private-preview --out private-review.html
-python tracklets.py checks/fixture-observations.jsonl --out example-chains.jsonl
+```sh
+python tracklets.py demo-run/results/observations.jsonl --max-gap-us 150000 --out short-chains.jsonl
 ```
-
-The `review.py` low-level local tool assumes the operator already verified preview permission. For private gameplay consult the grant registry first. The HTML review desk requires an explicit output path, opt-in, bounded frame cap and no network. Outputs from this desk do not automatically enter evaluation or training. Use `../quality/reviewer.html` to adjudicate independently under the project's review policy.
 
 ## Validation and primary technical references
 
-- `python test_vision.py`: **12** checks, including seven independent expected VFR source times, normalized-to-source boxes, missing calibration, unknown panels, overlays, sparse tracking reset and deterministic evidence hashes.
-- `python test_integration.py`: **3** checks, including validating, building and querying the sibling schema, source hash/rights guards and retrospective-only machine candidates.
-- `python test_grant_pipeline.py`: **1** complete acquisition→vision→database lifecycle, including excluded fixture and revoked grant denial.
-- `browser_smoke.py` (optional Playwright + local Chromium): exported annotation at original PTS and bbox, navigated frames, observed **zero external network requests**.
-- Fixture results: seven samples at 0, 120, 400, 600, 760, 1160 and 1360 ms; four clear OCR readings, five visible icon readings, two completely unknown frames and one masked counter. Five per-sample abstentions for the intentionally unimplemented board detector. Fifteen normalized evidence rows and five sparse candidate chains. **Not a measurement of TFT accuracy.** See `checks/`.
+```sh
+python -m unittest test_vision test_integration test_grant_pipeline
+```
+
+These tests generate fresh inputs, check source times and pixel coordinates, verify database lookups, and confirm that revocation blocks a second run. The expected observations include four clear counter readings, five shape readings, one covered counter and five board regions without an installed detector. Two unknown views have no observations.
+
 - [FFprobe primary documentation](https://ffmpeg.org/ffprobe.html): machine-readable stream/frame metadata. [FFmpeg select filter](https://ffmpeg.org/ffmpeg-filters.html#select_002c-aselect) and [showinfo](https://ffmpeg.org/ffmpeg-filters.html#showinfo): selection based on decoded presentation timestamps; log source PTS from the same chain rather than guessing FPS. [Tesseract CLI and TSV output](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html): OCR tokens, coordinates and engine scores. These references document software behavior, not accuracy on TFT.
