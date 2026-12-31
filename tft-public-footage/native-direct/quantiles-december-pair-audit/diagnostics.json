@@ -1,0 +1,34 @@
+{
+  "scope": "Existing quantile opt-in reproduced on disclosed December dev previews and generated matte/full raster fixtures; no accuracy, training, new algorithm or default changes. Single shared model session, balanced interleaved warm full automatic route excluding image decode/session load.",
+  "one_core_affinity": true,
+  "numpy": "2.3.5",
+  "new_algorithm": false,
+  "results": {
+    "disclosed_december_previews": {
+      "paired_exact_outputs": 96,
+      "baseline": {
+        "n": 96,
+        "p50_ms": 43.015,
+        "p95_ms": 74.033
+      },
+      "existing_opt_in_quantiles": {
+        "n": 96,
+        "p50_ms": 35.502,
+        "p95_ms": 77.636
+      }
+    },
+    "generated_geometry_controls": {
+      "paired_exact_outputs": 48,
+      "baseline": {
+        "n": 48,
+        "p50_ms": 33.185,
+        "p95_ms": 113.619
+      },
+      "existing_opt_in_quantiles": {
+        "n": 48,
+        "p50_ms": 31.191,
+        "p95_ms": 97.853
+      }
+    }
+  }
+}

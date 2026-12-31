@@ -1,0 +1,101 @@
+{
+  "scope": "45 same fixed current-set developer rasters, no simultaneous benchmarking in lane; shared CPU wall tails; fixed one AB/BA pair and baseline A/A per frame, exact payload equality",
+  "baseline": {
+    "calls": 45,
+    "cpu_p50_ms": 141.088,
+    "cpu_p95_ms": 191.424,
+    "cpu_total_s": 6.507,
+    "wall_p50_ms": 141.112,
+    "wall_p95_ms": 195.803
+  },
+  "stride": {
+    "calls": 45,
+    "cpu_p50_ms": 98.481,
+    "cpu_p95_ms": 125.837,
+    "cpu_total_s": 4.522,
+    "wall_p50_ms": 98.486,
+    "wall_p95_ms": 125.846
+  },
+  "paired": {
+    "pairs": 45,
+    "cpu_stride_faster": 45,
+    "wall_stride_faster": 45,
+    "median_cpu_delta_baseline_minus_stride_ms": 36.317,
+    "median_wall_delta_baseline_minus_stride_ms": 36.303
+  },
+  "AA_noise": {
+    "pairs": 45,
+    "median_abs_cpu_ms": 21.097,
+    "median_abs_wall_ms": 21.083,
+    "p95_abs_wall_ms": 101.818,
+    "signed_wall_median_A1_minus_A2": 11.948
+  },
+  "five_source_blocks": [
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 55.294,
+      "median_wall_delta_baseline_minus_stride_ms": 55.337
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 31.075,
+      "median_wall_delta_baseline_minus_stride_ms": 31.092
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 45.465,
+      "median_wall_delta_baseline_minus_stride_ms": 45.465
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 56.094,
+      "median_wall_delta_baseline_minus_stride_ms": 56.11
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 36.176,
+      "median_wall_delta_baseline_minus_stride_ms": 36.192
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 24.331,
+      "median_wall_delta_baseline_minus_stride_ms": 24.374
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 46.966,
+      "median_wall_delta_baseline_minus_stride_ms": 47.88
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 30.556,
+      "median_wall_delta_baseline_minus_stride_ms": 30.576
+    },
+    {
+      "pairs": 5,
+      "cpu_stride_faster": 5,
+      "wall_stride_faster": 5,
+      "median_cpu_delta_baseline_minus_stride_ms": 34.569,
+      "median_wall_delta_baseline_minus_stride_ms": 34.586
+    }
+  ],
+  "cgroup_delta": {},
+  "cgroup_scope": "shared cgroup aggregate if readable; cannot attribute pressure to this lane alone",
+  "qualified": false
+}

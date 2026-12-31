@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "path": "dispatch.py",
+      "sha256": "342415f41eab3a46fd3c012618dd9e70cf5359a88b26ea379e17c56118164ea9",
+      "bytes": 854
+    },
+    {
+      "path": "test_dispatch.py",
+      "sha256": "b9522d13c7fb87e98321e55dfc1392769751b539723581d05da226d5bd6eebe9",
+      "bytes": 1296
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "65619193fd32bbf096b445195d55c8c6775b43165700a8b4b075097ccbd05a44",
+      "bytes": 1398
+    },
+    {
+      "path": "transfer_benchmark.py",
+      "sha256": "f72a2eb8331edae48c9ebc73aa13b0887f31a5acae11e2a955d02af351e4ba1d",
+      "bytes": 6218
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "91871ffd84920c1650a42b6a86b9ae206886f415cd4c1bf9957879e938965baa",
+      "bytes": 8132
+    },
+    {
+      "path": "CPU-NOISE-PROTOCOL.md",
+      "sha256": "58cefd352181a56894d9ce37f09ba4f93a005f540e8da1bb5ba0b4899f9efb17",
+      "bytes": 1020
+    },
+    {
+      "path": "cpu_noise.py",
+      "sha256": "db2e1f990c639dd87499f476fef5ab2a4f4c028a8c596dfc3e74b204a8a00477",
+      "bytes": 3059
+    },
+    {
+      "path": "CPU-NOISE.json",
+      "sha256": "82f3ad1f1285303eb014e1ba6f66bbd32870be71957b899585a115d3790af833",
+      "bytes": 2993
+    },
+    {
+      "path": "MEMORY-STANDALONE.json",
+      "sha256": "d6ffd1511b6dbc7892289ad898fd259d30b721ef2d526c78a67c876a6f9bc353",
+      "bytes": 673
+    },
+    {
+      "path": "README.md",
+      "sha256": "19d8e40946f72bfa90c8236523636b7b697e9745fc1b7ec1a0f195636156055e",
+      "bytes": 3291
+    }
+  ],
+  "scope": "Ten source-safe original code/docs/aggregate files only; no private cohort/source rows, raster media or candidate predictions."
+}

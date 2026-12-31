@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Private blind HUD review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171c23;color:#eaf1f5;font:15px system-ui,sans-serif}header,main{padding:18px}header{border-bottom:1px solid #394450}h1{font-size:22px;margin:0 0 6px}small{color:#b1c4ce}main{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:16px}aside{background:#232d36;padding:14px;border:1px solid #43525d;border-radius:8px}section{margin-bottom:14px;border-bottom:1px solid #43525d;padding-bottom:12px}label{display:block;margin:7px 0}button,select,input,textarea{font:inherit;color:inherit;background:#303e49;border:1px solid #728795;border-radius:5px;padding:7px}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #8fe3cf}input,select,textarea{width:100%}button{margin:2px}button.primary{background:#20574e;font-weight:bold}.row{display:flex;gap:6px;align-items:center}.row>*{flex:1}.viewer{background:#070c12;border:1px solid #45535e;overflow:auto;max-height:60vh}.viewer canvas{display:block;margin:0;padding:0;image-rendering:pixelated;max-width:none;touch-action:none;cursor:crosshair}.zoom{overflow:auto;max-height:32vh;background:#070c12;border:1px solid #45535e}.zoom canvas{display:block;image-rendering:pixelated;max-width:none}code{overflow-wrap:anywhere}#message{min-height:24px;white-space:pre-wrap;color:#ffd6a1}#labels button[aria-pressed=true]{background:#286559}.coords{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.coords label{font-size:12px}.coords input{padding:5px}#digest{overflow-wrap:anywhere;font-size:12px}@media(max-width:900px){main{grid-template-columns:1fr}.viewer{max-height:50vh}}
+</style></head><body>
+<header><h1>Private blind HUD review</h1><div id="meta"></div><small>Original prepared analysis raster, not a native capture claim. No predictions, upload or remote requests. Scroll the full image at 1:1; drag a tight token rectangle.</small></header>
+<main><div><div class="row"><button id="prev">Previous frame</button><strong id="frame"></strong><button id="next">Next frame</button></div><div class="viewer"><canvas id="source" aria-label="Full analysis raster; drag a region"></canvas></div><div id="digest"></div>
+<h2>Integer crop preview</h2><div class="row"><button id="zoom2">2× nearest</button><button id="zoom4">4× nearest</button><span id="scale"></span></div><div class="zoom"><canvas id="crop" aria-label="Nearest neighbor crop preview"></canvas></div><small>Preview is visual only; the freeze tool hashes the exact original source crop, not magnified pixels.</small></div>
+<aside><section><strong>Field</strong><div id="labels"></div></section>
+<section><label>Evidence state<select id="status"></select></label><small>Partial/obscured token → occluded; uncertain → ambiguous; invisible → hidden. A numeric zero must be explicitly readable. Empty is not a valid numeric HUD state.</small>
+<label>Exact printed token<input id="literal" maxlength="24" autocomplete="off" spellcheck="false" placeholder="e.g. 0 or 3-2"></label><small>Enter literal digits only for level/gold; include leading zeros if literally printed. Never infer from color or other fields.</small></section>
+<section><strong>Half-open text rectangle (analysis pixels)</strong><div class="coords"><label>x0<input id="x0" inputmode="numeric"></label><label>y0<input id="y0" inputmode="numeric"></label><label>x1<input id="x1" inputmode="numeric"></label><label>y1<input id="y1" inputmode="numeric"></label></div><button id="apply">Preview exact rectangle</button><button id="clear">Clear rectangle</button></section>
+<section><label>Reason / evidence note<textarea id="reason" maxlength="300" rows="3"></textarea></label><button id="commit" class="primary">Record field in this draft</button><p id="progress"></p></section><button id="export" class="primary">Download complete private draft JSON</button><div id="message" role="status" aria-live="polite"></div><small>Draft is not frozen. Keep it private. Use the owner-local freeze command with this reviewer's session hash. A separate reviewer starts a new blank sheet without viewing this one.</small></aside></main>
+<script id="payload" type="application/json">@@DATA@@</script>
+<script>@@CONTRACT@@
+(()=>{
+const p=JSON.parse(document.getElementById('payload').textContent),$=id=>document.getElementById(id),c=$('source'),g=c.getContext('2d'),z=$('crop');
+const state=p.frames.map(r=>({occurrence_id:r.occurrence_id,fields:Object.fromEntries(p.fields.map(f=>[f,null]))}));
+let i=0,field=p.fields[0],box=null,scale=4,start=null,im=null,loadId=0;
+const say=s=>$('message').textContent=s;
+$('meta').textContent='Reviewer: '+p.reviewer+' · '+p.source_kind+' · '+p.route;
+const options=[['unreviewed','Choose evidence state'],['readable','Readable (directly visible)'],['hidden','Hidden / not visible'],['occluded','Occluded / partial'],['unreadable','Visible but unreadable'],['ambiguous','Unknown / ambiguous'],['not_applicable','Not applicable']];
+for(const [value,label] of options){const o=document.createElement('option');o.value=value;o.textContent=label;$('status').append(o);}
+function progress(){const n=state.reduce((a,r)=>a+Object.values(r.fields).filter(Boolean).length,0);$('progress').textContent=n+' / '+(state.length*p.fields.length)+' reviewed fields';$('export').disabled=n!==state.length*p.fields.length;}
+function buttons(){$('labels').replaceChildren();for(const f of p.fields){const b=document.createElement('button');b.textContent=f+(state[i].fields[f]?' ✓':'');b.setAttribute('aria-pressed',String(f===field));b.onclick=()=>{field=f;fill()};$('labels').append(b);}}
+function syncBox(){for(let j=0;j<4;j++)$(['x0','y0','x1','y1'][j]).value=box?String(box[j]):'';}
+function draw(){
+ if(!im)return;g.imageSmoothingEnabled=false;g.drawImage(im,0,0);
+ if(box){g.strokeStyle='#ffe773';g.lineWidth=1;g.strokeRect(box[0]+0.5,box[1]+0.5,box[2]-box[0]-1,box[3]-box[1]-1);}
+ $('scale').textContent=scale+'×';
+ if(!box||!HudContract.box(box,c.width,c.height)){z.width=1;z.height=1;return;}
+ let w=box[2]-box[0],h=box[3]-box[1];if(w*scale>2048||h*scale>2048){z.width=1;z.height=1;say('Crop too large for bounded zoom. Choose a tight token box.');return;}
+ z.width=w*scale;z.height=h*scale;const ctx=z.getContext('2d');ctx.imageSmoothingEnabled=false;
+ ctx.drawImage(im,box[0],box[1],w,h,0,0,w*scale,h*scale);
+}
+function fill(){const r=state[i].fields[field];$('status').value=r?.status||'unreviewed';$('literal').value=r?.raw_literal??'';$('reason').value=r?.reason??'';box=r?.roi_xyxy?.slice()||null;syncBox();buttons();draw();progress()}
+function frame(){const r=p.frames[i];$('frame').textContent=(i+1)+' / '+p.frames.length+' · '+r.analysis_size.join(' × ');$('digest').textContent='Source raster '+r.full_raster_size.join(' × ')+' · Source SHA256 '+r.full_source_sha256+' · exact analysis RGB SHA256 '+r.analysis_rgb_sha256+' · viewport '+JSON.stringify(r.player_viewport_xyxy)+' · source manifest SHA256 '+p.source_manifest_sha256;
+ $('prev').disabled=i===0;$('next').disabled=i===p.frames.length-1;im=null;const id=++loadId;const x=new Image();x.onload=()=>{if(id!==loadId)return;if(x.naturalWidth!==r.analysis_size[0]||x.naturalHeight!==r.analysis_size[1]){say('Image shape mismatch; stop.');return;}im=x;c.width=x.naturalWidth;c.height=x.naturalHeight;fill();};x.src=r.png;}
+function coords(e){const r=c.getBoundingClientRect();return [(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height];}
+c.addEventListener('pointerdown',e=>{if(!im)return;start=coords(e);c.setPointerCapture(e.pointerId);});
+c.addEventListener('pointerup',e=>{if(start===null)return;box=HudContract.drag(start,coords(e),c.width,c.height);start=null;syncBox();draw();});
+c.addEventListener('pointercancel',()=>{start=null;});
+$('prev').onclick=()=>{if(i>0){i--;frame();}};$('next').onclick=()=>{if(i+1<p.frames.length){i++;frame();}};
+$('zoom2').onclick=()=>{scale=2;draw();};$('zoom4').onclick=()=>{scale=4;draw();};
+$('clear').onclick=()=>{box=null;syncBox();draw();};$('apply').onclick=()=>{const vs=['x0','y0','x1','y1'].map(k=>$(k).value);
+ if(vs.some(v=>!/^[0-9]+$/.test(v))){say('All four rectangle edges must be exact integers.');return;}const b=vs.map(Number);if(!HudContract.box(b,c.width,c.height)){say('Rectangle outside analysis raster.');return;}box=b;draw();};
+$('commit').onclick=()=>{try{
+ if(!im)throw Error('Wait for exact source raster');
+ const s=$('status').value,reason=$('reason').value;
+ if(!reason.trim()||reason.length>300)throw Error('Give a concise evidence reason');
+ let r;if(s==='readable'){
+   const raw=$('literal').value,value=HudContract.typed(field,raw);
+   if(!HudContract.box(box,c.width,c.height))throw Error('Readable token requires exact rectangle');
+   const displayed=['x0','y0','x1','y1'].map(k=>$(k).value);if(displayed.some((v,j)=>v!==String(box[j])))throw Error('Apply edited rectangle before recording');
+   r={status:s,raw_literal:raw,value,roi_xyxy:box.slice(),reason};
+ }else{if($('literal').value!==''||box!==null||['x0','y0','x1','y1'].some(k=>$(k).value!==''))throw Error('Explicitly clear literal and rectangle for nonreadable fields');r=HudContract.nonReadable(s,reason);}
+ state[i].fields[field]=r;fill();say('Recorded in this draft.');}
+ catch(e){say(e.message);}
+};
+$('export').onclick=()=>{if(state.some(r=>Object.values(r.fields).some(v=>v===null)))return;
+const blob=new Blob([JSON.stringify({schema:p.schema,sample_sha256:p.sample_sha256,reviewer:p.reviewer,frames:state},null,2)+'\n'],{type:'application/json'});
+const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='reviewer-'+p.reviewer+'-draft.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);say('Draft downloaded locally; run the freeze command.');};
+frame();
+})();
+</script></body></html>

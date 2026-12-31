@@ -1,0 +1,34 @@
+{
+  "scope": "First-party owner-local HUD blind review source, static template, tests and docs only, no private rendered sheet/session/pixels/labels/outputs; no model or qualification.",
+  "files": [
+    {
+      "path": "review.py",
+      "bytes": 11231,
+      "sha256": "9438a92b1a1a2059fbc5eec1314eb8f628f457d65bd6b7725dd1499ff4cda555"
+    },
+    {
+      "path": "template.html",
+      "bytes": 10174,
+      "sha256": "f7d15e2ca30e1f4f3d25fc27e51e775e505e1dffa7ab709d840007b994407b93"
+    },
+    {
+      "path": "contract.js",
+      "bytes": 1383,
+      "sha256": "d2fa064d1b66fbc58abaca115a166dc7b7bd8f9074af32018156adfcfef26f11"
+    },
+    {
+      "path": "test_review.py",
+      "bytes": 6549,
+      "sha256": "fa88d3305decf06f7590193bf42f72d070d7d4bef54bfd9929d434eee98338fd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5376,
+      "sha256": "5c82360daaa04de68f61737b7086374e8ff1a6e7169ee5599544b161f77850e6"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-screenshot-diagnostic/diagnostic.py": "96e8635cb74f049dc4f9d1b8c91f8aedd47f7889d8bd7b2aaf9ead86dbb0403f",
+    "tft-vnext-train/current-screenshot-diagnostic/PUBLIC-FILES.json": "2674f7c46454510e31bf55f98aa0b7ffd0dc6fb0fb9ea09c70b3ddb74ad5d882"
+  }
+}

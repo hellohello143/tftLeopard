@@ -1,0 +1,82 @@
+{
+  "scope": "Nineteen predeclared typed questions over exact current private reviewed still metadata and fixed 17-record public result index; three repetitions each. No raw source read, no new ML accuracy, no model output, no live/independent game qualifier. Counts/booleans only. Full CPU query includes exact read, integrity validation, decoding and answer extraction; startup/import, database construction and output writes excluded. No cache or throughput claim. Batch question traverses 78 existing claim/evidence contributors each repetition; never pool latency scopes for engine speed.",
+  "questions": 19,
+  "repetitions": 3,
+  "typed_invocations_passed": 57,
+  "all_unique_questions_passed": 19,
+  "per_question_pass_repetitions": {
+    "q01": 3,
+    "q02": 3,
+    "q03": 3,
+    "q04": 3,
+    "q05": 3,
+    "q06": 3,
+    "q07": 3,
+    "q08": 3,
+    "q09": 3,
+    "q10": 3,
+    "q11": 3,
+    "q12": 3,
+    "q13": 3,
+    "q14": 3,
+    "q15": 3,
+    "q16": 3,
+    "q17": 3,
+    "q18": 3,
+    "q19": 3
+  },
+  "complete_evidence_contributors_per_batch_query": 78,
+  "source_bound_cross_source_mismatches": 0,
+  "cpu_query_ms": {
+    "atlas_snapshot": {
+      "calls": 27,
+      "p50_ms": 18.1673,
+      "p95_nearest_rank_ms": 42.5229,
+      "max_ms": 49.1765
+    },
+    "all": {
+      "calls": 57,
+      "p50_ms": 15.5631,
+      "p95_nearest_rank_ms": 404.6911,
+      "max_ms": 721.9462
+    },
+    "atlas_multi_snapshot": {
+      "calls": 3,
+      "p50_ms": 32.4139,
+      "p95_nearest_rank_ms": 34.1593,
+      "max_ms": 34.1593
+    },
+    "atlas_evidence_lookup_batch": {
+      "calls": 3,
+      "p50_ms": 508.3111,
+      "p95_nearest_rank_ms": 721.9462,
+      "max_ms": 721.9462
+    },
+    "atlas_explicit_unanswerable": {
+      "calls": 6,
+      "p50_ms": 16.1497,
+      "p95_nearest_rank_ms": 20.2761,
+      "max_ms": 20.2761
+    },
+    "atlas_source_context": {
+      "calls": 3,
+      "p50_ms": 10.429,
+      "p95_nearest_rank_ms": 10.8012,
+      "max_ms": 10.8012
+    },
+    "public_registry": {
+      "calls": 12,
+      "p50_ms": 5.9794,
+      "p95_nearest_rank_ms": 15.6149,
+      "max_ms": 15.6149
+    },
+    "atlas_scope_guard": {
+      "calls": 3,
+      "p50_ms": 1.1606,
+      "p95_nearest_rank_ms": 3.5352,
+      "max_ms": 3.5352
+    }
+  },
+  "source_current_live_qualification": false,
+  "trusted_machine_facts": 0
+}

@@ -1,0 +1,158 @@
+{
+  "scope": "Engineering only four previously disclosed December previews and three generated viewport controls; no labels, accuracy, new training or default change. A/A and A/B fixed pairs, same one-core session, decoded inputs only.",
+  "affinity_one_core": true,
+  "cgroup_cpu_stat_delta": null,
+  "cgroup_caution": "cgroup counters are shared-host context, not exclusively this process",
+  "results": {
+    "disclosed_december_previews": {
+      "A_A_noise": {
+        "paired_outputs": 32,
+        "wall_ms": [
+          {
+            "n": 32,
+            "p50": 43.274,
+            "p95": 70.942
+          },
+          {
+            "n": 32,
+            "p50": 41.028,
+            "p95": 61.472
+          }
+        ],
+        "process_cpu_ms": [
+          {
+            "n": 32,
+            "p50": 43.264,
+            "p95": 70.936
+          },
+          {
+            "n": 32,
+            "p50": 41.022,
+            "p95": 61.07
+          }
+        ],
+        "process_cpu_total_ms": [
+          1437.23,
+          1290.952
+        ],
+        "block_p95_second_over_first": [
+          0.8521,
+          0.8764
+        ]
+      },
+      "A_B_experiment": {
+        "paired_outputs": 64,
+        "wall_ms": [
+          {
+            "n": 64,
+            "p50": 40.985,
+            "p95": 78.105
+          },
+          {
+            "n": 64,
+            "p50": 38.762,
+            "p95": 72.644
+          }
+        ],
+        "process_cpu_ms": [
+          {
+            "n": 64,
+            "p50": 40.971,
+            "p95": 78.099
+          },
+          {
+            "n": 64,
+            "p50": 38.756,
+            "p95": 72.638
+          }
+        ],
+        "process_cpu_total_ms": [
+          2881.787,
+          2734.212
+        ],
+        "block_p95_second_over_first": [
+          1.099,
+          1.0828,
+          1.0307,
+          0.7738
+        ]
+      },
+      "input_bytes_unchanged": true
+    },
+    "generated_geometry_controls": {
+      "A_A_noise": {
+        "paired_outputs": 24,
+        "wall_ms": [
+          {
+            "n": 24,
+            "p50": 19.439,
+            "p95": 44.454
+          },
+          {
+            "n": 24,
+            "p50": 18.169,
+            "p95": 38.443
+          }
+        ],
+        "process_cpu_ms": [
+          {
+            "n": 24,
+            "p50": 19.434,
+            "p95": 44.45
+          },
+          {
+            "n": 24,
+            "p50": 18.164,
+            "p95": 38.438
+          }
+        ],
+        "process_cpu_total_ms": [
+          587.944,
+          573.238
+        ],
+        "block_p95_second_over_first": [
+          0.8095,
+          1.1201
+        ]
+      },
+      "A_B_experiment": {
+        "paired_outputs": 48,
+        "wall_ms": [
+          {
+            "n": 48,
+            "p50": 21.61,
+            "p95": 54.431
+          },
+          {
+            "n": 48,
+            "p50": 16.629,
+            "p95": 39.639
+          }
+        ],
+        "process_cpu_ms": [
+          {
+            "n": 48,
+            "p50": 21.605,
+            "p95": 54.424
+          },
+          {
+            "n": 48,
+            "p50": 16.624,
+            "p95": 39.626
+          }
+        ],
+        "process_cpu_total_ms": [
+          1297.084,
+          1055.865
+        ],
+        "block_p95_second_over_first": [
+          0.8144,
+          0.5555,
+          0.825,
+          0.7707
+        ]
+      },
+      "input_bytes_unchanged": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "private opt-in exact archived external reference index; not model/gameplay benchmark",
+  "exhaustive_parity_query_keys": 1896,
+  "exhaustive_mismatches": 0,
+  "cold_build_including_input_hashes_and_graph_audit_5_runs_ms": {
+    "median_ms": 88.087044,
+    "p95_ms": 106.280917,
+    "total_ms": 477.536566
+  },
+  "python_traced_bytes": {
+    "resident_after_build": 1147472,
+    "peak_during_build": 9278782,
+    "scope": "separate tracemalloc build; Python traced allocations only, not whole-process RSS"
+  },
+  "warm_repeated_request_workload": {
+    "requests": 2500,
+    "status_counts": {
+      "unknown": 500,
+      "archived_candidate_only": 2000
+    },
+    "latency_ms": {
+      "median_ms": 0.003004,
+      "p95_ms": 0.004256,
+      "total_ms": 9.6387
+    },
+    "scope": "typed in-process query + returned candidate projection; no subprocess/serialization/network/agent latency; artificial schedule"
+  },
+  "live_set19": false,
+  "publisher_recipe_link_verified": false
+}

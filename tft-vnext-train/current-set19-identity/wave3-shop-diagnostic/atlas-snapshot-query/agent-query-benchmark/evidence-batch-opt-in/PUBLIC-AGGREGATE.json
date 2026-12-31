@@ -1,0 +1,122 @@
+{
+  "scope": "One exact authorized private SQLite release, 19 predeclared deterministic questions per arm three repetitions each, only full 78-claim evidence batch q11 uses opt-in context. Prior registry and other questions unchanged controls. Full CPU query timing includes file digest checks, verified read, schema/context indexing and answer extraction; excludes imports, source media, output storage. No persistent cache, new recognition accuracy, current-live or production claims.",
+  "exact_full_payload_parity": {
+    "same_source_snapshots_exact": 3,
+    "complete_claim_dictionaries_exact": 78,
+    "source_contributor_links_exact": 78,
+    "copy_mutation_isolated": true,
+    "closed_context_rejected": true
+  },
+  "questions_per_arm": 19,
+  "invocations_passed": {
+    "old": 57,
+    "opt_in": 57
+  },
+  "unique_questions_passed": {
+    "old": 19,
+    "opt_in": 19
+  },
+  "profile_call_counts_not_timed": {
+    "old": {
+      "still_contract.py:validate": 82,
+      "still_store.py:read_db": 1,
+      "still_store.py:evidence": 78
+    },
+    "opt_in": {
+      "still_contract.py:validate": 5,
+      "context.py:lookup": 78,
+      "still_store.py:read_db": 1
+    }
+  },
+  "q11_cpu_ms": {
+    "old": {
+      "calls": 3,
+      "p50_ms": 424.1302,
+      "p95_nearest_rank_ms": 506.5778,
+      "max_ms": 506.5778
+    },
+    "opt_in": {
+      "calls": 3,
+      "p50_ms": 31.1986,
+      "p95_nearest_rank_ms": 37.177,
+      "max_ms": 37.177
+    }
+  },
+  "q11_wall_ms": {
+    "old": {
+      "calls": 3,
+      "p50_ms": 424.1851,
+      "p95_nearest_rank_ms": 507.9451,
+      "max_ms": 507.9451
+    },
+    "opt_in": {
+      "calls": 3,
+      "p50_ms": 31.2025,
+      "p95_nearest_rank_ms": 37.1824,
+      "max_ms": 37.1824
+    }
+  },
+  "separate_timing": {
+    "cold_distinct_scope_cpu_ms": {
+      "old_validated_read": {
+        "calls": 3,
+        "p50_ms": 7.5926,
+        "p95_nearest_rank_ms": 7.7661,
+        "max_ms": 7.7661
+      },
+      "opt_in_verified_context": {
+        "calls": 3,
+        "p50_ms": 12.072,
+        "p95_nearest_rank_ms": 14.6672,
+        "max_ms": 14.6672
+      }
+    },
+    "warm_same_78_payload_batch_cpu_ms": {
+      "old_already_read_full_evidence": {
+        "calls": 3,
+        "p50_ms": 311.1747,
+        "p95_nearest_rank_ms": 326.3168,
+        "max_ms": 326.3168
+      },
+      "opt_in_already_indexed_full_evidence": {
+        "calls": 3,
+        "p50_ms": 5.2678,
+        "p95_nearest_rank_ms": 5.8098,
+        "max_ms": 5.8098
+      }
+    },
+    "cold_distinct_scope_wall_ms": {
+      "old_validated_read": {
+        "calls": 3,
+        "p50_ms": 7.5956,
+        "p95_nearest_rank_ms": 7.7694,
+        "max_ms": 7.7694
+      },
+      "opt_in_verified_context": {
+        "calls": 3,
+        "p50_ms": 12.0767,
+        "p95_nearest_rank_ms": 14.6718,
+        "max_ms": 14.6718
+      }
+    },
+    "warm_same_78_payload_batch_wall_ms": {
+      "old_already_read_full_evidence": {
+        "calls": 3,
+        "p50_ms": 312.1071,
+        "p95_nearest_rank_ms": 326.3193,
+        "max_ms": 326.3193
+      },
+      "opt_in_already_indexed_full_evidence": {
+        "calls": 3,
+        "p50_ms": 5.2705,
+        "p95_nearest_rank_ms": 5.8125,
+        "max_ms": 5.8125
+      }
+    },
+    "full_payload_warm_parity": true
+  },
+  "median_cpu_ratio_old_over_opt_in": 13.594526677479118,
+  "trusted_machine_facts": 0,
+  "qualification": false,
+  "default_changed": false
+}

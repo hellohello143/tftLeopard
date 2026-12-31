@@ -1,0 +1,35 @@
+{
+  "scope": "Existing opt-in validation on disclosed dev images; source-only tests, timing aggregates, docs; no private media/metadata/values/weights. No promotion.",
+  "files": [
+    {
+      "path": "bench.py",
+      "bytes": 4358,
+      "sha256": "46f9520c54c41b511494aa66f15ab991d28db99a9585f5054e0219c4d6a7601b"
+    },
+    {
+      "path": "test_bench.py",
+      "bytes": 487,
+      "sha256": "416c84520cab14e344f8a5564be2b71c219d447123c1ab3f70924ddf3b3e2d79"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 971,
+      "sha256": "88df7913071aa722257a4e9357a629fdc47f96758683bd1f10e508bc3812fc7f"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 968,
+      "sha256": "46952678378c6cbc8c4c63e5b5a251331f3ada0468349bc1b333758dbcc8776d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2236,
+      "sha256": "3482e5323c237091da4d2b786e87085f724880978318fb748ec5ed3772d5efc5"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/exact-geometry-quantiles-v1/worker.py": "07391abdf51e51a07c6f3c8844eec09d0bac8f56286e48d336020be3f9e7aa37",
+    "tft-public-footage/native-direct/exact-geometry-quantiles-v1/hud_roi_quantiles_v1.py": "aadf5c0ea4d41cdb00458c030ba3b85de7cac1ec4aaefb35c1cc2e05135e9db5",
+    "tft-public-footage/native-direct/native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e"
+  }
+}

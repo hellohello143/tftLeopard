@@ -1,0 +1,333 @@
+{
+  "scope": "45 additional retained exact distinct byte-hash developer previews current Set19 context; no label, no inference accuracy or capture-patch qualification; parity and complete per-image geometry timing only",
+  "frames": 45,
+  "size_counts": {
+    "640x360": 22,
+    "1280x720": 22,
+    "2560x1440": 1
+  },
+  "source_declared_groups": 45,
+  "acquisition_folders": 30,
+  "mode_counts": {
+    "RGB": 45
+  },
+  "rect_plane_bitwise_matches": 1620,
+  "score_plane_bitwise_matches": 270,
+  "rectangle_values_bitwise_matches": 66653280,
+  "stable_top_indices": 24840,
+  "serialized_payload_matches": 270,
+  "candidate_rows_equal": 10845,
+  "thread_budget": 1,
+  "timing": {
+    "all": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 45,
+          "p50_ms": 154.46,
+          "p95_ms": 221.593
+        },
+        "warm": {
+          "calls": 135,
+          "p50_ms": 147.452,
+          "p95_ms": 236.323
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 45,
+          "p50_ms": 107.081,
+          "p95_ms": 192.827
+        },
+        "warm": {
+          "calls": 135,
+          "p50_ms": 109.242,
+          "p95_ms": 182.115
+        }
+      }
+    },
+    "640x360": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 22,
+          "p50_ms": 156.002,
+          "p95_ms": 225.231
+        },
+        "warm": {
+          "calls": 66,
+          "p50_ms": 134.999,
+          "p95_ms": 231.582
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 22,
+          "p50_ms": 97.574,
+          "p95_ms": 189.446
+        },
+        "warm": {
+          "calls": 66,
+          "p50_ms": 100.019,
+          "p95_ms": 169.865
+        }
+      }
+    },
+    "1280x720": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 22,
+          "p50_ms": 145.404,
+          "p95_ms": 205.028
+        },
+        "warm": {
+          "calls": 66,
+          "p50_ms": 158.377,
+          "p95_ms": 234.682
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 22,
+          "p50_ms": 109.209,
+          "p95_ms": 157.009
+        },
+        "warm": {
+          "calls": 66,
+          "p50_ms": 114.532,
+          "p95_ms": 173.732
+        }
+      }
+    },
+    "2560x1440": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 1,
+          "p50_ms": 221.691,
+          "p95_ms": 221.691
+        },
+        "warm": {
+          "calls": 3,
+          "p50_ms": 192.7,
+          "p95_ms": 234.828
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 1,
+          "p50_ms": 213.9,
+          "p95_ms": 213.9
+        },
+        "warm": {
+          "calls": 3,
+          "p50_ms": 152.111,
+          "p95_ms": 234.161
+        }
+      }
+    }
+  },
+  "fresh_process_peak_rss": {
+    "baseline": {
+      "frames": 45,
+      "first_model_call_ms": 237.739,
+      "first_frame_size": [
+        640,
+        360
+      ],
+      "pre_loop_peak_rss_kib": 99348,
+      "post_loop_peak_rss_kib": 99348,
+      "candidate_count": 2880
+    },
+    "stride": {
+      "frames": 45,
+      "first_model_call_ms": 135.462,
+      "first_frame_size": [
+        640,
+        360
+      ],
+      "pre_loop_peak_rss_kib": 99348,
+      "post_loop_peak_rss_kib": 99348,
+      "candidate_count": 2880
+    }
+  },
+  "profile_three_dimensions": {
+    "baseline": {
+      "total_profile_ms": 478.539,
+      "hot_self_time": [
+        {
+          "function": "_rect",
+          "file": "item_shapes.py",
+          "own_ms": 136.158,
+          "cumulative_ms": 136.158,
+          "calls": 108
+        },
+        {
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "file": "~",
+          "own_ms": 99.973,
+          "cumulative_ms": 99.973,
+          "calls": 975
+        },
+        {
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "file": "~",
+          "own_ms": 50.353,
+          "cumulative_ms": 50.353,
+          "calls": 18
+        },
+        {
+          "function": "<method 'resize' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 47.867,
+          "cumulative_ms": 47.867,
+          "calls": 3
+        },
+        {
+          "function": "item_shapes",
+          "file": "item_shapes.py",
+          "own_ms": 40.895,
+          "cumulative_ms": 474.116,
+          "calls": 3
+        },
+        {
+          "function": "<method 'decode' of 'ImagingDecoder' objects>",
+          "file": "~",
+          "own_ms": 21.185,
+          "cumulative_ms": 21.185,
+          "calls": 12
+        },
+        {
+          "function": "<built-in method scipy.ndimage._nd_image.min_or_max_filter1d>",
+          "file": "~",
+          "own_ms": 19.172,
+          "cumulative_ms": 19.172,
+          "calls": 36
+        },
+        {
+          "function": "<method 'copy' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 10.18,
+          "cumulative_ms": 10.18,
+          "calls": 3
+        },
+        {
+          "function": "diff",
+          "file": "_function_base_impl.py",
+          "own_ms": 8.37,
+          "cumulative_ms": 8.394,
+          "calls": 6
+        },
+        {
+          "function": "stack",
+          "file": "shape_base.py",
+          "own_ms": 7.081,
+          "cumulative_ms": 7.164,
+          "calls": 18
+        },
+        {
+          "function": "<built-in method numpy.asarray>",
+          "file": "~",
+          "own_ms": 5.72,
+          "cumulative_ms": 6.848,
+          "calls": 739
+        },
+        {
+          "function": "ious",
+          "file": "proposals.py",
+          "own_ms": 5.37,
+          "cumulative_ms": 14.646,
+          "calls": 314
+        }
+      ]
+    },
+    "stride": {
+      "total_profile_ms": 368.364,
+      "hot_self_time": [
+        {
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "file": "~",
+          "own_ms": 111.449,
+          "cumulative_ms": 111.449,
+          "calls": 975
+        },
+        {
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "file": "~",
+          "own_ms": 45.524,
+          "cumulative_ms": 45.524,
+          "calls": 18
+        },
+        {
+          "function": "<method 'resize' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 45.153,
+          "cumulative_ms": 45.153,
+          "calls": 3
+        },
+        {
+          "function": "rect_grid",
+          "file": "item_shapes_stride.py",
+          "own_ms": 35.347,
+          "cumulative_ms": 35.496,
+          "calls": 108
+        },
+        {
+          "function": "diff",
+          "file": "_function_base_impl.py",
+          "own_ms": 22.281,
+          "cumulative_ms": 22.311,
+          "calls": 6
+        },
+        {
+          "function": "<method 'decode' of 'ImagingDecoder' objects>",
+          "file": "~",
+          "own_ms": 21.567,
+          "cumulative_ms": 21.567,
+          "calls": 12
+        },
+        {
+          "function": "<built-in method scipy.ndimage._nd_image.min_or_max_filter1d>",
+          "file": "~",
+          "own_ms": 17.4,
+          "cumulative_ms": 17.4,
+          "calls": 36
+        },
+        {
+          "function": "<built-in method numpy.asarray>",
+          "file": "~",
+          "own_ms": 11.445,
+          "cumulative_ms": 15.323,
+          "calls": 739
+        },
+        {
+          "function": "item_shapes_stride",
+          "file": "item_shapes_stride.py",
+          "own_ms": 10.563,
+          "cumulative_ms": 365.071,
+          "calls": 3
+        },
+        {
+          "function": "_pad_simple",
+          "file": "_arraypad_impl.py",
+          "own_ms": 6.961,
+          "cumulative_ms": 7.185,
+          "calls": 9
+        },
+        {
+          "function": "<method 'copy' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 6.824,
+          "cumulative_ms": 6.824,
+          "calls": 3
+        },
+        {
+          "function": "ious",
+          "file": "proposals.py",
+          "own_ms": 4.889,
+          "cumulative_ms": 11.548,
+          "calls": 314
+        }
+      ]
+    }
+  },
+  "default_changed": false,
+  "qualified": false
+}

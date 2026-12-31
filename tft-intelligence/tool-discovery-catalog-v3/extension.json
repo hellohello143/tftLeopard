@@ -1,0 +1,388 @@
+{
+  "schema_version": 3,
+  "extension_kind": "opt_in_catalog_query_discovery",
+  "base_source_pins": [
+    {
+      "path": "tft-intelligence/tool-discovery-v2/extension.json",
+      "bytes": 26882,
+      "sha256": "1d32fce2d9ac368600b228a1989e5fca02f53040c24b8fa0040881e3f10eed01"
+    },
+    {
+      "path": "tft-intelligence/tool-discovery-v2/discover_v2.py",
+      "bytes": 10155,
+      "sha256": "1b37005599b1bf519ae797568ba282caec26c07a593a0b0681c7093c89c1884e"
+    },
+    {
+      "path": "tft-intelligence/AGENT_GUIDE.md",
+      "bytes": 4227,
+      "sha256": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1"
+    }
+  ],
+  "tools": [
+    {
+      "id": "static-semantic-query",
+      "source": "local_source_only_opt_in",
+      "manifest_pins": [
+        {
+          "path": "tft-intelligence/static-semantic-query/PUBLIC-FILES.json",
+          "bytes": 953,
+          "sha256": "ee187f31af6548bc820a0d5bcdf40b2b4021d06e2de3e06ac2245bedd62bad99"
+        }
+      ],
+      "runtime_entrypoint": "tft-intelligence/static-semantic-query/query.py",
+      "coordinates": [
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "14.24.1",
+          "locale": "en_US",
+          "kind": "champion",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "14.24.1",
+          "locale": "en_US",
+          "kind": "trait",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "14.24.1",
+          "locale": "en_US",
+          "kind": "augments",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "14.24.1",
+          "locale": "en_US",
+          "kind": "item",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "champion",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "trait",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "augments",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "item",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "encounters",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "queues",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "unlockable",
+          "operation": "coverage"
+        },
+        {
+          "scope": "static_provider_reference_only",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "stage-round-data",
+          "operation": "coverage"
+        }
+      ],
+      "example_route": {
+        "scope": "static_provider_reference_only",
+        "provider": "DataDragon",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "operation": "coverage"
+      },
+      "descriptive_argv": [
+        "python",
+        "-B",
+        "tft-intelligence/static-semantic-query/query.py",
+        "--db",
+        "{authorized_catalog_path}",
+        "--manifest-sha",
+        "{trusted_manifest_sha256}",
+        "--rows-sha",
+        "{trusted_rows_sha256}"
+      ],
+      "stdin_example": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "filters": {
+          "cost": 3
+        },
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "interface": "json_stdin",
+      "authorized_runtime_inputs": [
+        "authorized local catalog database; independently trusted exact corresponding reference or item manifest/file SHA256s; local source-derived rows"
+      ],
+      "result_scope": "Exact typed static-definition coverage, unknown and ambiguous separate; coverage mode only in this extension.",
+      "limitations": "en_US DataDragon provider coordinate only. Typed fields vary per kind. Runtime separately supports bounded authorized private rows_local, deliberately not advertised as automatic option here. No game instance, temporal query, live patch, rights claim.",
+      "unknown_behavior": "Absent exact version/locale/kind or missing predicate fields remain unknown; no nearest-version, fuzzy or other-provider fallback."
+    },
+    {
+      "id": "trait-locale-parity",
+      "source": "local_source_only_opt_in",
+      "manifest_pins": [
+        {
+          "path": "tft-intelligence/trait-locale-parity/PUBLIC-FILES.json",
+          "bytes": 815,
+          "sha256": "0da280d7a0dfbf695ae64a7667b784af5a9fe1e2b01e2d59419e543b99f699e3"
+        }
+      ],
+      "runtime_entrypoint": "tft-intelligence/trait-locale-parity/bridge.py",
+      "coordinates": [
+        {
+          "scope": "static_provider_trait_locale_bridge",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "trait",
+          "operation": "map_exact"
+        },
+        {
+          "scope": "static_provider_trait_locale_bridge",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "ko_KR",
+          "kind": "trait",
+          "operation": "map_exact"
+        }
+      ],
+      "example_route": {
+        "scope": "static_provider_trait_locale_bridge",
+        "provider": "DataDragon",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "trait",
+        "operation": "map_exact"
+      },
+      "descriptive_argv": [
+        "python",
+        "-B",
+        "tft-intelligence/trait-locale-parity/bridge.py",
+        "--query"
+      ],
+      "stdin_example": {
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "trait",
+        "key_type": "provider_id",
+        "value": "{exact_archived_trait_id}"
+      },
+      "interface": "json_stdin",
+      "authorized_runtime_inputs": [
+        "authorized local archived trait endpoint tables en_US and ko_KR, exact embedded pins; exact provider ID/key or exact local label"
+      ],
+      "result_scope": "Exact source-bound bilingual static trait pair with other-locale display label only for verified unique match.",
+      "limitations": "Only two trait locales and one candidate CDN coordinate. No fuzzy name normalization, image/audio, OCR correctness, translation as gameplay proof or live build.",
+      "unknown_behavior": "Missing/invalid namespace, wrong scope or ambiguous provider/name pair stays unknown; ambiguous target label null."
+    },
+    {
+      "id": "static-version-diff",
+      "source": "local_source_only_opt_in",
+      "manifest_pins": [
+        {
+          "path": "tft-intelligence/static-version-diff/PUBLIC-FILES.json",
+          "bytes": 784,
+          "sha256": "316855e3c10fd062aa7bc38397dfa4088d4cb598db670086e0476ad94d718339"
+        }
+      ],
+      "runtime_entrypoint": "tft-intelligence/static-version-diff/diff.py",
+      "coordinates": [
+        {
+          "scope": "archived_static_version_diff",
+          "provider": "DataDragon",
+          "version": "16.1.1..16.24.1",
+          "locale": "en_US",
+          "kind": "all_three_kinds",
+          "operation": "audit"
+        }
+      ],
+      "example_route": {
+        "scope": "archived_static_version_diff",
+        "provider": "DataDragon",
+        "version": "16.1.1..16.24.1",
+        "locale": "en_US",
+        "kind": "all_three_kinds",
+        "operation": "audit"
+      },
+      "descriptive_argv": [
+        "python",
+        "-B",
+        "tft-intelligence/static-version-diff/diff.py"
+      ],
+      "stdin_example": null,
+      "interface": "no_stdin",
+      "authorized_runtime_inputs": [
+        "authorized exact historical sqlite archive (no nonempty WAL) and pinned current derived reference/item tables"
+      ],
+      "result_scope": "Aggregate adjacent-CDN-coordinate counts of exact provider ID presence and common typed fields; all champion/item/trait in one run.",
+      "limitations": "Range token denotes fixed audit coverage, not a real provider version or arbitrary runtime argument. Same locale only. Derived current item absence is archive-only; no patch mechanic or roster change inference.",
+      "unknown_behavior": "Missing snapshot and incomplete ID namespaces suppress absence assertions; missing/null/invalid field states separate."
+    },
+    {
+      "id": "current-static-relationships",
+      "source": "local_source_only_opt_in",
+      "manifest_pins": [
+        {
+          "path": "tft-intelligence/current-static-relationships/PUBLIC-FILES.json",
+          "bytes": 841,
+          "sha256": "165da9380b5ba6663149813f8965b1737d39e1c6fe3e917c004a57896f984896"
+        }
+      ],
+      "runtime_entrypoint": "tft-intelligence/current-static-relationships/relationships.py",
+      "coordinates": [
+        {
+          "scope": "static_relationship_readiness",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "champion",
+          "operation": "candidate_query"
+        },
+        {
+          "scope": "static_relationship_readiness",
+          "provider": "DataDragon",
+          "version": "16.24.1",
+          "locale": "en_US",
+          "kind": "item",
+          "operation": "candidate_query"
+        }
+      ],
+      "example_route": {
+        "scope": "static_relationship_readiness",
+        "provider": "DataDragon",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "operation": "candidate_query"
+      },
+      "descriptive_argv": [
+        "python",
+        "-B",
+        "tft-intelligence/current-static-relationships/relationships.py",
+        "--query"
+      ],
+      "stdin_example": {
+        "scope": "DataDragon",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "provider_id": "{exact_archived_champion_id}"
+      },
+      "interface": "json_stdin",
+      "authorized_runtime_inputs": [
+        "authorized pinned publisher champion/trait snapshots, external champion source archive and derived trait/item/recipe tables; exact provider ID"
+      ],
+      "result_scope": "Publisher relationship unknown/null, separate normalized external trait candidate or archive-only external item recipe record counts.",
+      "limitations": "Outer route scope is discovery metadata; actual stdin scope is DataDragon. External tft/19.2 normalized keys and generic16.24 item candidates are not direct publisher relationships; no component ID output, live recipe or build proof.",
+      "unknown_behavior": "Missing exact ID, invalid version/locale or unsupported kind remains unknown. Publisher absence is not zero relationships."
+    },
+    {
+      "id": "recipe-index-opt-in",
+      "source": "local_source_only_opt_in",
+      "manifest_pins": [
+        {
+          "path": "tft-intelligence/recipe-index-opt-in/PUBLIC-FILES.json",
+          "bytes": 1626,
+          "sha256": "8bdf632b4e83e442fee766a4c74ba6018de1b18547587112d324beae22e7e287"
+        },
+        {
+          "path": "tft-intelligence/recipe-graph-audit/PUBLIC-FILES.json",
+          "bytes": 780,
+          "sha256": "7d8b3d157efc6b27d530b1cec1ac3966306ad24c43073346c5561d2afc87d406"
+        }
+      ],
+      "runtime_entrypoint": "tft-intelligence/recipe-index-opt-in/index.py",
+      "coordinates": [
+        {
+          "scope": "external_static_recipe_candidate",
+          "provider": "CommunityDragon",
+          "version": "16.24",
+          "locale": "en_US",
+          "kind": "item_recipe",
+          "operation": "query"
+        }
+      ],
+      "example_route": {
+        "scope": "external_static_recipe_candidate",
+        "provider": "CommunityDragon",
+        "version": "16.24",
+        "locale": "en_US",
+        "kind": "item_recipe",
+        "operation": "query"
+      },
+      "descriptive_argv": [
+        "python",
+        "-B",
+        "tft-intelligence/recipe-index-opt-in/index.py"
+      ],
+      "stdin_example": {
+        "scope": "external_static_recipe_candidate",
+        "provider": "CommunityDragon",
+        "version": "16.24",
+        "locale": "en_US",
+        "mutator": "{exact_archived_mutator}",
+        "component_refs": [
+          "cd:16.24/{exact_archived_component_a}",
+          "cd:16.24/{exact_archived_component_b}"
+        ]
+      },
+      "interface": "jsonl_stdin",
+      "authorized_runtime_inputs": [
+        "authorized local external recipe/definition/mutator tables with exact pinned item and graph-audit manifests; exact listed mutator and two component refs"
+      ],
+      "result_scope": "Private archived source candidate only, or no_archived_candidate vs unknown; publisher link null and live false.",
+      "limitations": "One JSON object per line, resident index. Recipe inputs are exact multiset of two refs; identical refs allowed twice. Generic 16.24 contains no Set19 listing. No recipe carryover or gameplay inference.",
+      "unknown_behavior": "Unlisted Set19, wrong namespace, malformed query, unsupported version or unknown refs explicitly withheld; no candidate does not establish noncraftability."
+    }
+  ]
+}

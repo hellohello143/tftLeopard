@@ -1,0 +1,62 @@
+{
+  "scope": "Opt-in static catalog discovery extension v3 metadata, tests and docs only; no private inputs, raw records, tool execution or verified live scope; prior registry unchanged.",
+  "files": [
+    {
+      "path": "discover.py",
+      "bytes": 6698,
+      "sha256": "ffe94a2ce3ade68240e2a1656ad55de0c4ff48d578f07d5bc61dbdfe0da252fd"
+    },
+    {
+      "path": "extension.json",
+      "bytes": 14326,
+      "sha256": "201ad691be8ee0cf0d158fd4274448de03487b32f9d1d073a5e3217b6ec40199"
+    },
+    {
+      "path": "test_discover.py",
+      "bytes": 4545,
+      "sha256": "5d77cc684a6b3edd8838626094ef8baa0030b9b19d42aeffd850786dda4769dc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3543,
+      "sha256": "df9f665465511c08df3fa787ea07722fd847c41c92092dc9d0cba61eb00aec44"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-intelligence/tool-discovery-v2/extension.json": "1d32fce2d9ac368600b228a1989e5fca02f53040c24b8fa0040881e3f10eed01",
+    "tft-intelligence/tool-discovery-v2/discover_v2.py": "1b37005599b1bf519ae797568ba282caec26c07a593a0b0681c7093c89c1884e",
+    "tft-intelligence/AGENT_GUIDE.md": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1",
+    "tft-intelligence/static-semantic-query/PUBLIC-FILES.json": "ee187f31af6548bc820a0d5bcdf40b2b4021d06e2de3e06ac2245bedd62bad99",
+    "tft-intelligence/static-semantic-query/README.md": "d663c94e6e97953fc0614cc0793326dcb3db133612f2226b0fe458404e0b0416",
+    "tft-intelligence/static-semantic-query/query.py": "5e74b00075cb86e0ad439d42eb96d17594430e2d1e87bfaa2e8d6729143103ed",
+    "tft-intelligence/static-semantic-query/test_query.py": "6268f1bcd2650108f4a6ae270211f3ee7ef40c1f67483d823724897177c4c9bb",
+    "tft-intelligence/static-semantic-query/benchmark.py": "0787b0f6674933564fa6a8661819a0f546a736acf0ffb0aba08459a42108178a",
+    "tft-intelligence/static-semantic-query/LOCAL-AGGREGATE.json": "c29a601dd2fefe5494f70499e72cce16b94267831ed9b507ff4fd059b93903b6",
+    "tft-intelligence/trait-locale-parity/PUBLIC-FILES.json": "0da280d7a0dfbf695ae64a7667b784af5a9fe1e2b01e2d59419e543b99f699e3",
+    "tft-intelligence/trait-locale-parity/bridge.py": "01091dfd74591bac702782c69e29bec553fea32a12e32c6a6bf52f5f172d36aa",
+    "tft-intelligence/trait-locale-parity/test_bridge.py": "c1764564ab4a5c629aa2770bad7cb9143b958a0c342ff71d51aec44fc59d9cce",
+    "tft-intelligence/trait-locale-parity/README.md": "20148112ce57b9ec754a6aa892e79365a5d6996820204bf146e2f64c97879fbc",
+    "tft-intelligence/trait-locale-parity/LOCAL-AGGREGATE.json": "8c8fc75d7516ab4868b4ef579d8bc9049893f6038122273fd13c905eb4616705",
+    "tft-intelligence/static-version-diff/PUBLIC-FILES.json": "316855e3c10fd062aa7bc38397dfa4088d4cb598db670086e0476ad94d718339",
+    "tft-intelligence/static-version-diff/diff.py": "36f43e7b47cb1c4db6f1b98f76acc085fe0eb7d1a1197c8cba906ef4e9020f0c",
+    "tft-intelligence/static-version-diff/test_diff.py": "a27ac0c0997706fbf479bd07b31f28340d77e43cf63107e2a56953d0641f8c53",
+    "tft-intelligence/static-version-diff/README.md": "62b19fd2dc5e9adadf07c640b6722dd2b37554b6a4fd3e950de3af25cbac8fe0",
+    "tft-intelligence/static-version-diff/LOCAL-AGGREGATE.json": "870f6bff58b1696c28118b69c078be6b7040efec91c680707943e16588f04851",
+    "tft-intelligence/current-static-relationships/PUBLIC-FILES.json": "165da9380b5ba6663149813f8965b1737d39e1c6fe3e917c004a57896f984896",
+    "tft-intelligence/current-static-relationships/relationships.py": "873c1dcc2b2f6cd4a47c8d3a6274d4d8c38f95cc9105bf84d9059f4271693232",
+    "tft-intelligence/current-static-relationships/test_relationships.py": "f4454e88e18b198fbe3c8af4593ff177c283d7aa6db6751d4f51a858cf9e0150",
+    "tft-intelligence/current-static-relationships/README.md": "8e5c072e93fee5e3873bb707b6ac08d2673299f468ac2778af0e7828c952a14a",
+    "tft-intelligence/current-static-relationships/LOCAL-AGGREGATE.json": "c24e470a09b391d20a6344343e31a0919331dc68f3103303279401a441b2d169",
+    "tft-intelligence/recipe-index-opt-in/PUBLIC-FILES.json": "8bdf632b4e83e442fee766a4c74ba6018de1b18547587112d324beae22e7e287",
+    "tft-intelligence/recipe-index-opt-in/index.py": "4ae0f8cf9fa652f5a3a1489e34c1240374368f704aaebfd69ed5eb51e4318e8a",
+    "tft-intelligence/recipe-index-opt-in/benchmark.py": "f200437a5b76fa4cf5b6f0b433b07b29bf1ee9a074664af8059198a75f2d3e53",
+    "tft-intelligence/recipe-index-opt-in/test_index.py": "2a5ea520d5763f83c41b01d35397ebb4e77f1b46c9bba4e7f80172bcfda2a76a",
+    "tft-intelligence/recipe-index-opt-in/README.md": "299a8b6e2478c49fad910c3ccc2545f53c7debe6f9d244582d0649b9176a3aed",
+    "tft-intelligence/recipe-index-opt-in/LOCAL-AGGREGATE.json": "ba15efdef0754c04591063d8916ad881d3de5c87d9b03e034b5e7b89a262b2e7",
+    "tft-intelligence/recipe-graph-audit/audit.py": "f3e7500a70a45bc647e502a897efd3d00c61b55f1721174c9809dafb978dc762",
+    "tft-intelligence/recipe-graph-audit/test_audit.py": "93f589787aabf70b3d151980c91c104c4ffe90913ff106f4e422a4ca83ffa9ed",
+    "tft-intelligence/recipe-graph-audit/README.md": "2a0cb28cce990ba0b5898885a17b729347c63b0e6e5324d39ffcad5780bf95db",
+    "tft-intelligence/recipe-graph-audit/LOCAL-AGGREGATE.json": "52bb8770bdfc0e4397982c6f5c5eccd99d102f71ea765f0e44d98ca6c2acfa11",
+    "tft-intelligence/recipe-graph-audit/PUBLIC-FILES.json": "7d8b3d157efc6b27d530b1cec1ac3966306ad24c43073346c5561d2afc87d406"
+  }
+}

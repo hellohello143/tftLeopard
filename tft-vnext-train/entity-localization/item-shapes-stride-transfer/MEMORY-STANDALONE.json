@@ -1,0 +1,27 @@
+{
+  "scope": "Independent shell-invoked fresh Python interpreter per arm, process peak RSS; full 45-frame loop, imports not included in first-call time",
+  "arms": {
+    "baseline": {
+      "frames": 45,
+      "first_model_call_ms": 226.498,
+      "first_frame_size": [
+        640,
+        360
+      ],
+      "pre_loop_peak_rss_kib": 49364,
+      "post_loop_peak_rss_kib": 86800,
+      "candidate_count": 2880
+    },
+    "stride": {
+      "frames": 45,
+      "first_model_call_ms": 110.223,
+      "first_frame_size": [
+        640,
+        360
+      ],
+      "pre_loop_peak_rss_kib": 49372,
+      "post_loop_peak_rss_kib": 86680,
+      "candidate_count": 2880
+    }
+  }
+}

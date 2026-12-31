@@ -1,0 +1,26 @@
+{
+  "scope": "Predeclared exact expectations from independent reviewed Wave3 receipt and fixed 17-record public aggregate registry; no model-derived answers, no source images retrieved. Counts and booleans only.",
+  "query_count": 19,
+  "repetitions": 3,
+  "questions": {
+    "q01": {"indexed":[1,2,3,4,5],"unreviewed":[]},
+    "q02": {"occupied":4,"empty":1,"unknown":0},
+    "q03": {"name_literals":4,"price_literals":4,"canonical_unknown":5},
+    "q04": {"indexed":[1,2,3,4,5],"unreviewed":[]},
+    "q05": {"occupied":3,"empty":2,"unknown":0},
+    "q06": {"name_literals":3,"price_literals":3,"canonical_unknown":5},
+    "q07": {"indexed":[],"unindexed":3,"unreviewed":[1,2,3,4,5]},
+    "q08": {"occupied":2,"empty":0,"unknown":1},
+    "q09": {"name_literals":2,"price_literals":2,"canonical_unknown":3},
+    "q10": {"slot_records":13,"canonical_known":0,"canonical_unknown":13,"raw_price_literals":9,"known_machine_facts":0},
+    "q11": {"claims":78,"evidence_contributors":78,"visible_pixel_contributors":66,"review_note_contributors":12,"cross_source_mismatches":0},
+    "q12": {"missing_source_rejected":true},
+    "q13": {"duplicate_source_rejected":true},
+    "q14": {"source_stills":3,"capture_date_unknown":3,"capture_patch_unknown":3,"listing_recency_only":3,"still_only":3,"own_player_gold_claims":0,"board_identity_claims":0},
+    "q15": {"total":17,"real_rendered_dev":7,"synthetic":7,"historical":2,"retained_diagnostic":1,"actual_current_live":0,"qualified":0},
+    "q16": {"native_unsupported_frames":4,"full_frame_name_exact":0,"full_frame_price_exact":0,"assisted_names_exact":6,"assisted_prices_exact":11,"assisted_name_denominator":12,"assisted_price_denominator":13,"assisted_role_explicit":true},
+    "q17": {"reviewed_boxes":8,"matched_boxes":0,"native_unsupported_frames":3,"qualification":false},
+    "q18": {"missing_id_records":0,"qualified_records":0,"current_live_records":0},
+    "q19": {"private_without_flag_rejected":true}
+  }
+}

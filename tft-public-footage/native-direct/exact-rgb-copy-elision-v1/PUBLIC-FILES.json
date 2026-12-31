@@ -1,0 +1,46 @@
+{
+  "scope": "Exact research-only RGB copy-elision candidate, parity and timing-noise aggregates. No private images, labels, rows or model weights. Not promoted, no robust speed claim.",
+  "files": [
+    {
+      "path": "worker.py",
+      "bytes": 2264,
+      "sha256": "13f5f43abd7d91c79d812c81ac149bcab672a53ebd81990d41560160eb16e28b"
+    },
+    {
+      "path": "test_worker.py",
+      "bytes": 871,
+      "sha256": "3c14f24c8c7ad3fd14bcd22ed2d3b401800c97044e812d378a23e663be5ff4fe"
+    },
+    {
+      "path": "bench.py",
+      "bytes": 4122,
+      "sha256": "5ba73a2dbe048491a4ac8fc11beb8c2faeb099f5aaefcf2f1fbb9364dc2e0e0f"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 3425,
+      "sha256": "732d636e13338f61c9466ec6b89f53e26536f8a445a569bee0b3ae71e02f6f11"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 3427,
+      "sha256": "bc65f82a1a8cf5bf1a48c279243fd9847120aaf0e8bf33fbe2acc3f5b3c30233"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 1525,
+      "sha256": "fc5b73f0c023df4a27f40cd9e8ee56cdec39e6dd7fde48ac7f42ee00c89ea199"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2871,
+      "sha256": "ade28c5b94fea9cc34ebe35a39ef4791a9648572671f56fcb23c8367d2166def"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "tft-public-footage/native-direct/native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "tft-public-footage/native-direct/native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "tft-public-footage/native-direct/lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0"
+  }
+}

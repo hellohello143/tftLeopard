@@ -1,0 +1,37 @@
+{
+  "scope": "Opt-in local exact archived external recipe index, benchmark, tests, docs and aggregate only; no raw provider rows, names, media or live patch/recipe claims; existing default unchanged.",
+  "files": [
+    {
+      "path": "index.py",
+      "bytes": 5451,
+      "sha256": "4ae0f8cf9fa652f5a3a1489e34c1240374368f704aaebfd69ed5eb51e4318e8a"
+    },
+    {
+      "path": "benchmark.py",
+      "bytes": 2665,
+      "sha256": "f200437a5b76fa4cf5b6f0b433b07b29bf1ee9a074664af8059198a75f2d3e53"
+    },
+    {
+      "path": "test_index.py",
+      "bytes": 2994,
+      "sha256": "2a5ea520d5763f83c41b01d35397ebb4e77f1b46c9bba4e7f80172bcfda2a76a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2875,
+      "sha256": "299a8b6e2478c49fad910c3ccc2545f53c7debe6f9d244582d0649b9176a3aed"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 995,
+      "sha256": "ba15efdef0754c04591063d8916ad881d3de5c87d9b03e034b5e7b89a262b2e7"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-intelligence/recipe-graph-audit/audit.py": "f3e7500a70a45bc647e502a897efd3d00c61b55f1721174c9809dafb978dc762",
+    "tft-intelligence/recipe-graph-audit/test_audit.py": "93f589787aabf70b3d151980c91c104c4ffe90913ff106f4e422a4ca83ffa9ed",
+    "tft-intelligence/recipe-graph-audit/README.md": "2a0cb28cce990ba0b5898885a17b729347c63b0e6e5324d39ffcad5780bf95db",
+    "tft-intelligence/recipe-graph-audit/LOCAL-AGGREGATE.json": "52bb8770bdfc0e4397982c6f5c5eccd99d102f71ea765f0e44d98ca6c2acfa11",
+    "tft-intelligence/recipe-graph-audit/PUBLIC-FILES.json": "7d8b3d157efc6b27d530b1cec1ac3966306ad24c43073346c5561d2afc87d406"
+  }
+}
