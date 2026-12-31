@@ -1,0 +1,40 @@
+{
+  "scope": "Original generated-only structural assignment audit, generated cases/tests, dependency hashes and aggregate; no gameplay sources, trained weights or private labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "557e973305dbf69740d0256961016dd3541a2ec4ddbba056439fd08da95d616e",
+      "bytes": 5000
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "8491c6946286e0616d9a7663d2a55ff265bc1deb54bb5581006c2c999c428511",
+      "bytes": 2859
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "36b8d3a088ce6555e23de53853bf7510575a139fb58cd8aba686ef2eb5c5121c",
+      "bytes": 703
+    },
+    {
+      "path": "cases.py",
+      "sha256": "0da76cde53c3f57714482d569c042d120f5833ad4f081a6aa2bd9f82e92667ca",
+      "bytes": 789
+    },
+    {
+      "path": "audit.py",
+      "sha256": "e35d5b862fc0e6c9b17e97b7ee85fb621f81dddb8ae291be97cb15b393b98a0a",
+      "bytes": 7251
+    },
+    {
+      "path": "test_assignment.py",
+      "sha256": "df1be597c23a7c26dbec8f1a912d58950989eefcefb9eeb7a8bd690a862fdd0e",
+      "bytes": 1600
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "24f12a8745abc4dba60dba3aa9adb06d2d8c87d6350883a3d3ae1d0c9c7deb63",
+      "bytes": 29523
+    }
+  ]
+}

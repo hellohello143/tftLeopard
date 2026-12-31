@@ -1,0 +1,129 @@
+{
+  "scope": "Previously designated development/staged reference crops with two correlated source640 transforms; human ROI is diagnostic oracle only, not operational stage prediction. No new footage, source fitting, forward cohort or model promotion.",
+  "counts": {
+    "live_dev/plain": {
+      "base_correct": 5,
+      "track_correct": 6,
+      "base_abstain": 3,
+      "track_abstain": 2,
+      "base_excluded": 1,
+      "track_excluded": 1
+    },
+    "live_dev/jpeg73": {
+      "base_correct": 5,
+      "track_correct": 6,
+      "base_abstain": 3,
+      "track_abstain": 2,
+      "base_excluded": 1,
+      "track_excluded": 1
+    },
+    "staged/plain": {
+      "base_hidden_withheld": 10,
+      "track_hidden_withheld": 10,
+      "base_correct": 5,
+      "track_correct": 5,
+      "base_abstain": 1,
+      "track_abstain": 1
+    },
+    "staged/jpeg73": {
+      "base_hidden_withheld": 10,
+      "track_hidden_withheld": 10,
+      "base_correct": 4,
+      "track_correct": 5,
+      "base_abstain": 2,
+      "track_abstain": 1
+    }
+  },
+  "first_gates": {
+    "live_dev/plain": {
+      "correct": 6,
+      "reference_pair_present_but_guard_withheld": 1,
+      "reference_pair_not_strong_any_fallback_pp": 1
+    },
+    "live_dev/jpeg73": {
+      "correct": 6,
+      "reference_pair_not_strong_any_fallback_pp": 2
+    },
+    "staged/plain": {
+      "correct": 5,
+      "reference_pair_present_but_guard_withheld": 1
+    },
+    "staged/jpeg73": {
+      "correct": 5,
+      "reference_pair_not_strong_any_fallback_pp": 1
+    }
+  },
+  "crop_oracle": {
+    "live_dev/plain": {
+      "tight_correct": 6,
+      "padded_correct": 5,
+      "tight_abstain": 2,
+      "padded_abstain": 3,
+      "withheld_fields": 2,
+      "withheld_tight_abstain": 2,
+      "withheld_padded_abstain": 2,
+      "withheld_tight_complete_support": 2,
+      "withheld_padded_complete_support": 2,
+      "withheld_tight_dash": 2,
+      "withheld_padded_dash": 0,
+      "withheld_tight_top_source_boundary": 2,
+      "withheld_known_crop_linked_rail": 0,
+      "withheld_actual_attempt_geometry_covers_oracle": 2,
+      "withheld_oracle_strong_reference_pp": 1,
+      "withheld_oracle_strong_conflicting_pp": 0
+    },
+    "live_dev/jpeg73": {
+      "tight_correct": 4,
+      "padded_correct": 4,
+      "padded_abstain": 4,
+      "tight_abstain": 4,
+      "withheld_fields": 2,
+      "withheld_tight_abstain": 2,
+      "withheld_padded_abstain": 2,
+      "withheld_tight_complete_support": 2,
+      "withheld_padded_complete_support": 2,
+      "withheld_tight_dash": 2,
+      "withheld_padded_dash": 0,
+      "withheld_tight_top_source_boundary": 2,
+      "withheld_known_crop_linked_rail": 0,
+      "withheld_actual_attempt_geometry_covers_oracle": 2,
+      "withheld_oracle_strong_reference_pp": 0,
+      "withheld_oracle_strong_conflicting_pp": 2
+    },
+    "staged/plain": {
+      "tight_correct": 4,
+      "padded_correct": 6,
+      "tight_abstain": 2,
+      "withheld_fields": 1,
+      "withheld_tight_abstain": 1,
+      "withheld_padded_correct": 1,
+      "withheld_tight_complete_support": 1,
+      "withheld_padded_complete_support": 1,
+      "withheld_tight_dash": 1,
+      "withheld_padded_dash": 1,
+      "withheld_tight_top_source_boundary": 0,
+      "withheld_known_crop_linked_rail": 1,
+      "withheld_actual_attempt_geometry_covers_oracle": 1,
+      "withheld_oracle_strong_reference_pp": 1,
+      "withheld_oracle_strong_conflicting_pp": 0
+    },
+    "staged/jpeg73": {
+      "tight_correct": 5,
+      "padded_correct": 3,
+      "padded_abstain": 3,
+      "tight_abstain": 1,
+      "withheld_fields": 1,
+      "withheld_tight_abstain": 1,
+      "withheld_padded_abstain": 1,
+      "withheld_tight_complete_support": 1,
+      "withheld_padded_complete_support": 1,
+      "withheld_tight_dash": 0,
+      "withheld_padded_dash": 0,
+      "withheld_tight_top_source_boundary": 0,
+      "withheld_known_crop_linked_rail": 1,
+      "withheld_actual_attempt_geometry_covers_oracle": 0,
+      "withheld_oracle_strong_reference_pp": 1,
+      "withheld_oracle_strong_conflicting_pp": 0
+    }
+  }
+}

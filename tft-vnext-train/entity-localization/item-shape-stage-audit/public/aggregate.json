@@ -1,0 +1,384 @@
+{
+  "scope": "Retrospective prior 18 nonqualifying development sources, 167 selected item-like region boxes, exact frozen shape proposal stage parity. First two stages hypothetical geometry search coordinates not actual predictions. IoU>=.5 and center within6px separate cardinality; subset compatibility is per-reference existence, not exhaustive precision or occupancy. No training, canonical identity or owner.",
+  "frames": 18,
+  "selected_item_like_refs": 167,
+  "stages": {
+    "full_raster_geometry": {
+      "coordinates_or_candidates": 7233156,
+      "iou_matches": 167,
+      "center_matches": 167,
+      "iou_exists": 167,
+      "center_exists": 167,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 116,
+          "center_compatible": 116
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 51,
+          "center_compatible": 51
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 167,
+          "center_compatible": 167
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "dense_roi_geometry": {
+      "coordinates_or_candidates": 4443552,
+      "iou_matches": 164,
+      "center_matches": 167,
+      "iou_exists": 164,
+      "center_exists": 167,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 113,
+          "center_compatible": 116
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 51,
+          "center_compatible": 51
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 164,
+          "center_compatible": 167
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "all_local_max": {
+      "coordinates_or_candidates": 79358,
+      "iou_matches": 138,
+      "center_matches": 159,
+      "iou_exists": 138,
+      "center_exists": 159,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 90,
+          "center_compatible": 109
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 48,
+          "center_compatible": 50
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 138,
+          "center_compatible": 159
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "per_scale_top92": {
+      "coordinates_or_candidates": 9936,
+      "iou_matches": 133,
+      "center_matches": 150,
+      "iou_exists": 133,
+      "center_exists": 150,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 89,
+          "center_compatible": 103
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 44,
+          "center_compatible": 47
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 133,
+          "center_compatible": 150
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "uncapped_nms": {
+      "coordinates_or_candidates": 3723,
+      "iou_matches": 64,
+      "center_matches": 127,
+      "iou_exists": 64,
+      "center_exists": 127,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 43,
+          "center_compatible": 90
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 21,
+          "center_compatible": 37
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 64,
+          "center_compatible": 127
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "cap128": {
+      "coordinates_or_candidates": 2304,
+      "iou_matches": 52,
+      "center_matches": 118,
+      "iou_exists": 52,
+      "center_exists": 118,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 35,
+          "center_compatible": 83
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 17,
+          "center_compatible": 35
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 52,
+          "center_compatible": 118
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "cap64": {
+      "coordinates_or_candidates": 1152,
+      "iou_matches": 34,
+      "center_matches": 92,
+      "iou_exists": 34,
+      "center_exists": 92,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 24,
+          "center_compatible": 69
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 10,
+          "center_compatible": 23
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 34,
+          "center_compatible": 92
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "cap32": {
+      "coordinates_or_candidates": 576,
+      "iou_matches": 21,
+      "center_matches": 63,
+      "iou_exists": 21,
+      "center_exists": 63,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 17,
+          "center_compatible": 48
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 4,
+          "center_compatible": 15
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 21,
+          "center_compatible": 63
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    },
+    "cap16": {
+      "coordinates_or_candidates": 288,
+      "iou_matches": 16,
+      "center_matches": 45,
+      "iou_exists": 16,
+      "center_exists": 45,
+      "subsets": {
+        "adjacent_candidate": {
+          "refs": 116,
+          "iou_compatible": 13,
+          "center_compatible": 35
+        },
+        "relation_unknown": {
+          "refs": 51,
+          "iou_compatible": 3,
+          "center_compatible": 10
+        },
+        "min_lt12": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "min_12_lt24": {
+          "refs": 167,
+          "iou_compatible": 16,
+          "center_compatible": 45
+        },
+        "min_ge24": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        },
+        "elongated_gt1_5": {
+          "refs": 0,
+          "iou_compatible": 0,
+          "center_compatible": 0
+        }
+      }
+    }
+  },
+  "first_absence_per_reference": {
+    "iou": {
+      "full_raster_geometry": 0,
+      "dense_roi_geometry": 3,
+      "all_local_max": 26,
+      "per_scale_top92": 5,
+      "uncapped_nms": 69,
+      "cap128": 12,
+      "cap64": 18,
+      "cap32": 13,
+      "cap16": 5,
+      "survives_cap16": 16
+    },
+    "center": {
+      "full_raster_geometry": 0,
+      "dense_roi_geometry": 0,
+      "all_local_max": 8,
+      "per_scale_top92": 9,
+      "uncapped_nms": 23,
+      "cap128": 9,
+      "cap64": 26,
+      "cap32": 29,
+      "cap16": 18,
+      "survives_cap16": 45
+    }
+  }
+}

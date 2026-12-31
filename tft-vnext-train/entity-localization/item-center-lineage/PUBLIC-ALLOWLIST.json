@@ -1,0 +1,40 @@
+{
+  "scope": "Original exact center ambiguity grouping, generated tests, frozen source/code hash pins and aggregate only; no actual imagery, per-source rows or predicted boxes.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "73c4df565aaf9bee3e2a591853a211a822c920f34f9ef833bbe32e239790cb6d",
+      "bytes": 4517
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "21a12a388f07a03033fb308c05ef2768b7bfdbaae22bce5195990eb46a4711ca",
+      "bytes": 2882
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "7d36d6d376c2005212cd1023786b3efa393643945f57f272f7c45e7f360e53da",
+      "bytes": 612
+    },
+    {
+      "path": "grouping.py",
+      "sha256": "dd8d2803ad3785de659716ef892c468d64351ca477c2e5dbb16e2a89c7b5aaca",
+      "bytes": 2437
+    },
+    {
+      "path": "audit.py",
+      "sha256": "8a6df549031fb09f99f60676fd43983c6526fd99666de1bf4a8328b82e723710",
+      "bytes": 5665
+    },
+    {
+      "path": "test_grouping.py",
+      "sha256": "a6ce88354ef20d96c391a5155e2b9ffe8b0a0f07dd6b25f41886fb5314e4e95c",
+      "bytes": 1940
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "35cf8948bc346d4c701a733ecb860cb1118509b18b99478855dda6e985f15733",
+      "bytes": 9719
+    }
+  ]
+}

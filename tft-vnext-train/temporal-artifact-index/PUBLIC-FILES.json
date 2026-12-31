@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, docs and generated-fixture tests only; no private frames, artifact reports, values or review records.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9451,
+      "sha256": "8e1eae8924a2f2b51ad7b30b2d92f5cc80832827d2e807312ec3e439a68ddeac"
+    },
+    {
+      "path": "artifact_index.py",
+      "bytes": 16005,
+      "sha256": "b692e4226899a4d8f0d38bd63c5227fc1ad3430c21da6cd2aaf5a9ff650d60b0"
+    },
+    {
+      "path": "test_artifact_index.py",
+      "bytes": 11403,
+      "sha256": "76c1ea661525d28c5fa7ea2537582fd7e86622995a42ace6598b09a8ca7019b3"
+    }
+  ]
+}

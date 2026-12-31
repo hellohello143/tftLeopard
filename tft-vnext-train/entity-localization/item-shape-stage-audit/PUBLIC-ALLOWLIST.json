@@ -1,0 +1,40 @@
+{
+  "scope": "Original item-like geometry tracing code, generated tests, frozen source/code hash pins and aggregate only. No actual source imagery, private reference rows or predicted geometry.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5d17bfa7f86eed4d05c91616e3f762f771acf280d40eff96944a0b99cc8a1b67",
+      "bytes": 3541
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "5cd810056c3247dbeee5fd708f10bc8f5231980e90fd493efb08d367cde10982",
+      "bytes": 2268
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "fc2794483a3a20a536d0ce05ce689d9d15b7196a18546078e4c5542ad6f9c76b",
+      "bytes": 515
+    },
+    {
+      "path": "trace_item.py",
+      "sha256": "cc4458c255922b96b9d53423bd10adc7cc44fc3a3d8a431dac3f6682707792da",
+      "bytes": 3033
+    },
+    {
+      "path": "audit.py",
+      "sha256": "bdf6898beb8d90544444e67d1d38f3659df9acacf34ab9066f94ec01bbe52be7",
+      "bytes": 4511
+    },
+    {
+      "path": "test_trace.py",
+      "sha256": "35450e0981a7ca32120a1527122a4a664872baeea6eed9303f0dc9b81ffd0198",
+      "bytes": 1046
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "c1739cbc05bd3da21a280cb7f55a11f6f83d1da859b9d336cfccc5fded812443",
+      "bytes": 9615
+    }
+  ]
+}

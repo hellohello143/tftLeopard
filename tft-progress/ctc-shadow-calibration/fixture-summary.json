@@ -1,0 +1,92 @@
+{
+  "scope": "Generated arithmetic fixture through byte-pinned CLI only. No real data or external review.",
+  "fit_evaluation_file_absent": true,
+  "tampered_eval_rejected": true,
+  "calibration_selected_threshold": 0.8,
+  "shadow_evaluation": {
+    "schema": "leopard-ctc-mass-shadow/1",
+    "shadow_only": true,
+    "qualification_claim": false,
+    "selection_status": "calibration_threshold_frozen",
+    "locked_threshold": 0.8,
+    "evaluation_baseline": {
+      "counts": {
+        "readable_correct": 2,
+        "readable_incorrect": 1,
+        "readable_withheld": 1,
+        "hidden_accepted": 1,
+        "hidden_withheld": 0,
+        "unknown_accepted": 1,
+        "unknown_withheld": 0
+      },
+      "known_accepted": 4,
+      "all_accepted": 5,
+      "readable_total": 4,
+      "readable_correct_fraction": 0.5,
+      "known_precision": 0.5,
+      "known_observed_risk": 0.5,
+      "creator_group_count": 3,
+      "accepting_creator_group_count": 3,
+      "max_accept_creator_fraction": 0.4,
+      "accepted_count_histogram_anonymous": {
+        "1": 1,
+        "2": 2
+      }
+    },
+    "evaluation_shadow": {
+      "counts": {
+        "readable_correct": 1,
+        "readable_incorrect": 1,
+        "readable_withheld": 2,
+        "hidden_accepted": 1,
+        "hidden_withheld": 0,
+        "unknown_accepted": 1,
+        "unknown_withheld": 0
+      },
+      "known_accepted": 3,
+      "all_accepted": 4,
+      "readable_total": 4,
+      "readable_correct_fraction": 0.25,
+      "known_precision": 0.3333333333333333,
+      "known_observed_risk": 0.6666666666666666,
+      "creator_group_count": 3,
+      "accepting_creator_group_count": 3,
+      "max_accept_creator_fraction": 0.5,
+      "accepted_count_histogram_anonymous": {
+        "1": 2,
+        "2": 1
+      }
+    },
+    "reliability_only": {
+      "bins": [
+        {
+          "low": 0,
+          "high": 0.5,
+          "known_evaluation_count": 1,
+          "empirical_evaluation_correct_fraction": 1.0,
+          "frozen_calibration_correct_fraction": 0.0
+        },
+        {
+          "low": 0.5,
+          "high": 0.8,
+          "known_evaluation_count": 0,
+          "empirical_evaluation_correct_fraction": null,
+          "frozen_calibration_correct_fraction": 0.0
+        },
+        {
+          "low": 0.8,
+          "high": 1,
+          "known_evaluation_count": 3,
+          "empirical_evaluation_correct_fraction": 0.3333333333333333,
+          "frozen_calibration_correct_fraction": 1.0
+        }
+      ],
+      "frozen_map_evaluated_known_rows": 4,
+      "known_rows_with_empty_calibration_bin": 0,
+      "unknown_reference_admitted_baseline_rows": 1,
+      "frozen_map_brier": 0.75,
+      "frozen_map_ece": 0.75
+    },
+    "note": "Frozen calibration-bin fractions are empirical descriptive estimates on previously disjoint source groups, not CTC probability or qualification."
+  }
+}

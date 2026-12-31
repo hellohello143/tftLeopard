@@ -1,0 +1,7 @@
+ef5d92b2d41db08d7f1f0c18a7b0f16ed2c9436853165f9e04efd27fe385eb4c  PROTOCOL.md
+bd3e68035d8008ee863839713b7e94e7dfb912f880de28874040ed2ac359f0e1  ../fast-region-proposals/item_shapes.py
+72f1f8b7ca9afeddb25158bde7d3eb0076fdd8b219a6d4c73b529e61ea0d1342  ../fast-region-proposals/proposals.py
+cc4458c255922b96b9d53423bd10adc7cc44fc3a3d8a431dac3f6682707792da  ../item-shape-stage-audit/trace_item.py
+bdf6898beb8d90544444e67d1d38f3659df9acacf34ab9066f94ec01bbe52be7  ../item-shape-stage-audit/audit.py
+2e6a86c1ce4eda6eea1a35bc993cdf2aab2fd4bedec54ad36c273d3f9d0d1010  ../../modern-global-acquisition/PRIVATE-body-item-sprint-firstreview-frozen.json
+2bc2b7f39df36c8fc3f07a500b43213ce89760ecd88a35515207661488538f94  ablation.py

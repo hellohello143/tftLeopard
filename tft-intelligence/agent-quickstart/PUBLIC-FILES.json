@@ -1,0 +1,52 @@
+{
+  "scope": "first-party agent workflow integration guide, fixed generated metadata-only CLI demo, source pins and test aggregate; no real rows/media",
+  "existing_workspace_dependencies": {
+    "tft-intelligence/AGENT_GUIDE.md": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1",
+    "tft-intelligence/tool-discovery-v2/discover_v2.py": "1b37005599b1bf519ae797568ba282caec26c07a593a0b0681c7093c89c1884e",
+    "tft-intelligence/tool-discovery-v2/extension.json": "1d32fce2d9ac368600b228a1989e5fca02f53040c24b8fa0040881e3f10eed01",
+    "tft-intelligence/tool-discovery/registry.json": "4249800c7ccdef4ad45c2422fb014938cd83c8c6de588a088bd1aae22cbc5dfd",
+    "tft-intelligence/tool-discovery/discover.py": "366e197050e74a87f08883454206be03b02e81144fc7023ba77a2b7cd67685b3",
+    "tft-vision-next/text-stockpile/agent-preflight/preflight.py": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191",
+    "tft-vision-next/text-stockpile/query_v2.py": "9dd8da6c0f1e5134cc3ce7a645b3faf2974405e610c2f6ab53d6acbe24926720",
+    "tft-vision-next/text-stockpile/test_query_v2.py": "1fbdb5ceee0db4232c7ef61a07cd49b382030cfc2cc2b025e00c38982e51930b",
+    "tft-vision-next/text-stockpile/static-alignment-preflight/align.py": "5915b60b0ce0a5a9cd80e3bb2265383e43024058ff9320691001c1c81f6fed10",
+    "tft-intelligence/workstreams/schema/field-availability/availability.py": "0ba7a887f77464eb39bd84e9721a9405f7e66096de426742ab750c984fb9c4d7",
+    "tft-intelligence/workstreams/schema/tftdb.py": "1967dfd6e0e1b4063289a15c1548864a0b1cc421a0849ce6d61a5c1868d41770",
+    "tft-intelligence/workstreams/schema/contract.py": "03f35d844ce441014ee0be4a590326e754bffb2e045f9c367ceb90938c1b5b62",
+    "tft-intelligence/workstreams/schema/checks.py": "7eb4ea5468a84ee86e1959f1462280ee118eaa2b114b2b725e66aa753d2816e7",
+    "tft-intelligence/workstreams/schema/schema.sql": "897701c8cacb19c1a004c4abbbe33628033690d52078c52d0d42b8533b877a73",
+    "tft-intelligence/workstreams/schema/example/release.json": "29ad635e6fa4cc55aacff60b2eb70287083f9b9edb70b473627b97595ae75a10",
+    "tft-intelligence/annotation-requirements/planner.py": "e50c0d19410ee68d1cddfbf38b997392bad211f8773ad6c30ae44785bb562533",
+    "tft-intelligence/annotation-requirements/packs.json": "4baba62dc851c710d7c73f2e5718727ba2a5b4caa0ceed27352f00d44f422b31",
+    "tft-intelligence/workstreams/ontology/fields.json": "2268d9ede9ec0ca69d80668f8427e5cdf200de9367d9321f3ecfca8c30cd2200",
+    "tft-vision-next/text-stockpile/current-catalog-readiness/readiness.py": "902e0bf551270369c0c651711b523b7ff65f58fb23159cf638ab9b65e9a52701",
+    "tft-vision-next/text-stockpile/current-catalog-readiness/OFFICIAL-OBSERVATIONS.json": "bcb8a7c0787a0876c0859469ea140b9e1bf3a9471300cb82f51051c308f1d54a"
+  },
+  "files": [
+    {
+      "path": "demo.py",
+      "sha256": "5d093b805ebf3adc7fd6564ee6f7d6a18a42afb21871c00ec4e676a7d1813f68",
+      "bytes": 9256
+    },
+    {
+      "path": "test_demo.py",
+      "sha256": "4a096110d6acc5322221e95168ce39754ec36bd9894f56297fd354c911ae7b21",
+      "bytes": 1450
+    },
+    {
+      "path": "README.md",
+      "sha256": "3c3cb35392fcc3f4ad014c88abb2da1a7b813ac3ca8836e8fc74a9f20e9bce46",
+      "bytes": 7283
+    },
+    {
+      "path": "DEPENDENCY-PINS.json",
+      "sha256": "3eccd5b25469b059edb3cd4edd7cac3f644eac045889611686e29d1282d30968",
+      "bytes": 5679
+    },
+    {
+      "path": "GENERATED-DEMO.json",
+      "sha256": "db54fd2bc43e09d15cc004e311709660c8abca6e331da3a1276d1ca102c24f57",
+      "bytes": 624
+    }
+  ]
+}

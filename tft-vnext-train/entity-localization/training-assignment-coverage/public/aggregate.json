@@ -1,0 +1,1051 @@
+{
+  "scope": "Generated explicit arbitrary geometry stress only. Exact RPN matcher/sampler and static anchor lattice; no detector prediction from GT, no optimizer, no game evidence or accuracy. Subpixel/repeated boxes structural nonadmissible controls.",
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "sampler_seeds": [
+    11,
+    23,
+    41,
+    59,
+    73
+  ],
+  "geometry": {
+    "original": {
+      "anchors": 24300,
+      "transformed_unpadded_hw": [
+        640,
+        1137
+      ],
+      "padded_hw": [
+        640,
+        1152
+      ],
+      "matcher_high": 0.7,
+      "matcher_low": 0.3,
+      "force_low_quality": true,
+      "sampler_batch": 256,
+      "sampler_positive_fraction": 0.5
+    },
+    "compact_level_half_octave": {
+      "anchors": 14580,
+      "transformed_unpadded_hw": [
+        640,
+        1137
+      ],
+      "padded_hw": [
+        640,
+        1152
+      ],
+      "matcher_high": 0.7,
+      "matcher_low": 0.3,
+      "force_low_quality": true,
+      "sampler_batch": 256,
+      "sampler_positive_fraction": 0.5
+    }
+  },
+  "cases": {
+    "normal_integer": {
+      "center": {
+        "targets": 1,
+        "unique_slots": 1,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 1,
+        "offset_size_roundtrip_exact_float": 1,
+        "decoder_log_size_within_clamp": 1,
+        "reviewed_integer_geometry_count": 1,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 1,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 3,
+          "per_target_valid_positive_anchors": [
+            3
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 1,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "tiny_integer": {
+      "center": {
+        "targets": 1,
+        "unique_slots": 1,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 0,
+        "offset_size_roundtrip_exact_float": 1,
+        "decoder_log_size_within_clamp": 1,
+        "reviewed_integer_geometry_count": 1,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 1,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.9e-06,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 1,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.9e-06,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "subpixel_nonadmissible": {
+      "center": {
+        "targets": 1,
+        "unique_slots": 1,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 0,
+        "offset_size_roundtrip_exact_float": 1,
+        "decoder_log_size_within_clamp": 1,
+        "reviewed_integer_geometry_count": 0,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 1,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 3,
+          "per_target_valid_positive_anchors": [
+            3
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 1,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "extreme_subpixel_nonadmissible": {
+      "center": {
+        "targets": 1,
+        "unique_slots": 1,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 0,
+        "offset_size_roundtrip_exact_float": 1,
+        "decoder_log_size_within_clamp": 0,
+        "reviewed_integer_geometry_count": 0,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 1,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 3,
+          "per_target_valid_positive_anchors": [
+            3
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 1,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "border_small": {
+      "center": {
+        "targets": 2,
+        "unique_slots": 2,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 0,
+        "offset_size_roundtrip_exact_float": 2,
+        "decoder_log_size_within_clamp": 2,
+        "reviewed_integer_geometry_count": 2,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 2,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 2,
+          "actual_rpn_positive_anchors": 8,
+          "per_target_valid_positive_anchors": [
+            6,
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sampled_positive_counts": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0001221,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 2,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 2,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            1,
+            1
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0001221,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "border_subpixel_nonadmissible": {
+      "center": {
+        "targets": 1,
+        "unique_slots": 1,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 0,
+        "offset_size_roundtrip_exact_float": 1,
+        "decoder_log_size_within_clamp": 1,
+        "reviewed_integer_geometry_count": 0,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 1,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 2,
+          "per_target_valid_positive_anchors": [
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0001221,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 1,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 1,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 1,
+          "per_target_valid_positive_anchors": [
+            1
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 0.0001221,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "same_cell_distinct": {
+      "center": {
+        "targets": 2,
+        "unique_slots": 1,
+        "collision_excess": 1,
+        "colliding_targets": 2,
+        "target_encoder_accepts": false,
+        "midpoint_ltrb_feasible": 1,
+        "offset_size_roundtrip_exact_float": 2,
+        "decoder_log_size_within_clamp": 2,
+        "reviewed_integer_geometry_count": 2,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 2,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 2,
+          "actual_rpn_positive_anchors": 5,
+          "per_target_valid_positive_anchors": [
+            2,
+            3
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sampled_positive_counts": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 2,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 2,
+          "actual_rpn_positive_anchors": 4,
+          "per_target_valid_positive_anchors": [
+            2,
+            2
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sampled_positive_counts": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "different_cells_close_tiny": {
+      "center": {
+        "targets": 2,
+        "unique_slots": 2,
+        "collision_excess": 0,
+        "colliding_targets": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 2,
+        "offset_size_roundtrip_exact_float": 2,
+        "decoder_log_size_within_clamp": 2,
+        "reviewed_integer_geometry_count": 2,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 2,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 8,
+          "per_target_valid_positive_anchors": [
+            0,
+            8
+          ],
+          "actual_eligible_edge_exceptions": 3,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 1,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 2,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 3,
+          "per_target_valid_positive_anchors": [
+            0,
+            3
+          ],
+          "actual_eligible_edge_exceptions": 2,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 1,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "nested_same_center": {
+      "center": {
+        "targets": 2,
+        "unique_slots": 1,
+        "collision_excess": 1,
+        "colliding_targets": 2,
+        "target_encoder_accepts": false,
+        "midpoint_ltrb_feasible": 2,
+        "offset_size_roundtrip_exact_float": 2,
+        "decoder_log_size_within_clamp": 2,
+        "reviewed_integer_geometry_count": 2,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 2,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 3,
+          "per_target_valid_positive_anchors": [
+            0,
+            3
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 1,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 2,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 3,
+          "per_target_valid_positive_anchors": [
+            0,
+            3
+          ],
+          "actual_eligible_edge_exceptions": 2,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 1,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "identical_nonadmissible": {
+      "center": {
+        "targets": 2,
+        "unique_slots": 1,
+        "collision_excess": 1,
+        "colliding_targets": 2,
+        "target_encoder_accepts": false,
+        "midpoint_ltrb_feasible": 2,
+        "offset_size_roundtrip_exact_float": 2,
+        "decoder_log_size_within_clamp": 2,
+        "reviewed_integer_geometry_count": 2,
+        "duplicate_rectangles": 1
+      },
+      "anchors": {
+        "original": {
+          "targets": 2,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 2,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 4,
+          "per_target_valid_positive_anchors": [
+            4,
+            0
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 1,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 2,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 2,
+          "eligible_max_coverage": 1,
+          "actual_valid_positive_targets": 1,
+          "actual_rpn_positive_anchors": 1,
+          "per_target_valid_positive_anchors": [
+            1,
+            0
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sampled_positive_counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 1,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 1.53e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "crowded_tiny_integer": {
+      "center": {
+        "targets": 12,
+        "unique_slots": 4,
+        "collision_excess": 8,
+        "colliding_targets": 12,
+        "target_encoder_accepts": false,
+        "midpoint_ltrb_feasible": 2,
+        "offset_size_roundtrip_exact_float": 12,
+        "decoder_log_size_within_clamp": 12,
+        "reviewed_integer_geometry_count": 12,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 12,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 12,
+          "eligible_max_coverage": 6,
+          "actual_valid_positive_targets": 2,
+          "actual_rpn_positive_anchors": 6,
+          "per_target_valid_positive_anchors": [
+            4,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "actual_eligible_edge_exceptions": 0,
+          "sampled_target_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sampled_positive_counts": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 10,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 3.05e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 12,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 12,
+          "eligible_max_coverage": 6,
+          "actual_valid_positive_targets": 5,
+          "actual_rpn_positive_anchors": 9,
+          "per_target_valid_positive_anchors": [
+            3,
+            1,
+            0,
+            2,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "actual_eligible_edge_exceptions": 3,
+          "sampled_target_counts": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "sampled_positive_counts": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 7,
+          "zero_overlap_positive_anchors": 0,
+          "box_coder_max_reconstruction_abs_pixel_error": 3.05e-05,
+          "box_coder_reconstruction_error_gt1e_3": 0
+        }
+      }
+    },
+    "empty_control": {
+      "center": {
+        "targets": 0,
+        "unique_slots": 0,
+        "collision_excess": 0,
+        "target_encoder_accepts": true,
+        "midpoint_ltrb_feasible": 0,
+        "offset_size_roundtrip_exact_float": 0,
+        "decoder_log_size_within_clamp": 0,
+        "reviewed_integer_geometry_count": 0,
+        "duplicate_rectangles": 0
+      },
+      "anchors": {
+        "original": {
+          "targets": 0,
+          "anchors": 24300,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 0,
+          "eligible_max_coverage": 0,
+          "actual_valid_positive_targets": 0,
+          "actual_rpn_positive_anchors": 0,
+          "sampled_target_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sampled_positive_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0
+        },
+        "compact_level_half_octave": {
+          "targets": 0,
+          "anchors": 14580,
+          "static_iou50_targets": 0,
+          "static_high_targets": 0,
+          "positive_forced_edge_targets": 0,
+          "eligible_max_coverage": 0,
+          "actual_valid_positive_targets": 0,
+          "actual_rpn_positive_anchors": 0,
+          "sampled_target_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sampled_positive_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "uncovered_no_eligible_edge": 0,
+          "uncovered_competition": 0,
+          "zero_overlap_positive_anchors": 0
+        }
+      }
+    }
+  }
+}

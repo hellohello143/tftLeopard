@@ -1,0 +1,42 @@
+{
+  "scope": "Future source-group-disjoint CTC mass shadow calibration protocol; generated arithmetic fixture only. No real source confidence fitting, model changes, user data, weights, threshold promotion or qualification.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 3072,
+      "sha256": "efae5c0d13047cd8768fb139f80ab10d7b470b1d5a199b1c949146c4587b7993"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8696,
+      "sha256": "3a4b4c0817619b31f4f9425704107ee5a657041b8e38d152a214b0bead4fdc3a"
+    },
+    {
+      "path": "protocol.py",
+      "bytes": 17054,
+      "sha256": "1f64d943ac4212e5777df2810b945a810d36f69f08e3194cd97243c515b78317"
+    },
+    {
+      "path": "test_protocol.py",
+      "bytes": 8117,
+      "sha256": "7476b68628a81d75297e62265e751896b1788e47ac246b1976412f7299bfc0c1"
+    },
+    {
+      "path": "fixture_demo.py",
+      "bytes": 2753,
+      "sha256": "9831bced8a5d11de3dcbe37a9a8793a3ea1356d420ed77aedd790ca881ec14bd"
+    },
+    {
+      "path": "fixture-summary.json",
+      "bytes": 2874,
+      "sha256": "03885ba06d62c48e14587599a78d14b7e615e2055e73799ebb5d414dd3189c76"
+    }
+  ],
+  "related_existing_source_reference_pins": {
+    "tft-progress/LOCAL-HUD-BENCHMARK-V2.2.md": "fa516f5f4c2bcc85743763029232b00b483bc5cb2a4983038ce51b41943bc49c",
+    "tft-progress/local_hud_benchmark_v22.py": "f147c9f9b45391b3b2e644e5d223b90355f26e25b5f6b6667d27627abf0f15de",
+    "tft-vnext-train/sequence-ocr/exact_string_calibration_audit.py": "a011c745907e7e5db0602069bf4247e844bc7bb9e4e368e362d472bb1590d04c",
+    "tft-public-footage/native-direct/level-ctc-marginal-audit/marginal.py": "618d1271f5e20076458efb0742064d577c6f8a0e3c725c5be32d9921d31f8181"
+  },
+  "runtime_dependencies": "Python standard library only"
+}

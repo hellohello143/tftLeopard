@@ -1,0 +1,40 @@
+{
+  "scope": "Original item geometry NMS diagnostic, generated tests, dependency hashes and aggregate only; no source records, media, raw scores or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f30dd74d1f39449d15334326b646fafc12888a88b1f8c514e42d94705adf32ad",
+      "bytes": 3172
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "ef5d92b2d41db08d7f1f0c18a7b0f16ed2c9436853165f9e04efd27fe385eb4c",
+      "bytes": 2039
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "e2480a1d40f7c1d445e6b436809595cdd09a0b89253fda6e67dc94d18e5427ae",
+      "bytes": 720
+    },
+    {
+      "path": "ablation.py",
+      "sha256": "2bc2b7f39df36c8fc3f07a500b43213ce89760ecd88a35515207661488538f94",
+      "bytes": 2321
+    },
+    {
+      "path": "audit.py",
+      "sha256": "0e6c7de3f7988dcabe042c4df2d1f737c408bd398b7e8ef102fa48fb89a99118",
+      "bytes": 4951
+    },
+    {
+      "path": "test_nms.py",
+      "sha256": "52fbaf4fafbc2fe34f8182e46acc72f0717b2ecd98910bc33950a67501143585",
+      "bytes": 1241
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "dfb90747e3f1e094b46efa3dfaef000e1a29310c842b061ddd6fda7d83f0c55f",
+      "bytes": 6425
+    }
+  ]
+}

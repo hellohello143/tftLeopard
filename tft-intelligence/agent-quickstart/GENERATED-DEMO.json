@@ -1,0 +1,19 @@
+{
+  "dataset_class": "synthetic",
+  "published_baseline_dependency_pins_checked": 18,
+  "terminal_discovery_verified": true,
+  "terminal_coverage_candidate_count": 1,
+  "terminal_decision_candidates": 0,
+  "static_alignment_status": "blocked",
+  "field_availability": {
+    "observed_gold_assertions": 2,
+    "hidden_shop_fixture_assertions": 1,
+    "requested_fields_without_assertions": 2
+  },
+  "annotation_fields_requiring_receipt_or_collection": 4,
+  "terminal_payloads_read": 0,
+  "entity_rows_read": 0,
+  "actual_evidence_validated": false,
+  "actual_rights_verified": false,
+  "temporal_or_model_qualified": false
+}

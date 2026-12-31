@@ -1,0 +1,25 @@
+{
+  "scope": "first-party prospective cohort metadata readiness tool, generated tests and fictional metadata aggregate; no real footage, raw labels or sources",
+  "files": [
+    {
+      "path": "cohort.py",
+      "sha256": "995166fb2fcbe3009a902dde24426252ac590ac5e687f7b0f8bb9e5c7e2b7261",
+      "bytes": 10580
+    },
+    {
+      "path": "test_cohort.py",
+      "sha256": "ed7bd0ac2f45dd138793b4f94ce7d7dfba44a46139560a7a8e0609ef5c27d2ac",
+      "bytes": 5484
+    },
+    {
+      "path": "README.md",
+      "sha256": "f96df8ff1ca16ee8be8e445db2d5196dc441110793caf88d0aad3a0907dfda5d",
+      "bytes": 5925
+    },
+    {
+      "path": "GENERATED-CHECK.json",
+      "sha256": "06d329613291ad064ebdc49cc4deab93ed6ae6a7bddf3030d84caf9a296e5310",
+      "bytes": 2565
+    }
+  ]
+}

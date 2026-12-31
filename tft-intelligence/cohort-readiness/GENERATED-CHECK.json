@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "dataset_class": "synthetic",
+  "declared_source_entries": 11,
+  "distinct_source_digests": 10,
+  "exact_duplicate_metadata_entries_removed": 1,
+  "declared_dependence_components": 9,
+  "eligible_source_metadata_count": 6,
+  "excluded_distinct_source_count": 4,
+  "exclusion_reasons_nonexclusive": {
+    "channel_unknown_or_excluded": 1,
+    "component_grouping_unknown_or_unreviewed": 1,
+    "locale_unknown_or_unreviewed": 1,
+    "scene_unknown_or_unreviewed": 1
+  },
+  "fixed_role_reserves": [
+    {
+      "role": "train",
+      "declared_components": 6,
+      "components_with_unknown_grouping": 1,
+      "eligible_metadata_components": 2,
+      "min_components_requested": 1,
+      "component_deficit": 0
+    },
+    {
+      "role": "dev",
+      "declared_components": 1,
+      "components_with_unknown_grouping": 0,
+      "eligible_metadata_components": 1,
+      "min_components_requested": 1,
+      "component_deficit": 0
+    },
+    {
+      "role": "sealed_iid",
+      "declared_components": 1,
+      "components_with_unknown_grouping": 0,
+      "eligible_metadata_components": 1,
+      "min_components_requested": 1,
+      "component_deficit": 0
+    },
+    {
+      "role": "sealed_forward",
+      "declared_components": 1,
+      "components_with_unknown_grouping": 0,
+      "eligible_metadata_components": 1,
+      "min_components_requested": 1,
+      "component_deficit": 0
+    }
+  ],
+  "joint_target_coverage": [
+    {
+      "role": "train",
+      "locale": "ja_JP",
+      "set_id": "19",
+      "game_build": "19.2.0",
+      "scene": "combat",
+      "min_components": 2,
+      "eligible_metadata_components": 1,
+      "component_deficit": 1
+    },
+    {
+      "role": "train",
+      "locale": "ko_KR",
+      "set_id": "19",
+      "game_build": "19.2.0",
+      "scene": "shop_visible",
+      "min_components": 1,
+      "eligible_metadata_components": 1,
+      "component_deficit": 0
+    },
+    {
+      "role": "sealed_iid",
+      "locale": "zh_TW",
+      "set_id": "19",
+      "game_build": "19.2.0",
+      "scene": "board_visible",
+      "min_components": 1,
+      "eligible_metadata_components": 1,
+      "component_deficit": 0
+    }
+  ],
+  "unrequested_joint_strata_with_eligible_metadata": 4,
+  "all_declared_role_and_joint_minima_met": false,
+  "known_forward_build_overlap": false,
+  "unknown_grouping_components_excluded": 1,
+  "independent_groups_actually_verified": false,
+  "rights_verified": false,
+  "source_rows_or_media_read": 0,
+  "benchmark_qualification_established": false,
+  "benchmark_run_authorized": false
+}

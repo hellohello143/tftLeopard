@@ -1,0 +1,81 @@
+{
+  "scope": "Rejected existing stage guard raw-view candidate and source-local historical prior-development diagnostics. No real independent qualification, raw coordinates, reviewer rows, images, predictions, model weights or defaults changed.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 4130,
+      "sha256": "e82b4b387cbd905dc921865f01d43ed5127da2484cbaa168f968b1da527e71d6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5200,
+      "sha256": "d7dd922e6f4d1874f431d90047752a42e41abe6ee7e8826f67917a57b5db2ecd"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 3957,
+      "sha256": "de6b6a5a3fb1c02c8162c767f8b259a5211092927a7f75257d420ea919b9691b"
+    },
+    {
+      "path": "suppression.py",
+      "bytes": 3443,
+      "sha256": "4dd8055b0f473fb634a5dd263a43a0ac4c7ef55825cc94b664796e4864d31cd9"
+    },
+    {
+      "path": "raw_padded.py",
+      "bytes": 3220,
+      "sha256": "9a68380f29cef584b96e3e63ac3f641bc7daaec24bacfb9e69adae53dc10c600"
+    },
+    {
+      "path": "compare.py",
+      "bytes": 3367,
+      "sha256": "d1f0c6024a12107aa648fde4738c1aa7da26c3a51bd33bde682d495ac7643ee0"
+    },
+    {
+      "path": "test_raw.py",
+      "bytes": 1558,
+      "sha256": "b53ef0e87d6d070d527b1bcb8f89eeb1a37a1996c9a5835a16df6e957ef33082"
+    },
+    {
+      "path": "conflict_evidence.py",
+      "bytes": 1440,
+      "sha256": "6ade1ca84ca28afc5612adb008588f761df08ca08057db3d3215f1a268d16bf5"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 4075,
+      "sha256": "43dc6698c67acb52cd274ef8cee4957a71b657fe00e081550e798bae4411a647"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 4075,
+      "sha256": "43dc6698c67acb52cd274ef8cee4957a71b657fe00e081550e798bae4411a647"
+    },
+    {
+      "path": "suppression.json",
+      "bytes": 250,
+      "sha256": "a681123e27b4784bb0e60cb188dfc448bfd54ff752f08e33446c041e747c1c2a"
+    },
+    {
+      "path": "conflict_evidence.json",
+      "bytes": 327,
+      "sha256": "e9521a11b2649ada69f8238da0b6faa8baaaf156caeee6e28be58137db0a0b19"
+    },
+    {
+      "path": "compare.json",
+      "bytes": 4982,
+      "sha256": "f47144279ec7216b2a1a23849d7f0d6dad94cab0cef4bc0cc74f5d1b1f59086e"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/lowres_stage_track_candidate.py": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448",
+    "tft-public-footage/native-direct/lowres_source_predictor.py": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+    "tft-public-footage/native-direct/lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "tft-public-footage/native-direct/lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "tft-public-footage/native-direct/eval_lowres_stage_track_dev.py": "69c336dc726a547df437efe42b71920bfe50b8a129ad615832b88c8ce9f28fd0",
+    "tft-public-footage/native-direct/eval_stage_crosscheck.py": "191c8b3e86c91c98a2623a255e5210d80e1dbe8bd27292d8e84fc285f520ddec",
+    "tft-public-footage/native-direct/eval_lowres_dev.py": "23b19cf4f9471a6442a9b7b4d8dfb10d5d694dc21056220bd47b0b170f6f6ee1",
+    "tft-public-footage/native-direct/eval_native720_stage_track_dev.py": "24740ffd547ea9adff6355e0841f4b1ecd4e6befdc5abcc93dbbcdda212f1356",
+    "tft-public-footage/native-direct/eval_native720_stage_track_negatives.py": "76f7d695e8a6ded5a05b74740210746293b9a0d995738583340fc380b66a9c45"
+  }
+}

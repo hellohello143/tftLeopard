@@ -1,0 +1,7 @@
+8491c6946286e0616d9a7663d2a55ff265bc1deb54bb5581006c2c999c428511  PROTOCOL.md
+0da76cde53c3f57714482d569c042d120f5833ad4f081a6aa2bd9f82e92667ca  cases.py
+0cb1817f490b16d65efbaeb6503cf0411f37c07e5e37b70194b95a0e6b910c07  ../supervised-body-anchor-ablation/detector.py
+4c6b68234f6f94adcfad0cbcb2a591a1dfd660f19d6d6f7b230935842d660d61  ../supervised-body-anchor-ablation/anchor_profile.py
+c34d2ce16c3e18c95da3230988d853ab811cc3767d436c6ed850c681b1a26805  ../supervised-center-head/detector.py
+094b7ccdea8b93edcf74d8a9ed9bf30e92d0999337d333d3a882ba57f7ed8a79  ../supervised-center-head/center_head.py
+7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f  ../body-training-contract-v2/contract.py

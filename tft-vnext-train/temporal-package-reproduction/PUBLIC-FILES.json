@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated-fixture tests only. No private package artifacts, images, claims or reviewer records.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8628,
+      "sha256": "2f9ad0e1287f1db70f7d1b1c8a5ecfaee020cf130770ac66ed1f0a88666aca58"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 11432,
+      "sha256": "1f231e935f3540e39e19082a5e0337e66b7109e43d7b1c9ed674258bbc3608d4"
+    },
+    {
+      "path": "test_reproduce.py",
+      "bytes": 9115,
+      "sha256": "8dc449f2591bede61202ffa226883389eaae75e81f52203fd60681190b23f608"
+    }
+  ]
+}

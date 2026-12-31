@@ -1,0 +1,10 @@
+{
+  "scope": "Post-disclosure diagnostic evidence, aggregated old misses only. No individual predictions or coordinates.",
+  "counts": {
+    "old_miss_local_raw_corroborated": 1,
+    "other_old_PP_pair_conflict": 1,
+    "other_old_fast_conflict": 0,
+    "other_old_base_view_conflict": 0,
+    "new_raw_guard_conflict": 0
+  }
+}

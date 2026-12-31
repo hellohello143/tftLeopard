@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "19d2812150be7e6cee65c30135434a992a81ccbe",
+  "pins": {
+    "tft-intelligence/AGENT_GUIDE.md": {
+      "bytes": 4227,
+      "sha256": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1",
+      "git_blob_sha1": "70484ee011b84ea0e98b8f5eeccb4cd836afb0de",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/tool-discovery-v2/discover_v2.py": {
+      "bytes": 10155,
+      "sha256": "1b37005599b1bf519ae797568ba282caec26c07a593a0b0681c7093c89c1884e",
+      "git_blob_sha1": "896a694303227651441fcae5de79f551b127c04f",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/tool-discovery-v2/extension.json": {
+      "bytes": 26882,
+      "sha256": "1d32fce2d9ac368600b228a1989e5fca02f53040c24b8fa0040881e3f10eed01",
+      "git_blob_sha1": "13d11335717abe11662d2b9bfb29359a95d86ccb",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/tool-discovery/registry.json": {
+      "bytes": 16926,
+      "sha256": "4249800c7ccdef4ad45c2422fb014938cd83c8c6de588a088bd1aae22cbc5dfd",
+      "git_blob_sha1": "431d2588896dbe01ea84968b5715fd9e581e6aa4",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/tool-discovery/discover.py": {
+      "bytes": 7504,
+      "sha256": "366e197050e74a87f08883454206be03b02e81144fc7023ba77a2b7cd67685b3",
+      "git_blob_sha1": "d453a7ddb0a4e2d3295fe23516193ae879583532",
+      "status": "published_baseline"
+    },
+    "tft-vision-next/text-stockpile/agent-preflight/preflight.py": {
+      "bytes": 7835,
+      "sha256": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191",
+      "git_blob_sha1": "e0933606284fd0c833cb095ead0ec807f7a72919",
+      "status": "published_baseline"
+    },
+    "tft-vision-next/text-stockpile/query_v2.py": {
+      "bytes": 16486,
+      "sha256": "9dd8da6c0f1e5134cc3ce7a645b3faf2974405e610c2f6ab53d6acbe24926720",
+      "git_blob_sha1": "34cf1e193d23fdd37f82c1cb381f78511aaa4d9d",
+      "status": "published_baseline"
+    },
+    "tft-vision-next/text-stockpile/test_query_v2.py": {
+      "bytes": 8105,
+      "sha256": "1fbdb5ceee0db4232c7ef61a07cd49b382030cfc2cc2b025e00c38982e51930b",
+      "git_blob_sha1": "52f830244445f108dc8e60cdd61c86eb48ee354f",
+      "status": "published_baseline"
+    },
+    "tft-vision-next/text-stockpile/static-alignment-preflight/align.py": {
+      "bytes": 10846,
+      "sha256": "5915b60b0ce0a5a9cd80e3bb2265383e43024058ff9320691001c1c81f6fed10",
+      "git_blob_sha1": "44be8095d296d786a409159daeb30113618de861",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/schema/field-availability/availability.py": {
+      "bytes": 9894,
+      "sha256": "0ba7a887f77464eb39bd84e9721a9405f7e66096de426742ab750c984fb9c4d7",
+      "git_blob_sha1": "58fc81df5db4ba074c3a92ace80f1fbea540a569",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/schema/tftdb.py": {
+      "bytes": 11281,
+      "sha256": "1967dfd6e0e1b4063289a15c1548864a0b1cc421a0849ce6d61a5c1868d41770",
+      "git_blob_sha1": "bc45a9f83e6554761d27fa598f9513fd854f9492",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/schema/contract.py": {
+      "bytes": 7427,
+      "sha256": "03f35d844ce441014ee0be4a590326e754bffb2e045f9c367ceb90938c1b5b62",
+      "git_blob_sha1": "028b1431b8eeaaea4a4c1e237cde1fb25e2ad2bc",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/schema/checks.py": {
+      "bytes": 9003,
+      "sha256": "7eb4ea5468a84ee86e1959f1462280ee118eaa2b114b2b725e66aa753d2816e7",
+      "git_blob_sha1": "5ecfa8c6a01c0042b708eec2bd8f35d6277540ce",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/schema/schema.sql": {
+      "bytes": 11510,
+      "sha256": "897701c8cacb19c1a004c4abbbe33628033690d52078c52d0d42b8533b877a73",
+      "git_blob_sha1": "7595726eaf8bc6d331a3f41962f19a3975ec98cf",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/schema/example/release.json": {
+      "bytes": 10091,
+      "sha256": "29ad635e6fa4cc55aacff60b2eb70287083f9b9edb70b473627b97595ae75a10",
+      "git_blob_sha1": "4564d8e14708cc51064e85d6fa4a6c1db6bfcc10",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/annotation-requirements/planner.py": {
+      "bytes": 9082,
+      "sha256": "e50c0d19410ee68d1cddfbf38b997392bad211f8773ad6c30ae44785bb562533",
+      "git_blob_sha1": "aa46878d8c2078094da17ca479c6731a4f947878",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/annotation-requirements/packs.json": {
+      "bytes": 34480,
+      "sha256": "4baba62dc851c710d7c73f2e5718727ba2a5b4caa0ceed27352f00d44f422b31",
+      "git_blob_sha1": "96e20f67c76b689c451f4383ccd572f430cd7669",
+      "status": "published_baseline"
+    },
+    "tft-intelligence/workstreams/ontology/fields.json": {
+      "bytes": 105771,
+      "sha256": "2268d9ede9ec0ca69d80668f8427e5cdf200de9367d9321f3ecfca8c30cd2200",
+      "git_blob_sha1": "1e5960323e414d6fb263df91e9be00fe0af843ef",
+      "status": "published_baseline"
+    },
+    "tft-vision-next/text-stockpile/current-catalog-readiness/readiness.py": {
+      "bytes": 11289,
+      "sha256": "902e0bf551270369c0c651711b523b7ff65f58fb23159cf638ab9b65e9a52701",
+      "git_blob_sha1": "64b3c481aa48818413a8b9c297781a273e7c8292",
+      "status": "pending_companion"
+    },
+    "tft-vision-next/text-stockpile/current-catalog-readiness/OFFICIAL-OBSERVATIONS.json": {
+      "bytes": 4075,
+      "sha256": "bcb8a7c0787a0876c0859469ea140b9e1bf3a9471300cb82f51051c308f1d54a",
+      "git_blob_sha1": "f1c394c3327e7272566db357baa2583b758f70e8",
+      "status": "pending_companion"
+    }
+  }
+}

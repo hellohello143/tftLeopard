@@ -1,0 +1,207 @@
+{
+  "scope": "Existing 148 historical development/staged correlated ordinary/translated/hidden controls, optional raw guard view only. No new source corpus or qualifications, default unchanged. Two warm alternating decoded full-frame calls per case/arm.",
+  "counts": {
+    "live_dev/plain": {
+      "cases": 9,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_correct": 6,
+      "new_correct": 6,
+      "other_fields_exact": 18,
+      "existing_admission_exact": 6,
+      "full_records_exact": 9,
+      "old_abstain": 2,
+      "new_abstain": 2,
+      "old_excluded": 1,
+      "new_excluded": 1
+    },
+    "live_dev/jpeg73": {
+      "cases": 9,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_correct": 6,
+      "new_correct": 6,
+      "other_fields_exact": 18,
+      "existing_admission_exact": 6,
+      "full_records_exact": 9,
+      "old_abstain": 2,
+      "new_abstain": 2,
+      "old_excluded": 1,
+      "new_excluded": 1
+    },
+    "generated_left_shift": {
+      "cases": 14,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_abstain": 9,
+      "new_abstain": 9,
+      "other_fields_exact": 28,
+      "full_records_exact": 14,
+      "old_correct": 5,
+      "new_correct": 5,
+      "existing_admission_exact": 5
+    },
+    "generated_right_shift": {
+      "cases": 14,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_abstain": 11,
+      "new_abstain": 11,
+      "other_fields_exact": 28,
+      "full_records_exact": 14,
+      "old_correct": 3,
+      "new_correct": 3,
+      "existing_admission_exact": 3
+    },
+    "generated_lower_shift": {
+      "cases": 14,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_correct": 9,
+      "new_correct": 9,
+      "other_fields_exact": 28,
+      "existing_admission_exact": 9,
+      "full_records_exact": 14,
+      "old_abstain": 5,
+      "new_abstain": 5
+    },
+    "generated_hidden": {
+      "cases": 56,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_hidden_withheld": 56,
+      "new_hidden_withheld": 56,
+      "other_fields_exact": 112,
+      "full_records_exact": 56
+    },
+    "staged/plain": {
+      "cases": 16,
+      "raw_guard_reads": 2,
+      "corroborated": 1,
+      "admitted": 0,
+      "old_hidden_withheld": 10,
+      "new_hidden_withheld": 10,
+      "other_fields_exact": 32,
+      "full_records_exact": 15,
+      "old_correct": 5,
+      "new_correct": 5,
+      "existing_admission_exact": 5,
+      "old_abstain": 1,
+      "new_abstain": 1,
+      "conservative_conflict_withheld": 1
+    },
+    "staged/jpeg73": {
+      "cases": 16,
+      "raw_guard_reads": 0,
+      "corroborated": 0,
+      "admitted": 0,
+      "old_hidden_withheld": 10,
+      "new_hidden_withheld": 10,
+      "other_fields_exact": 32,
+      "full_records_exact": 16,
+      "old_correct": 5,
+      "new_correct": 5,
+      "existing_admission_exact": 5,
+      "old_abstain": 1,
+      "new_abstain": 1
+    }
+  },
+  "full_frame_ms": {
+    "live_dev/plain/new": {
+      "n": 18,
+      "p50": 35.215,
+      "p95_nearest_rank": 94.605
+    },
+    "all/new": {
+      "n": 296,
+      "p50": 38.712,
+      "p95_nearest_rank": 94.605
+    },
+    "live_dev/plain/old": {
+      "n": 18,
+      "p50": 35.483,
+      "p95_nearest_rank": 97.432
+    },
+    "all/old": {
+      "n": 296,
+      "p50": 38.981,
+      "p95_nearest_rank": 96.407
+    },
+    "live_dev/jpeg73/old": {
+      "n": 18,
+      "p50": 37.486,
+      "p95_nearest_rank": 71.191
+    },
+    "live_dev/jpeg73/new": {
+      "n": 18,
+      "p50": 30.153,
+      "p95_nearest_rank": 73.731
+    },
+    "generated_left_shift/new": {
+      "n": 28,
+      "p50": 64.974,
+      "p95_nearest_rank": 91.245
+    },
+    "generated_left_shift/old": {
+      "n": 28,
+      "p50": 65.011,
+      "p95_nearest_rank": 114.684
+    },
+    "generated_right_shift/old": {
+      "n": 28,
+      "p50": 59.464,
+      "p95_nearest_rank": 97.369
+    },
+    "generated_right_shift/new": {
+      "n": 28,
+      "p50": 58.136,
+      "p95_nearest_rank": 92.724
+    },
+    "generated_lower_shift/new": {
+      "n": 28,
+      "p50": 74.688,
+      "p95_nearest_rank": 103.823
+    },
+    "generated_lower_shift/old": {
+      "n": 28,
+      "p50": 71.018,
+      "p95_nearest_rank": 103.814
+    },
+    "generated_hidden/old": {
+      "n": 112,
+      "p50": 36.631,
+      "p95_nearest_rank": 65.39
+    },
+    "generated_hidden/new": {
+      "n": 112,
+      "p50": 36.78,
+      "p95_nearest_rank": 63.211
+    },
+    "staged/plain/new": {
+      "n": 32,
+      "p50": 30.188,
+      "p95_nearest_rank": 98.917
+    },
+    "staged/plain/old": {
+      "n": 32,
+      "p50": 30.941,
+      "p95_nearest_rank": 90.831
+    },
+    "staged/jpeg73/old": {
+      "n": 32,
+      "p50": 28.168,
+      "p95_nearest_rank": 96.407
+    },
+    "staged/jpeg73/new": {
+      "n": 32,
+      "p50": 27.234,
+      "p95_nearest_rank": 99.913
+    }
+  }
+}
