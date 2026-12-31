@@ -1,0 +1,75 @@
+{
+  "scope": "Rejected language-agnostic row geometry extension. Generated-only component and historical-development generated-label controls; no real qualifications, raw inputs, model changes or external weights/config.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2136,
+      "sha256": "4104abca5bb689a056492498575e20d37a1707b357444ae525ffacdccbccd589"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4980,
+      "sha256": "33c05737dc630a1abb0902d69d2b6640e2da5fa536449bdfacc081aa17f8c374"
+    },
+    {
+      "path": "rows.py",
+      "bytes": 1541,
+      "sha256": "4f0e482b53c7c58b01a083880674ca9ee821bd3d5e48af80533fedf05137cc6c"
+    },
+    {
+      "path": "route.py",
+      "bytes": 1971,
+      "sha256": "2d1ddb4a0aa849b9ec2fa546e3f63c0c93fa647216b2971eea437553d87cf2bb"
+    },
+    {
+      "path": "generated.py",
+      "bytes": 2533,
+      "sha256": "2f791a2f1f67a64f8ca1591703813ca3f38a824afe28030178c6e88ef40d0ded"
+    },
+    {
+      "path": "full_lane.py",
+      "bytes": 5084,
+      "sha256": "f2476bdded6313af9562b4165735446c540aaa2c507268e82ebd785a96ad0a22"
+    },
+    {
+      "path": "test_rows.py",
+      "bytes": 1251,
+      "sha256": "4defea6fbe55edea640e24c3dd566d7d4ac7b1221754d374170584e9b90f5c55"
+    },
+    {
+      "path": "geometry_bounds.py",
+      "bytes": 1051,
+      "sha256": "7f442c814fefc998fe54c1878f32a5ac02cc0f25d0b4ae49190337e02db63238"
+    },
+    {
+      "path": "generated.json",
+      "bytes": 2317,
+      "sha256": "34d14378c92921c4d763b8922b131f8f8f262ec589c733dceb66008e16126200"
+    },
+    {
+      "path": "geometry_bounds.json",
+      "bytes": 308,
+      "sha256": "21d1c522e7d98842687c0c8b7665d44fa6aec9ea3f2519d2488eb0f285b4d01b"
+    },
+    {
+      "path": "full_lane.json",
+      "bytes": 5583,
+      "sha256": "b07a233a9cee539ef1a3649e37d4564e4c989772b46ae5937e8b4720cb78cd7f"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 5919,
+      "sha256": "b20b80e1c1ad21b14d80bc6a80d0c88df855ed1c25b819789512c71a250d9109"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8",
+    "tft-public-footage/native-direct/level-explicit-locale-audit/locale_route.py": "65b5bf60dbc2ed8695f8db218529a449b5a2fcc3eb9b96b3109bf89dedce413f",
+    "tft-public-footage/native-direct/level-explicit-locale-audit/evaluate.py": "7c6f885dba8b43e3ece617f32c6156e16fa55dac7667b5e47b5ffeae335d0a52",
+    "tft-public-footage/native-direct/level-explicit-locale-audit/probe_import.py": "ef527e618f26c78c5105033f242403be688822b451e9efa596cc01d57da5fc69",
+    "tft-public-footage/native-direct/level-ppv5-mobile-audit/v5_reader.py": "3a40f840cc41b9fbae0e2e6950ad48498a4c5b136316f4cda913528068389b4e",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-direct/eval_lowres_level_semantic_v2_dev.py": "5b022f8ed710f7bbaaf8fe6e2cd3f5cd0e1dc4e8d3f6e6d615a235767256622a",
+    "tft-public-footage/native-direct/eval_lowres_level_semantic_v2_negatives.py": "6a35f4e25884b280ee3e6d39a78d1ec81d9d5d1e9533fb98ecbf8eff8f46efe7"
+  }
+}

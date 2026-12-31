@@ -1,0 +1,159 @@
+{
+  "scope": "Immutable score-map trace; first two stages hypothetical dense/search coordinates, not actual detector emissions. Later stages actual thresholded local maxima, greedy suppression and budget prefixes. Source/annotation hashes, exact retained output parity, no learning/tuning, ten previously reviewed partial diagnostic sources only. First absence by compatible reference existence, not matching member identity. No precision or production accuracy.",
+  "corpora": {
+    "arena-skin-review": {
+      "frames": 5,
+      "selected_partial_refs": 58,
+      "stage_totals": {
+        "dense_roi": {
+          "coordinates_or_proposals": 499785,
+          "iou_matches": 53,
+          "center_matches": 57,
+          "iou_compatible_references": 53,
+          "center_compatible_references": 57
+        },
+        "threshold_gt12": {
+          "coordinates_or_proposals": 51679,
+          "iou_matches": 45,
+          "center_matches": 47,
+          "iou_compatible_references": 45,
+          "center_compatible_references": 47
+        },
+        "thresholded_local_max": {
+          "coordinates_or_proposals": 844,
+          "iou_matches": 27,
+          "center_matches": 34,
+          "iou_compatible_references": 27,
+          "center_compatible_references": 34
+        },
+        "uncapped_duplicate_suppression": {
+          "coordinates_or_proposals": 529,
+          "iou_matches": 23,
+          "center_matches": 31,
+          "iou_compatible_references": 23,
+          "center_compatible_references": 31
+        },
+        "cap40": {
+          "coordinates_or_proposals": 193,
+          "iou_matches": 18,
+          "center_matches": 24,
+          "iou_compatible_references": 18,
+          "center_compatible_references": 24
+        },
+        "cap16": {
+          "coordinates_or_proposals": 80,
+          "iou_matches": 13,
+          "center_matches": 17,
+          "iou_compatible_references": 13,
+          "center_compatible_references": 17
+        },
+        "cap8": {
+          "coordinates_or_proposals": 40,
+          "iou_matches": 10,
+          "center_matches": 12,
+          "iou_compatible_references": 10,
+          "center_compatible_references": 12
+        }
+      },
+      "first_absence_per_reference": {
+        "iou": {
+          "dense_roi": 5,
+          "threshold_gt12": 8,
+          "thresholded_local_max": 18,
+          "uncapped_duplicate_suppression": 4,
+          "cap40": 5,
+          "cap16": 5,
+          "cap8": 3,
+          "survives_cap8": 10
+        },
+        "center": {
+          "dense_roi": 1,
+          "threshold_gt12": 10,
+          "thresholded_local_max": 13,
+          "uncapped_duplicate_suppression": 3,
+          "cap40": 7,
+          "cap16": 7,
+          "cap8": 5,
+          "survives_cap8": 12
+        }
+      }
+    },
+    "fresh-board-review": {
+      "frames": 5,
+      "selected_partial_refs": 50,
+      "stage_totals": {
+        "dense_roi": {
+          "coordinates_or_proposals": 499785,
+          "iou_matches": 45,
+          "center_matches": 50,
+          "iou_compatible_references": 45,
+          "center_compatible_references": 50
+        },
+        "threshold_gt12": {
+          "coordinates_or_proposals": 7930,
+          "iou_matches": 39,
+          "center_matches": 43,
+          "iou_compatible_references": 39,
+          "center_compatible_references": 43
+        },
+        "thresholded_local_max": {
+          "coordinates_or_proposals": 362,
+          "iou_matches": 36,
+          "center_matches": 41,
+          "iou_compatible_references": 36,
+          "center_compatible_references": 41
+        },
+        "uncapped_duplicate_suppression": {
+          "coordinates_or_proposals": 275,
+          "iou_matches": 34,
+          "center_matches": 39,
+          "iou_compatible_references": 34,
+          "center_compatible_references": 39
+        },
+        "cap40": {
+          "coordinates_or_proposals": 160,
+          "iou_matches": 33,
+          "center_matches": 36,
+          "iou_compatible_references": 33,
+          "center_compatible_references": 36
+        },
+        "cap16": {
+          "coordinates_or_proposals": 80,
+          "iou_matches": 33,
+          "center_matches": 36,
+          "iou_compatible_references": 33,
+          "center_compatible_references": 36
+        },
+        "cap8": {
+          "coordinates_or_proposals": 40,
+          "iou_matches": 25,
+          "center_matches": 27,
+          "iou_compatible_references": 25,
+          "center_compatible_references": 27
+        }
+      },
+      "first_absence_per_reference": {
+        "iou": {
+          "dense_roi": 5,
+          "threshold_gt12": 6,
+          "thresholded_local_max": 3,
+          "uncapped_duplicate_suppression": 2,
+          "cap40": 1,
+          "cap16": 0,
+          "cap8": 8,
+          "survives_cap8": 25
+        },
+        "center": {
+          "dense_roi": 0,
+          "threshold_gt12": 7,
+          "thresholded_local_max": 2,
+          "uncapped_duplicate_suppression": 2,
+          "cap40": 3,
+          "cap16": 0,
+          "cap8": 9,
+          "survives_cap8": 27
+        }
+      }
+    }
+  }
+}

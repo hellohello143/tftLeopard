@@ -1,0 +1,35 @@
+{
+  "scope": "Original resource audit, generated-only tests and aggregate timing/payload, dependency hashes. No actual media, model checkpoints or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e6e07a7a554fab152830b6f971ce416115553f2f7fe85c77e5b25bfbc44bd9c4",
+      "bytes": 4165
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "494fe2cf05900e1de4dc8dd03afb2c4466dc530daec6c1851e6cfd45042526ab",
+      "bytes": 1969
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "07fc5794166d6b94e9dae9fc487f3113dc5b77e18bf9a1854bd4bbd1738bb7ef",
+      "bytes": 630
+    },
+    {
+      "path": "audit.py",
+      "sha256": "55787db83c56fc97dd773375ee270b9a39cada45aa86eb905e133314abe441a8",
+      "bytes": 6844
+    },
+    {
+      "path": "test_payload.py",
+      "sha256": "647db3a33e72bc526aa8431d70bcb282e15c6a0e1757c5ef720fc5eb7021d790",
+      "bytes": 724
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "6c597de431bf688ed9c17622e450ff3bc532ccf157ebc7c9f819bf2083c7aba6",
+      "bytes": 9005
+    }
+  ]
+}

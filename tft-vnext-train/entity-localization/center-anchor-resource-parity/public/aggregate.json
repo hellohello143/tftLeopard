@@ -1,0 +1,329 @@
+{
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "cpu_threads": 1,
+  "weights": "fresh random seeded",
+  "scope": "Generated deterministic uniform RGB noise only. Two warmup and five timed calls per arm. Exact staged outputs checked vs normal candidate path. No real gameplay, training, accuracy, file decode, SHA, OCR, identity. Raw named tensor bytes only; no RSS/peak allocator claim.",
+  "modes": {
+    "matched_processed": {
+      "native_hw": [
+        640,
+        1152
+      ],
+      "models": {
+        "center": {
+          "processed_input_hw": [
+            640,
+            1152
+          ],
+          "input_bytes": 8847360,
+          "emitted_feature_bytes": 2211840,
+          "raw_head_bytes": 230400,
+          "anchor_bytes": 0,
+          "proposal_bytes": 0,
+          "roi_logits_regression_bytes": 0,
+          "proposal_count": null,
+          "candidate_count": 100,
+          "parameters": 94645,
+          "parameter_bytes": 378580,
+          "exact_staged_candidate_parity": true,
+          "timed_calls": 5,
+          "timing_ms": {
+            "preprocess": {
+              "p50": 0.537,
+              "max": 0.612
+            },
+            "backbone_and_fusion": {
+              "p50": 34.314,
+              "max": 40.316
+            },
+            "output_head": {
+              "p50": 0.313,
+              "max": 0.323
+            },
+            "peak_filter_and_decode_no_nms": {
+              "p50": 4.336,
+              "max": 4.575
+            },
+            "total": {
+              "p50": 39.732,
+              "max": 45.702
+            }
+          }
+        },
+        "original": {
+          "processed_input_hw": [
+            640,
+            1152
+          ],
+          "input_bytes": 8847360,
+          "emitted_feature_bytes": 1658880,
+          "raw_head_bytes": 486000,
+          "anchor_bytes": 388800,
+          "proposal_bytes": 4800,
+          "roi_logits_regression_bytes": 12000,
+          "proposal_count": 300,
+          "candidate_count": 100,
+          "parameters": 18954629,
+          "parameter_bytes": 75818516,
+          "exact_staged_candidate_parity": true,
+          "timed_calls": 5,
+          "timing_ms": {
+            "preprocess": {
+              "p50": 12.533,
+              "max": 13.564
+            },
+            "backbone": {
+              "p50": 209.318,
+              "max": 233.569
+            },
+            "rpn_head": {
+              "p50": 18.325,
+              "max": 22.276
+            },
+            "anchor_grid_and_rpn_decode": {
+              "p50": 1.459,
+              "max": 2.225
+            },
+            "rpn_filter_and_nms": {
+              "p50": 3.676,
+              "max": 5.224
+            },
+            "roi_pool_and_head": {
+              "p50": 117.832,
+              "max": 137.589
+            },
+            "roi_filter_and_nms": {
+              "p50": 0.778,
+              "max": 1.762
+            },
+            "native_output_format": {
+              "p50": 0.295,
+              "max": 0.433
+            },
+            "total": {
+              "p50": 362.909,
+              "max": 399.418
+            }
+          }
+        },
+        "compact_level_half_octave": {
+          "processed_input_hw": [
+            640,
+            1152
+          ],
+          "input_bytes": 8847360,
+          "emitted_feature_bytes": 1658880,
+          "raw_head_bytes": 291600,
+          "anchor_bytes": 233280,
+          "proposal_bytes": 4800,
+          "roi_logits_regression_bytes": 12000,
+          "proposal_count": 300,
+          "candidate_count": 100,
+          "parameters": 18946919,
+          "parameter_bytes": 75787676,
+          "exact_staged_candidate_parity": true,
+          "timed_calls": 5,
+          "timing_ms": {
+            "preprocess": {
+              "p50": 12.651,
+              "max": 13.826
+            },
+            "backbone": {
+              "p50": 215.259,
+              "max": 284.593
+            },
+            "rpn_head": {
+              "p50": 17.899,
+              "max": 18.769
+            },
+            "anchor_grid_and_rpn_decode": {
+              "p50": 1.069,
+              "max": 1.162
+            },
+            "rpn_filter_and_nms": {
+              "p50": 4.331,
+              "max": 4.506
+            },
+            "roi_pool_and_head": {
+              "p50": 117.433,
+              "max": 119.904
+            },
+            "roi_filter_and_nms": {
+              "p50": 0.804,
+              "max": 0.823
+            },
+            "native_output_format": {
+              "p50": 0.294,
+              "max": 0.615
+            },
+            "total": {
+              "p50": 371.104,
+              "max": 441.181
+            }
+          }
+        }
+      }
+    },
+    "native_default": {
+      "native_hw": [
+        360,
+        640
+      ],
+      "models": {
+        "center": {
+          "processed_input_hw": [
+            368,
+            640
+          ],
+          "input_bytes": 2826240,
+          "emitted_feature_bytes": 706560,
+          "raw_head_bytes": 73600,
+          "anchor_bytes": 0,
+          "proposal_bytes": 0,
+          "roi_logits_regression_bytes": 0,
+          "proposal_count": null,
+          "candidate_count": 100,
+          "parameters": 94645,
+          "parameter_bytes": 378580,
+          "exact_staged_candidate_parity": true,
+          "timed_calls": 5,
+          "timing_ms": {
+            "preprocess": {
+              "p50": 0.217,
+              "max": 0.248
+            },
+            "backbone_and_fusion": {
+              "p50": 11.068,
+              "max": 12.852
+            },
+            "output_head": {
+              "p50": 0.184,
+              "max": 0.572
+            },
+            "peak_filter_and_decode_no_nms": {
+              "p50": 2.43,
+              "max": 4.077
+            },
+            "total": {
+              "p50": 13.794,
+              "max": 17.813
+            }
+          }
+        },
+        "original": {
+          "processed_input_hw": [
+            640,
+            1152
+          ],
+          "input_bytes": 8847360,
+          "emitted_feature_bytes": 1658880,
+          "raw_head_bytes": 486000,
+          "anchor_bytes": 388800,
+          "proposal_bytes": 4800,
+          "roi_logits_regression_bytes": 12000,
+          "proposal_count": 300,
+          "candidate_count": 100,
+          "parameters": 18954629,
+          "parameter_bytes": 75818516,
+          "exact_staged_candidate_parity": true,
+          "timed_calls": 5,
+          "timing_ms": {
+            "preprocess": {
+              "p50": 14.092,
+              "max": 20.191
+            },
+            "backbone": {
+              "p50": 221.172,
+              "max": 256.17
+            },
+            "rpn_head": {
+              "p50": 18.312,
+              "max": 18.803
+            },
+            "anchor_grid_and_rpn_decode": {
+              "p50": 1.421,
+              "max": 1.573
+            },
+            "rpn_filter_and_nms": {
+              "p50": 3.717,
+              "max": 4.581
+            },
+            "roi_pool_and_head": {
+              "p50": 120.354,
+              "max": 126.637
+            },
+            "roi_filter_and_nms": {
+              "p50": 0.842,
+              "max": 1.023
+            },
+            "native_output_format": {
+              "p50": 0.292,
+              "max": 0.465
+            },
+            "total": {
+              "p50": 383.341,
+              "max": 419.05
+            }
+          }
+        },
+        "compact_level_half_octave": {
+          "processed_input_hw": [
+            640,
+            1152
+          ],
+          "input_bytes": 8847360,
+          "emitted_feature_bytes": 1658880,
+          "raw_head_bytes": 291600,
+          "anchor_bytes": 233280,
+          "proposal_bytes": 4800,
+          "roi_logits_regression_bytes": 12000,
+          "proposal_count": 300,
+          "candidate_count": 100,
+          "parameters": 18946919,
+          "parameter_bytes": 75787676,
+          "exact_staged_candidate_parity": true,
+          "timed_calls": 5,
+          "timing_ms": {
+            "preprocess": {
+              "p50": 13.542,
+              "max": 15.788
+            },
+            "backbone": {
+              "p50": 225.776,
+              "max": 270.475
+            },
+            "rpn_head": {
+              "p50": 18.653,
+              "max": 19.622
+            },
+            "anchor_grid_and_rpn_decode": {
+              "p50": 1.133,
+              "max": 1.23
+            },
+            "rpn_filter_and_nms": {
+              "p50": 4.556,
+              "max": 4.879
+            },
+            "roi_pool_and_head": {
+              "p50": 120.753,
+              "max": 124.966
+            },
+            "roi_filter_and_nms": {
+              "p50": 0.782,
+              "max": 0.978
+            },
+            "native_output_format": {
+              "p50": 0.287,
+              "max": 0.338
+            },
+            "total": {
+              "p50": 384.609,
+              "max": 434.845
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "scope": "Fixed self-generated clean-canvas controls only. Label and numeral ink coverage exact containment; lexical-only OCR, no game-state admission claim.",
+  "counts": {
+    "en": {
+      "cases": 36,
+      "extra_rows": 41,
+      "oracle_withheld": 10,
+      "old_any_row": 36,
+      "old_whole_ink": 36,
+      "old_whole_plus_digit_ink": 34,
+      "old_lexical_withheld": 10,
+      "old_oracle_correct_but_proposed_not_correct": 0,
+      "extended_any_row": 36,
+      "extended_whole_ink": 36,
+      "extended_whole_plus_digit_ink": 34,
+      "extended_lexical_withheld": 10,
+      "extended_oracle_correct_but_proposed_not_correct": 0,
+      "oracle_correct": 26,
+      "old_lexical_correct": 26,
+      "extended_lexical_correct": 26
+    },
+    "tw": {
+      "cases": 36,
+      "extra_rows": 39,
+      "oracle_withheld": 25,
+      "old_any_row": 36,
+      "old_whole_ink": 36,
+      "old_whole_plus_digit_ink": 36,
+      "old_lexical_withheld": 25,
+      "old_oracle_correct_but_proposed_not_correct": 0,
+      "extended_any_row": 36,
+      "extended_whole_ink": 36,
+      "extended_whole_plus_digit_ink": 36,
+      "extended_lexical_withheld": 25,
+      "extended_oracle_correct_but_proposed_not_correct": 0,
+      "oracle_other_prefix_same_digit": 11,
+      "old_lexical_other_prefix_same_digit": 11,
+      "extended_lexical_other_prefix_same_digit": 11
+    },
+    "jp": {
+      "cases": 36,
+      "extra_rows": 23,
+      "oracle_withheld": 16,
+      "old_any_row": 26,
+      "old_whole_ink": 26,
+      "old_whole_plus_digit_ink": 26,
+      "old_lexical_withheld": 26,
+      "old_oracle_correct_but_proposed_not_correct": 10,
+      "extended_any_row": 26,
+      "extended_whole_ink": 26,
+      "extended_whole_plus_digit_ink": 26,
+      "extended_lexical_withheld": 26,
+      "extended_oracle_correct_but_proposed_not_correct": 10,
+      "oracle_correct": 20,
+      "old_lexical_correct": 10,
+      "extended_lexical_correct": 10
+    },
+    "negative": {
+      "cases": 80,
+      "extra_rows": 69,
+      "oracle_withheld": 80,
+      "old_any_row": 48,
+      "old_whole_ink": 48,
+      "old_whole_plus_digit_ink": 0,
+      "old_lexical_withheld": 80,
+      "extended_any_row": 71,
+      "extended_whole_ink": 64,
+      "extended_whole_plus_digit_ink": 0,
+      "extended_lexical_withheld": 80
+    }
+  }
+}

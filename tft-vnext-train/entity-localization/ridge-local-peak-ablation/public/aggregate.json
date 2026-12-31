@@ -1,0 +1,241 @@
+{
+  "scope": "One predeclared 3x9 vs original 5x15 local maximum window. Immutable score, threshold, projection, greedy suppression and rank. Previously examined 10 partial review stills, no precision or gameplay accuracy. Five warmed file decode+geometry calls per arm/corpus/cap; shared CPU; timing not full pipeline.",
+  "corpora": {
+    "arena-skin-review": {
+      "frames": 5,
+      "partial_refs": 58,
+      "arms": {
+        "original": {
+          "raw_peaks": {
+            "proposals": 844,
+            "iou_matches": 27,
+            "center_matches": 34,
+            "iou_missed_refs": 31,
+            "iou_unmatched_hypotheses": 817,
+            "center_missed_refs": 24,
+            "center_unmatched_hypotheses": 810
+          },
+          "uncapped": {
+            "proposals": 529,
+            "iou_matches": 23,
+            "center_matches": 31,
+            "iou_missed_refs": 35,
+            "iou_unmatched_hypotheses": 506,
+            "center_missed_refs": 27,
+            "center_unmatched_hypotheses": 498
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 10,
+            "center_matches": 12,
+            "p50_ms": 12.814,
+            "p95_ms": 13.274,
+            "warmed_calls": 5,
+            "iou_missed_refs": 48,
+            "iou_unmatched_hypotheses": 30,
+            "center_missed_refs": 46,
+            "center_unmatched_hypotheses": 28
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 13,
+            "center_matches": 17,
+            "p50_ms": 12.811,
+            "p95_ms": 13.918,
+            "warmed_calls": 5,
+            "iou_missed_refs": 45,
+            "iou_unmatched_hypotheses": 67,
+            "center_missed_refs": 41,
+            "center_unmatched_hypotheses": 63
+          },
+          "cap40": {
+            "proposals": 193,
+            "iou_matches": 18,
+            "center_matches": 24,
+            "p50_ms": 12.727,
+            "p95_ms": 12.851,
+            "warmed_calls": 5,
+            "iou_missed_refs": 40,
+            "iou_unmatched_hypotheses": 175,
+            "center_missed_refs": 34,
+            "center_unmatched_hypotheses": 169
+          }
+        },
+        "smaller": {
+          "raw_peaks": {
+            "proposals": 1228,
+            "iou_matches": 31,
+            "center_matches": 38,
+            "iou_missed_refs": 27,
+            "iou_unmatched_hypotheses": 1197,
+            "center_missed_refs": 20,
+            "center_unmatched_hypotheses": 1190
+          },
+          "uncapped": {
+            "proposals": 575,
+            "iou_matches": 23,
+            "center_matches": 31,
+            "iou_missed_refs": 35,
+            "iou_unmatched_hypotheses": 552,
+            "center_missed_refs": 27,
+            "center_unmatched_hypotheses": 544
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 10,
+            "center_matches": 12,
+            "p50_ms": 12.302,
+            "p95_ms": 13.492,
+            "warmed_calls": 5,
+            "iou_missed_refs": 48,
+            "iou_unmatched_hypotheses": 30,
+            "center_missed_refs": 46,
+            "center_unmatched_hypotheses": 28
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 13,
+            "center_matches": 17,
+            "p50_ms": 13.142,
+            "p95_ms": 15.062,
+            "warmed_calls": 5,
+            "iou_missed_refs": 45,
+            "iou_unmatched_hypotheses": 67,
+            "center_missed_refs": 41,
+            "center_unmatched_hypotheses": 63
+          },
+          "cap40": {
+            "proposals": 195,
+            "iou_matches": 18,
+            "center_matches": 24,
+            "p50_ms": 12.631,
+            "p95_ms": 13.504,
+            "warmed_calls": 5,
+            "iou_missed_refs": 40,
+            "iou_unmatched_hypotheses": 177,
+            "center_missed_refs": 34,
+            "center_unmatched_hypotheses": 171
+          }
+        }
+      }
+    },
+    "fresh-board-review": {
+      "frames": 5,
+      "partial_refs": 50,
+      "arms": {
+        "original": {
+          "raw_peaks": {
+            "proposals": 362,
+            "iou_matches": 36,
+            "center_matches": 41,
+            "iou_missed_refs": 14,
+            "iou_unmatched_hypotheses": 326,
+            "center_missed_refs": 9,
+            "center_unmatched_hypotheses": 321
+          },
+          "uncapped": {
+            "proposals": 275,
+            "iou_matches": 34,
+            "center_matches": 39,
+            "iou_missed_refs": 16,
+            "iou_unmatched_hypotheses": 241,
+            "center_missed_refs": 11,
+            "center_unmatched_hypotheses": 236
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 25,
+            "center_matches": 27,
+            "p50_ms": 13.361,
+            "p95_ms": 15.652,
+            "warmed_calls": 5,
+            "iou_missed_refs": 25,
+            "iou_unmatched_hypotheses": 15,
+            "center_missed_refs": 23,
+            "center_unmatched_hypotheses": 13
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "p50_ms": 12.728,
+            "p95_ms": 13.781,
+            "warmed_calls": 5,
+            "iou_missed_refs": 17,
+            "iou_unmatched_hypotheses": 47,
+            "center_missed_refs": 14,
+            "center_unmatched_hypotheses": 44
+          },
+          "cap40": {
+            "proposals": 160,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "p50_ms": 12.862,
+            "p95_ms": 14.268,
+            "warmed_calls": 5,
+            "iou_missed_refs": 17,
+            "iou_unmatched_hypotheses": 127,
+            "center_missed_refs": 14,
+            "center_unmatched_hypotheses": 124
+          }
+        },
+        "smaller": {
+          "raw_peaks": {
+            "proposals": 418,
+            "iou_matches": 37,
+            "center_matches": 42,
+            "iou_missed_refs": 13,
+            "iou_unmatched_hypotheses": 381,
+            "center_missed_refs": 8,
+            "center_unmatched_hypotheses": 376
+          },
+          "uncapped": {
+            "proposals": 284,
+            "iou_matches": 34,
+            "center_matches": 39,
+            "iou_missed_refs": 16,
+            "iou_unmatched_hypotheses": 250,
+            "center_missed_refs": 11,
+            "center_unmatched_hypotheses": 245
+          },
+          "cap8": {
+            "proposals": 40,
+            "iou_matches": 25,
+            "center_matches": 27,
+            "p50_ms": 12.724,
+            "p95_ms": 33.551,
+            "warmed_calls": 5,
+            "iou_missed_refs": 25,
+            "iou_unmatched_hypotheses": 15,
+            "center_missed_refs": 23,
+            "center_unmatched_hypotheses": 13
+          },
+          "cap16": {
+            "proposals": 80,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "p50_ms": 12.574,
+            "p95_ms": 13.089,
+            "warmed_calls": 5,
+            "iou_missed_refs": 17,
+            "iou_unmatched_hypotheses": 47,
+            "center_missed_refs": 14,
+            "center_unmatched_hypotheses": 44
+          },
+          "cap40": {
+            "proposals": 162,
+            "iou_matches": 33,
+            "center_matches": 36,
+            "p50_ms": 13.413,
+            "p95_ms": 14.826,
+            "warmed_calls": 5,
+            "iou_missed_refs": 17,
+            "iou_unmatched_hypotheses": 129,
+            "center_missed_refs": 14,
+            "center_unmatched_hypotheses": 126
+          }
+        }
+      }
+    }
+  }
+}

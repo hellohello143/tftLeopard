@@ -1,0 +1,40 @@
+{
+  "scope": "Original trace source and generated tests, frozen dependency hashes, aggregate only. No source imagery, score maps, frame-level predictions or review rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "225794e6b1e8f75cc4c0f95b3c951eff89e8f338b4afb564f159fe19ee1f36a3",
+      "bytes": 3356
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "7de3c83d74f10ecc882c9ded9c1939b10e8acb808d4d8a5e118daa4640452796",
+      "bytes": 2030
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "03d69d3448aa6311d9becb2d0339efe378ae173f22d8ab71672b861cc83979d4",
+      "bytes": 501
+    },
+    {
+      "path": "trace_ridges.py",
+      "sha256": "3cc967aadd84d8a8dab706e1a65e65875ca3958d6cabc6b3074db79808e1ab91",
+      "bytes": 3058
+    },
+    {
+      "path": "audit.py",
+      "sha256": "36ede30688127bb5829553006e911892502995427b25437fe2e080d87a06f3c3",
+      "bytes": 4000
+    },
+    {
+      "path": "test_trace.py",
+      "sha256": "4b368396e379a6b1c7eb112fda7a716c9f7a7b1837b05b1d9a4133c9d11b1d8d",
+      "bytes": 1135
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "f5666ba5609c96073fcf62277f7138ddcf10f771076c6f2bbdc1846bca44eecc",
+      "bytes": 5106
+    }
+  ]
+}

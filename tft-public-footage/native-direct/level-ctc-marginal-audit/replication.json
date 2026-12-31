@@ -1,0 +1,702 @@
+{
+  "scope": "Previously fixed 188 generated oracle crops, three v5 compact posterior traces each. Exact string path mass vs original greedy mean and finite unconstrained shortlist; no model decision changes or calibrated correctness probability; no actual footage.",
+  "traces": 564,
+  "original_three_view_counts": {
+    "en": {
+      "withheld": 10,
+      "correct": 26
+    },
+    "tw": {
+      "withheld": 25,
+      "other_prefix_same_digit": 11
+    },
+    "jp": {
+      "withheld": 16,
+      "correct": 20
+    },
+    "negative": {
+      "withheld": 80
+    }
+  },
+  "count_summary": {
+    "en": {
+      "traces": 108,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 4,
+      "greedy_mean_ge_085_mass_lt_085": 80,
+      "finite_set_candidates_total": 540
+    },
+    "en/withheld": {
+      "traces": 26,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 0,
+      "greedy_mean_ge_085_mass_lt_085": 18,
+      "finite_set_candidates_total": 130
+    },
+    "all_traces": {
+      "traces": 564,
+      "greedy_blank": 1,
+      "shortlist_alternative_higher_mass": 11,
+      "greedy_mean_ge_085_mass_lt_085": 279,
+      "finite_set_candidates_total": 2810
+    },
+    "en/correct": {
+      "traces": 81,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 4,
+      "greedy_mean_ge_085_mass_lt_085": 62,
+      "finite_set_candidates_total": 405
+    },
+    "en/other_prefix_same_digit": {
+      "traces": 1,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 0,
+      "greedy_mean_ge_085_mass_lt_085": 0,
+      "finite_set_candidates_total": 5
+    },
+    "tw": {
+      "traces": 108,
+      "greedy_blank": 1,
+      "shortlist_alternative_higher_mass": 1,
+      "greedy_mean_ge_085_mass_lt_085": 51,
+      "finite_set_candidates_total": 539
+    },
+    "tw/other_prefix_same_digit": {
+      "traces": 46,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 0,
+      "greedy_mean_ge_085_mass_lt_085": 19,
+      "finite_set_candidates_total": 230
+    },
+    "tw/withheld": {
+      "traces": 62,
+      "greedy_blank": 1,
+      "shortlist_alternative_higher_mass": 1,
+      "greedy_mean_ge_085_mass_lt_085": 32,
+      "finite_set_candidates_total": 309
+    },
+    "jp": {
+      "traces": 108,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 3,
+      "greedy_mean_ge_085_mass_lt_085": 42,
+      "finite_set_candidates_total": 540
+    },
+    "jp/withheld": {
+      "traces": 53,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 3,
+      "greedy_mean_ge_085_mass_lt_085": 15,
+      "finite_set_candidates_total": 265
+    },
+    "jp/correct": {
+      "traces": 55,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 0,
+      "greedy_mean_ge_085_mass_lt_085": 27,
+      "finite_set_candidates_total": 275
+    },
+    "negative": {
+      "traces": 240,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 3,
+      "greedy_mean_ge_085_mass_lt_085": 106,
+      "finite_set_candidates_total": 1191
+    },
+    "negative/withheld": {
+      "traces": 240,
+      "greedy_blank": 0,
+      "shortlist_alternative_higher_mass": 3,
+      "greedy_mean_ge_085_mass_lt_085": 106,
+      "finite_set_candidates_total": 1191
+    }
+  },
+  "descriptive_mass_statistics": {
+    "en": {
+      "emitted_mean": {
+        "n": 108,
+        "p05": 0.79624887,
+        "p50": 0.91873637,
+        "p95": 0.98804248
+      },
+      "greedy_exact_mass": {
+        "n": 108,
+        "p05": 0.16558873,
+        "p50": 0.4902364,
+        "p95": 0.88399671
+      },
+      "argmax_path_mass": {
+        "n": 108,
+        "p05": 0.11286944,
+        "p50": 0.45778985,
+        "p95": 0.82885759
+      },
+      "empty_mass": {
+        "n": 108,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 1e-08
+      },
+      "unlisted_residual": {
+        "n": 108,
+        "p05": 0.01909031,
+        "p50": 0.15023449,
+        "p95": 0.54285721
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 108,
+        "p05": 0.01521557,
+        "p50": 0.83584375,
+        "p95": 3.27733338
+      },
+      "literal_exact_mass": {
+        "n": 108,
+        "p05": 1.01e-06,
+        "p50": 0.06550113,
+        "p95": 0.81304629
+      }
+    },
+    "en/withheld": {
+      "emitted_mean": {
+        "n": 26,
+        "p05": 0.77783296,
+        "p50": 0.88019422,
+        "p95": 0.96620369
+      },
+      "greedy_exact_mass": {
+        "n": 26,
+        "p05": 0.1484881,
+        "p50": 0.37663635,
+        "p95": 0.56890408
+      },
+      "argmax_path_mass": {
+        "n": 26,
+        "p05": 0.0892172,
+        "p50": 0.29575095,
+        "p95": 0.51324476
+      },
+      "empty_mass": {
+        "n": 26,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 1.5e-07
+      },
+      "unlisted_residual": {
+        "n": 26,
+        "p05": 0.14813825,
+        "p50": 0.35992409,
+        "p95": 0.61362313
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 26,
+        "p05": 0.08841666,
+        "p50": 0.80746721,
+        "p95": 1.49972866
+      },
+      "literal_exact_mass": {
+        "n": 26,
+        "p05": 4e-08,
+        "p50": 0.00015673,
+        "p95": 0.04499945
+      }
+    },
+    "all_traces": {
+      "emitted_mean": {
+        "n": 564,
+        "p05": 0.68994542,
+        "p50": 0.92025784,
+        "p95": 0.99785729
+      },
+      "greedy_exact_mass": {
+        "n": 564,
+        "p05": 0.06647648,
+        "p50": 0.54249163,
+        "p95": 0.99359968
+      },
+      "argmax_path_mass": {
+        "n": 564,
+        "p05": 0.05577397,
+        "p50": 0.50135492,
+        "p95": 0.99024485
+      },
+      "empty_mass": {
+        "n": 564,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.00011256
+      },
+      "unlisted_residual": {
+        "n": 564,
+        "p05": 0.00310292,
+        "p50": 0.11766411,
+        "p95": 0.81913591
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 564,
+        "p05": 0.04070127,
+        "p50": 1.07477935,
+        "p95": 6.01547487
+      },
+      "literal_exact_mass": {
+        "n": 564,
+        "p05": 0.0,
+        "p50": 0.00499535,
+        "p95": 0.99359571
+      }
+    },
+    "en/correct": {
+      "emitted_mean": {
+        "n": 81,
+        "p05": 0.82697523,
+        "p50": 0.94879735,
+        "p95": 0.98874688
+      },
+      "greedy_exact_mass": {
+        "n": 81,
+        "p05": 0.19754235,
+        "p50": 0.53139723,
+        "p95": 0.88563197
+      },
+      "argmax_path_mass": {
+        "n": 81,
+        "p05": 0.15658549,
+        "p50": 0.51887993,
+        "p95": 0.85264906
+      },
+      "empty_mass": {
+        "n": 81,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "unlisted_residual": {
+        "n": 81,
+        "p05": 0.0166871,
+        "p50": 0.10131356,
+        "p95": 0.45953921
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 81,
+        "p05": 0.00567985,
+        "p50": 0.97917025,
+        "p95": 3.52098859
+      },
+      "literal_exact_mass": {
+        "n": 81,
+        "p05": 0.00168238,
+        "p50": 0.15932734,
+        "p95": 0.81735273
+      }
+    },
+    "en/other_prefix_same_digit": {
+      "emitted_mean": {
+        "n": 1,
+        "p05": 0.80882657,
+        "p50": 0.80882657,
+        "p95": 0.80882657
+      },
+      "greedy_exact_mass": {
+        "n": 1,
+        "p05": 0.18307471,
+        "p50": 0.18307471,
+        "p95": 0.18307471
+      },
+      "argmax_path_mass": {
+        "n": 1,
+        "p05": 0.13957365,
+        "p50": 0.13957365,
+        "p95": 0.13957365
+      },
+      "empty_mass": {
+        "n": 1,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "unlisted_residual": {
+        "n": 1,
+        "p05": 0.43800816,
+        "p50": 0.43800816,
+        "p95": 0.43800816
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 1,
+        "p05": 0.04783641,
+        "p50": 0.04783641,
+        "p95": 0.04783641
+      },
+      "literal_exact_mass": {
+        "n": 1,
+        "p05": 5.83e-06,
+        "p50": 5.83e-06,
+        "p95": 5.83e-06
+      }
+    },
+    "tw": {
+      "emitted_mean": {
+        "n": 108,
+        "p05": 0.68910207,
+        "p50": 0.88122931,
+        "p95": 0.99424345
+      },
+      "greedy_exact_mass": {
+        "n": 108,
+        "p05": 0.05060904,
+        "p50": 0.4144029,
+        "p95": 0.92221943
+      },
+      "argmax_path_mass": {
+        "n": 108,
+        "p05": 0.04653118,
+        "p50": 0.41118911,
+        "p95": 0.90589479
+      },
+      "empty_mass": {
+        "n": 108,
+        "p05": 0.0,
+        "p50": 7e-08,
+        "p95": 0.00116244
+      },
+      "unlisted_residual": {
+        "n": 108,
+        "p05": 0.02037437,
+        "p50": 0.15570045,
+        "p95": 0.85713399
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 108,
+        "p05": 0.06188803,
+        "p50": 0.9298373,
+        "p95": 3.36629391
+      },
+      "literal_exact_mass": {
+        "n": 108,
+        "p05": 0.0,
+        "p50": 3.5e-07,
+        "p95": 0.00763796
+      }
+    },
+    "tw/other_prefix_same_digit": {
+      "emitted_mean": {
+        "n": 46,
+        "p05": 0.72480954,
+        "p50": 0.89761475,
+        "p95": 0.99166167
+      },
+      "greedy_exact_mass": {
+        "n": 46,
+        "p05": 0.30262813,
+        "p50": 0.59127838,
+        "p95": 0.93891389
+      },
+      "argmax_path_mass": {
+        "n": 46,
+        "p05": 0.30137163,
+        "p50": 0.58380146,
+        "p95": 0.93053973
+      },
+      "empty_mass": {
+        "n": 46,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 2.993e-05
+      },
+      "unlisted_residual": {
+        "n": 46,
+        "p05": 0.01718627,
+        "p50": 0.07288548,
+        "p95": 0.39262009
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 46,
+        "p05": 0.21378252,
+        "p50": 1.21925059,
+        "p95": 4.23979934
+      },
+      "literal_exact_mass": {
+        "n": 46,
+        "p05": 1e-08,
+        "p50": 4.131e-05,
+        "p95": 0.01664251
+      }
+    },
+    "tw/withheld": {
+      "emitted_mean": {
+        "n": 62,
+        "p05": 0.47482184,
+        "p50": 0.86571738,
+        "p95": 0.99581771
+      },
+      "greedy_exact_mass": {
+        "n": 62,
+        "p05": 0.04472064,
+        "p50": 0.33305475,
+        "p95": 0.82916324
+      },
+      "argmax_path_mass": {
+        "n": 62,
+        "p05": 0.03916542,
+        "p50": 0.33136063,
+        "p95": 0.81054376
+      },
+      "empty_mass": {
+        "n": 62,
+        "p05": 0.0,
+        "p50": 3.4e-07,
+        "p95": 0.00326118
+      },
+      "unlisted_residual": {
+        "n": 62,
+        "p05": 0.0359281,
+        "p50": 0.257936,
+        "p95": 0.90291878
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 62,
+        "p05": 0.02910815,
+        "p50": 0.64793061,
+        "p95": 2.42761018
+      },
+      "literal_exact_mass": {
+        "n": 62,
+        "p05": 0.0,
+        "p50": 8e-08,
+        "p95": 2.53e-06
+      }
+    },
+    "jp": {
+      "emitted_mean": {
+        "n": 108,
+        "p05": 0.62223021,
+        "p50": 0.86460814,
+        "p95": 0.99549159
+      },
+      "greedy_exact_mass": {
+        "n": 108,
+        "p05": 0.03449172,
+        "p50": 0.38990387,
+        "p95": 0.96219033
+      },
+      "argmax_path_mass": {
+        "n": 108,
+        "p05": 0.02947666,
+        "p50": 0.37684412,
+        "p95": 0.96206787
+      },
+      "empty_mass": {
+        "n": 108,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 6.78e-06
+      },
+      "unlisted_residual": {
+        "n": 108,
+        "p05": 0.0102005,
+        "p50": 0.22512828,
+        "p95": 0.90028696
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 108,
+        "p05": 0.01784369,
+        "p50": 0.71193237,
+        "p95": 4.34788984
+      },
+      "literal_exact_mass": {
+        "n": 108,
+        "p05": 0.0,
+        "p50": 0.00150036,
+        "p95": 0.26674939
+      }
+    },
+    "jp/withheld": {
+      "emitted_mean": {
+        "n": 53,
+        "p05": 0.59492121,
+        "p50": 0.78778177,
+        "p95": 0.90407678
+      },
+      "greedy_exact_mass": {
+        "n": 53,
+        "p05": 0.02753101,
+        "p50": 0.17366499,
+        "p95": 0.59618995
+      },
+      "argmax_path_mass": {
+        "n": 53,
+        "p05": 0.02059348,
+        "p50": 0.14744007,
+        "p95": 0.57391184
+      },
+      "empty_mass": {
+        "n": 53,
+        "p05": 0.0,
+        "p50": 1e-08,
+        "p95": 1.741e-05
+      },
+      "unlisted_residual": {
+        "n": 53,
+        "p05": 0.09065466,
+        "p50": 0.61037507,
+        "p95": 0.9112502
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 53,
+        "p05": -0.01505921,
+        "p50": 0.26067362,
+        "p95": 1.57159595
+      },
+      "literal_exact_mass": {
+        "n": 53,
+        "p05": 0.0,
+        "p50": 0.00073186,
+        "p95": 0.05589233
+      }
+    },
+    "jp/correct": {
+      "emitted_mean": {
+        "n": 55,
+        "p05": 0.73611423,
+        "p50": 0.94990432,
+        "p95": 0.99636564
+      },
+      "greedy_exact_mass": {
+        "n": 55,
+        "p05": 0.13679915,
+        "p50": 0.69369504,
+        "p95": 0.97896073
+      },
+      "argmax_path_mass": {
+        "n": 55,
+        "p05": 0.13601162,
+        "p50": 0.69010816,
+        "p95": 0.9698552
+      },
+      "empty_mass": {
+        "n": 55,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 4.9e-07
+      },
+      "unlisted_residual": {
+        "n": 55,
+        "p05": 0.00849217,
+        "p50": 0.0703438,
+        "p95": 0.6116916
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 55,
+        "p05": 0.0450797,
+        "p50": 1.82718469,
+        "p95": 4.63524072
+      },
+      "literal_exact_mass": {
+        "n": 55,
+        "p05": 0.0003788,
+        "p50": 0.00278237,
+        "p95": 0.42043343
+      }
+    },
+    "negative": {
+      "emitted_mean": {
+        "n": 240,
+        "p05": 0.70242556,
+        "p50": 0.95603195,
+        "p95": 0.9994307
+      },
+      "greedy_exact_mass": {
+        "n": 240,
+        "p05": 0.12016231,
+        "p50": 0.71790812,
+        "p95": 0.9986639
+      },
+      "argmax_path_mass": {
+        "n": 240,
+        "p05": 0.08690089,
+        "p50": 0.65996013,
+        "p95": 0.9974358
+      },
+      "empty_mass": {
+        "n": 240,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.00012677
+      },
+      "unlisted_residual": {
+        "n": 240,
+        "p05": 0.00092606,
+        "p50": 0.04965615,
+        "p95": 0.7163303
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 240,
+        "p05": 0.14354844,
+        "p50": 1.73723081,
+        "p95": 8.575879
+      },
+      "literal_exact_mass": {
+        "n": 240,
+        "p05": 8e-08,
+        "p50": 0.03538296,
+        "p95": 0.9986639
+      }
+    },
+    "negative/withheld": {
+      "emitted_mean": {
+        "n": 240,
+        "p05": 0.70242556,
+        "p50": 0.95603195,
+        "p95": 0.9994307
+      },
+      "greedy_exact_mass": {
+        "n": 240,
+        "p05": 0.12016231,
+        "p50": 0.71790812,
+        "p95": 0.9986639
+      },
+      "argmax_path_mass": {
+        "n": 240,
+        "p05": 0.08690089,
+        "p50": 0.65996013,
+        "p95": 0.9974358
+      },
+      "empty_mass": {
+        "n": 240,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.00012677
+      },
+      "unlisted_residual": {
+        "n": 240,
+        "p05": 0.00092606,
+        "p50": 0.04965615,
+        "p95": 0.7163303
+      },
+      "greedy_minus_best_shortlist_log_mass": {
+        "n": 240,
+        "p05": 0.14354844,
+        "p50": 1.73723081,
+        "p95": 8.575879
+      },
+      "literal_exact_mass": {
+        "n": 240,
+        "p05": 8e-08,
+        "p50": 0.03538296,
+        "p95": 0.9986639
+      }
+    }
+  },
+  "per_trace_cpu_ms": {
+    "inference": {
+      "n": 564,
+      "p05": 9.2272071,
+      "p50": 13.2258125,
+      "p95": 17.9110668
+    },
+    "diagnostic_beam_and_exact_dp": {
+      "n": 564,
+      "p05": 5.68958845,
+      "p50": 8.2378685,
+      "p95": 11.04265005
+    }
+  }
+}

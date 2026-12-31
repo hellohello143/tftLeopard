@@ -1,0 +1,40 @@
+{
+  "scope": "Original diagnostic code, generated tests, frozen dependency hashes and aggregate only. No media, row predictions or private score data.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "fd50b3ec9554a8f977d3024fbf3a2184ebbeb74076b76097ba0f1ad232c16dce",
+      "bytes": 2618
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "e3d27092dee92c36d99ff62dcd438b96a933b590109cf9fbbfdcd1aa4efb99b6",
+      "bytes": 1789
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "6f7710fcd41b2dbc9146773786b4e8f1e87fd4277660e2334265e17742f762bc",
+      "bytes": 711
+    },
+    {
+      "path": "peak_ablation.py",
+      "sha256": "81304ec7ebebfe79b79ce3f7fc2ec2a57f078e00cb0140f06567fc3075d63685",
+      "bytes": 1307
+    },
+    {
+      "path": "audit.py",
+      "sha256": "44215402ae9a943a953c615c66e234c0e978e2feea6ed53288e6407197f50afd",
+      "bytes": 3709
+    },
+    {
+      "path": "test_peaks.py",
+      "sha256": "753607db09d95f209e0340ead5aa663d4dab485a1472a5ff6e3a5cb703067dd6",
+      "bytes": 1110
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "73e71b78a78b1bb5b3c9b33565e5db61798e28f821cc8b0df241047fd04a104b",
+      "bytes": 7646
+    }
+  ]
+}

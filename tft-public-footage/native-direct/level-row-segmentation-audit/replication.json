@@ -1,0 +1,234 @@
+{
+  "scope": "Additive geometry-only candidate vs existing explicit JA experiment. Generated-label substitutions on two previously designated live development backgrounds, seven old hidden regression scenes with artificially bound JA metadata. 63 correlated cases, no heldout/new source, training or promotion. Two balanced warmed full-frame calls per case per arm, input already decoded; all other fields exact, default unchanged.",
+  "counts": {
+    "old_hidden": {
+      "cases": 7,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_known_ja": 7,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_fields_exact": 14,
+      "no_new_rows_full_record_exact": 7
+    },
+    "en": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "no_new_rows_full_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "en_wrong_ja": {
+      "cases": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "extra_rows": 0,
+      "old_candidate_rows": 6,
+      "old_v5_lexical_reads": 18,
+      "old_digit_attempts": 0,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "no_new_rows_full_record_exact": 6
+    },
+    "tw": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "no_new_rows_full_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "tw_wrong_ja": {
+      "cases": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "extra_rows": 0,
+      "old_candidate_rows": 6,
+      "old_v5_lexical_reads": 18,
+      "old_digit_attempts": 0,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "no_new_rows_full_record_exact": 6
+    },
+    "jp": {
+      "cases": 6,
+      "v5_lexical_reads": 12,
+      "digit_attempts": 0,
+      "candidate_rows": 4,
+      "extra_rows": 0,
+      "old_candidate_rows": 4,
+      "old_v5_lexical_reads": 12,
+      "old_digit_attempts": 0,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "no_new_rows_full_record_exact": 6
+    },
+    "jp_missing": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_original": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "no_new_rows_full_record_exact": 6
+    },
+    "generated_negative": {
+      "cases": 20,
+      "v5_lexical_reads": 39,
+      "digit_attempts": 0,
+      "candidate_rows": 13,
+      "extra_rows": 0,
+      "old_candidate_rows": 13,
+      "old_v5_lexical_reads": 39,
+      "old_digit_attempts": 0,
+      "route_known_ja": 20,
+      "old_hidden_withheld": 20,
+      "new_hidden_withheld": 20,
+      "other_fields_exact": 40,
+      "no_new_rows_full_record_exact": 20
+    }
+  },
+  "warm_full_frame_ms": {
+    "old_hidden/routed": {
+      "n": 14,
+      "p50": 27.601,
+      "p95_nearest_rank": 43.195
+    },
+    "known_ja/routed": {
+      "n": 90,
+      "p50": 85.908,
+      "p95_nearest_rank": 115.531
+    },
+    "old_hidden/original": {
+      "n": 14,
+      "p50": 27.649,
+      "p95_nearest_rank": 42.626
+    },
+    "known_ja/original": {
+      "n": 90,
+      "p50": 85.103,
+      "p95_nearest_rank": 110.918
+    },
+    "en/original": {
+      "n": 12,
+      "p50": 64.555,
+      "p95_nearest_rank": 71.447
+    },
+    "original/original": {
+      "n": 36,
+      "p50": 64.857,
+      "p95_nearest_rank": 80.073
+    },
+    "en/routed": {
+      "n": 12,
+      "p50": 60.678,
+      "p95_nearest_rank": 72.406
+    },
+    "original/routed": {
+      "n": 36,
+      "p50": 64.355,
+      "p95_nearest_rank": 79.858
+    },
+    "en_wrong_ja/routed": {
+      "n": 12,
+      "p50": 85.419,
+      "p95_nearest_rank": 101.318
+    },
+    "en_wrong_ja/original": {
+      "n": 12,
+      "p50": 86.321,
+      "p95_nearest_rank": 104.364
+    },
+    "tw/original": {
+      "n": 12,
+      "p50": 66.703,
+      "p95_nearest_rank": 76.313
+    },
+    "tw/routed": {
+      "n": 12,
+      "p50": 65.201,
+      "p95_nearest_rank": 73.923
+    },
+    "tw_wrong_ja/routed": {
+      "n": 12,
+      "p50": 91.135,
+      "p95_nearest_rank": 101.223
+    },
+    "tw_wrong_ja/original": {
+      "n": 12,
+      "p50": 90.069,
+      "p95_nearest_rank": 106.562
+    },
+    "jp/original": {
+      "n": 12,
+      "p50": 99.192,
+      "p95_nearest_rank": 117.497
+    },
+    "jp/routed": {
+      "n": 12,
+      "p50": 99.639,
+      "p95_nearest_rank": 129.475
+    },
+    "jp_missing/routed": {
+      "n": 12,
+      "p50": 64.451,
+      "p95_nearest_rank": 82.095
+    },
+    "jp_missing/original": {
+      "n": 12,
+      "p50": 63.584,
+      "p95_nearest_rank": 86.296
+    },
+    "generated_negative/original": {
+      "n": 40,
+      "p50": 86.847,
+      "p95_nearest_rank": 108.516
+    },
+    "generated_negative/routed": {
+      "n": 40,
+      "p50": 86.48,
+      "p95_nearest_rank": 115.531
+    }
+  }
+}

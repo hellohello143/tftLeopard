@@ -1,0 +1,49 @@
+{
+  "scope": "Exact CTC marginal validation and fixed generated OCR trace diagnostics only; no selection or threshold change, no real data, raw posteriors, source images, weights/config, or calibration claim.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2182,
+      "sha256": "5b170774a62e14061457ebef94c8e45a3a155f7901a67326834048ac1b2ce449"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5543,
+      "sha256": "515511b699a1210df736efeeac00fa697ae2ae763abcc63562de70204acda6e7"
+    },
+    {
+      "path": "marginal.py",
+      "bytes": 3495,
+      "sha256": "618d1271f5e20076458efb0742064d577c6f8a0e3c725c5be32d9921d31f8181"
+    },
+    {
+      "path": "test_marginal.py",
+      "bytes": 2647,
+      "sha256": "55c38a0f36de4ece3b1ea0169286e715b56e81f80e017d0d6888bfc23503f24c"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 5713,
+      "sha256": "7e4755ae83cc0b121c5030d1615ae0c948980630247bfd9efd0e1b260e7e2583"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 16032,
+      "sha256": "9ee8a376a9510d13b6a90aa2b3500ff9b347966d3fa8cfa46af883798afb25ab"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 16034,
+      "sha256": "936b0d0a7faba4a1d6ec834469cd82f159c76196f09a302988697662db497f35"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8",
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/PUBLIC-FILES.json": "42eeaccbc9a3fb777eb39b4284f023edf0fd5a1aa7b1350c5d521d114ebbbe45",
+    "tft-public-footage/native-direct/level-ppv5-mobile-audit/v5_reader.py": "3a40f840cc41b9fbae0e2e6950ad48498a4c5b136316f4cda913528068389b4e",
+    "tft-public-footage/native-direct/level-ppv5-mobile-audit/replication.json": "9038eae2694e5b1fbdc6ef956bb5d691c7231dc6ee379ae4dd949e921cdde6e6",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-vnext-train/pretrained-ocr/medium_probe.py": "31e21429400327c0b34036b45fde57a429fef4f13d06b40e1c9e5bc6762dcda1",
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5"
+  }
+}

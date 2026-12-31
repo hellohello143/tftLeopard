@@ -1,0 +1,10 @@
+{
+  "scope": "Post-study diagnosis of ten missed generated Japanese rows. Overlapping counts, not additional tuning or actual footage.",
+  "counts": {
+    "miss": 10,
+    "height_10": 10,
+    "digit_start_outside_slot_limit": 8,
+    "no_expanded_candidate": 10,
+    "label_extent_outside_right_roi": 4
+  }
+}

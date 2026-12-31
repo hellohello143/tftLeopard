@@ -1,0 +1,226 @@
+{
+  "scope": "Additive geometry-only candidate vs existing explicit JA experiment. Generated-label substitutions on two previously designated live development backgrounds, seven old hidden regression scenes with artificially bound JA metadata. 63 correlated cases, no heldout/new source, training or promotion. Two balanced warmed full-frame calls per case per arm, input already decoded; all other fields exact, default unchanged.",
+  "counts": {
+    "old_hidden": {
+      "cases": 7,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_known_ja": 7,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_fields_exact": 14
+    },
+    "en": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "en_wrong_ja": {
+      "cases": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "extra_rows": 0,
+      "old_candidate_rows": 6,
+      "old_v5_lexical_reads": 18,
+      "old_digit_attempts": 0,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "tw": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "tw_wrong_ja": {
+      "cases": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "extra_rows": 0,
+      "old_candidate_rows": 6,
+      "old_v5_lexical_reads": 18,
+      "old_digit_attempts": 0,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "jp": {
+      "cases": 6,
+      "v5_lexical_reads": 12,
+      "digit_attempts": 0,
+      "candidate_rows": 4,
+      "extra_rows": 0,
+      "old_candidate_rows": 4,
+      "old_v5_lexical_reads": 12,
+      "old_digit_attempts": 0,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "jp_missing": {
+      "cases": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "extra_rows": 0,
+      "old_candidate_rows": 0,
+      "old_v5_lexical_reads": 0,
+      "old_digit_attempts": 0,
+      "route_original": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "original_record_exact": 6
+    },
+    "generated_negative": {
+      "cases": 20,
+      "v5_lexical_reads": 39,
+      "digit_attempts": 0,
+      "candidate_rows": 13,
+      "extra_rows": 0,
+      "old_candidate_rows": 13,
+      "old_v5_lexical_reads": 39,
+      "old_digit_attempts": 0,
+      "route_known_ja": 20,
+      "old_hidden_withheld": 20,
+      "new_hidden_withheld": 20,
+      "other_fields_exact": 40
+    }
+  },
+  "warm_full_frame_ms": {
+    "old_hidden/routed": {
+      "n": 14,
+      "p50": 30.01,
+      "p95_nearest_rank": 46.911
+    },
+    "known_ja/routed": {
+      "n": 90,
+      "p50": 89.017,
+      "p95_nearest_rank": 127.335
+    },
+    "old_hidden/original": {
+      "n": 14,
+      "p50": 30.699,
+      "p95_nearest_rank": 43.643
+    },
+    "known_ja/original": {
+      "n": 90,
+      "p50": 89.285,
+      "p95_nearest_rank": 114.944
+    },
+    "en/original": {
+      "n": 12,
+      "p50": 64.167,
+      "p95_nearest_rank": 72.035
+    },
+    "original/original": {
+      "n": 36,
+      "p50": 68.013,
+      "p95_nearest_rank": 79.956
+    },
+    "en/routed": {
+      "n": 12,
+      "p50": 68.112,
+      "p95_nearest_rank": 78.754
+    },
+    "original/routed": {
+      "n": 36,
+      "p50": 68.258,
+      "p95_nearest_rank": 80.874
+    },
+    "en_wrong_ja/routed": {
+      "n": 12,
+      "p50": 90.068,
+      "p95_nearest_rank": 101.896
+    },
+    "en_wrong_ja/original": {
+      "n": 12,
+      "p50": 89.671,
+      "p95_nearest_rank": 108.053
+    },
+    "tw/original": {
+      "n": 12,
+      "p50": 68.461,
+      "p95_nearest_rank": 130.547
+    },
+    "tw/routed": {
+      "n": 12,
+      "p50": 67.738,
+      "p95_nearest_rank": 107.42
+    },
+    "tw_wrong_ja/routed": {
+      "n": 12,
+      "p50": 95.248,
+      "p95_nearest_rank": 106.444
+    },
+    "tw_wrong_ja/original": {
+      "n": 12,
+      "p50": 94.597,
+      "p95_nearest_rank": 105.43
+    },
+    "jp/original": {
+      "n": 12,
+      "p50": 105.359,
+      "p95_nearest_rank": 114.944
+    },
+    "jp/routed": {
+      "n": 12,
+      "p50": 106.757,
+      "p95_nearest_rank": 142.336
+    },
+    "jp_missing/routed": {
+      "n": 12,
+      "p50": 71.004,
+      "p95_nearest_rank": 80.874
+    },
+    "jp_missing/original": {
+      "n": 12,
+      "p50": 72.052,
+      "p95_nearest_rank": 79.956
+    },
+    "generated_negative/original": {
+      "n": 40,
+      "p50": 90.667,
+      "p95_nearest_rank": 120.086
+    },
+    "generated_negative/routed": {
+      "n": 40,
+      "p50": 90.22,
+      "p95_nearest_rank": 141.495
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "first-party non-mutating source publication overlay, generated tests and historical metadata; no raw tree or private data",
+  "existing_dependency_pins": [
+    {
+      "path": "../release-preflight/verify_packages.py",
+      "bytes": 13674,
+      "sha256": "fe762f3f827d8e1c19b83c06d7e441b8331835ed6036b4568be94dda12200d25"
+    },
+    {
+      "path": "../tool-discovery-v2/discover_v2.py",
+      "bytes": 10155,
+      "sha256": "1b37005599b1bf519ae797568ba282caec26c07a593a0b0681c7093c89c1884e"
+    },
+    {
+      "path": "../tool-discovery-v2/extension.json",
+      "bytes": 26882,
+      "sha256": "1d32fce2d9ac368600b228a1989e5fca02f53040c24b8fa0040881e3f10eed01"
+    },
+    {
+      "path": "../tool-discovery/discover.py",
+      "bytes": 7504,
+      "sha256": "366e197050e74a87f08883454206be03b02e81144fc7023ba77a2b7cd67685b3"
+    },
+    {
+      "path": "../tool-discovery/registry.json",
+      "bytes": 16926,
+      "sha256": "4249800c7ccdef4ad45c2422fb014938cd83c8c6de588a088bd1aae22cbc5dfd"
+    }
+  ],
+  "files": [
+    {
+      "path": "revalidate.py",
+      "bytes": 6173,
+      "sha256": "76a38800ed22aedabd8f898505e22e5cde1c66e5ac01ffe05d617826c0a1d96d"
+    },
+    {
+      "path": "test_revalidate.py",
+      "bytes": 3468,
+      "sha256": "2541e57a1a626a2e36722da7ded6d406483f8595316ad59f0d3871ee93c1dbe7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3850,
+      "sha256": "5fd6db8b5d5f293cbba2343c3c5c9491ccf7f955ab86f593f493b1c5c9beae26"
+    },
+    {
+      "path": "HISTORICAL-CHECK.json",
+      "bytes": 1025,
+      "sha256": "67ab1a7cc08b32a5d1abb351c3f4f828edbb8a22858cf12719488b3419328171"
+    }
+  ]
+}
