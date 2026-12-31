@@ -1,0 +1,20 @@
+{
+  "scope": "Source, documentation, and generated tests only. No media or private rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6115,
+      "sha256": "dc9b8d78f3ad9c51fc5a16b68187e062fc682a0367fffda5d256bad40fbf72b3"
+    },
+    {
+      "path": "review_brackets.py",
+      "bytes": 9302,
+      "sha256": "ccf64c9627d19bd1029dee9cab389051d772be672235a1962dc7f55d23c52ea9"
+    },
+    {
+      "path": "test_review_brackets.py",
+      "bytes": 9122,
+      "sha256": "deb359418f3123f9fafbedb130feb6691acc7e76808788f09990742b4b0f308e"
+    }
+  ]
+}

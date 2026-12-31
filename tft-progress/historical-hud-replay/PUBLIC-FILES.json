@@ -1,0 +1,15 @@
+{
+  "scope": "Only first-party code, documentation, generated tests or aggregate diagnostic timings. Excludes private data, weights, source rows and recordings.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1315,
+      "sha256": "51302c77ca0ba2b4c6036b0eb8fbb70cd6771bf923092fcbb61aaaf44185d84f"
+    },
+    {
+      "path": "replay.py",
+      "bytes": 2357,
+      "sha256": "ddd4c629ba5c8909e851f004b44f94b9228beb066bc09fb91a6b2eb53f47cc37"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "Additive first-party split preparation, tests, reproduction instructions and generated aggregate. No source media, weights, per-frame labels or private paths included.",
+  "existing_dependency_pins": [
+    {
+      "path": "../body-training-contract-v2/contract.py",
+      "bytes": 9962,
+      "sha256": "7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f"
+    },
+    {
+      "path": "../supervised-body-detector-v2/prepare.py",
+      "bytes": 4851,
+      "sha256": "488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e"
+    }
+  ],
+  "files": [
+    {
+      "path": "prepare_fast.py",
+      "bytes": 10148,
+      "sha256": "8d214d7eb3e2bf16166a5d3dfe5ad6611cee5861f1335783dd56117e16863401"
+    },
+    {
+      "path": "test_prepare_fast.py",
+      "bytes": 8687,
+      "sha256": "581f18a01c80bba4afbcfb4ff463d03f59f474cf1b746a539e5f2c0476f35297"
+    },
+    {
+      "path": "benchmark.py",
+      "bytes": 3203,
+      "sha256": "66a073022f2266b3134858f69bbc0099c191ce37a3ceb9f7d4c13199b31affd0"
+    },
+    {
+      "path": "GENERATED-BENCHMARK.json",
+      "bytes": 956,
+      "sha256": "5fd5684edd0411cf7e5ab9b77339edf90f7ab5f724ceba5edd02c1e003b95add"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3842,
+      "sha256": "34add6d52314a9a65cb72635b6b5378aed062729a9f3e2cd8c0b8c9beea2e25c"
+    }
+  ]
+}

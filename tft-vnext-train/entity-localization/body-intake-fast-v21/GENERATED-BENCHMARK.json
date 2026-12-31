@@ -1,0 +1,41 @@
+{
+  "scope": "CPU private split preparation on original generated noise fixtures; no gameplay or model inference",
+  "frames": 600,
+  "raster": [
+    128,
+    80
+  ],
+  "png": true,
+  "split_frames": 200,
+  "repeats": 4,
+  "cache": "one warmup both, alternating order",
+  "hardware": {
+    "system": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.16",
+    "pillow": "13.0.0",
+    "numpy": "2.3.5"
+  },
+  "split_files_byte_identical": true,
+  "times_seconds": {
+    "reference": [
+      1.432809,
+      1.622344,
+      1.197897,
+      1.697642
+    ],
+    "indexed": [
+      0.40517,
+      0.403538,
+      0.51975,
+      0.524682
+    ]
+  },
+  "reference_median_seconds": 1.5275765,
+  "indexed_median_seconds": 0.46246,
+  "median_speedup": 3.303,
+  "reference_source_decodes_per_seal": 2400,
+  "indexed_source_decodes_per_seal": 600,
+  "reference_cross_split_hamming_checks_per_seal": 480000,
+  "indexed_cross_split_hamming_checks_per_seal": 26
+}

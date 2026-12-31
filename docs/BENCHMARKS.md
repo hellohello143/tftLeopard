@@ -21,6 +21,14 @@ The OCR experiment retained a fixed prior operating score. The strict calibratio
 
 The [scene router](../tft-public-footage/scene-router/README.md) routed seven of seven examined historical square HUD images and 11 of 12 older diagnostics (one abstention). Scene routing, ROI localization and OCR together read 20 of 21 fields correctly on the same seven already examined images. Across 56 warmed repeats median latency was 26.1 ms, p95 46.9 ms, with no entity model or video decode. This 95.2% preliminary score is not an independent current-patch benchmark.
 
+## Native 720p latency and data preparation
+
+The opt-in [exact-geometry HUD experiment](../tft-public-footage/native-direct/exact-geometry-quantiles-v1/README.md) improved warm full-frame CPU p95 from 78.448 to 51.072 ms and 72.180 to 50.587 ms in two paired runs on the same three retained 1280×720 development stills. All non-timing outputs were identical; decoding and process startup were excluded. An independent reviewer replicated the exact-output improvement. This is not a new accuracy result or a qualifying cohort.
+
+The [single-pass body-split intake](../tft-vnext-train/entity-localization/body-intake-fast-v21/README.md) reduced generated-fixture preparation time from 1.528 to 0.462 seconds on 600 images, with byte-identical splits and receipts. It reduces data-preparation overhead, not inference latency. The [offline temporal review planner](../tft-vnext-train/temporal-review-brackets/README.md) uses actual frame timestamps to narrow contrasting reviewed readings without asserting exact event times. Its generated tests verify software behavior, not annotation savings on gameplay.
+
+For reproduction of the historical V1/V2 generated runner tests without replacing current QA source, use [historical HUD fixture replay](../tft-progress/historical-hud-replay/README.md). V2.2 remains the qualification protocol.
+
 ## Historical diagnostic and synthetic experiments
 
 Earlier diagnostic images were used to investigate OCR, layout and score calibration. They must not be treated as independently sampled test games. The originally synthetic-only sequence, entity, layout and temporal models are separately documented.

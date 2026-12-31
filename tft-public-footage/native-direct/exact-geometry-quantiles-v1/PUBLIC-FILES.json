@@ -1,0 +1,40 @@
+{
+  "scope": "Only first-party code, documentation, generated tests or aggregate diagnostic timings. Excludes private data, weights, source rows and recordings.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3183,
+      "sha256": "27299d0b83efb89f683acdcdf4c2a7fa3a9548912dd7ab7c8d50b211922d7cd1"
+    },
+    {
+      "path": "hud_roi_quantiles_v1.py",
+      "bytes": 4339,
+      "sha256": "aadf5c0ea4d41cdb00458c030ba3b85de7cac1ec4aaefb35c1cc2e05135e9db5"
+    },
+    {
+      "path": "worker.py",
+      "bytes": 1671,
+      "sha256": "07391abdf51e51a07c6f3c8844eec09d0bac8f56286e48d336020be3f9e7aa37"
+    },
+    {
+      "path": "bench.py",
+      "bytes": 2827,
+      "sha256": "2518230e153aab9fccee49be0aaa912b669ab8def070d05b280a35e4bea27a21"
+    },
+    {
+      "path": "test_candidate.py",
+      "bytes": 1538,
+      "sha256": "0895132bf74234cd33221bf44dffbdaf89ca2429adff5798bd6e2bdeb6622298"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 675,
+      "sha256": "965c9e465a3b5e0863825e67daf3efdba9464bb9957e8e15a4dffe9ae51c28da"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 674,
+      "sha256": "35a46c3b85d37d7795bd351f56fc6111a5f7951be9ae0681ce7fc4697643de23"
+    }
+  ]
+}

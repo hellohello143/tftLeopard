@@ -1,0 +1,23 @@
+{
+  "scope": "retained development engineering only; no truth read, model tuning, source acquisition or qualifying accuracy claim",
+  "distinct_source_count": 3,
+  "creator_groups": 2,
+  "repetitions_per_source_per_arm": 24,
+  "exact_nontiming_record_parity": true,
+  "order": "interleaved, balanced, alternating by frame and repetition",
+  "warm_full_frame_cpu_excluding_disk_decode": true,
+  "baseline": {
+    "n": 72,
+    "p50_ms": 43.972,
+    "p95_nearest_rank_ms": 72.18
+  },
+  "candidate": {
+    "n": 72,
+    "p50_ms": 35.833,
+    "p95_nearest_rank_ms": 50.587
+  },
+  "numpy_version": "2.3.5",
+  "python": "3.12.16",
+  "architecture": "x86_64",
+  "qualified": false
+}

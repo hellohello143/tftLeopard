@@ -1,0 +1,26 @@
+{
+  "scope": "Focused runner V2 security/reproducibility revision and generated CLI/regression fixtures; V1 unchanged. Existing audit contract and gate modules dependency. No raw source, identity, rows, actual model outputs or weights.",
+  "dependency_pins": [
+    {
+      "path": "../tft-vnext-train/modern-hud-qa/code/audit_contract.py",
+      "sha256": "4c48d85e960bf005c36b705795bc1d802092406182986a2a78cb7d14076ac7fb"
+    }
+  ],
+  "files": [
+    {
+      "path": "LOCAL-HUD-BENCHMARK-V2.md",
+      "bytes": 6805,
+      "sha256": "5d0a1830cf025b339ec3a75049118abcc97e313ae77b4cbc20983c4ad17fe87a"
+    },
+    {
+      "path": "local_hud_benchmark_v2.py",
+      "bytes": 29337,
+      "sha256": "c0209d757203667a463c3d4996a7cc96cef90af8eb8d2320f19767257488dd49"
+    },
+    {
+      "path": "test_local_hud_benchmark_v2.py",
+      "bytes": 17104,
+      "sha256": "dde202884645cc06b8ec925394c4eb95ebf9c34866a09783df1aba7bcc33974d"
+    }
+  ]
+}
