@@ -1,0 +1,15 @@
+{
+  "scope": "Aggregate-only independently frozen diagnostic, no media or private rows",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 948,
+      "sha256": "464c0b17f1cbe10ca32f95cf7145deae64e0fddc727663589addd426a03aa1c2"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1223,
+      "sha256": "2e05cd9985130a3be2c124c94b8ded9ebde42a091ffcdf58ddee727c0ffcc08d"
+    }
+  ]
+}

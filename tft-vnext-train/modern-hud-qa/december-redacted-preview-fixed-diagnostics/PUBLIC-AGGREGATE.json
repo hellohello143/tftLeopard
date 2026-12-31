@@ -1,0 +1,36 @@
+{
+  "scope": "Private six static redacted publisher previews, same publisher group, 5 carousel + 1 cropped combat, actual Set19 capture timestamp/build/native unknown; diagnostic only, one blind reviewer, no overall precision/qualification",
+  "hud": {
+    "source_frames": 6,
+    "stage_readable": 6,
+    "stage_exact": 5,
+    "stage_abstain": 1,
+    "stage_wrong": 0,
+    "level_and_gold_hidden": 12,
+    "hidden_withheld": 12,
+    "research_candidate_only": 6,
+    "predecoded_single_call_median_ms": 28.533198,
+    "predecoded_single_call_max_ms": 87.997848,
+    "warm_fullframe_p95_ms": null,
+    "route_source_sha256": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e"
+  },
+  "items": {
+    "frames": 1,
+    "selected_complete_square_refs": 7,
+    "geometrically_feasible_refs": 7,
+    "cap": 64,
+    "candidate_count": 64,
+    "matched_iou_ge_0_5": 4,
+    "matched_center_le_6px": 4,
+    "unmatched_candidates_unknown_each_metric": 60,
+    "overlaid_refs_excluded": 2,
+    "carousel_context_only_refs": 2,
+    "precision": null,
+    "identity": null,
+    "holder": null,
+    "board_geometry_supported": false,
+    "measured_latency": null
+  },
+  "default_changed": false,
+  "qualification": false
+}

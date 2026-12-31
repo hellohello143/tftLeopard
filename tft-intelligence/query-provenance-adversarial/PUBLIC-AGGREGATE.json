@@ -1,0 +1,49 @@
+{
+  "generated_still_input_guards": {
+    "same_still_wrong_text_roi_structurally_accepted": true,
+    "cross_still_evidence_rejected": true,
+    "unknown_false_value_rejected": true,
+    "same_hash_different_group_rejected": true
+  },
+  "generated_temporal_input_guards": {
+    "future_input_evidence_rejected": true,
+    "same_game_wrong_association_structurally_accepted": true,
+    "same_game_wrong_event_span_structurally_accepted": true,
+    "future_host_cutoff_rejected": true
+  },
+  "generated_valid_composite_questions_preserved": 9,
+  "generated_valid_temporal_responses_preserved": 6,
+  "generated_composite_mutations_rejected": 9,
+  "generated_temporal_mutations_rejected": 8,
+  "generated_composite_mutation_results": {
+    "wrong_subject_same_source": true,
+    "wrong_source": true,
+    "wrong_same_still_contributor": true,
+    "false_canonical_known": true,
+    "invented_empty_unreviewed_slot": true,
+    "false_current_scope": true,
+    "wrong_reference_version": true,
+    "cross_source_claim_reference": true,
+    "false_changed_to_zero": true
+  },
+  "generated_temporal_mutation_results": {
+    "wrong_subject": true,
+    "wrong_fact_record": true,
+    "stale_decision_response": true,
+    "future_event_before_cutoff": true,
+    "same_source_event_id_swap": true,
+    "missing_event_evidence_contributor": true,
+    "wrong_association_target": true,
+    "false_empty_hidden_status": true
+  },
+  "same_source_hash_distinct_event_records_preserved": 2,
+  "existing_unverified_direct_query_observed_altered_generated_db": true,
+  "trusted_file_digest_refused_altered_db": true,
+  "altered_payload_digest_refused_even_when_file_rehashed": true,
+  "actual_private_composite_exact_parity": true,
+  "actual_private_questions": 14,
+  "actual_private_evidence_payloads": 78,
+  "semantic_accuracy_claimed": false,
+  "source_media_read": false,
+  "default_changed": false
+}

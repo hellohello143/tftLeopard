@@ -1,0 +1,43 @@
+{
+  "scope": "Opt-in source-safe replay guards and generated adversarial counts, private data excluded, no semantic truth or host-security claim, no default change",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2642,
+      "sha256": "c5122a1c75817b588742f0599e48c6c44537bd2d14792607c3b9af45c1833187"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1886,
+      "sha256": "00d6e91f9c14d7fd7b87312b049dd46975e4e26df9943d16721f73b1b0203b6c"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 14699,
+      "sha256": "faa06a3a644e41c657d8c69daa13860d788932819e7b5b7d26288b6b36c780b5"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 3551,
+      "sha256": "7473362a1ef7bbf18debfd9a0309707ab55cf5d7b560faaf8e828cf8a202d4ae"
+    },
+    {
+      "path": "COMPATIBILITY.md",
+      "bytes": 1097,
+      "sha256": "b17fbff9091427f3c49149a1491cda32a612917e261ab4d21c5ea9b18681e8d3"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-intelligence/composite-observed-reference-query/planner.py": "0ef31718b5be80468264380418746d804051b0a1407ae6b851bc8a9ad3baa8d1",
+    "tft-intelligence/composite-observed-reference-query/audit.py": "c473f3610a1ac0109ad9e1e07abe996079c3b351c07668cdfb797f74df3fa585",
+    "tft-intelligence/composite-observed-reference-query/PUBLIC-FILES.json": "6ea3fd702cfe9a20691d3c90131e1dd06833795c67ef5b299467cb194d5b44e3",
+    "tft-intelligence/workstreams/schema/checks.py": "7eb4ea5468a84ee86e1959f1462280ee118eaa2b114b2b725e66aa753d2816e7",
+    "tft-intelligence/workstreams/schema/contract.py": "03f35d844ce441014ee0be4a590326e754bffb2e045f9c367ceb90938c1b5b62",
+    "tft-intelligence/workstreams/schema/tftdb.py": "1967dfd6e0e1b4063289a15c1548864a0b1cc421a0849ce6d61a5c1868d41770",
+    "tft-intelligence/workstreams/schema/agent_query.py": "78657136544827f7c0917a13eeb54a559c820099bd59bdfcd9e1c397ee0dae98",
+    "tft-intelligence/workstreams/schema/example/release.json": "29ad635e6fa4cc55aacff60b2eb70287083f9b9edb70b473627b97595ae75a10",
+    "tft-vnext-train/still-evidence-atlas/still_builder.py": "9ff26bbb535bd3259cbca5ffb1a7dfdbfadcabe2e622d86ca9269e77c1f6770e",
+    "tft-vnext-train/still-evidence-atlas/still_contract.py": "55d80df3cc8dbc58a92c7e89eb80cc3e1ec0692c9ef18461f80351b18310870c",
+    "tft-vnext-train/still-evidence-atlas/still_store.py": "f380dc753cb9b898d8db496293ed93f6172923f4a185b0069a413c281f68d551"
+  }
+}
