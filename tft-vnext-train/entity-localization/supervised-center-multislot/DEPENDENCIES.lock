@@ -1,0 +1,8 @@
+c21ec2ee745b7c1657a04f85e9e8e303ddb4661745c6cdb7881b2e5876014923  PROTOCOL.md
+094b7ccdea8b93edcf74d8a9ed9bf30e92d0999337d333d3a882ba57f7ed8a79  ../supervised-center-head/center_head.py
+c34d2ce16c3e18c95da3230988d853ab811cc3767d436c6ed850c681b1a26805  ../supervised-center-head/detector.py
+74bb3bfa4d070edc781d1ce4efaf7304dcf533999ab29f14b2715e449632486b  ../supervised-center-head/test_center.py
+0da76cde53c3f57714482d569c042d120f5833ad4f081a6aa2bd9f82e92667ca  ../training-assignment-coverage/cases.py
+488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e  ../supervised-body-detector-v2/prepare.py
+396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c  ../supervised-body-detector-v2/metrics.py
+7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f  ../body-training-contract-v2/contract.py

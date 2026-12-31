@@ -1,0 +1,143 @@
+{
+  "scope": "Exact-width batch posterior and legacy literal/guard parity, fixed generated and previously retained diagnostic oracle crops (no truth scoring). p50/p95 full three-view crop pipeline only, not whole HUD.",
+  "fixtures_by_scope": {
+    "generated": 188,
+    "retained_diagnostic": 60
+  },
+  "distinct_normalized_widths": [
+    128,
+    160,
+    192,
+    224,
+    256
+  ],
+  "counts": {
+    "generated": {
+      "baseline_input_tensor_exact": 564,
+      "N2_items": 564,
+      "N2_batched_input_tensor_exact": 564,
+      "N2_output_shape_exact": 564,
+      "N2_posterior_bitwise_exact": 564,
+      "N2_literal_exact": 564,
+      "N2_score_exact": 564,
+      "N2_timestep_argmax_exact": 564,
+      "N4_items": 564,
+      "N4_batched_input_tensor_exact": 564,
+      "N4_output_shape_exact": 564,
+      "N4_posterior_bitwise_exact": 564,
+      "N4_literal_exact": 564,
+      "N4_score_exact": 564,
+      "N4_timestep_argmax_exact": 564,
+      "N8_items": 564,
+      "N8_batched_input_tensor_exact": 564,
+      "N8_output_shape_exact": 564,
+      "N8_posterior_bitwise_exact": 564,
+      "N8_literal_exact": 564,
+      "N8_score_exact": 564,
+      "N8_timestep_argmax_exact": 564,
+      "N2_guard_exact": 188,
+      "N2_guard_cases": 188,
+      "N4_guard_exact": 188,
+      "N4_guard_cases": 188,
+      "N8_guard_exact": 188,
+      "N8_guard_cases": 188,
+      "same_width_batch3_timed_guard_cases": 376,
+      "same_width_batch3_timed_guard_exact": 376,
+      "seq_timed_guard_cases": 376,
+      "seq_timed_guard_exact": 376
+    },
+    "retained_diagnostic": {
+      "baseline_input_tensor_exact": 180,
+      "N2_items": 180,
+      "N2_batched_input_tensor_exact": 180,
+      "N2_output_shape_exact": 180,
+      "N2_posterior_bitwise_exact": 180,
+      "N2_literal_exact": 180,
+      "N2_score_exact": 180,
+      "N2_timestep_argmax_exact": 180,
+      "N4_items": 180,
+      "N4_batched_input_tensor_exact": 180,
+      "N4_output_shape_exact": 180,
+      "N4_posterior_bitwise_exact": 180,
+      "N4_literal_exact": 180,
+      "N4_score_exact": 180,
+      "N4_timestep_argmax_exact": 180,
+      "N8_items": 180,
+      "N8_batched_input_tensor_exact": 180,
+      "N8_output_shape_exact": 180,
+      "N8_posterior_bitwise_exact": 180,
+      "N8_literal_exact": 180,
+      "N8_score_exact": 180,
+      "N8_timestep_argmax_exact": 180,
+      "N2_guard_exact": 60,
+      "N2_guard_cases": 60,
+      "N4_guard_exact": 60,
+      "N4_guard_cases": 60,
+      "N8_guard_exact": 60,
+      "N8_guard_cases": 60,
+      "same_width_batch3_timed_guard_cases": 120,
+      "same_width_batch3_timed_guard_exact": 120,
+      "seq_timed_guard_cases": 120,
+      "seq_timed_guard_exact": 120
+    }
+  },
+  "max_abs_posterior_difference": {
+    "generated/N2_": 0.0,
+    "generated/N4_": 0.0,
+    "generated/N8_": 0.0,
+    "retained_diagnostic/N2_": 0.0,
+    "retained_diagnostic/N4_": 0.0,
+    "retained_diagnostic/N8_": 0.0
+  },
+  "max_abs_emitted_mean_difference": {
+    "generated/N2_": 0.0,
+    "generated/N4_": 0.0,
+    "generated/N8_": 0.0,
+    "retained_diagnostic/N2_": 0.0,
+    "retained_diagnostic/N4_": 0.0,
+    "retained_diagnostic/N8_": 0.0
+  },
+  "challenge": {
+    "items": 8,
+    "width": 160,
+    "explicit_mixed_script_and_blank": true,
+    "posterior_exact": 8,
+    "literal_exact": 8,
+    "repeated_first_last_posterior_exact": true,
+    "repeated_first_last_literal_and_score_exact": true,
+    "interleaved_width_literal_exact": 5,
+    "interleaved_width_items": 5
+  },
+  "warm_three_view_pipeline_ms": {
+    "generated/same_width_batch3": {
+      "n": 376,
+      "p50": 38.837,
+      "p95_nearest_rank": 52.308
+    },
+    "all/same_width_batch3": {
+      "n": 496,
+      "p50": 36.231,
+      "p95_nearest_rank": 51.486
+    },
+    "generated/seq": {
+      "n": 376,
+      "p50": 40.88,
+      "p95_nearest_rank": 54.913
+    },
+    "all/seq": {
+      "n": 496,
+      "p50": 38.831,
+      "p95_nearest_rank": 54.199
+    },
+    "retained_diagnostic/same_width_batch3": {
+      "n": 120,
+      "p50": 26.468,
+      "p95_nearest_rank": 33.527
+    },
+    "retained_diagnostic/seq": {
+      "n": 120,
+      "p50": 28.104,
+      "p95_nearest_rank": 34.468
+    }
+  }
+}

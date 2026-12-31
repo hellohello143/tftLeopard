@@ -1,0 +1,81 @@
+{
+  "scope": "Common-cohort generated-trained model weights, identical generated noise inputs at both native padded resolutions, two CPU threads, two warmup then ten rotated timed calls in same process. Separate fresh child per arm/resolution Linux /proc VmHWM process peak RSS including model/Python/Torch/allocator, not peak only model tensors; excludes file read/hash/scene/identity, not gameplay throughput.",
+  "results": {
+    "1152x640": {
+      "v1": {
+        "processed_hw": [
+          640,
+          1152
+        ],
+        "timed_calls": 10,
+        "p50_ms": 36.863,
+        "p95_ms": 44.324,
+        "raw_candidate_count": 100,
+        "peak_memory": {
+          "process_rss_after_model_load_kib": 308272,
+          "process_highwater_before_input_kib": 308272,
+          "process_peak_rss_kib": 400136,
+          "incremental_peak_over_preinput_highwater_kib": 91864,
+          "calls": 12,
+          "candidates": 100
+        }
+      },
+      "v2": {
+        "processed_hw": [
+          640,
+          1152
+        ],
+        "timed_calls": 10,
+        "p50_ms": 43.727,
+        "p95_ms": 48.58,
+        "raw_candidate_count": 100,
+        "peak_memory": {
+          "process_rss_after_model_load_kib": 308424,
+          "process_highwater_before_input_kib": 308424,
+          "process_peak_rss_kib": 406568,
+          "incremental_peak_over_preinput_highwater_kib": 98144,
+          "calls": 12,
+          "candidates": 100
+        }
+      }
+    },
+    "1280x720": {
+      "v1": {
+        "processed_hw": [
+          720,
+          1280
+        ],
+        "timed_calls": 10,
+        "p50_ms": 44.891,
+        "p95_ms": 102.731,
+        "raw_candidate_count": 100,
+        "peak_memory": {
+          "process_rss_after_model_load_kib": 308300,
+          "process_highwater_before_input_kib": 308300,
+          "process_peak_rss_kib": 420700,
+          "incremental_peak_over_preinput_highwater_kib": 112400,
+          "calls": 12,
+          "candidates": 100
+        }
+      },
+      "v2": {
+        "processed_hw": [
+          720,
+          1280
+        ],
+        "timed_calls": 10,
+        "p50_ms": 43.599,
+        "p95_ms": 51.047,
+        "raw_candidate_count": 100,
+        "peak_memory": {
+          "process_rss_after_model_load_kib": 308288,
+          "process_highwater_before_input_kib": 308288,
+          "process_peak_rss_kib": 428532,
+          "incremental_peak_over_preinput_highwater_kib": 120244,
+          "calls": 12,
+          "candidates": 100
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "Exact-width-only official v5 CPU batching. Fixed generated and previously retained authorized diagnostic crops, corresponding prior full experimental lane. No model/actual new-source accuracy or qualification, raw media, tensors, weights/config, or default route changes. Supplemental shape-grid interrupted and excluded.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2819,
+      "sha256": "4ebc212b07e95913240e06d50ec08c9a5ae24ef1ce81dc354ae64a70b78e6362"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5953,
+      "sha256": "9c26eb2f1ad3f8d12e64835ef4b6e99ab2c80b911f3f1f4945b20d06ca4a9634"
+    },
+    {
+      "path": "runtime.json",
+      "bytes": 364,
+      "sha256": "83e87c57b956b5cc8359a9a144edab6cc1a6e8e8d38ba0b9647d4e60c821d04f"
+    },
+    {
+      "path": "batch_reader.py",
+      "bytes": 2087,
+      "sha256": "43d4e03e4cd5a8e0352a49853480f29631858c7a34198699a147c0fb81629d1a"
+    },
+    {
+      "path": "compare_crops.py",
+      "bytes": 8961,
+      "sha256": "dc70a2c5c354d6b61f677c391ed7860191013a5a9eeb6391f4119ae55096f7e0"
+    },
+    {
+      "path": "route_batch.py",
+      "bytes": 2509,
+      "sha256": "2107f2e8c2f2717066cc3dc81692183a9f3f2016b7a24af148634b827ee4de8a"
+    },
+    {
+      "path": "full_lane.py",
+      "bytes": 5350,
+      "sha256": "1667f5fd43c02a215aaf55f13fbb2af3191261766fb2419f9dcf190c22bbb0f4"
+    },
+    {
+      "path": "test_batch.py",
+      "bytes": 2097,
+      "sha256": "ce6f76e6d4cf0d3b54fb84016870e6e430a35ddd0a76995be851dbee9fb86581"
+    },
+    {
+      "path": "compare.json",
+      "bytes": 3424,
+      "sha256": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f"
+    },
+    {
+      "path": "canonical.json",
+      "bytes": 4167,
+      "sha256": "3d6428013e86873fd81344755d0ee1488bc05910a198854c26686ac73887849f"
+    },
+    {
+      "path": "full_lane.json",
+      "bytes": 5745,
+      "sha256": "8b9a152209e30f7c9966345c03f42f136d2bde09ab7cbb73e9303b70a570aa93"
+    },
+    {
+      "path": "full_replicate.json",
+      "bytes": 5747,
+      "sha256": "f7960f6fbd25659ccb8631b1f5c2c0c0c14e0f2ba0768f4fcd2f08a974f6baa5"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8",
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/PUBLIC-FILES.json": "42eeaccbc9a3fb777eb39b4284f023edf0fd5a1aa7b1350c5d521d114ebbbe45",
+    "tft-public-footage/native-direct/level-ppv5-mobile-audit/v5_reader.py": "3a40f840cc41b9fbae0e2e6950ad48498a4c5b136316f4cda913528068389b4e",
+    "tft-public-footage/native-direct/level-explicit-locale-audit/locale_route.py": "65b5bf60dbc2ed8695f8db218529a449b5a2fcc3eb9b96b3109bf89dedce413f",
+    "tft-public-footage/native-direct/level-explicit-locale-audit/evaluate.py": "7c6f885dba8b43e3ece617f32c6156e16fa55dac7667b5e47b5ffeae335d0a52",
+    "tft-public-footage/native-direct/level-explicit-locale-audit/probe_import.py": "ef527e618f26c78c5105033f242403be688822b451e9efa596cc01d57da5fc69",
+    "tft-public-footage/native-direct/eval_stage_crosscheck.py": "191c8b3e86c91c98a2623a255e5210d80e1dbe8bd27292d8e84fc285f520ddec",
+    "tft-public-footage/native-direct/eval_lowres_dev.py": "23b19cf4f9471a6442a9b7b4d8dfb10d5d694dc21056220bd47b0b170f6f6ee1",
+    "tft-public-footage/native-direct/lowres_source_predictor.py": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e"
+  }
+}

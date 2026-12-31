@@ -1,0 +1,44 @@
+{
+  "scope": "Original source-only private editorial HUD diagnostic, aggregate and generated contract tests; no source pixels, labels, source URLs, model binaries or private artifacts; not qualifying or default promotion",
+  "files": [
+    {
+      "path": "replay.py",
+      "bytes": 9275,
+      "sha256": "5bcd0442d33a9a6402637cb08135dad11f0ebd9e52a99e2e9d659ddf7bb5fc34"
+    },
+    {
+      "path": "test_replay.py",
+      "bytes": 1720,
+      "sha256": "22a0582827e4fd2e8ad9b85d7651ecbd40d923abe635819a051bb029fa87ebdb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3679,
+      "sha256": "245031e30884d1e5e68e7b83cb13faa84c8d157dff1dbd32a93b3c7e8d5b9abe"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 4297,
+      "sha256": "9ac354b7323597ddcc7bdf06935e73b9368242372f5a33616c3354f83fa7b70b"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "tft-public-footage/native-direct/native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "tft-public-footage/native-direct/native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "tft-public-footage/native-direct/lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "tft-public-footage/native-direct/lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "tft-public-footage/native-direct/lowres_source_predictor.py": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+    "tft-public-footage/native-direct/lowres_source_v3.py": "45ec51262287ef4c0649637983837b9ea981d8e8955ab472e96d9ad772c8b0c5",
+    "tft-public-footage/native-direct/lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "tft-public-footage/native-direct/native_direct_predictor.py": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-direct/roi_panel_guarded_predictor.py": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046",
+    "tft-public-footage/native-direct/coin_anchor_predictor.py": "a771f85fe365e31cd63b72ebe591be108f1f120fcf7dfef86ba31e598d840a1d",
+    "tft-public-footage/native-direct/token_groups.py": "2624d98076c2dbb46b41b835086ef5db84eede18168a72722099ba7ceb5f20b4",
+    "tft-public-footage/native-direct/direct_fast_predictor.py": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+    "tft-public-footage/native-direct/geometry.py": "16e2e64ac882ca5d5de89147b6ae24b28d63d02792410b5faa714d1081d9d902",
+    "tft-public-footage/native-highres/predictor.py": "bbfce09aa2d3e7a0a9345ec68fbf5ab98b22ac5b131df227682bc4371e8e4737",
+    "tft-public-footage/native-highres/predictor_v2.py": "68a946bbb84fc3d2e6194d8f77fd1fcc49268a4c9a8afc369ec80ffd4106c997"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "scope": "Actual learned detection on wholly original procedural abstract fixtures; no gameplay sources, no real accuracy claim. Common seal/seed/update budget; separate V2-only collision cohort, calibration before locked and no model selection.",
+  "cohorts": {
+    "common": {
+      "structural": {
+        "positive_frames": 45,
+        "target_boxes": 109,
+        "v1_sources_accepted": 60,
+        "v1_sources_refused": 0,
+        "v2_sources_accepted": 60
+      },
+      "split_counts": {
+        "train": {
+          "frames": 32,
+          "bodies": 57,
+          "negative_frames": 8,
+          "generated_frames": 32,
+          "authorized_real_frames": 0
+        },
+        "calibration": {
+          "frames": 12,
+          "bodies": 19,
+          "negative_frames": 3,
+          "generated_frames": 12,
+          "authorized_real_frames": 0
+        },
+        "locked_test": {
+          "frames": 16,
+          "bodies": 33,
+          "negative_frames": 4,
+          "generated_frames": 16,
+          "authorized_real_frames": 0
+        }
+      },
+      "arms": {
+        "v1": {
+          "threshold": 0.1,
+          "status": "calibrated_candidate_threshold",
+          "train_steps": 160,
+          "train_seconds": 2.66,
+          "locked_frames": 16,
+          "metrics": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "mean_matched_iou": 0.7468393171863805,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "scenes": {
+              "gameplay": {
+                "f1": 1.0,
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "tp": 33
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 14,
+                "recall": 1.0,
+                "refs": 14
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 33
+          },
+          "threshold_candidates": 33,
+          "ap50": 1.0,
+          "ap75": 0.30990099009900984
+        },
+        "v2": {
+          "threshold": 0.5,
+          "status": "calibrated_candidate_threshold",
+          "train_steps": 160,
+          "train_seconds": 2.35,
+          "locked_frames": 16,
+          "metrics": {
+            "f1": 0.8787878787878788,
+            "fn": 4,
+            "fp": 4,
+            "mean_matched_iou": 0.724912945937145,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 0.8787878787878788,
+            "recall": 0.8787878787878788,
+            "scenes": {
+              "gameplay": {
+                "f1": 0.8787878787878788,
+                "fn": 4,
+                "fp": 4,
+                "precision": 0.8787878787878788,
+                "recall": 0.8787878787878788,
+                "tp": 29
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 12,
+                "recall": 0.8571428571428571,
+                "refs": 14
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 29
+          },
+          "threshold_candidates": 33,
+          "ap50": 0.9409841729514564,
+          "ap75": 0.2035189896698648
+        }
+      }
+    },
+    "crowd": {
+      "structural": {
+        "positive_frames": 45,
+        "target_boxes": 225,
+        "v1_sources_accepted": 15,
+        "v1_sources_refused": 45,
+        "v2_sources_accepted": 60
+      },
+      "split_counts": {
+        "train": {
+          "frames": 32,
+          "bodies": 120,
+          "negative_frames": 8,
+          "generated_frames": 32,
+          "authorized_real_frames": 0
+        },
+        "calibration": {
+          "frames": 12,
+          "bodies": 45,
+          "negative_frames": 3,
+          "generated_frames": 12,
+          "authorized_real_frames": 0
+        },
+        "locked_test": {
+          "frames": 16,
+          "bodies": 60,
+          "negative_frames": 4,
+          "generated_frames": 16,
+          "authorized_real_frames": 0
+        }
+      },
+      "arms": {
+        "v2": {
+          "threshold": 0.3,
+          "status": "calibrated_candidate_threshold",
+          "train_steps": 160,
+          "train_seconds": 2.72,
+          "locked_frames": 16,
+          "metrics": {
+            "f1": 0.8455284552845529,
+            "fn": 8,
+            "fp": 11,
+            "mean_matched_iou": 0.7360684377156002,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 0.8253968253968254,
+            "recall": 0.8666666666666667,
+            "scenes": {
+              "gameplay": {
+                "f1": 0.8455284552845529,
+                "fn": 8,
+                "fp": 11,
+                "precision": 0.8253968253968254,
+                "recall": 0.8666666666666667,
+                "tp": 52
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 52
+          },
+          "threshold_candidates": 63,
+          "ap50": 0.8389518568523462,
+          "ap75": 0.42269845034437137
+        }
+      }
+    }
+  }
+}

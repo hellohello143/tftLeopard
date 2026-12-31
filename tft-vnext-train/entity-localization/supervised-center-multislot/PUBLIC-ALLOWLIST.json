@@ -1,0 +1,55 @@
+{
+  "scope": "Original additive generated-only multi-slot architecture, generated fixture/test code and aggregate geometry/software smoke; no actual source imagery, model checkpoints, private labels or raw predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3c9707609b6bed930a57c9cfaa75353d3388d21a51a9ac95bfe4541de27996af",
+      "bytes": 5304
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "c21ec2ee745b7c1657a04f85e9e8e303ddb4661745c6cdb7881b2e5876014923",
+      "bytes": 2193
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "b9b8599a95a1874cc7d05aecc586a791e45315d74c1cdbbe23e4ad1a8c383137",
+      "bytes": 826
+    },
+    {
+      "path": "multislot_head.py",
+      "sha256": "1602c3f76653f55efcc8a18d6ac7ea179f4b4f429a58bb38c460c167a9491de7",
+      "bytes": 4335
+    },
+    {
+      "path": "detector.py",
+      "sha256": "cc6fcaa2ed95a1097694fa3a90b986cd3f99050068146945ec116461fd39fdc9",
+      "bytes": 19246
+    },
+    {
+      "path": "smoke.py",
+      "sha256": "70366e20cd67ea62c517f74baf51c3789596f7ca069193dfd4e04f94df44dfb8",
+      "bytes": 5367
+    },
+    {
+      "path": "structural.py",
+      "sha256": "1ffb83bebe2e1282e1c8a8fc38bad19e4e1291a65682fd781d2c9eba62ee03a7",
+      "bytes": 2153
+    },
+    {
+      "path": "test_multislot.py",
+      "sha256": "e5630375869833986721de988b9affbbaac3fa6f7388741a39cbb3f1bbeadad8",
+      "bytes": 3203
+    },
+    {
+      "path": "public/structural.json",
+      "sha256": "2969773844e19258c5e77c3e00897e4072878e71c8a8ab9a6148d013bc516fbe",
+      "bytes": 5930
+    },
+    {
+      "path": "public/smoke.json",
+      "sha256": "491f462279dc9e84174a01cfc6765f05d9d777515284519ae515d24ef66fd86a",
+      "bytes": 1236
+    }
+  ]
+}

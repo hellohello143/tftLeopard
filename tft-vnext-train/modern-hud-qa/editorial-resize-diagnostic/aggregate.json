@@ -1,0 +1,113 @@
+{
+  "scope": "four dependent prelaunch publisher-resized static PC-layout stills in ONE conservative creator family; single manual rater before inference; no rights/patch/native/independence/qualification claim; no unit or shop model invoked",
+  "original_size": [
+    1024,
+    576
+  ],
+  "derived_size": [
+    640,
+    360
+  ],
+  "original_route": "unchanged native720_viewport_exact; min 1280x720",
+  "derived_route": "explicit deterministic PIL RGB Lanczos 640x360, then unchanged lowres_source_v32_exact; never native",
+  "pillow": "13.0.0",
+  "source_count": 4,
+  "conservative_creator_groups": 1,
+  "visible_primary_hud_fields": 9,
+  "hidden_primary_hud_fields": 3,
+  "raw_route_quality_refusals": 4,
+  "source_truth_sha256": "fd2c1722b67c7e9464e72d5ca9f90e408b715d008f41fc54e55a088bf6ea0988",
+  "transform_truth_sha256": "7af78552273e99a0c3ca02d92a20841544ede7a5c2ff9fd5fe607bfe06274137",
+  "private_prediction_sha256": "67ebfec88abf63200519ce979e9ac531d676ab274b7749d1c04eb4fe32d90189",
+  "manual_non_hud_reference_counts": {
+    "visible_occupied_shop_name_price_pairs": 12,
+    "visible_empty_shop_slots": 2,
+    "partial_shop_slots": 1,
+    "coarse_visible_body_refs": 38,
+    "partial_body_refs": 3,
+    "trusted_body_identities": 0,
+    "not_scored_by_hud_only_model": true
+  },
+  "models": {
+    "raw": {
+      "counts": {
+        "abstain": 9,
+        "hidden_withheld": 3
+      },
+      "by_field": {
+        "stage": {
+          "abstain": 4
+        },
+        "level": {
+          "abstain": 2,
+          "hidden_withheld": 2
+        },
+        "gold": {
+          "abstain": 3,
+          "hidden_withheld": 1
+        }
+      },
+      "route_status": {
+        "unsupported_source_viewport": 4
+      },
+      "single_call_frame_ms": {
+        "n": 4,
+        "median": 0.016,
+        "max": 0.037,
+        "not_warm_benchmark": true
+      }
+    },
+    "transformed": {
+      "counts": {
+        "correct": 6,
+        "abstain": 3,
+        "hidden_withheld": 3
+      },
+      "by_field": {
+        "stage": {
+          "correct": 2,
+          "abstain": 2
+        },
+        "level": {
+          "abstain": 1,
+          "hidden_withheld": 2,
+          "correct": 1
+        },
+        "gold": {
+          "correct": 3,
+          "hidden_withheld": 1
+        }
+      },
+      "route_status": {
+        "research_candidate_only": 4
+      },
+      "single_call_frame_ms": {
+        "n": 4,
+        "median": 45.235,
+        "max": 59.82,
+        "not_warm_benchmark": true
+      }
+    }
+  },
+  "source_code_pins": {
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "lowres_source_predictor.py": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+    "lowres_source_v3.py": "45ec51262287ef4c0649637983837b9ea981d8e8955ab472e96d9ad772c8b0c5",
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "native_direct_predictor.py": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "roi_panel_guarded_predictor.py": "7c4c4130bfd294b0ff07f244c0dd5409fb04f71df93963cd362dee36313ff046",
+    "coin_anchor_predictor.py": "a771f85fe365e31cd63b72ebe591be108f1f120fcf7dfef86ba31e598d840a1d",
+    "token_groups.py": "2624d98076c2dbb46b41b835086ef5db84eede18168a72722099ba7ceb5f20b4",
+    "direct_fast_predictor.py": "ecd41499be7166c5e816a984c13e1d8978d38d706c9fd5caa757717e86151571",
+    "geometry.py": "16e2e64ac882ca5d5de89147b6ae24b28d63d02792410b5faa714d1081d9d902",
+    "../native-highres/predictor.py": "bbfce09aa2d3e7a0a9345ec68fbf5ab98b22ac5b131df227682bc4371e8e4737",
+    "../native-highres/predictor_v2.py": "68a946bbb84fc3d2e6194d8f77fd1fcc49268a4c9a8afc369ec80ffd4106c997"
+  },
+  "qualification_gate": false,
+  "no_training": true
+}

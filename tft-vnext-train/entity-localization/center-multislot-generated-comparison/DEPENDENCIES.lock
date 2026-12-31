@@ -1,0 +1,9 @@
+705d067fe9d076f82a6b50fdf06044ea81dc46f5a4b3174671c58ab0463675dd  PROTOCOL.md
+c34d2ce16c3e18c95da3230988d853ab811cc3767d436c6ed850c681b1a26805  ../supervised-center-head/detector.py
+094b7ccdea8b93edcf74d8a9ed9bf30e92d0999337d333d3a882ba57f7ed8a79  ../supervised-center-head/center_head.py
+cc6fcaa2ed95a1097694fa3a90b986cd3f99050068146945ec116461fd39fdc9  ../supervised-center-multislot/detector.py
+1602c3f76653f55efcc8a18d6ac7ea179f4b4f429a58bb38c460c167a9491de7  ../supervised-center-multislot/multislot_head.py
+488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e  ../supervised-body-detector-v2/prepare.py
+396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c  ../supervised-body-detector-v2/metrics.py
+7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f  ../body-training-contract-v2/contract.py
+0392eef0ee801ca645f16a35ebe078feb1fe9fcc835daa614a983bb7c43e54b3  fixtures.py

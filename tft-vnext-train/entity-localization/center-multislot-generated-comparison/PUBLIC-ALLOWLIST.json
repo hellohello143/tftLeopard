@@ -1,0 +1,50 @@
+{
+  "scope": "Original generated-only fixture/training orchestration/resource measurement code and aggregate synthetic results. No real sources, generated asset files, checkpoint weights, private receipts or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4b07ad624acf0eac21a556b25d861cae44a28ee5c60f5d16069c6e85f00118fa",
+      "bytes": 3577
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "705d067fe9d076f82a6b50fdf06044ea81dc46f5a4b3174671c58ab0463675dd",
+      "bytes": 3251
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "7491ef1808593233c05f8c6f062f4000be2a005a5be6e73d7112672c7e4405bf",
+      "bytes": 914
+    },
+    {
+      "path": "fixtures.py",
+      "sha256": "0392eef0ee801ca645f16a35ebe078feb1fe9fcc835daa614a983bb7c43e54b3",
+      "bytes": 3261
+    },
+    {
+      "path": "learned.py",
+      "sha256": "26732ff4ec634dac68822a6441b8f93efb066fe213604784d696dcc5dca2e9fe",
+      "bytes": 5626
+    },
+    {
+      "path": "resource_compare.py",
+      "sha256": "0ef2d34bed69bf97ffefb6371a02a4d4d7f5ec7582b9a4bfd61eb3cdbd3ee19b",
+      "bytes": 3615
+    },
+    {
+      "path": "test_fixtures.py",
+      "sha256": "640264f9ec5fdcd090237e66fa9fc208441e5b9d88c8679e400baec29b15c426",
+      "bytes": 1098
+    },
+    {
+      "path": "public/generated-learning.json",
+      "sha256": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506",
+      "bytes": 6721
+    },
+    {
+      "path": "public/resource.json",
+      "sha256": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab",
+      "bytes": 2516
+    }
+  ]
+}

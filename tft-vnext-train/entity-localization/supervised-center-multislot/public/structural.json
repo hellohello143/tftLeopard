@@ -1,0 +1,233 @@
+{
+  "scope": "Prior fixed artificial stress geometry and one generated zero tensor; target representability only, no inference ground truth or learned model accuracy. Subpixel and identical rectangle cases nonadmissible source controls.",
+  "generated_cases": {
+    "normal_integer": {
+      "explicit_generated_targets": 1,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      }
+    },
+    "tiny_integer": {
+      "explicit_generated_targets": 1,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      }
+    },
+    "subpixel_nonadmissible": {
+      "explicit_generated_targets": 1,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      }
+    },
+    "extreme_subpixel_nonadmissible": {
+      "explicit_generated_targets": 1,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      }
+    },
+    "border_small": {
+      "explicit_generated_targets": 2,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 2,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 2,
+        "positive_target_dropped": false
+      }
+    },
+    "border_subpixel_nonadmissible": {
+      "explicit_generated_targets": 1,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 1,
+        "positive_target_dropped": false
+      }
+    },
+    "same_cell_distinct": {
+      "explicit_generated_targets": 2,
+      "v1": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "multiple reviewed bodies in one stride8 cell; no silent target overwrite",
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 2,
+        "positive_target_dropped": false
+      }
+    },
+    "different_cells_close_tiny": {
+      "explicit_generated_targets": 2,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 2,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 2,
+        "positive_target_dropped": false
+      }
+    },
+    "nested_same_center": {
+      "explicit_generated_targets": 2,
+      "v1": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "multiple reviewed bodies in one stride8 cell; no silent target overwrite",
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 2,
+        "positive_target_dropped": false
+      }
+    },
+    "identical_nonadmissible": {
+      "explicit_generated_targets": 2,
+      "v1": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "multiple reviewed bodies in one stride8 cell; no silent target overwrite",
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "duplicate target rectangle",
+        "positive_target_dropped": false
+      }
+    },
+    "crowded_tiny_integer": {
+      "explicit_generated_targets": 12,
+      "v1": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "multiple reviewed bodies in one stride8 cell; no silent target overwrite",
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 12,
+        "positive_target_dropped": false
+      }
+    },
+    "empty_control": {
+      "explicit_generated_targets": 0,
+      "v1": {
+        "accepted": true,
+        "encoded_positives": 0,
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": true,
+        "encoded_positives": 0,
+        "positive_target_dropped": false
+      }
+    },
+    "six_slot_overflow": {
+      "explicit_generated_targets": 6,
+      "v1": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "multiple reviewed bodies in one stride8 cell; no silent target overwrite",
+        "positive_target_dropped": false
+      },
+      "four_slot": {
+        "accepted": false,
+        "encoded_positives": 0,
+        "reason": "more than four bodies in stride8 cell; no selective dropping",
+        "positive_target_dropped": false
+      }
+    }
+  },
+  "generated_resource": {
+    "v1": {
+      "params": 94645,
+      "raw_output_shapes": {
+        "center_logits": [
+          1,
+          1,
+          46,
+          80
+        ],
+        "offset_logits": [
+          1,
+          2,
+          46,
+          80
+        ],
+        "log_size": [
+          1,
+          2,
+          46,
+          80
+        ]
+      },
+      "raw_output_bytes": 73600
+    },
+    "four_slot": {
+      "params": 95380,
+      "raw_output_shapes": {
+        "center_logits": [
+          1,
+          4,
+          46,
+          80
+        ],
+        "offset_logits": [
+          1,
+          4,
+          2,
+          46,
+          80
+        ],
+        "log_size": [
+          1,
+          4,
+          2,
+          46,
+          80
+        ]
+      },
+      "raw_output_bytes": 294400
+    }
+  }
+}

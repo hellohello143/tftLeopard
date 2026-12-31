@@ -1,0 +1,226 @@
+{
+  "scope": "Sequential versus exact-width three-view batch inside already rejected explicit JA source route. Generated-label substitutions on two previously designated live development backgrounds, seven old hidden regression scenes with artificially bound JA metadata. 63 correlated cases, no heldout/new source, training or promotion. Two balanced warmed full-frame calls per case per arm, input already decoded; all other fields exact, default unchanged.",
+  "counts": {
+    "old_hidden": {
+      "cases": 7,
+      "record_exact": 7,
+      "record_except_scores_exact": 7,
+      "final_stage_level_gold_value_exact": 7,
+      "audit_exact": 7,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_known_ja": 7,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_fields_exact": 14
+    },
+    "en": {
+      "cases": 6,
+      "record_exact": 6,
+      "record_except_scores_exact": 6,
+      "final_stage_level_gold_value_exact": 6,
+      "audit_exact": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "en_wrong_ja": {
+      "cases": 6,
+      "record_exact": 6,
+      "record_except_scores_exact": 6,
+      "final_stage_level_gold_value_exact": 6,
+      "audit_exact": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "tw": {
+      "cases": 6,
+      "record_exact": 6,
+      "record_except_scores_exact": 6,
+      "final_stage_level_gold_value_exact": 6,
+      "audit_exact": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_original": 6,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_fields_exact": 12,
+      "original_record_exact": 6,
+      "old_correct": 1,
+      "new_correct": 1
+    },
+    "tw_wrong_ja": {
+      "cases": 6,
+      "record_exact": 6,
+      "record_except_scores_exact": 6,
+      "final_stage_level_gold_value_exact": 6,
+      "audit_exact": 6,
+      "v5_lexical_reads": 18,
+      "digit_attempts": 0,
+      "candidate_rows": 6,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "jp": {
+      "cases": 6,
+      "record_exact": 6,
+      "record_except_scores_exact": 6,
+      "final_stage_level_gold_value_exact": 6,
+      "audit_exact": 6,
+      "v5_lexical_reads": 12,
+      "digit_attempts": 0,
+      "candidate_rows": 4,
+      "route_known_ja": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12
+    },
+    "jp_missing": {
+      "cases": 6,
+      "record_exact": 6,
+      "record_except_scores_exact": 6,
+      "final_stage_level_gold_value_exact": 6,
+      "audit_exact": 6,
+      "v5_lexical_reads": 0,
+      "digit_attempts": 0,
+      "candidate_rows": 0,
+      "route_original": 6,
+      "old_abstain": 6,
+      "new_abstain": 6,
+      "other_fields_exact": 12,
+      "original_record_exact": 6
+    },
+    "generated_negative": {
+      "cases": 20,
+      "record_exact": 20,
+      "record_except_scores_exact": 20,
+      "final_stage_level_gold_value_exact": 20,
+      "audit_exact": 20,
+      "v5_lexical_reads": 39,
+      "digit_attempts": 0,
+      "candidate_rows": 13,
+      "route_known_ja": 20,
+      "old_hidden_withheld": 20,
+      "new_hidden_withheld": 20,
+      "other_fields_exact": 40
+    }
+  },
+  "warm_full_frame_ms": {
+    "old_hidden/routed": {
+      "n": 14,
+      "p50": 30.661,
+      "p95_nearest_rank": 43.244
+    },
+    "known_ja/routed": {
+      "n": 90,
+      "p50": 87.374,
+      "p95_nearest_rank": 146.437
+    },
+    "old_hidden/original": {
+      "n": 14,
+      "p50": 28.774,
+      "p95_nearest_rank": 43.022
+    },
+    "known_ja/original": {
+      "n": 90,
+      "p50": 90.669,
+      "p95_nearest_rank": 129.718
+    },
+    "en/original": {
+      "n": 12,
+      "p50": 64.142,
+      "p95_nearest_rank": 73.612
+    },
+    "original/original": {
+      "n": 36,
+      "p50": 65.258,
+      "p95_nearest_rank": 77.203
+    },
+    "en/routed": {
+      "n": 12,
+      "p50": 67.315,
+      "p95_nearest_rank": 83.393
+    },
+    "original/routed": {
+      "n": 36,
+      "p50": 65.887,
+      "p95_nearest_rank": 83.393
+    },
+    "en_wrong_ja/routed": {
+      "n": 12,
+      "p50": 91.586,
+      "p95_nearest_rank": 171.034
+    },
+    "en_wrong_ja/original": {
+      "n": 12,
+      "p50": 91.515,
+      "p95_nearest_rank": 99.21
+    },
+    "tw/original": {
+      "n": 12,
+      "p50": 67.117,
+      "p95_nearest_rank": 72.348
+    },
+    "tw/routed": {
+      "n": 12,
+      "p50": 67.174,
+      "p95_nearest_rank": 74.529
+    },
+    "tw_wrong_ja/routed": {
+      "n": 12,
+      "p50": 93.731,
+      "p95_nearest_rank": 146.437
+    },
+    "tw_wrong_ja/original": {
+      "n": 12,
+      "p50": 94.385,
+      "p95_nearest_rank": 286.506
+    },
+    "jp/original": {
+      "n": 12,
+      "p50": 102.103,
+      "p95_nearest_rank": 160.475
+    },
+    "jp/routed": {
+      "n": 12,
+      "p50": 101.167,
+      "p95_nearest_rank": 114.905
+    },
+    "jp_missing/routed": {
+      "n": 12,
+      "p50": 65.019,
+      "p95_nearest_rank": 85.473
+    },
+    "jp_missing/original": {
+      "n": 12,
+      "p50": 64.936,
+      "p95_nearest_rank": 102.274
+    },
+    "generated_negative/original": {
+      "n": 40,
+      "p50": 93.826,
+      "p95_nearest_rank": 125.316
+    },
+    "generated_negative/routed": {
+      "n": 40,
+      "p50": 88.337,
+      "p95_nearest_rank": 128.178
+    }
+  }
+}
