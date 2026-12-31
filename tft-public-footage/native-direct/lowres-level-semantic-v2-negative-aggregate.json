@@ -1,0 +1,149 @@
+{
+  "scope": "Fabricated bare numbers, clipped level text, rank, XP fractions and malformed localized labels placed in true level slot on old two live and six staged backgrounds. 70 correlated generated hidden-level semantic controls; no newly acquired source or proven actual false rate.",
+  "code_sha256": "2ba1e5e8398c7984dd80bba0e10ebcddb4db3ca7224d73422880478a5688e25c",
+  "counts": {
+    "live_dev/base": {
+      "withheld": 25,
+      "false_candidate": 3
+    },
+    "live_dev/base/control_0": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2": {
+      "withheld": 28
+    },
+    "live_dev/semantic_guard_v2/control_0": {
+      "withheld": 2
+    },
+    "live_dev/base/control_1": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_1": {
+      "withheld": 2
+    },
+    "live_dev/base/control_2": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_2": {
+      "withheld": 2
+    },
+    "live_dev/base/control_3": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_3": {
+      "withheld": 2
+    },
+    "live_dev/base/control_4": {
+      "false_candidate": 1,
+      "withheld": 1
+    },
+    "live_dev/semantic_guard_v2/control_4": {
+      "withheld": 2
+    },
+    "live_dev/base/control_5": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_5": {
+      "withheld": 2
+    },
+    "live_dev/base/control_6": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_6": {
+      "withheld": 2
+    },
+    "live_dev/base/control_7": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_7": {
+      "withheld": 2
+    },
+    "live_dev/base/control_8": {
+      "false_candidate": 2
+    },
+    "live_dev/semantic_guard_v2/control_8": {
+      "withheld": 2
+    },
+    "live_dev/base/control_9": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_9": {
+      "withheld": 2
+    },
+    "live_dev/base/control_10": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_10": {
+      "withheld": 2
+    },
+    "live_dev/base/control_11": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_11": {
+      "withheld": 2
+    },
+    "live_dev/base/control_12": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_12": {
+      "withheld": 2
+    },
+    "live_dev/base/control_13": {
+      "withheld": 2
+    },
+    "live_dev/semantic_guard_v2/control_13": {
+      "withheld": 2
+    },
+    "staged/base": {
+      "withheld": 31,
+      "false_candidate": 11
+    },
+    "staged/base/control_0": {
+      "withheld": 6
+    },
+    "staged/semantic_guard_v2": {
+      "withheld": 42
+    },
+    "staged/semantic_guard_v2/control_0": {
+      "withheld": 6
+    },
+    "staged/base/control_2": {
+      "withheld": 6
+    },
+    "staged/semantic_guard_v2/control_2": {
+      "withheld": 6
+    },
+    "staged/base/control_4": {
+      "withheld": 3,
+      "false_candidate": 3
+    },
+    "staged/semantic_guard_v2/control_4": {
+      "withheld": 6
+    },
+    "staged/base/control_6": {
+      "withheld": 6
+    },
+    "staged/semantic_guard_v2/control_6": {
+      "withheld": 6
+    },
+    "staged/base/control_8": {
+      "false_candidate": 6
+    },
+    "staged/semantic_guard_v2/control_8": {
+      "withheld": 6
+    },
+    "staged/base/control_10": {
+      "false_candidate": 2,
+      "withheld": 4
+    },
+    "staged/semantic_guard_v2/control_10": {
+      "withheld": 6
+    },
+    "staged/base/control_12": {
+      "withheld": 6
+    },
+    "staged/semantic_guard_v2/control_12": {
+      "withheld": 6
+    }
+  }
+}

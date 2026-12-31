@@ -1,0 +1,20 @@
+{
+  "generated_source_rows": 4,
+  "generated_timed_rows": 3,
+  "untimed_still_rows": 1,
+  "actual_frozen_shop_geometry_executions": 2,
+  "actual_frozen_star_candidate_executions": 1,
+  "fixture_star_candidate_count": 2,
+  "exact_decoded_repeat_shop_skips": 1,
+  "cut_forced_shop_refreshes": 1,
+  "actual_reference_model_runs": 0,
+  "actual_gameplay_sources": 0,
+  "local_replay_projection_rows": 3,
+  "atlas_still_rows": 4,
+  "atlas_claim_rows": 34,
+  "atlas_sqlite_jsonl_roundtrip": "passed",
+  "known_machine_facts": 0,
+  "trusted_canonical_assignments": 0,
+  "skipped_shop_output_copied": false,
+  "scope": "Generated original fixture only. Actual frozen geometric shop profile and pip candidate routines executed, no reference model or game detection claim. Reviewed fixture labels/PTS/replay geometry are deliberately generated assertions. Exact duplicate shop skip and verified local output shape only, no real accuracy or compute savings."
+}

@@ -1,0 +1,108 @@
+{
+  "scope": "Frozen linear verifier trained solely on original generated crop examples. Same old 30 actual 640 diagnostic frames (not independent prospective); local candidate pool ridge24+silhouette24 fixed dedup IoU .65 then synthetic-trained raw margin. Top-k budgets and synthetic-calibrated threshold separately; partial reference IoU>=.5 not actual precision. 16 old rejected non-game/result controls intentionally forced, derived640. Unknown scene abstains. One warmed full file/hash/decode/geometry+optional feature rank+JSON call per old source. No new held data, no identity/owner/canonical state.",
+  "frames": 30,
+  "results": {
+    "ridge8": {
+      "matches": 79,
+      "refs": 247,
+      "proposals": 240,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 0,
+      "missed": 168,
+      "unmatched": 161
+    },
+    "ridge16": {
+      "matches": 106,
+      "refs": 247,
+      "proposals": 479,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 0,
+      "missed": 141,
+      "unmatched": 373
+    },
+    "ridge24": {
+      "matches": 111,
+      "refs": 247,
+      "proposals": 708,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 0,
+      "missed": 136,
+      "unmatched": 597
+    },
+    "mixed24": {
+      "matches": 129,
+      "refs": 247,
+      "proposals": 719,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 1,
+      "missed": 118,
+      "unmatched": 590
+    },
+    "pool_unranked24": {
+      "matches": 112,
+      "refs": 247,
+      "proposals": 720,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 0,
+      "missed": 135,
+      "unmatched": 608
+    },
+    "verified_top8": {
+      "matches": 51,
+      "refs": 247,
+      "proposals": 240,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 0,
+      "missed": 196,
+      "unmatched": 189
+    },
+    "verified_top16": {
+      "matches": 96,
+      "refs": 247,
+      "proposals": 480,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 1,
+      "missed": 151,
+      "unmatched": 384
+    },
+    "verified_top24": {
+      "matches": 130,
+      "refs": 247,
+      "proposals": 720,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 2,
+      "missed": 117,
+      "unmatched": 590
+    },
+    "threshold_top24": {
+      "matches": 39,
+      "refs": 247,
+      "proposals": 149,
+      "weak_or_absent_refs": 11,
+      "weak_or_absent_matches": 1,
+      "missed": 208,
+      "unmatched": 110
+    }
+  },
+  "discard_wrong_scene": {
+    "frames": 16,
+    "forced_threshold_proposals": 0,
+    "frames_with_candidate": 0,
+    "unknown_scene_proposals": 0
+  },
+  "startup_ms": 124.6,
+  "timing_p50_p95_ms": {
+    "ridge24": [
+      19.5,
+      66.9
+    ],
+    "mixed24": [
+      80.4,
+      145.1
+    ],
+    "full_feature_rerank": [
+      330.6,
+      541.0
+    ]
+  }
+}

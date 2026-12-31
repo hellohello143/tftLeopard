@@ -1,0 +1,40 @@
+{
+  "scope": "Read-only comparison of source metadata, not model outputs or predictions. No actual source IDs or names published. No claim about uninspected cohorts.",
+  "canonical_current_asset_ids": 105,
+  "physical_current_sha256s": 115,
+  "older_inspected_files": 29,
+  "older_inspected_declared_rows": 616,
+  "older_file_types": {
+    "acquisition_or_selection_manifests": {
+      "files": 23,
+      "declared_rows": 555
+    },
+    "hud_split_freezes": {
+      "files": 5,
+      "declared_rows": 55
+    },
+    "prior_19_2_manifest": {
+      "files": 1,
+      "declared_rows": 6
+    }
+  },
+  "duplicate_metadata_rows_possible": true,
+  "exact_asset_id_overlap_among_comparable_records": 0,
+  "exact_raw_sha256_overlap_among_comparable_records": 0,
+  "known_exposure_risk": {
+    "current_creator_or_player_groups_overlapping_old_development_heldout_player_context_or_diagnostics": 4,
+    "current_scene_count_those_groups": 10,
+    "current_creator_groups_overlapping_prior_acquisition_only": 3,
+    "current_scene_count_prior_acquisition_only_groups": 6,
+    "old_heldout_creator_aliases_multiple_source_videos": 2
+  },
+  "interpretation": "No exact asset/file overlap among inspected comparable declarations. No proof of score contamination. Earlier acquisition alone does not establish model exposure. Distinct VODs are not necessarily creator-, player-, or match-independent. Prior heldout player familiarity and review-channel actual players must be distinguished. Clip parent ancestry unknown; a later freeze cannot erase previous exposure.",
+  "qualifying_future_holdout_rules": [
+    "Resolve normalized uploader, actual player, creator alias, source VOD, clip-parent, game/session ID, and resolution upgrade links before split.",
+    "Exclude entire connected component from a qualifying independent holdout if any member used for training, calibration, adaptation, development, threshold selection, or manual tuning.",
+    "Uncertain player or parent-game overlap stays diagnostic, not qualifying.",
+    "Report whole creator/player/game counts and source timings; distinct VOD evaluation separate from broader creator-independent generalization.",
+    "Check exact SHA and perceptual similarity independently.",
+    "Use rights-cleared holdout, frozen model and independently reviewed visible/hidden fields. Count readable abstentions as misses; no separate 1000-scene benchmark before 95% visible HUD and <=100ms warmed full-frame CPU gate."
+  ]
+}

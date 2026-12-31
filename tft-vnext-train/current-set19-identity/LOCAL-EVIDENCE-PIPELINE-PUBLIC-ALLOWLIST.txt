@@ -1,0 +1,5 @@
+LOCAL-EVIDENCE-PIPELINE-REPORT.md
+local_evidence_pipeline.py
+evaluate_local_evidence_pipeline.py
+test_local_evidence_pipeline.py
+PUBLIC-LOCAL-EVIDENCE-PIPELINE-FIXTURE-AGGREGATE.json

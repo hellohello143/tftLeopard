@@ -1,4 +1,4 @@
-# Independent modern HUD diagnostics
+# Source-separated frozen modern HUD diagnostics
 
 **The 95% readable-field / 100 ms warm full-frame target has not been met.** These experiments use small static-preview cohorts privately for recognition diagnostics, not training. Listing dates and source context do not prove actual capture date, exact patch, match independence, or native video resolution. No 1,000-frame locked benchmark has begun.
 
@@ -16,7 +16,7 @@ The 720p live cohort contains only nine readable stage fields in heldout. Level 
 
 ## Reproducible evaluation
 
-- The split is frozen by source/creator before visual labels and prediction. High-res variants of the same underlying image retain the source group and never count as independent new examples.
+- The split is frozen by recorded source and creator group labels before visual labels and prediction. High-raster variants of the same underlying image retain the source group and never count as independent new examples. Uploader aliases, actual game players and clip-parent ancestry are not fully resolved, so these diagnostics are not blanket creator-independent validation.
 - Two independent visual readings freeze before prediction. Only exact agreed typed values enter the readable denominator; conflicts are excluded, hidden opportunities tracked separately.
 - Prediction runs without truth, verifies exact source/profile hashes, never promotes candidate values to accepted state, and measures actual warmed decoded full-frame calls separately from all-field diagnostic attempts.
 - `../code/audit_contract.py` checks complete denominator, frozen split/model/profile digest, valid typed field values, ROI evidence, no game-state promotion, hidden false accepts and latency counts. Its nine generated-fixture unit tests pass.

@@ -76,7 +76,7 @@ Reading a shop card is easier than recognizing the same unit on a crowded board.
 
 ![Shop cards 21 of 26 correct, 5 withheld. Stage OCR 2 of 9 correct, 7 withheld. Board units 0 of 7 accepted, all withheld.](art/set19-diagnostics.svg)
 
-- **[Shop cards](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md)** · The correct champion ranked first on all 26 legible slots across three source groups. Five predictions fell below the acceptance threshold.
+- **[Shop cards](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md)** · On 26 manually reviewed, legible shop-name crops across three source groups (one patch-unknown, one official staged, one December guide), the correct champion ranked first 26 times; 21 were admitted and five withheld. This is a crop diagnostic, not automatic full-frame identification.
 - **[Stage OCR](tft-vnext-train/modern-hud-qa/public/README.md)** · The automatic 720p reader returned two correct stages and withheld seven. It made zero false accepts on 18 hidden fields. Warm p95 latency was **158.8 ms**.
 - **[Board units](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md)** · The reference matcher ranked **266 of 309** rendered poses correctly on its first choice. On seven previously seen staged gameplay crops it withheld every identity.
 
@@ -100,7 +100,9 @@ The samples differ in source, geometry and task. They cannot be pooled into a fu
 
 ### When does the 1,000-screenshot benchmark start?
 
-**The current results do not qualify.** The target is at least **95%** correct readable HUD fields, counting abstentions as misses, with warm full-frame HUD p95 at or below **100 ms**. The evaluation also requires hidden-field tests with zero false accepts, a frozen model and labels, representative layouts and patches, and verified separation by match and creator.
+**The current results do not qualify.** The target is at least **95%** correct readable HUD fields, counting abstentions as misses, with warm full-frame HUD p95 at or below **100 ms**. The evaluation also requires hidden-field tests with zero false accepts, a frozen model and labels, representative layouts and patches, and verified separation by match and creator. Entire connected uploader/player/game/VOD/clip-parent and resolution-variant groups with prior development or tuning exposure are excluded from the qualifying holdout; unresolved ancestry remains diagnostic.
+
+**Current acquisition audit:** 115 exact local preview JPEGs, 108 distinct visual scenes, seven true resolution upgrades, 105 normalized source asset IDs and 61 provisional creator groups. The collection includes one Android-only and one postgame result negative. It is not 108 independent matches: exact capture patch, timestamps, native game raster and rights for training or redistribution remain unverified. The most recent one-scene count correction is reclassification, not new acquisition. See the [provenance audit](tft-vnext-train/modern-global-acquisition/source-provenance-audit-2026-12-30.json), [source-group audit](tft-vnext-train/modern-global-acquisition/cross-cohort-source-audit-2026-12-30.json) and [consent-based source intake](tft-vnext-train/modern-global-acquisition/SOURCE-CONSENT-INTAKE.md).
 
 Run the checker on an [earlier diagnostic report](tft-progress/PRELIMINARY-GATE.json) to see why it falls short.
 

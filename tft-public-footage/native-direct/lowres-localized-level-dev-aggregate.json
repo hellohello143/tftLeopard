@@ -1,0 +1,350 @@
+{
+  "scope": "All nine prior native live-development and sixteen staged references plain and JPEG73 downsamples. Two older true level plate backgrounds, nine language families and five non-level lexeme negatives, three values each, all inserted text fabricated. No prospectively scored data reopened. Unsupported glyph families remain explicit. No promotion or locale-generalization claim.",
+  "code_sha256": "6017f18c7a9563c940da7c20e57370ca7f0a35f5ab25b7d47a0cd2349983e68f",
+  "counts": {
+    "live_dev/plain/base": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/plain/localized": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/jpeg73/base": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/jpeg73/localized": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/generated_en/base": {
+      "correct": 6
+    },
+    "live_dev/generated_en/localized": {
+      "correct": 6
+    },
+    "live_dev/generated_es/base": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "live_dev/generated_es/localized": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "live_dev/generated_pt/base": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "live_dev/generated_pt/localized": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "live_dev/generated_fr/base": {
+      "correct": 6
+    },
+    "live_dev/generated_fr/localized": {
+      "correct": 6
+    },
+    "live_dev/generated_de/base": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "live_dev/generated_de/localized": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "live_dev/generated_cn/base": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "live_dev/generated_cn/localized": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "live_dev/generated_tw/base": {
+      "abstain": 2,
+      "correct": 4
+    },
+    "live_dev/generated_tw/localized": {
+      "abstain": 2,
+      "correct": 4
+    },
+    "live_dev/generated_jp/base": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "live_dev/generated_jp/localized": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "live_dev/generated_kr/base": {
+      "correct": 5,
+      "abstain": 1
+    },
+    "live_dev/generated_kr/localized": {
+      "correct": 5,
+      "abstain": 1
+    },
+    "live_dev/generated_ru/base": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "live_dev/generated_ru/localized": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "live_dev/generated_negative_xp/base": {
+      "hidden_false": 3,
+      "hidden_withheld": 3
+    },
+    "live_dev/generated_negative_xp/localized": {
+      "hidden_false": 3,
+      "hidden_withheld": 3
+    },
+    "live_dev/generated_negative_rank/base": {
+      "hidden_false": 3,
+      "hidden_withheld": 3
+    },
+    "live_dev/generated_negative_rank/localized": {
+      "hidden_false": 3,
+      "hidden_withheld": 3
+    },
+    "live_dev/generated_negative_timer/base": {
+      "hidden_false": 2,
+      "hidden_withheld": 4
+    },
+    "live_dev/generated_negative_timer/localized": {
+      "hidden_false": 2,
+      "hidden_withheld": 4
+    },
+    "live_dev/generated_negative_gold/base": {
+      "hidden_withheld": 4,
+      "hidden_false": 2
+    },
+    "live_dev/generated_negative_gold/localized": {
+      "hidden_withheld": 4,
+      "hidden_false": 2
+    },
+    "live_dev/generated_negative_shop/base": {
+      "hidden_false": 3,
+      "hidden_withheld": 3
+    },
+    "live_dev/generated_negative_shop/localized": {
+      "hidden_false": 3,
+      "hidden_withheld": 3
+    },
+    "staged/plain/base": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/plain/localized": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/jpeg73/base": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/jpeg73/localized": {
+      "hidden_withheld": 10,
+      "correct": 6
+    }
+  },
+  "audit": {
+    "other_field_exact": 280,
+    "existing_level_exact": 63
+  },
+  "full_call_ms": {
+    "live_dev/plain/base": {
+      "n": 9,
+      "p50": 66.329,
+      "p95_nearest_rank": 295.053
+    },
+    "live_dev/plain/localized": {
+      "n": 9,
+      "p50": 49.744,
+      "p95_nearest_rank": 250.617
+    },
+    "live_dev/jpeg73/base": {
+      "n": 9,
+      "p50": 47.595,
+      "p95_nearest_rank": 157.79
+    },
+    "live_dev/jpeg73/localized": {
+      "n": 9,
+      "p50": 60.841,
+      "p95_nearest_rank": 246.235
+    },
+    "live_dev/generated_en/base": {
+      "n": 6,
+      "p50": 132.938,
+      "p95_nearest_rank": 161.908
+    },
+    "live_dev/generated_en/localized": {
+      "n": 6,
+      "p50": 104.933,
+      "p95_nearest_rank": 155.059
+    },
+    "live_dev/generated_es/base": {
+      "n": 6,
+      "p50": 109.687,
+      "p95_nearest_rank": 136.706
+    },
+    "live_dev/generated_es/localized": {
+      "n": 6,
+      "p50": 108.919,
+      "p95_nearest_rank": 176.848
+    },
+    "live_dev/generated_pt/base": {
+      "n": 6,
+      "p50": 132.805,
+      "p95_nearest_rank": 154.287
+    },
+    "live_dev/generated_pt/localized": {
+      "n": 6,
+      "p50": 136.233,
+      "p95_nearest_rank": 156.273
+    },
+    "live_dev/generated_fr/base": {
+      "n": 6,
+      "p50": 118.742,
+      "p95_nearest_rank": 159.447
+    },
+    "live_dev/generated_fr/localized": {
+      "n": 6,
+      "p50": 116.904,
+      "p95_nearest_rank": 155.218
+    },
+    "live_dev/generated_de/base": {
+      "n": 6,
+      "p50": 113.523,
+      "p95_nearest_rank": 164.278
+    },
+    "live_dev/generated_de/localized": {
+      "n": 6,
+      "p50": 123.036,
+      "p95_nearest_rank": 302.561
+    },
+    "live_dev/generated_cn/base": {
+      "n": 6,
+      "p50": 112.298,
+      "p95_nearest_rank": 317.833
+    },
+    "live_dev/generated_cn/localized": {
+      "n": 6,
+      "p50": 128.422,
+      "p95_nearest_rank": 182.719
+    },
+    "live_dev/generated_tw/base": {
+      "n": 6,
+      "p50": 108.449,
+      "p95_nearest_rank": 157.814
+    },
+    "live_dev/generated_tw/localized": {
+      "n": 6,
+      "p50": 112.513,
+      "p95_nearest_rank": 169.273
+    },
+    "live_dev/generated_jp/base": {
+      "n": 6,
+      "p50": 118.745,
+      "p95_nearest_rank": 188.003
+    },
+    "live_dev/generated_jp/localized": {
+      "n": 6,
+      "p50": 144.23,
+      "p95_nearest_rank": 175.224
+    },
+    "live_dev/generated_kr/base": {
+      "n": 6,
+      "p50": 152.462,
+      "p95_nearest_rank": 223.365
+    },
+    "live_dev/generated_kr/localized": {
+      "n": 6,
+      "p50": 169.138,
+      "p95_nearest_rank": 224.36
+    },
+    "live_dev/generated_ru/base": {
+      "n": 6,
+      "p50": 90.129,
+      "p95_nearest_rank": 170.165
+    },
+    "live_dev/generated_ru/localized": {
+      "n": 6,
+      "p50": 88.182,
+      "p95_nearest_rank": 180.015
+    },
+    "live_dev/generated_negative_xp/base": {
+      "n": 6,
+      "p50": 109.051,
+      "p95_nearest_rank": 140.675
+    },
+    "live_dev/generated_negative_xp/localized": {
+      "n": 6,
+      "p50": 112.24,
+      "p95_nearest_rank": 136.936
+    },
+    "live_dev/generated_negative_rank/base": {
+      "n": 6,
+      "p50": 141.595,
+      "p95_nearest_rank": 424.456
+    },
+    "live_dev/generated_negative_rank/localized": {
+      "n": 6,
+      "p50": 168.8,
+      "p95_nearest_rank": 378.491
+    },
+    "live_dev/generated_negative_timer/base": {
+      "n": 6,
+      "p50": 137.995,
+      "p95_nearest_rank": 214.385
+    },
+    "live_dev/generated_negative_timer/localized": {
+      "n": 6,
+      "p50": 143.839,
+      "p95_nearest_rank": 164.896
+    },
+    "live_dev/generated_negative_gold/base": {
+      "n": 6,
+      "p50": 103.843,
+      "p95_nearest_rank": 247.581
+    },
+    "live_dev/generated_negative_gold/localized": {
+      "n": 6,
+      "p50": 108.273,
+      "p95_nearest_rank": 126.385
+    },
+    "live_dev/generated_negative_shop/base": {
+      "n": 6,
+      "p50": 167.05,
+      "p95_nearest_rank": 223.488
+    },
+    "live_dev/generated_negative_shop/localized": {
+      "n": 6,
+      "p50": 149.022,
+      "p95_nearest_rank": 211.186
+    },
+    "staged/plain/base": {
+      "n": 16,
+      "p50": 56.256,
+      "p95_nearest_rank": 243.567
+    },
+    "staged/plain/localized": {
+      "n": 16,
+      "p50": 58.082,
+      "p95_nearest_rank": 155.013
+    },
+    "staged/jpeg73/base": {
+      "n": 16,
+      "p50": 45.666,
+      "p95_nearest_rank": 180.562
+    },
+    "staged/jpeg73/localized": {
+      "n": 16,
+      "p50": 43.083,
+      "p95_nearest_rank": 343.459
+    }
+  }
+}

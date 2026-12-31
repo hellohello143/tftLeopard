@@ -1,0 +1,20 @@
+{
+  "scope": "Original code, practical source-owner training protocol and generated test fixtures only. No real source admission, paths, labels, media, model or rights assertions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9435a8440c82f28686e7c3700ac426030a66ca91879e4605228daa398a26d5ad",
+      "bytes": 5105
+    },
+    {
+      "path": "contract.py",
+      "sha256": "576ccca6935c807c5481d0bbfa0edd158dfca5ab15972dadeb4a9c5ef1c2733b",
+      "bytes": 8992
+    },
+    {
+      "path": "test_contract.py",
+      "sha256": "ad57f387933f27d8ce43ed8e6d0eb35a8742c787fab8ae9fd5e7ce6cb4909857",
+      "bytes": 4178
+    }
+  ]
+}

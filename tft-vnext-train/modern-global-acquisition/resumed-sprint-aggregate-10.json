@@ -1,5 +1,5 @@
 {
-  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "scope": "Cumulative next acquisition audit. Exact original public static VOD/video/clip preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
   "supersedes": "resumed-sprint-aggregate-9.json count only; earlier snapshots retain historically reported estimates",
   "prior_reported_distinct_scenes": 107,
   "additional_new_distinct_scenes": 0,
@@ -21,5 +21,6 @@
   "correction": "A previously declared high-/low-resolution pair is visually a different scene within the same VOD; not an independent VOD or creator. Prior scenes and source hashes preserved. No new acquisition. Local audit of references found no high-resolution evaluation row sharing the lower-resolution labels. Older count-only snapshots superseded; no historical model metrics revised without specific evidence.",
   "rights_policy": "Private diagnostics from exact public stills only. No rights grant inferred, no redistribution, no claim of licensed current dataset. Automated/mass VOD-preview acquisition paused; seek player-owned or creator-permitted source recordings and documented scope. See https://twitchvods.app/fr/legal/terms .",
   "audit_file": "source-provenance-audit-2026-12-30.json",
-  "audit_sha256": "03cf7bd67cf09f8e2a9a92dc6ca12011a13763452518f8d7c45b867088bf1284"
+  "audit_sha256": "03cf7bd67cf09f8e2a9a92dc6ca12011a13763452518f8d7c45b867088bf1284",
+  "preview_raster_scope": "First-saved source-scene preview raster, not native game capture; highest available preview is in the linked audit."
 }

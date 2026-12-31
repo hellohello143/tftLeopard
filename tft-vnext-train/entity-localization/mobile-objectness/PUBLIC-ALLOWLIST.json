@@ -1,0 +1,40 @@
+{
+  "scope": "Original code and aggregate metrics; generated regression fixtures, no model weights, no image assets, real source labels, per-frame scores or features.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "6a31281383b32e9d201460822a2779dbf5fbae54bd7531cefcaac7f83d66a405",
+      "bytes": 1842
+    },
+    {
+      "path": "verify.py",
+      "sha256": "c8294577106ff7f46a28040b15f64ba1d2f6a66beef9d597ec30566ff5670859",
+      "bytes": 3486
+    },
+    {
+      "path": "train.py",
+      "sha256": "8ef7f23ffa2c79721ae19f7e5dd7ba6c942ba9eff3b4a7c8bfd2f06ff7b6790d",
+      "bytes": 4124
+    },
+    {
+      "path": "old_transfer.py",
+      "sha256": "665498a0c9d67042f6d60a6b2e61e2c6c1b3aead6bac8a9df33df08f1b879355",
+      "bytes": 4655
+    },
+    {
+      "path": "test_verify.py",
+      "sha256": "ce8f604820a724bf3225217eb93b3243f5fa783780d89400fb2572b4981ab956",
+      "bytes": 1786
+    },
+    {
+      "path": "public/generated-training-aggregate.json",
+      "sha256": "adeb20e757f02e881ddb9350f206b93279053f2ab20444556f47864a0349e154",
+      "bytes": 1013
+    },
+    {
+      "path": "public/old-transfer-aggregate.json",
+      "sha256": "499785e0b2bb0ca01189b2a1f816f3ce374c92fd78d3957c2e3c036de7a99b7e",
+      "bytes": 2847
+    }
+  ]
+}

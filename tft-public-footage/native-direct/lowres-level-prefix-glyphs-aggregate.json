@@ -1,0 +1,152 @@
+{
+  "scope": "Independent template prefix prototype with synthetic finite labels/negatives, source rows on old actual level backgrounds only. Same font families as rendering may overlap; not font-independent transfer. No actual future source touched; not deployed.",
+  "candidate_sha256": "b66dbaa1e716cfd735642338c438081079ffac48093083067aa616c7517460a4",
+  "bank_rows": 1360,
+  "counts": {
+    "live_dev/natural_old_prefix": {
+      "recognized": 2
+    },
+    "generated/en": {
+      "recognized": 2,
+      "withheld": 4
+    },
+    "generated/es": {
+      "withheld": 6
+    },
+    "generated/pt": {
+      "recognized": 2,
+      "withheld": 4
+    },
+    "generated/fr": {
+      "withheld": 6
+    },
+    "generated/de": {
+      "withheld": 6
+    },
+    "generated/cn": {
+      "recognized": 3,
+      "withheld": 3
+    },
+    "generated/tw": {
+      "recognized": 3,
+      "withheld": 3
+    },
+    "generated/jp": {
+      "recognized": 4,
+      "withheld": 2
+    },
+    "generated/kr": {
+      "withheld": 6
+    },
+    "generated/ru": {
+      "recognized": 2,
+      "withheld": 4
+    },
+    "generated/negative_xp": {
+      "withheld": 6
+    },
+    "generated/negative_rank": {
+      "withheld": 6
+    },
+    "generated/negative_timer": {
+      "withheld": 6
+    },
+    "generated/negative_gold": {
+      "withheld": 6
+    },
+    "generated/negative_shop": {
+      "withheld": 6
+    },
+    "staged/natural_old_prefix": {
+      "recognized": 4,
+      "withheld": 2
+    }
+  },
+  "glyph_read_ms": {
+    "live_dev/natural_old_prefix": {
+      "n": 2,
+      "p50": 869.693,
+      "p95_nearest_rank": 1734.463
+    },
+    "generated/en": {
+      "n": 6,
+      "p50": 2.113,
+      "p95_nearest_rank": 3.616
+    },
+    "generated/es": {
+      "n": 4,
+      "p50": 2.401,
+      "p95_nearest_rank": 4.613
+    },
+    "generated/pt": {
+      "n": 5,
+      "p50": 1.575,
+      "p95_nearest_rank": 2.883
+    },
+    "generated/fr": {
+      "n": 6,
+      "p50": 1.967,
+      "p95_nearest_rank": 3.012
+    },
+    "generated/de": {
+      "n": 5,
+      "p50": 2.094,
+      "p95_nearest_rank": 4.488
+    },
+    "generated/cn": {
+      "n": 6,
+      "p50": 2.899,
+      "p95_nearest_rank": 3.513
+    },
+    "generated/tw": {
+      "n": 6,
+      "p50": 2.247,
+      "p95_nearest_rank": 12.778
+    },
+    "generated/jp": {
+      "n": 4,
+      "p50": 2.232,
+      "p95_nearest_rank": 5.878
+    },
+    "generated/kr": {
+      "n": 6,
+      "p50": 1.949,
+      "p95_nearest_rank": 4.512
+    },
+    "generated/ru": {
+      "n": 3,
+      "p50": 1.853,
+      "p95_nearest_rank": 1.97
+    },
+    "generated/negative_xp": {
+      "n": 6,
+      "p50": 1.807,
+      "p95_nearest_rank": 4.253
+    },
+    "generated/negative_rank": {
+      "n": 5,
+      "p50": 2.062,
+      "p95_nearest_rank": 3.203
+    },
+    "generated/negative_timer": {
+      "n": 4,
+      "p50": 1.923,
+      "p95_nearest_rank": 2.288
+    },
+    "generated/negative_gold": {
+      "n": 6,
+      "p50": 1.305,
+      "p95_nearest_rank": 1.796
+    },
+    "generated/negative_shop": {
+      "n": 5,
+      "p50": 1.839,
+      "p95_nearest_rank": 2.259
+    },
+    "staged/natural_old_prefix": {
+      "n": 9,
+      "p50": 1.702,
+      "p95_nearest_rank": 3.797
+    }
+  }
+}

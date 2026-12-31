@@ -1,0 +1,22 @@
+{
+  "scope": "Synthetic crop class only, all original generated exact scene seeds disjoint; no real screenshot labels, renders, or crops. Frozen local pinned MobileNet pretrained vector only; learned linear margin, not calibrated probability.",
+  "backbone_sha256": "6808afe3c911792569f84cd40e958ab2d2e4f2c87cbd0bbefd0315a410c2ea8e",
+  "generated_training_scenes": 24,
+  "generated_calibration_scenes": 8,
+  "generated_heldout_scenes": 8,
+  "training_samples": 1226,
+  "calibration_samples": 411,
+  "heldout_samples": 413,
+  "heldout_positive": 173,
+  "heldout_negative": 240,
+  "heldout_true_accepted": 152,
+  "heldout_wrong_accepted": 1,
+  "heldout_positive_withheld": 21,
+  "heldout_precision": 0.9934640522875817,
+  "heldout_recall": 0.8786127167630058,
+  "heldout_f1": 0.9325153374233128,
+  "calibration_target_positive_retention": 0.9,
+  "threshold": 1.4450374841690063,
+  "private_generated_artifact_sha256": "430b9cb26950c7f63bc538ec5d2c49ced34bc98267218d5112b81eda8650fab4",
+  "training_seconds": 15.9
+}
