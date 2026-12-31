@@ -1,0 +1,58 @@
+{
+  "scope": "Immutable evidence-backed V2.2 local benchmark runner and standalone gate with generated regressions, isolated exact helper-only dependency. No raw data, actual model outputs, weights, private ledger, labels or sources. No dependency on independently edited historical full QA evaluator.",
+  "dependency_pins": [
+    {
+      "path": "evaluate_gate_v2.py",
+      "sha256": "686d5f03c7f7c90b7ce197365bba9e5f91080df1b5a2c619a5ae6042a6c49b47"
+    },
+    {
+      "path": "evaluate_gate_v21.py",
+      "sha256": "471c6122b0e4ae409776af86bdb7295ad9ad1139d5cddc91ff96382539a8edc7"
+    },
+    {
+      "path": "test_evaluate_gate_v2.py",
+      "sha256": "a0fbde9e59842bcc540cede204841d397138b933a0628210c2353234ff1185f6"
+    },
+    {
+      "path": "test_evaluate_gate_v21.py",
+      "sha256": "44f7461debbd42ad36cebb84e8225a543052f6c3cc5129392c9d089163909f10"
+    }
+  ],
+  "files": [
+    {
+      "path": "LOCAL-HUD-BENCHMARK-V2.2.md",
+      "bytes": 12994,
+      "sha256": "fa516f5f4c2bcc85743763029232b00b483bc5cb2a4983038ce51b41943bc49c"
+    },
+    {
+      "path": "local_hud_benchmark_v22.py",
+      "bytes": 45234,
+      "sha256": "f147c9f9b45391b3b2e644e5d223b90355f26e25b5f6b6667d27627abf0f15de"
+    },
+    {
+      "path": "test_local_hud_benchmark_v22.py",
+      "bytes": 29507,
+      "sha256": "86347a549b667a262b3153e1d5763c402ce499220e57cc8289cdca6580706920"
+    },
+    {
+      "path": "evaluate_gate_v22.py",
+      "bytes": 5451,
+      "sha256": "89be9af38a17c79d310fda5c353fc1290642534dc94e9bbe73b7e2b0d536740b"
+    },
+    {
+      "path": "test_evaluate_gate_v22.py",
+      "bytes": 3243,
+      "sha256": "4c0b02d62c7f2ec07b99489fa38d5ce79b0ae33572696df232f50866d6f54ed9"
+    },
+    {
+      "path": "hud_benchmark_contract_v1.py",
+      "bytes": 885,
+      "sha256": "f299f15c27b053c957e444ad6a954094828f053d56ea811423cc83f74cf1388e"
+    },
+    {
+      "path": "test_hud_benchmark_contract_v1.py",
+      "bytes": 1435,
+      "sha256": "a092448e3d44f93fe6b651cfb8095b95a50683239f4d4e941b058d5b8599f24e"
+    }
+  ]
+}
