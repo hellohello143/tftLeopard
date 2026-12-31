@@ -1,0 +1,16 @@
+{
+  "source_stills": 3,
+  "source_groups_conservative": 2,
+  "native_crops_pixel_exact": 35,
+  "old_vs_portable_rank_rows_exact": 62,
+  "max_abs_raw_margin_difference": 0.0,
+  "reference_descriptor_count": 1042,
+  "reference_classes": 94,
+  "timing_repeats_per_scene": 5,
+  "warm_original_two_modes_p50_ms": 18.432543,
+  "warm_original_two_modes_p95_ms": 51.26354079999997,
+  "warm_portable_one_pass_p50_ms": 10.903503,
+  "warm_portable_one_pass_p95_ms": 30.28422819999998,
+  "trusted_identity_assignments": 0,
+  "scope": "Previously used old Janelle/Shaunz development stills only. Pixel exact square preprocessing; exact full candidate rank order, within-crop class ranks and strict leaders identical to frozen two-pass implementation; raw float margin drift measured. Equivalence and combined strict+broad CPU timing, not new accuracy; repeated same sources timing only. No private source rows exported."
+}

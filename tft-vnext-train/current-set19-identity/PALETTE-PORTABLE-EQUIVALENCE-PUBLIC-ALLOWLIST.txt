@@ -1,0 +1,5 @@
+PALETTE-PORTABLE-EQUIVALENCE-REPORT.md
+palette_rank_portable.py
+test_palette_rank_portable.py
+evaluate_palette_rank_portable_equivalence.py
+PUBLIC-PALETTE-PORTABLE-EQUIVALENCE-AGGREGATE.json

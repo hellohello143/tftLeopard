@@ -1,0 +1,20 @@
+{
+  "scope": "Original prospective five-source native stage-track evaluator/docs/aggregate; no private media/rows/weights.",
+  "files": [
+    {
+      "path": "NATIVE720-STAGE-TRACK-FORWARD5.md",
+      "bytes": 1793,
+      "sha256": "eea1ac435c86993a664668c3f07258720c62c695bcc042427b0e402684d12ac7"
+    },
+    {
+      "path": "replay_native720_stage_track_forward5.py",
+      "bytes": 4894,
+      "sha256": "094ff0181597a377f95a6f91b75abead7627b4eeb4f914fee7ea376f9eadad2c"
+    },
+    {
+      "path": "native720-stage-track-forward5-aggregate.json",
+      "bytes": 4030,
+      "sha256": "eec94c91f9b2fea3d0933ac2339cc40ab8a1ca30f8ead603dcde5a47f4e8da5d"
+    }
+  ]
+}

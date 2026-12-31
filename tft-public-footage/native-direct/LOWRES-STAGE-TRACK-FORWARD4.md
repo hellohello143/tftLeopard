@@ -1,0 +1,9 @@
+# Four diverse 640 source previews: frozen stage-track V3 prospective test
+
+Four actual separately released 640×360 static preview rasters from four distinct creator/VOD source groups, independent source-only manual-agent agreement nine visible and three hidden own-HUD fields. Early shifted stage with upper-left overlay (own economy absent), dim planner underlying HUD manually legible, clean normal scene, and bottom-left facecam overlay (own level label/digit blocked, XP partly visible but not an own level reference). No native capture, patch, or avatar/XP fallback claim. All tested code frozen prior to source release; no prior holdout rerun or tuning.
+
+Frozen exact V3.2 5/9 readable correct, four withheld→source-stage V3 6/9 (66.7%), three withheld; zero wrong and all3 hidden fields withheld in both. Stage2/4→3/4 (one actual new early shifted stage recovered). Level1/2 unchanged, gold2/3 unchanged. Early shifted source stage now correct and both absent economy withheld; dim planner still0/3 readable admitted; clean3/3; facecam source2/2 visible and one hidden level withheld. Eight economy dictionaries and both previously admitted stages exact. Two fallback invocations, one successful; six added stage region attempts. Readable misses remain unknown. No tuning on these four now.
+
+Warm paired 12 full decoded frame calls/source/policy (48 each), V3.2 p50/p95 58.329/119.194ms → stage V3 89.799/217.057ms. Genuine prospective limited stage coverage gain with measured processing cost. Four sources not representative; neither95% readability correctness nor100ms p95 established. No promotion/1,000 screenshot trigger. Future varied dim/overlay source work separate and must freeze new candidates before inference.
+
+Original evaluator, source-provenance documentation and aggregate counters only; no private source records, raw prediction rows, acquired images, or weights public.

@@ -1,0 +1,67 @@
+{
+  "scope": "Prospective four new actual 640\u00d7360 source previews/four distinct creators, one independently reviewed English title + four damage rows, three real no-damage controls. Exact independent title gate frozen before any images/labels. No fallback row if title not recognized. Caller-verified repeat separate on positive only, no scene claim or numeric fact admitted. Numeric exact agreement only for matched independent reviewer row. Automatic path timings file\u2192hash/decode\u2192title OCR\u2192rows conditional, exclude numeric OCR; caller path decode+row geometry alone. 6 warm calls each. No source media or raw labels.",
+  "positive": {
+    "title_exact_candidate": false,
+    "title_abstained": true,
+    "auto_called_repeat": false,
+    "title_checked_line_count": 2,
+    "auto_gate_rows": {
+      "proposals": 0,
+      "by_reviewer": {
+        "root": {
+          "matches": 0,
+          "refs": 4,
+          "number_exact": 0,
+          "number_wrong_candidate": 0,
+          "number_withheld": 0
+        },
+        "luna": {
+          "matches": 0,
+          "refs": 4,
+          "number_exact": 0,
+          "number_wrong_candidate": 0,
+          "number_withheld": 0
+        }
+      }
+    },
+    "caller_verified_rows": {
+      "proposals": 4,
+      "by_reviewer": {
+        "root": {
+          "matches": 4,
+          "refs": 4,
+          "number_exact": 1,
+          "number_wrong_candidate": 0,
+          "number_withheld": 3
+        },
+        "luna": {
+          "matches": 4,
+          "refs": 4,
+          "number_exact": 1,
+          "number_wrong_candidate": 0,
+          "number_withheld": 3
+        }
+      }
+    }
+  },
+  "negative_controls": {
+    "frames": 3,
+    "auto_called": 0,
+    "any_literal": 0,
+    "row_proposals": 0
+  },
+  "timing_p50_p95_ms": {
+    "positive_auto": [
+      36.5,
+      44.3
+    ],
+    "negative_auto": [
+      12.8,
+      18.3
+    ],
+    "positive_caller": [
+      128.6,
+      212.5
+    ]
+  }
+}

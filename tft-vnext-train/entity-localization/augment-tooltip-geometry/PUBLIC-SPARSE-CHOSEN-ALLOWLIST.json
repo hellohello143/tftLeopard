@@ -1,0 +1,20 @@
+{
+  "scope": "Original frozen-method sparse chosen-list forward evaluator, aggregate and report only. No source media/raw label text or rows; older allowlists intact.",
+  "files": [
+    {
+      "path": "SPARSE-CHOSEN-REPORT.md",
+      "sha256": "7b1b82f23cbc5c7b90b8dff55503df91b3ecdca057535f837d26bfd277efb8dd",
+      "bytes": 1024
+    },
+    {
+      "path": "sparse_chosen.py",
+      "sha256": "0591795129767e38378335492eee38167a2871392ae217d336e3c6a022c0ebb0",
+      "bytes": 3572
+    },
+    {
+      "path": "public/sparse-chosen.json",
+      "sha256": "4cebf41e78263211f2e340f12fda4baede2007b3d4cb1d7e6d1c845774ed4cab",
+      "bytes": 1361
+    }
+  ]
+}

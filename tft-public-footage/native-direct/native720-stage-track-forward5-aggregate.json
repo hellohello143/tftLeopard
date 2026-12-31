@@ -1,0 +1,136 @@
+{
+  "scope": "Five newly released genuine 1280x720 static previews from five distinct VOD pages, two creator groups (three and two source previews). Independent source-only manual-agent agreement on 13 readable +2 hidden own-HUD fields; final early shifted-stage scene own economy absent, no avatar badge substitution. Frozen exact V3.8 vs stage-track, economy outputs unchanged and established stage values never overwritten. Ten warm full decoded-frame calls per source/policy, fifty each; no file decode. No earlier scored sources re-read or tuning; no native capture/patch/time claims, no representative gate.",
+  "consensus_sha256": "6d0e9dd38021acd842aef925e4f61fca5eff1b7d93fc05218cf544d8e977a02f",
+  "code_pins": {
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "stage_crosscheck_predictor.py": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "37b8e5f28c2f2f83bdf80714bc45d1de06eb22858591af25d84af2551650a4bb",
+  "source_count": 5,
+  "creator_count": 2,
+  "creator_sizes": {
+    "creator_2": 3,
+    "creator_1": 2
+  },
+  "reference_visibility": {
+    "visible": 13,
+    "hidden": 2
+  },
+  "audit": {
+    "economy_field_exact": 10,
+    "base_stage_withheld": 3,
+    "track_candidate_present": 2,
+    "existing_stage_preserved_exact": 2,
+    "track_still_withheld": 1
+  },
+  "models": {
+    "v38": {
+      "counts": {
+        "abstain": 5,
+        "correct": 8,
+        "hidden_withheld": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 3,
+          "correct": 2
+        },
+        "lobby.level": {
+          "correct": 4,
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "correct": 2,
+          "abstain": 2,
+          "hidden_withheld": 1
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "abstain": 3,
+          "correct": 6
+        },
+        "creator_1": {
+          "correct": 2,
+          "abstain": 2,
+          "hidden_withheld": 2
+        }
+      },
+      "by_visibility_scene": {
+        "own_numeric_visible": {
+          "abstain": 4,
+          "correct": 8
+        },
+        "early_hidden_own_economy": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "panel_eligibility": {
+        "own_numeric_visible/eligible": 4,
+        "early_hidden_own_economy/ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 75.336,
+        "p95_nearest_rank": 103.273
+      }
+    },
+    "stage_track": {
+      "counts": {
+        "correct": 10,
+        "abstain": 3,
+        "hidden_withheld": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 4,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "correct": 4,
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "correct": 2,
+          "abstain": 2,
+          "hidden_withheld": 1
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 8,
+          "abstain": 1
+        },
+        "creator_1": {
+          "correct": 2,
+          "abstain": 2,
+          "hidden_withheld": 2
+        }
+      },
+      "by_visibility_scene": {
+        "own_numeric_visible": {
+          "correct": 10,
+          "abstain": 2
+        },
+        "early_hidden_own_economy": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "panel_eligibility": {
+        "own_numeric_visible/eligible": 4,
+        "early_hidden_own_economy/ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 86.451,
+        "p95_nearest_rank": 165.758
+      }
+    }
+  },
+  "accuracy_gate": false
+}

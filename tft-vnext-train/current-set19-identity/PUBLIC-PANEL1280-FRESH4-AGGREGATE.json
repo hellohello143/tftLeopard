@@ -1,0 +1,56 @@
+{
+  "source_manifest_sha256": "4977b471347f307dc6158fb9671a706acd7fec61ffea72d884d738cf9a045065",
+  "frozen_primitive_hashes": {
+    "panel1280_visible_evidence_candidate.py": "54ea9fba68dd0dce7799bf542d90d91cf31d47a9df317e3f4ff3800c0c8cb90a",
+    "PANEL1280-VISIBILITY-FREEZE.json": "e3a04eeea0b750440b3a62f452a086717e72d74897184af73f33078ffc92f709",
+    "selected_panel_literal_candidate.py": "47d923b1aaceac002beb1f5aae673d3984ad10fa2368dc3bb52122050aa07980",
+    "item_group_correspondence_candidate.py": "1b0722424fd022a906d0de9f8a62a3112cc538098d8c22c78496bd104d8800b2"
+  },
+  "native_size": [
+    1280,
+    720
+  ],
+  "source_stills": 4,
+  "source_groups": 4,
+  "visible_literal_name_labels": 4,
+  "complete_reviewed_name_regions": 4,
+  "complete_reviewed_portrait_regions": 0,
+  "ambiguous_literal_labels": 0,
+  "literal_candidate_count": 3,
+  "literal_exact_string": 2,
+  "literal_normalized_exact": 3,
+  "literal_nonmatching_count": 0,
+  "literal_withheld_known": 1,
+  "unique_reference_truth_labels": 4,
+  "portrait_correct_candidate": 0,
+  "portrait_wrong_candidate": 0,
+  "portrait_withheld_unique": 4,
+  "ambiguous_or_unknown_portrait_candidates": 0,
+  "corroborated_correct_unique": 0,
+  "corroborated_wrong_unique": 0,
+  "corroborated_ambiguous_or_unknown": 0,
+  "known_positive_pip_labels": 4,
+  "correct_positive_pip_candidates": 2,
+  "wrong_positive_pip_candidates": 0,
+  "withheld_positive_pips": 2,
+  "reviewed_equipment_display_counts": 3,
+  "manual_visible_icon_count_preserved": 3,
+  "complete_equipment_groups": 3,
+  "manual_slot_visibility_counts": {
+    "visible_occupied_icon": 5,
+    "visible_empty_slot": 6,
+    "partial_or_occluded": 1
+  },
+  "complete_competitor_sets": 0,
+  "item_appearance_shortlists": 0,
+  "panel_status_counts": {
+    "source_local_candidates_only": 4
+  },
+  "literal_status_counts": {
+    "partial_profile_no_corroboration": 3,
+    "unsupported_panel_profile": 1
+  },
+  "warm_candidate_p95_ms": 21.826688649999998,
+  "trusted_identity_assignments": 0,
+  "scope": "Prospective native1280 source-local independently reviewed panel and visibility, immutable earlier literal/art, star and item-group candidate primitives. Literal strings vs reviewed printed names; canonical reference alias only used for aggregate candidate correctness, not identity. Manual display slot observations and counts are preserved, not automatic recognition/inventory. Unknown or partial display/competitor groups block spatial shortlist. No exact capture patch, body link, item identity, owner, upgrade tier, time or automatic panel detection. Aggregate only; no source rows, no tuning."
+}

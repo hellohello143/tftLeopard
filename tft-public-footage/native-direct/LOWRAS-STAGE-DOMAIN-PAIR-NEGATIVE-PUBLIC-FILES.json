@@ -1,0 +1,20 @@
+{
+  "scope": "Unpromoted original complete-token template source, prior-development-only negative aggregate and doc; real-derived bank/private rows excluded.",
+  "files": [
+    {
+      "path": "LOWRAS-STAGE-DOMAIN-PAIR-NEGATIVE.md",
+      "bytes": 1789,
+      "sha256": "eb9e9441184f0013f58b6663e3f357c67c279b5a79d2de987d8140eb65ad8035"
+    },
+    {
+      "path": "lowras_stage_domain_pair.py",
+      "bytes": 6807,
+      "sha256": "1cf43b9e82e52f840361cdd19162dcc7849438452735055fec9acf17d82126b6"
+    },
+    {
+      "path": "lowras-stage-domain-pair-dev-aggregate.json",
+      "bytes": 4609,
+      "sha256": "7b4558cef5116487b518ddac3bcc3a3855f6a7eef521ab767d8a39c5677c76e3"
+    }
+  ]
+}

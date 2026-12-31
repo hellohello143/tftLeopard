@@ -1,0 +1,6 @@
+PANEL1280-VISIBILITY-FREEZE.json
+PANEL1280-VISIBILITY-REPORT.md
+panel1280_visible_evidence_candidate.py
+evaluate_panel1280_visible.py
+test_panel1280_visible_evidence_candidate.py
+PUBLIC-PANEL1280-FRESH4-AGGREGATE.json

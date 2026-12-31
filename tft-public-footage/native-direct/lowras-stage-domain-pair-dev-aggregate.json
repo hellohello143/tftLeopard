@@ -1,0 +1,176 @@
+{
+  "scope": "Private prior-development-derived complete token templates, excluding any left/right glyph source equal to query old source hash. Not independent creator/match or prospective validation; localized manually reviewed source crop and generated correlated partial-token negatives. No stage digits absent from bank predicted as fact. No public bank.",
+  "bank": {
+    "known_digit_source_glyph_counts": {
+      "2": 6,
+      "6": 4,
+      "3": 5,
+      "4": 3,
+      "5": 4,
+      "1": 2
+    },
+    "generated_pair_variants": 5760,
+    "token_classes": 36,
+    "bank_sha256": "b204b29c0cb59904b7058e9c8290363114e4678e24499590a2679086f1ebcb1f"
+  },
+  "leave_old_image_out": {
+    "live_dev/plain/0.9/0.006/localized": {
+      "abstain": 7,
+      "wrong": 1
+    },
+    "live_dev/plain/0.9/0.006/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/plain/0.9/0.006/physical_dash_subset": {
+      "abstain": 7,
+      "wrong": 1
+    },
+    "live_dev/plain/0.92/0.01/localized": {
+      "abstain": 8
+    },
+    "live_dev/plain/0.92/0.01/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/plain/0.92/0.01/physical_dash_subset": {
+      "abstain": 8
+    },
+    "live_dev/plain/0.94/0.015/localized": {
+      "abstain": 8
+    },
+    "live_dev/plain/0.94/0.015/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/plain/0.94/0.015/physical_dash_subset": {
+      "abstain": 8
+    },
+    "live_dev/plain/0.96/0.02/localized": {
+      "abstain": 8
+    },
+    "live_dev/plain/0.96/0.02/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/plain/0.96/0.02/physical_dash_subset": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.9/0.006/localized": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.9/0.006/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/jpeg73/0.9/0.006/physical_dash_subset": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.92/0.01/localized": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.92/0.01/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/jpeg73/0.92/0.01/physical_dash_subset": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.94/0.015/localized": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.94/0.015/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/jpeg73/0.94/0.015/physical_dash_subset": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.96/0.02/localized": {
+      "abstain": 8
+    },
+    "live_dev/jpeg73/0.96/0.02/partial_negative": {
+      "withheld": 8
+    },
+    "live_dev/jpeg73/0.96/0.02/physical_dash_subset": {
+      "abstain": 8
+    },
+    "staged/plain/0.9/0.006/localized": {
+      "wrong": 2,
+      "abstain": 3,
+      "correct": 1
+    },
+    "staged/plain/0.9/0.006/partial_negative": {
+      "withheld": 6
+    },
+    "staged/plain/0.9/0.006/physical_dash_subset": {
+      "wrong": 2,
+      "abstain": 2,
+      "correct": 1
+    },
+    "staged/plain/0.92/0.01/localized": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/plain/0.92/0.01/partial_negative": {
+      "withheld": 6
+    },
+    "staged/plain/0.92/0.01/physical_dash_subset": {
+      "abstain": 4,
+      "correct": 1
+    },
+    "staged/plain/0.94/0.015/localized": {
+      "abstain": 6
+    },
+    "staged/plain/0.94/0.015/partial_negative": {
+      "withheld": 6
+    },
+    "staged/plain/0.94/0.015/physical_dash_subset": {
+      "abstain": 5
+    },
+    "staged/plain/0.96/0.02/localized": {
+      "abstain": 6
+    },
+    "staged/plain/0.96/0.02/partial_negative": {
+      "withheld": 6
+    },
+    "staged/plain/0.96/0.02/physical_dash_subset": {
+      "abstain": 5
+    },
+    "staged/jpeg73/0.9/0.006/localized": {
+      "abstain": 4,
+      "wrong": 1,
+      "correct": 1
+    },
+    "staged/jpeg73/0.9/0.006/partial_negative": {
+      "withheld": 6
+    },
+    "staged/jpeg73/0.9/0.006/physical_dash_subset": {
+      "abstain": 3,
+      "wrong": 1,
+      "correct": 1
+    },
+    "staged/jpeg73/0.92/0.01/localized": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/jpeg73/0.92/0.01/partial_negative": {
+      "withheld": 6
+    },
+    "staged/jpeg73/0.92/0.01/physical_dash_subset": {
+      "abstain": 4,
+      "correct": 1
+    },
+    "staged/jpeg73/0.94/0.015/localized": {
+      "abstain": 6
+    },
+    "staged/jpeg73/0.94/0.015/partial_negative": {
+      "withheld": 6
+    },
+    "staged/jpeg73/0.94/0.015/physical_dash_subset": {
+      "abstain": 5
+    },
+    "staged/jpeg73/0.96/0.02/localized": {
+      "abstain": 6
+    },
+    "staged/jpeg73/0.96/0.02/partial_negative": {
+      "withheld": 6
+    },
+    "staged/jpeg73/0.96/0.02/physical_dash_subset": {
+      "abstain": 5
+    }
+  }
+}

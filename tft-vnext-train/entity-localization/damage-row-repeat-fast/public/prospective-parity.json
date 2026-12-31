@@ -1,0 +1,29 @@
+{
+  "scope": "Exact engineering parity only across same already scored five prospective 1280 source files (includes one wrong-scene forced negative solely to exercise code). No new independent recognition evidence, no tuning or change in frozen model/gate. Every output geometry and candidate numeric literal serialized dictionary compared exactly, all remain unreviewed; full path includes source read/hash, decode, repeated rows, both-view numeric OCR on every proposal, JSON serialization. One-time reader init separate. 3 postwarm per arm/source, interleaved, shared CPU. No source labels or media.",
+  "frames": 5,
+  "identical_complete_candidate_records": 33,
+  "nonempty_unadmitted_literal_candidates": 17,
+  "reader_init_ms": 74.3,
+  "arms": {
+    "original": {
+      "geometry": [
+        96.7,
+        108.5
+      ],
+      "full": [
+        206.6,
+        320.3
+      ]
+    },
+    "cached": {
+      "geometry": [
+        71.0,
+        100.7
+      ],
+      "full": [
+        187.9,
+        249.9
+      ]
+    }
+  }
+}

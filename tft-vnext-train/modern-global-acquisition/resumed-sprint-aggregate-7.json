@@ -1,0 +1,19 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 87,
+  "additional_new_distinct_scenes": 3,
+  "distinct_scenes_total": 90,
+  "saved_file_variants_total": 97,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 43,
+    "640x360": 46,
+    "2560x1440": 1
+  },
+  "same_scene_resolution_upgrades": 7,
+  "total_bytes_all_saved_variants": 14005399,
+  "additional_scene_evidence": [
+    "three same-creator distinct 720p source previews with reduced, shifted game region in stream overlay",
+    "planning, crowded combat, and drag-grid sell pane; viewport approximate only"
+  ],
+  "note": "Exact static preview hashes; no recovered actual game capture raster or PTS. Source review pending."
+}

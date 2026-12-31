@@ -1,0 +1,20 @@
+{
+  "scope": "Same-five engineering parity supplement only, no fresh independent accuracy, no source media or private labels. Earlier source and allowlist unchanged.",
+  "files": [
+    {
+      "path": "SAME-FIVE-PARITY.md",
+      "sha256": "cf47e0284f671413162d98bf87144cc2aa9b601bd164f6064cfdd716c1439dc3",
+      "bytes": 895
+    },
+    {
+      "path": "prospective_parity.py",
+      "sha256": "8cca348b3be680bc38bc564a1cebb8394854ebcc0cdf583360454e6497a8ebda",
+      "bytes": 3275
+    },
+    {
+      "path": "public/prospective-parity.json",
+      "sha256": "c86d9c438d4097e6dc78d5283336dc180ba15b889c6fa746fae22ff56f085702",
+      "bytes": 1025
+    }
+  ]
+}

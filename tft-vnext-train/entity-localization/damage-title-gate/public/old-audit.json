@@ -1,0 +1,29 @@
+{
+  "scope": "Four actual already-used old positive damage scenes, ten old wrong-scene and 54 additional old pre-screened negatives. Independent title gate developed on four positives only; old creator overlap possible, no fresh real validation. Full source hash/decode title proposals/two-view OCR and repeated-row geometry ONLY if unique exact caller-supplied title. No row fallback. No canonical scene/value/identity. No new held 2560 or prospective Pomme/Bastida/Manute rescore.",
+  "results": {
+    "old_positive": {
+      "frames": 4,
+      "exact_title_candidates": 2,
+      "row_candidates": 11,
+      "unknown_title_frames": 2,
+      "p50_ms": 87.9,
+      "p95_ms": 226.2
+    },
+    "old_negative10": {
+      "frames": 10,
+      "exact_title_candidates": 0,
+      "row_candidates": 0,
+      "unknown_title_frames": 10,
+      "p50_ms": 7.3,
+      "p95_ms": 8.3
+    },
+    "additional_old_negative54": {
+      "frames": 54,
+      "exact_title_candidates": 0,
+      "row_candidates": 0,
+      "unknown_title_frames": 54,
+      "p50_ms": 8.2,
+      "p95_ms": 29.0
+    }
+  }
+}

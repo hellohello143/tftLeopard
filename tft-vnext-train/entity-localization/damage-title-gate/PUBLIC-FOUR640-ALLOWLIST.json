@@ -1,0 +1,20 @@
+{
+  "scope": "Original forward evaluator, aggregate and report only; no raw source text or labels/media. Prior frozen method and old-dev package intact.",
+  "files": [
+    {
+      "path": "FOUR640-FORWARD.md",
+      "sha256": "31de8766ef5d96a052afda8c612730106dd94cb690ff0561f4f256de7a1ba356",
+      "bytes": 1338
+    },
+    {
+      "path": "forward_four.py",
+      "sha256": "409125be13b33d10032bbd97110d55f6559ae8341dc2c7cd9ab51a750688cf34",
+      "bytes": 4447
+    },
+    {
+      "path": "public/forward-four640.json",
+      "sha256": "0bd82ba621f38833bc9c933c7e21c22a578518506a14eec6963b56584bc4fae5",
+      "bytes": 1967
+    }
+  ]
+}

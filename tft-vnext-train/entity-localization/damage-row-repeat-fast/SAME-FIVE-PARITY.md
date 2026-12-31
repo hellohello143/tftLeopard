@@ -1,0 +1,4 @@
+# Engineering parity on the five already scored prospective 1280 damage sources
+This is not an independent accuracy benchmark. Cached search exact matches all 33 complete geometry/literal candidate dictionaries with the original frozen row search: 25 candidates on four already-scored positive panes plus eight deliberately forced non-damage control hypotheses; 17 nonempty unadmitted numeric literals. No tuning or change.
+
+15 paired warm calls per arm. Read/hash/decode/row geometry p50 96.7→71.0ms, p95 108.5→100.7ms. Complete read/hash/decode/candidate geometry + both-view numeric OCR on every proposed row + JSON serialization p50 206.6→187.9ms, p95 320.3→249.9ms. One-time reader init74.3ms. Shared CPU, not qualified latency or any new recognition gain. No gate change, no game-state authorizations. Original media, raw numbers, source-row identities and model weights excluded.

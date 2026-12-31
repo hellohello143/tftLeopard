@@ -1,0 +1,25 @@
+{
+  "scope": "Original code, generated tests and aggregate prospective evidence only; no source labels, raw printed values, portraits or source media. Explicit gate failure kept.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "cf591e50f7746664324da55b68aa9b253cb4196662b3c5bb83c69ca6d5d60155",
+      "bytes": 2031
+    },
+    {
+      "path": "evaluate.py",
+      "sha256": "26656db5a439882b6658aec5c130334aec7954a343b4fd761acfd59130bedfe1",
+      "bytes": 5133
+    },
+    {
+      "path": "test_matching.py",
+      "sha256": "c2ed11a16d17473e40386df0ef8e36484448461ed381e3f6b47f26eeb28b3da7",
+      "bytes": 278
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "b7669b87a6b6c388c0e7aafc1e28a077ae88306222037c2b3b6cbacc370496f6",
+      "bytes": 12004
+    }
+  ]
+}

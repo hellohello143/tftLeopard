@@ -1,0 +1,30 @@
+{
+  "scope": "Original source, generated tests and aggregate old-dev/control data only. No new prospective data or raw source labels/pixels.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "da7e213c76f778f0b8611625d655a002697e17198db96c7fdb97bab04439dec2",
+      "bytes": 1596
+    },
+    {
+      "path": "title_gate.py",
+      "sha256": "514ce9e0af49216ec4dd4f215bec6b4a4e7ee05446584fed7730c9ff9da6d8bf",
+      "bytes": 3613
+    },
+    {
+      "path": "test_title_gate.py",
+      "sha256": "114745b1be49e9ddb15f071a8cd52ded5ee75801f93f144ec900d002c4fe3d98",
+      "bytes": 1445
+    },
+    {
+      "path": "old_audit.py",
+      "sha256": "9a6cf3618f5d1a9c685490882975f85a166ee9524850492651c59222e2ec6f49",
+      "bytes": 2000
+    },
+    {
+      "path": "public/old-audit.json",
+      "sha256": "08cd6c842c671072895794cac746e0f4f25a451468a18753c13d4d048b855071",
+      "bytes": 1081
+    }
+  ]
+}

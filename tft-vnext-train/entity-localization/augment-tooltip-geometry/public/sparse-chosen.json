@@ -1,0 +1,34 @@
+{
+  "scope": "One previously authorized new1280 sparse selected augment list preview, one reviewed visible literal row and two empty socket shapes with lower decoration occlusion. Exact old frozen generic hover/list geometry and OCR, no postscore tuning. Two rater pixel bounds. Empty-looking socket candidates never infer selected augments, count, or choice made. Geometry decode p95 excludes OCR. No media, raw labels or state facts.",
+  "overlay_proposals": 3,
+  "by_reviewer": {
+    "root": {
+      "outer_matched": true,
+      "outer_iou": 0.953,
+      "proposed_list_rows": 3,
+      "visible_row_icon_contains80": true,
+      "visible_row_title_contains80": true,
+      "visible_row_exact_candidate": true,
+      "visible_row_wrong_candidate": false,
+      "visible_row_withheld": false,
+      "empty_socket_overlap_candidates": 2,
+      "empty_socket_nonempty_text_candidates": 0
+    },
+    "luna": {
+      "outer_matched": true,
+      "outer_iou": 0.941,
+      "proposed_list_rows": 3,
+      "visible_row_icon_contains80": true,
+      "visible_row_title_contains80": true,
+      "visible_row_exact_candidate": true,
+      "visible_row_wrong_candidate": false,
+      "visible_row_withheld": false,
+      "empty_socket_overlap_candidates": 2,
+      "empty_socket_nonempty_text_candidates": 0
+    }
+  },
+  "geometry_p50_p95_ms": [
+    77.6,
+    87.7
+  ]
+}

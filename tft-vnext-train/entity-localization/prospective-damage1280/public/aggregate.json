@@ -1,0 +1,426 @@
+{
+  "scope": "Five genuinely new 1280\u00d7720 direct source previews from two creators, four independently reviewed visible damage panes (17 readable rows), one no-damage selected-detail panel negative. Original, repeat and structural gate frozen before source pixels/labels accessed; no post-Manute adjustment. Separate 1/2 sparse and 6/8 dense, single portrait occlusion excluded portrait score. Independent row geometries IoU>=.5, exact numeric candidates conditional on matched consensus rows; never canonical damage or portrait identities. Non-damage original/repeat forced as deliberate wrong-scene control; unknown verified scene must gate. Gate optional title corroboration measured separately. Geometry timing decode+proposals, no reader init/OCR. No 2560 or whole-game claim.",
+  "results": {
+    "two_row_sparse": {
+      "prior": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          15.5,
+          18.8
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 2,
+            "readable_consensus_refs": 2,
+            "matches": 0,
+            "portrait_refs": 2,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 2,
+            "readable_consensus_refs": 2,
+            "matches": 0,
+            "portrait_refs": 2,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "repeat": {
+        "proposals": 4,
+        "geometry_p50_p95_ms": [
+          101.3,
+          106.5
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 2,
+            "readable_consensus_refs": 2,
+            "matches": 2,
+            "portrait_refs": 2,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 2,
+            "number_exact": 2,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 2,
+            "readable_consensus_refs": 2,
+            "matches": 2,
+            "portrait_refs": 2,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 2,
+            "number_exact": 2,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "gate": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          109.8,
+          117.0
+        ],
+        "visual_candidate": false,
+        "title_literal_corroborated": false,
+        "withheld_rows": 4,
+        "by_reviewer": {
+          "root": {
+            "refs": 2,
+            "readable_consensus_refs": 2,
+            "matches": 0,
+            "portrait_refs": 2,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 2,
+            "readable_consensus_refs": 2,
+            "matches": 0,
+            "portrait_refs": 2,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      }
+    },
+    "six_row": {
+      "prior": {
+        "proposals": 2,
+        "geometry_p50_p95_ms": [
+          16.7,
+          16.9
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 6,
+            "readable_consensus_refs": 6,
+            "matches": 0,
+            "portrait_refs": 6,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 6,
+            "readable_consensus_refs": 6,
+            "matches": 0,
+            "portrait_refs": 6,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "repeat": {
+        "proposals": 8,
+        "geometry_p50_p95_ms": [
+          108.7,
+          123.3
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 6,
+            "readable_consensus_refs": 6,
+            "matches": 6,
+            "portrait_refs": 6,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 6,
+            "number_exact": 6,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 6,
+            "readable_consensus_refs": 6,
+            "matches": 6,
+            "portrait_refs": 6,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 6,
+            "number_exact": 6,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "gate": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          125.5,
+          155.3
+        ],
+        "visual_candidate": false,
+        "title_literal_corroborated": false,
+        "withheld_rows": 8,
+        "by_reviewer": {
+          "root": {
+            "refs": 6,
+            "readable_consensus_refs": 6,
+            "matches": 0,
+            "portrait_refs": 6,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 6,
+            "readable_consensus_refs": 6,
+            "matches": 0,
+            "portrait_refs": 6,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      }
+    },
+    "non_damage_control": {
+      "prior": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          18.5,
+          33.0
+        ],
+        "wrong_scene_control": true
+      },
+      "repeat": {
+        "proposals": 8,
+        "geometry_p50_p95_ms": [
+          118.1,
+          302.0
+        ],
+        "wrong_scene_control": true
+      },
+      "gate": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          133.1,
+          289.0
+        ],
+        "visual_candidate": false,
+        "title_literal_corroborated": false,
+        "withheld_rows": 8,
+        "wrong_scene_control": true
+      }
+    },
+    "eight_row": {
+      "prior": {
+        "proposals": 3,
+        "geometry_p50_p95_ms": [
+          15.7,
+          16.4
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 8,
+            "readable_consensus_refs": 8,
+            "matches": 0,
+            "portrait_refs": 8,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 8,
+            "readable_consensus_refs": 8,
+            "matches": 0,
+            "portrait_refs": 8,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "repeat": {
+        "proposals": 10,
+        "geometry_p50_p95_ms": [
+          87.7,
+          171.0
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 8,
+            "readable_consensus_refs": 8,
+            "matches": 8,
+            "portrait_refs": 8,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 8,
+            "number_exact": 8,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 8,
+            "readable_consensus_refs": 8,
+            "matches": 8,
+            "portrait_refs": 8,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 8,
+            "number_exact": 8,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "gate": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          79.1,
+          162.2
+        ],
+        "visual_candidate": false,
+        "title_literal_corroborated": false,
+        "withheld_rows": 10,
+        "by_reviewer": {
+          "root": {
+            "refs": 8,
+            "readable_consensus_refs": 8,
+            "matches": 0,
+            "portrait_refs": 8,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 8,
+            "readable_consensus_refs": 8,
+            "matches": 0,
+            "portrait_refs": 8,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      }
+    },
+    "single_row_portrait_occluded": {
+      "prior": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          21.4,
+          32.3
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 1,
+            "readable_consensus_refs": 1,
+            "matches": 0,
+            "portrait_refs": 0,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 1,
+            "readable_consensus_refs": 1,
+            "matches": 0,
+            "portrait_refs": 0,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "repeat": {
+        "proposals": 3,
+        "geometry_p50_p95_ms": [
+          100.2,
+          119.5
+        ],
+        "by_reviewer": {
+          "root": {
+            "refs": 1,
+            "readable_consensus_refs": 1,
+            "matches": 1,
+            "portrait_refs": 0,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 1,
+            "number_exact": 1,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 1,
+            "readable_consensus_refs": 1,
+            "matches": 1,
+            "portrait_refs": 0,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 1,
+            "number_exact": 1,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      },
+      "gate": {
+        "proposals": 0,
+        "geometry_p50_p95_ms": [
+          104.7,
+          173.1
+        ],
+        "visual_candidate": false,
+        "title_literal_corroborated": false,
+        "withheld_rows": 3,
+        "by_reviewer": {
+          "root": {
+            "refs": 1,
+            "readable_consensus_refs": 1,
+            "matches": 0,
+            "portrait_refs": 0,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          },
+          "luna": {
+            "refs": 1,
+            "readable_consensus_refs": 1,
+            "matches": 0,
+            "portrait_refs": 0,
+            "portrait_contains80": 0,
+            "numeric_matched_opportunities": 0,
+            "number_exact": 0,
+            "number_wrong": 0,
+            "number_withheld": 0
+          }
+        }
+      }
+    }
+  }
+}

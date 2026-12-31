@@ -1,0 +1,166 @@
+{
+  "scope": "Prospectively supplied exact 640x360 static source previews, original pixels, independent manual-agent consensus pinned before inference. No earlier scored source rerun/tuning. Existing stage fields and economic evidence preserved; only fallback stage candidates may change. Explicit hidden and uncertain/unreadable cases separately scored/unscored. Twelve paired warm decoded-frame calls per source/policy, no file decode; no native capture patch or representative gate.",
+  "consensus_sha256": [
+    "565b1ec4335644308d2bc41ae8808b104962f05fd618d832e97f13edba8ec6da"
+  ],
+  "code_pins": {
+    "lowres_stage_track_candidate.py": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "295935f7c6a8f0bdb0db30b29ba693422f1e9827bc5bd094863f24fdbcf1bdc2",
+  "source_count": 4,
+  "creator_count": 4,
+  "creator_sizes": {
+    "creator_2": 1,
+    "creator_4": 1,
+    "creator_3": 1,
+    "creator_1": 1
+  },
+  "reference_visibility": {
+    "readable": 9,
+    "hidden": 3
+  },
+  "audit": {
+    "economy_field_exact": 8,
+    "base_stage_withheld": 2,
+    "fallback_candidate_present": 1,
+    "fallback_still_withheld": 1,
+    "existing_stage_preserved_exact": 2
+  },
+  "models": {
+    "v32_exact": {
+      "counts": {
+        "abstain": 4,
+        "hidden_withheld": 3,
+        "correct": 5
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 2,
+          "correct": 2
+        },
+        "lobby.level": {
+          "hidden_withheld": 2,
+          "abstain": 1,
+          "correct": 1
+        },
+        "economy.gold": {
+          "hidden_withheld": 1,
+          "abstain": 1,
+          "correct": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        },
+        "creator_4": {
+          "abstain": 3
+        },
+        "creator_3": {
+          "correct": 3
+        },
+        "creator_1": {
+          "correct": 2,
+          "hidden_withheld": 1
+        }
+      },
+      "by_source_scene": {
+        "early shifted stage, upper left video overlay": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        },
+        "team planner overlay, underlying detail panel obscured by dimming": {
+          "abstain": 3
+        },
+        "clean_own_visible": {
+          "correct": 3
+        },
+        "bottom-left overlay, visible shop/gold": {
+          "correct": 2,
+          "hidden_withheld": 1
+        }
+      },
+      "attempted_regions_first_pass": {
+        "phase.round_raw_region_attempts": 14,
+        "lobby.level_region_attempts": 3,
+        "economy.gold_region_attempts": 3
+      },
+      "warm_full_frame_ms": {
+        "n": 48,
+        "p50": 58.329,
+        "p95_nearest_rank": 119.194
+      }
+    },
+    "stage_track_v3": {
+      "counts": {
+        "correct": 6,
+        "hidden_withheld": 3,
+        "abstain": 3
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 3,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 2,
+          "abstain": 1,
+          "correct": 1
+        },
+        "economy.gold": {
+          "hidden_withheld": 1,
+          "abstain": 1,
+          "correct": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "creator_4": {
+          "abstain": 3
+        },
+        "creator_3": {
+          "correct": 3
+        },
+        "creator_1": {
+          "correct": 2,
+          "hidden_withheld": 1
+        }
+      },
+      "by_source_scene": {
+        "early shifted stage, upper left video overlay": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "team planner overlay, underlying detail panel obscured by dimming": {
+          "abstain": 3
+        },
+        "clean_own_visible": {
+          "correct": 3
+        },
+        "bottom-left overlay, visible shop/gold": {
+          "correct": 2,
+          "hidden_withheld": 1
+        }
+      },
+      "attempted_regions_first_pass": {
+        "phase.round_raw_region_attempts": 20,
+        "lobby.level_region_attempts": 3,
+        "economy.gold_region_attempts": 3
+      },
+      "warm_full_frame_ms": {
+        "n": 48,
+        "p50": 89.799,
+        "p95_nearest_rank": 217.057
+      }
+    }
+  },
+  "accuracy_gate": false
+}
