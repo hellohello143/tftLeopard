@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated tests only. No private outputs or media.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6998,
+      "sha256": "734ccf24a43f0d5af023e7a472278a6f1daed88fb6e0a1955f3b8423d7c19468"
+    },
+    {
+      "path": "body_intake_bridge.py",
+      "bytes": 11250,
+      "sha256": "639a3f7f610be9bb2059c2d09e85c0ec3ba60bf3cd87e30a5ba87fa782d85395"
+    },
+    {
+      "path": "test_body_intake_bridge.py",
+      "bytes": 11385,
+      "sha256": "6d5e194f3b3f9ac4f289d264d1044463a06b50cc185a417706e799626bc1c27a"
+    }
+  ]
+}

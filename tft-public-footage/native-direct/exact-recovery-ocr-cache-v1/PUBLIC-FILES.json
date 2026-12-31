@@ -1,0 +1,35 @@
+{
+  "scope": "Rejected archival experiment; original first-party code for reproduction, generated tests and aggregate results only. No private rows, weights, identities, media or source labels. Not a supported/default worker.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3356,
+      "sha256": "41a8684b7ee5e74574139437bdb7e99c864874df949ec17f388d00fadc12d17b"
+    },
+    {
+      "path": "recovery_reader.py",
+      "bytes": 2130,
+      "sha256": "009141445bb0e103026cbbe6ddea4cc3501b034127604c360d16e84b0e8aafb3"
+    },
+    {
+      "path": "test_recovery.py",
+      "bytes": 2398,
+      "sha256": "635055ecd4553f2787c56ee17fe8d1a8d4b92ada090b1195645f4ddadf92831a"
+    },
+    {
+      "path": "bench.py",
+      "bytes": 4505,
+      "sha256": "8dd7dd9c022877a00d0d14cf715b03ab5185f707d1d9388b902520ebdb1dfd77"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 3104,
+      "sha256": "fb64a50325a8490b743d732982240266dbe25dfc4c31dbb1e80b8e4c8accc0ef"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 3108,
+      "sha256": "c197a02c632ea09a91fa3f933e4386167873a10e01919025c576a7cb81e4ffb5"
+    }
+  ]
+}

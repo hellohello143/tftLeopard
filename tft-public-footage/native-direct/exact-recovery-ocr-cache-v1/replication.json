@@ -1,0 +1,136 @@
+{
+  "scope": "previously reviewed retained diagnostic engineering only; no labels/accuracy/qualifying benchmark",
+  "native_size": [
+    640,
+    360
+  ],
+  "source_count": 7,
+  "creator_group_count": 4,
+  "repeats_per_source_per_arm": 6,
+  "exact_nested_nontiming_record_parity": true,
+  "logical_read_count_parity": true,
+  "order": "all six permutations, balanced per source",
+  "warm_cpu_full_frame_excluding_decode": true,
+  "overall": {
+    "uncached": {
+      "n": 42,
+      "p50_ms": 102.401,
+      "p95_nearest_rank_ms": 677.449,
+      "logical_reads": 558,
+      "executed_reads": 558,
+      "hits": 0,
+      "bypasses": 0
+    },
+    "all_frame": {
+      "n": 42,
+      "p50_ms": 108.729,
+      "p95_nearest_rank_ms": 444.91,
+      "logical_reads": 558,
+      "executed_reads": 390,
+      "hits": 168,
+      "bypasses": 0
+    },
+    "recovery_only": {
+      "n": 42,
+      "p50_ms": 110.714,
+      "p95_nearest_rank_ms": 502.111,
+      "logical_reads": 558,
+      "executed_reads": 474,
+      "hits": 84,
+      "bypasses": 0
+    }
+  },
+  "sources_with_cache_hits": {
+    "uncached": 0,
+    "all_frame": 1,
+    "recovery_only": 1
+  },
+  "by_all_frame_repetition": {
+    "exact_repeats": {
+      "source_count": 1,
+      "arms": {
+        "uncached": {
+          "n": 6,
+          "p50_ms": 626.694,
+          "p95_nearest_rank_ms": 860.531
+        },
+        "all_frame": {
+          "n": 6,
+          "p50_ms": 430.302,
+          "p95_nearest_rank_ms": 515.603
+        },
+        "recovery_only": {
+          "n": 6,
+          "p50_ms": 495.123,
+          "p95_nearest_rank_ms": 542.836
+        }
+      }
+    },
+    "no_exact_repeats": {
+      "source_count": 6,
+      "arms": {
+        "uncached": {
+          "n": 36,
+          "p50_ms": 85.659,
+          "p95_nearest_rank_ms": 214.198
+        },
+        "all_frame": {
+          "n": 36,
+          "p50_ms": 100.438,
+          "p95_nearest_rank_ms": 267.828
+        },
+        "recovery_only": {
+          "n": 36,
+          "p50_ms": 98.762,
+          "p95_nearest_rank_ms": 191.08
+        }
+      }
+    }
+  },
+  "by_existing_recovery": {
+    "recovery_invoked": {
+      "source_count": 2,
+      "arms": {
+        "uncached": {
+          "n": 12,
+          "p50_ms": 313.115,
+          "p95_nearest_rank_ms": 860.531
+        },
+        "all_frame": {
+          "n": 12,
+          "p50_ms": 243.359,
+          "p95_nearest_rank_ms": 515.603
+        },
+        "recovery_only": {
+          "n": 12,
+          "p50_ms": 274.786,
+          "p95_nearest_rank_ms": 542.836
+        }
+      }
+    },
+    "recovery_not_invoked": {
+      "source_count": 5,
+      "arms": {
+        "uncached": {
+          "n": 30,
+          "p50_ms": 81.545,
+          "p95_nearest_rank_ms": 214.198
+        },
+        "all_frame": {
+          "n": 30,
+          "p50_ms": 96.612,
+          "p95_nearest_rank_ms": 267.828
+        },
+        "recovery_only": {
+          "n": 30,
+          "p50_ms": 98.762,
+          "p95_nearest_rank_ms": 191.08
+        }
+      }
+    }
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "architecture": "x86_64",
+  "qualified": false
+}
