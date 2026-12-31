@@ -1,7 +1,7 @@
 """Per-ROI causal budget and source evidence invariants."""
 import copy,json,unittest
 from pathlib import Path
-from roi_sim import episode,verify,ROIS,GROUP,digest
+from roi_sim import episode,verify,ROIS,GROUP,digest,BOX
 from roi_schedule import run_schedule,metadata,Budget,COST
 from roi_model import Stream,Intervals,predict
 from train_roi import matches,sensor_support
@@ -10,8 +10,8 @@ def frame(t,value="10",token=None,hidden=False,cut=False):
     f["pts"]=t;f["cut"]=cut;f["shot_id"]="span1";f["view_role"]="own";f["patch"]="toy-known";f["phase"]="planning";f["quality"]="clear"
     for r in ROIS:f["visibility"][r]="hidden";f["packets"][r]={"candidates":[],"evidence":None}
     r="gold";f["visibility"][r]="hidden" if hidden else "visible"
-    cs=[{"value":value,"score":.99}];sig={"synthetic_only":True,"episode":f["episode_id"],"serial":t if token is None else token,"roi":r,"bbox_xyxy_px":[0,0,96,96],"candidate_packet":cs}
-    p={"candidates":cs,"evidence":{"signal":sig,"signal_sha256":digest(sig),"bbox_xyxy_px":[0,0,96,96]}}
+    cs=[{"value":value,"score":.99}];sig={"synthetic_only":True,"episode":f["episode_id"],"serial":t if token is None else token,"roi":r,"bbox_xyxy_px":BOX[r],"candidate_packet":cs}
+    p={"candidates":cs,"evidence":{"signal":sig,"signal_sha256":digest(sig),"bbox_xyxy_px":BOX[r]}}
     if not hidden:f["packets"][r]=p
     f["source_sha256"]="a"*64;return f
 def fake_scores(fs):
@@ -54,6 +54,27 @@ class Tests(unittest.TestCase):
  def test_roi_hash_mismatch_rejects(self):
     s=Stream();a=frame(100);a["packets"]["gold"]["evidence"]["signal_sha256"]="f"*64
     with self.assertRaises(ValueError):s.step(metadata(a),{"gold":a["packets"]["gold"]})
+ def test_public_bbox_cannot_relocate_evidence(self):
+    a=frame(100);a["packets"]["gold"]["evidence"]["bbox_xyxy_px"]=[0,0,96,96]
+    with self.assertRaises(ValueError):Stream().step(metadata(a),{"gold":a["packets"]["gold"]})
+ def test_rehashed_wrong_bbox_rejected(self):
+    a=frame(100);ev=a["packets"]["gold"]["evidence"];ev["signal"]["bbox_xyxy_px"]=[0,0,96,96]
+    ev["bbox_xyxy_px"]=[0,0,96,96];ev["signal_sha256"]=digest(ev["signal"])
+    with self.assertRaises(ValueError):Stream().step(metadata(a),{"gold":a["packets"]["gold"]})
+ def test_future_packet_rejected_even_with_rehashed_episode(self):
+    e=episode("train",0,steps=10)
+    f=next(f for f in e["frames"] if any(p["candidates"] for p in f["packets"].values()))
+    p=next(p for p in f["packets"].values() if p["candidates"]);ev=p["evidence"]
+    ev["signal"]["serial"]=len(e["frames"])+1;ev["signal_sha256"]=digest(ev["signal"])
+    bare=[{k:v for k,v in f.items() if k not in ("source_sha256","scope")} for f in e["frames"]]
+    e["source_sha256"]=digest(bare)
+    for f in e["frames"]:f["source_sha256"]=e["source_sha256"]
+    with self.assertRaises(ValueError):verify(e)
+ def test_unknown_policy_and_clock_rejected(self):
+    with self.assertRaises(ValueError):run_schedule({"frames":[]},"typo")
+    a=frame(100);m=metadata(a);m["time_base"]=[1,30]
+    with self.assertRaises(ValueError):Stream().step(m,{})
+    with self.assertRaises(ValueError):Stream().step(metadata(a),{"typo":{}})
  def test_intervals_two_independent_spaced(self):
     s=Stream();ep=Intervals();out=[]
     for t,v in ((100,"10"),(300,"10"),(500,"20"),(700,"20")):

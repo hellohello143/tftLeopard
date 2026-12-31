@@ -2,7 +2,7 @@
 from __future__ import annotations
 import math
 from collections import deque
-from roi_sim import ROIS,GROUP,GROUPS,digest
+from roi_sim import ROIS,GROUP,GROUPS,verify_packet
 from roi_schedule import visible,context
 FEATURES=("raw_score","rank","margin","top_score","quality_blur","quality_overlay",
           *("group_"+g for g in GROUPS),"previous_weight","same_top_weight","same_any_score_weight","competing_weight",
@@ -25,6 +25,8 @@ class Stream:
     def __init__(self):
         self.h={r:deque() for r in ROIS};self.seen={r:set() for r in ROIS};self.miss={};self.key=None;self.pts=None
     def step(self,meta,observed):
+        if meta["time_base"]!=[1,1000]:raise ValueError("expected millisecond source clock")
+        if not set(observed)<=set(ROIS):raise ValueError("unknown observed ROI")
         t=meta["pts"];k=context(meta)
         reset=k!=self.key or meta["cut"] or self.pts is not None and t-self.pts>1500
         if self.pts is not None and t<=self.pts:raise ValueError("nonmonotonic")
@@ -41,11 +43,9 @@ class Stream:
                 continue
             while q and t-q[0][0]>2500:q.popleft()
             if r not in observed:continue # no output, not negative or carried value
-            p=observed[r];cs=p["candidates"]
+            p=observed[r];verify_packet(r,p);cs=p["candidates"]
             if not cs:
                 q.clear();seen.clear();self.miss[r]=self.miss.get(r,0)+1;out[r]=[];continue
-            sig=p["evidence"]["signal"]
-            if digest(sig)!=p["evidence"]["signal_sha256"] or sig["roi"]!=r or sig["candidate_packet"]!=cs:raise ValueError("source evidence mismatch")
             h=p["evidence"]["signal_sha256"];dup=h in seen;cur=ref(meta,r,p)
             prior=[z for z in q if z[2]["signal_sha256"]!=h];weighted=[(math.exp(-(t-z[0])/900),z) for z in prior];total=sum(w for w,z in weighted)
             rows=[]

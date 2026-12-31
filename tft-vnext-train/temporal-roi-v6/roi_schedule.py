@@ -92,6 +92,7 @@ class RandomTrain:
 def run_schedule(e,name):
     """Select metadata first, reveal expensive per-ROI packets only for chosen.
     Output rows are actual selected source samples, no unseen values."""
+    if name not in ("fixed5","static_field_rates","adaptive_priority"):raise ValueError("unknown scheduling policy")
     baseline=Fixed5();policy=Budget(name=="adaptive_priority") if name!="fixed5" else None
     schedule=[];cost=0.;basecost=0.;pergroup={g:0 for g in GROUPS}
     for fr in e["frames"]:

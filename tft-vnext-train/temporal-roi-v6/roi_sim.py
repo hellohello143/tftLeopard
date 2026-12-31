@@ -124,16 +124,42 @@ def episode(split,index,steps=300):
     return {"episode_id":name,"source_sha256":h,"frames":frames,"gold":gold,"events":events,"scope":"generated_roi_synthetic_only"}
 def dataset(split):
     for i in range(COHORTS[split][0]):yield episode(split,i+100 if split in ("mixed_test","novel_field_dropout") else i)
+def verify_packet(r,p,episode_id=None):
+    """Validate the hashed synthetic sensor payload and its public coordinates."""
+    if r not in BOX:raise ValueError("unknown ROI")
+    cs=p["candidates"];ev=p["evidence"]
+    if not cs:
+        if ev is not None:raise ValueError("empty candidate cannot carry evidence")
+        return
+    if not isinstance(ev,dict) or not isinstance(ev.get("signal"),dict):raise ValueError("missing ROI evidence")
+    sig=ev["signal"]
+    if (sig.get("synthetic_only") is not True or digest(sig)!=ev.get("signal_sha256")
+        or sig.get("roi")!=r or sig.get("bbox_xyxy_px")!=BOX[r]
+        or ev.get("bbox_xyxy_px")!=sig.get("bbox_xyxy_px")
+        or sig.get("candidate_packet")!=cs
+        or episode_id is not None and sig.get("episode")!=episode_id):
+        raise ValueError("ROI packet mismatch")
+    if type(sig.get("serial")) is not int or sig["serial"]<0:raise ValueError("invalid packet serial")
+
 def verify(e,require_label_free=False):
     if require_label_free and ("gold" in e or "events" in e):raise ValueError("label-bearing input")
     bare=[{k:v for k,v in f.items() if k not in ("source_sha256","scope")} for f in e["frames"]]
     if digest(bare)!=e["source_sha256"]:raise ValueError("source digest mismatch")
     last=None
-    for f in e["frames"]:
-        if f["source_sha256"]!=e["source_sha256"] or f["scope"]!="generated_original_only" or f["source_class"]!="synthetic_roi_observation" or f["time_base"]!=[1,1000] or last is not None and f["pts"]<=last:raise ValueError("source/time scope")
+    for i,f in enumerate(e["frames"]):
+        if (f["episode_id"]!=e["episode_id"] or f["source_sha256"]!=e["source_sha256"]
+            or f["scope"]!="generated_original_only" or f["source_class"]!="synthetic_roi_observation"
+            or f["time_base"]!=[1,1000] or last is not None and f["pts"]<=last):
+            raise ValueError("source/time scope")
         last=f["pts"]
+        if set(f["packets"])!=set(ROIS) or set(f["visibility"])!=set(ROIS):raise ValueError("ROI coverage")
         for r,p in f["packets"].items():
+            verify_packet(r,p,e["episode_id"])
             if p["candidates"]:
-                sig=p["evidence"]["signal"]
-                if f["visibility"][r]!="visible" or digest(sig)!=p["evidence"]["signal_sha256"] or sig["roi"]!=r or sig["candidate_packet"]!=p["candidates"] or sig["episode"]!=f["episode_id"]:raise ValueError("ROI packet mismatch")
-            elif p["evidence"] is not None:raise ValueError("empty candidate cannot carry evidence")
+                if f["visibility"][r]!="visible" or f["view_role"]!="own" or f["patch"]!="toy-known":
+                    raise ValueError("ineligible ROI packet")
+                origin=p["evidence"]["signal"]["serial"]
+                if origin>i:raise ValueError("future ROI packet")
+                src=e["frames"][origin]
+                if src["shot_id"]!=f["shot_id"] or src["packets"][r]!=p:
+                    raise ValueError("ROI packet origin mismatch")
