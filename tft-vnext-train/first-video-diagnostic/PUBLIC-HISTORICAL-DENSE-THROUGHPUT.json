@@ -1,0 +1,29 @@
+{
+  "accuracy_measured": false,
+  "field_values_exported": false,
+  "first_prediction_ms": 103.323318,
+  "first_sample_pts_seconds": [
+    0,
+    1
+  ],
+  "frame_sampling_and_png_export_ms": 10686.482419,
+  "full_source_frame_rate_processing_claimed": false,
+  "last_sample_pts_seconds": [
+    176,
+    15
+  ],
+  "model_configure_ms": 1084.031267,
+  "model_entry_sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c",
+  "prediction_loop_ms": 2559.928659,
+  "prediction_loop_throughput_frames_per_second": 17.578614873423312,
+  "requested_duration_seconds": 12,
+  "sample_decode_plus_configure_plus_prediction_ms": 14330.442345,
+  "sample_sha256": "38b44161fbd887ac14f4adf48c774984ebad50cf0e6ed591163f4a4832080d00",
+  "sampled_frames": 45,
+  "sampling_cadence_ms": 250,
+  "schema": "tftleopard-short-video-throughput-only/1",
+  "scope": "historical_noncommercial_video_only_excerpt_diagnostic",
+  "source_sha256": "06a52ef2c3ea46f10c78dda4df7993c3bd812a65538a55ae03c883f1d3eab569",
+  "warm_decoded_prediction_p50_ms": 55.882244,
+  "warm_decoded_prediction_p95_ms": 64.069318
+}

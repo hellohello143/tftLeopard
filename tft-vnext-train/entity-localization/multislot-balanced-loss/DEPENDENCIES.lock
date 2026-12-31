@@ -1,0 +1,9 @@
+8407df9f7bf2fbf104db2d31064140609cdd1f7967c1d5b79a54e6502fd2c8be  PROTOCOL.md
+cc6fcaa2ed95a1097694fa3a90b986cd3f99050068146945ec116461fd39fdc9  ../supervised-center-multislot/detector.py
+1602c3f76653f55efcc8a18d6ac7ea179f4b4f429a58bb38c460c167a9491de7  ../supervised-center-multislot/multislot_head.py
+094b7ccdea8b93edcf74d8a9ed9bf30e92d0999337d333d3a882ba57f7ed8a79  ../supervised-center-head/center_head.py
+488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e  ../supervised-body-detector-v2/prepare.py
+396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c  ../supervised-body-detector-v2/metrics.py
+0392eef0ee801ca645f16a35ebe078feb1fe9fcc835daa614a983bb7c43e54b3  ../center-multislot-generated-comparison/fixtures.py
+2fcaa8c4c872101189406c89f19cb6589ff6d994119634d79d9159e4475f9665  fixtures.py
+a25ea1d5133fb02d295c7dc72e1ad5f4120848de5604e9912f3c224fd3c08bea  slot_loss.py

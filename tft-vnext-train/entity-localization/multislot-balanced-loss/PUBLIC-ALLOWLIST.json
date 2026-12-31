@@ -1,0 +1,50 @@
+{
+  "scope": "Original generated-only training-loss comparison code/tests and aggregate metrics/resource, dependency hashes. No actual game images, generated assets, trained checkpoints or private rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d12384b961a56f007c8136aa7e6fc77edda465c68ff7690ab8a12b7ea315b552",
+      "bytes": 3494
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "8407df9f7bf2fbf104db2d31064140609cdd1f7967c1d5b79a54e6502fd2c8be",
+      "bytes": 2159
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "471271ead36719a6dc6c594957be0cfe8a8e9eea0a430663d201eb9b1a569e4b",
+      "bytes": 901
+    },
+    {
+      "path": "slot_loss.py",
+      "sha256": "a25ea1d5133fb02d295c7dc72e1ad5f4120848de5604e9912f3c224fd3c08bea",
+      "bytes": 986
+    },
+    {
+      "path": "detector.py",
+      "sha256": "f1220d040ab907ef8fe255ce130cc49f9cb26a558cf7bb93033f378a45265ac1",
+      "bytes": 19556
+    },
+    {
+      "path": "fixtures.py",
+      "sha256": "2fcaa8c4c872101189406c89f19cb6589ff6d994119634d79d9159e4475f9665",
+      "bytes": 1580
+    },
+    {
+      "path": "experiment.py",
+      "sha256": "1f281ff86a2d7726330bf68fd9d06b1e4d66ea7f08ee0454f7c03e258cc72ad8",
+      "bytes": 6902
+    },
+    {
+      "path": "test_loss.py",
+      "sha256": "e838d55d3f198a544d0496f94e1d0f847a3ed1ceedd8099646875a060b07869a",
+      "bytes": 1766
+    },
+    {
+      "path": "public/generated-comparison.json",
+      "sha256": "24ea247c30eb5c6a69010c00671cd652c32c068f6f1287d7ae27997109d671e0",
+      "bytes": 8562
+    }
+  ]
+}

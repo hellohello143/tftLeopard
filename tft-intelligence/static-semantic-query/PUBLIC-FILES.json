@@ -1,0 +1,30 @@
+{
+  "scope": "Own source, generated tests, and aggregate-only authorized local static metadata lookup counts and timings. No row values/media/terminal payloads/current gameplay accuracy claims.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6092,
+      "sha256": "d663c94e6e97953fc0614cc0793326dcb3db133612f2226b0fe458404e0b0416"
+    },
+    {
+      "path": "query.py",
+      "bytes": 11224,
+      "sha256": "5e74b00075cb86e0ad439d42eb96d17594430e2d1e87bfaa2e8d6729143103ed"
+    },
+    {
+      "path": "test_query.py",
+      "bytes": 5939,
+      "sha256": "6268f1bcd2650108f4a6ae270211f3ee7ef40c1f67483d823724897177c4c9bb"
+    },
+    {
+      "path": "benchmark.py",
+      "bytes": 2670,
+      "sha256": "0787b0f6674933564fa6a8661819a0f546a736acf0ffb0aba08459a42108178a"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 15623,
+      "sha256": "c29a601dd2fefe5494f70499e72cce16b94267831ed9b507ff4fd059b93903b6"
+    }
+  ]
+}

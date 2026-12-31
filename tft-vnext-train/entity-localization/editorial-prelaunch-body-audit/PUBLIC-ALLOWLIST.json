@@ -1,0 +1,35 @@
+{
+  "scope": "Original editorial body proposal diagnostic code/tests, prior frozen hash pins and aggregate only; no actual source media, coordinates or row predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3d6d87d060cec6e1810b0c19e9ee1ed07dec744d13f4e21be90292765d301d9c",
+      "bytes": 2905
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "f9923cb22139e3ad76e2799c7093539df13fc645ffa1b208f89ce3630c8292ca",
+      "bytes": 2161
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "5b2a0e9855cd993d31d4b1444f213499b7d06aee543f611cd836ed01e43c25d0",
+      "bytes": 463
+    },
+    {
+      "path": "audit.py",
+      "sha256": "9acde4555b77b2d0a7b083a4e54e156a3b5a753c34982a82e462e98c5a9181c9",
+      "bytes": 4173
+    },
+    {
+      "path": "test_match.py",
+      "sha256": "0ac699828ce646dadf2a1ae90e9256278282844b3f581b464bc2f1598d183b4b",
+      "bytes": 615
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "c64eda3536b3deda847c84b2a6e66f04b96264a29c3d21c06bb78ada8d0bb09a",
+      "bytes": 3683
+    }
+  ]
+}

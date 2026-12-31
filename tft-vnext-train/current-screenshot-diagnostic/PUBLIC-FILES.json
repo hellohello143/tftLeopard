@@ -1,0 +1,24 @@
+{
+  "scope": "Current Set19 visual-only authorized local short diagnostic source, first-party docs and generated contract tests; no source footage, labels, model weights, benchmark results or private raw outputs",
+  "files": [
+    {
+      "path": "diagnostic.py",
+      "bytes": 18434,
+      "sha256": "509646b0fff0b9a7794f556a4e1927bbee97895bc17cef422e6adadb8c2643d4"
+    },
+    {
+      "path": "test_diagnostic.py",
+      "bytes": 4735,
+      "sha256": "79dca34c36d8b556dc8b893bd317f8f9018d8abb93206881bf741ad195a47f80"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5464,
+      "sha256": "0a2f6e0385c64af7a16cff5811484727aa40ca811e5b8164bde7b6c33aecc758"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/first-video-diagnostic/video_hud_bench.py": "38bd48b9bf1a047502a59591f0dfc4a0dc0f29d6a83fdc05152fd1b98c1ed634",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/replay.py": "5bcd0442d33a9a6402637cb08135dad11f0ebd9e52a99e2e9d659ddf7bb5fc34"
+  }
+}

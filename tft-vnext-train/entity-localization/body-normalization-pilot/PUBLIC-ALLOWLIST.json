@@ -1,0 +1,25 @@
+{
+  "scope": "Original prospective source-exclusion and annotation-request planner, review protocol and generated contract tests. No real rows, source images, new labels, predictions or training data.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9c40d90ba3dc3355a21d54f98fb28459db94e37ffe4655c0aa5a62d323345451",
+      "bytes": 6765
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "abb9a59a88d3843a4642b985435f420c16fdab4f3ed1b26599aa8b21725b6e1b",
+      "bytes": 426
+    },
+    {
+      "path": "pilot.py",
+      "sha256": "614b4bdd41c4eb587325bfa11f5441bb7130047802489d45d9920d6fbc9b097c",
+      "bytes": 7603
+    },
+    {
+      "path": "test_pilot.py",
+      "sha256": "65866ad7e68a8c89bf58436a582a1f62cfd3d69df8e26c6eee03d4fccc95b205",
+      "bytes": 3790
+    }
+  ]
+}

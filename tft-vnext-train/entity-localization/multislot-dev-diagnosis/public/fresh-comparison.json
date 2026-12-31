@@ -1,0 +1,309 @@
+{
+  "scope": "New generated-only split seeds; one trained V2 checkpoint per cohort, raw slot vs independent per-slot 3x3 peak filter; separately calibrated locked geometry, no old locked access, no real claim or default change.",
+  "cohorts": {
+    "common": {
+      "same_checkpoint": true,
+      "train_updates": 160,
+      "split_counts": {
+        "train": {
+          "frames": 32,
+          "bodies": 55,
+          "negative_frames": 8,
+          "generated_frames": 32,
+          "authorized_real_frames": 0
+        },
+        "calibration": {
+          "frames": 12,
+          "bodies": 28,
+          "negative_frames": 3,
+          "generated_frames": 12,
+          "authorized_real_frames": 0
+        },
+        "locked_test": {
+          "frames": 16,
+          "bodies": 21,
+          "negative_frames": 4,
+          "generated_frames": 16,
+          "authorized_real_frames": 0
+        }
+      },
+      "variants": {
+        "raw_slot": {
+          "selected_threshold": 0.5,
+          "operating_status": "calibrated_candidate_threshold",
+          "metrics": {
+            "tp": 19,
+            "fp": 9,
+            "fn": 2,
+            "precision": 0.6785714285714286,
+            "recall": 0.9047619047619048,
+            "f1": 0.7755102040816326,
+            "mean_matched_iou": 0.640287098170691,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "subgroup_recall": {
+              "bench": {
+                "refs": 7,
+                "hits": 6,
+                "recall": 0.8571428571428571
+              },
+              "neutral": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              },
+              "partial_visible": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              }
+            },
+            "scenes": {
+              "gameplay": {
+                "tp": 19,
+                "fp": 9,
+                "fn": 2,
+                "precision": 0.6785714285714286,
+                "recall": 0.9047619047619048,
+                "f1": 0.7755102040816326
+              },
+              "other": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null
+              }
+            }
+          },
+          "ap50": 0.8555987171505421,
+          "ap75": 0.0,
+          "raw_cap_candidates": 1600,
+          "threshold_candidates": 28
+        },
+        "per_slot_peak3x3": {
+          "selected_threshold": 0.5,
+          "operating_status": "calibrated_candidate_threshold",
+          "metrics": {
+            "tp": 18,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.9,
+            "recall": 0.8571428571428571,
+            "f1": 0.8780487804878049,
+            "mean_matched_iou": 0.631367247094458,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "subgroup_recall": {
+              "bench": {
+                "refs": 7,
+                "hits": 6,
+                "recall": 0.8571428571428571
+              },
+              "neutral": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              },
+              "partial_visible": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              }
+            },
+            "scenes": {
+              "gameplay": {
+                "tp": 18,
+                "fp": 2,
+                "fn": 3,
+                "precision": 0.9,
+                "recall": 0.8571428571428571,
+                "f1": 0.8780487804878049
+              },
+              "other": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null
+              }
+            }
+          },
+          "ap50": 0.8000000000000002,
+          "ap75": 0.0,
+          "raw_cap_candidates": 1600,
+          "threshold_candidates": 20
+        }
+      }
+    },
+    "crowd": {
+      "same_checkpoint": true,
+      "train_updates": 160,
+      "split_counts": {
+        "train": {
+          "frames": 32,
+          "bodies": 120,
+          "negative_frames": 8,
+          "generated_frames": 32,
+          "authorized_real_frames": 0
+        },
+        "calibration": {
+          "frames": 12,
+          "bodies": 45,
+          "negative_frames": 3,
+          "generated_frames": 12,
+          "authorized_real_frames": 0
+        },
+        "locked_test": {
+          "frames": 16,
+          "bodies": 60,
+          "negative_frames": 4,
+          "generated_frames": 16,
+          "authorized_real_frames": 0
+        }
+      },
+      "variants": {
+        "raw_slot": {
+          "selected_threshold": 0.5,
+          "operating_status": "calibrated_candidate_threshold",
+          "metrics": {
+            "tp": 47,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.8545454545454545,
+            "recall": 0.7833333333333333,
+            "f1": 0.8173913043478261,
+            "mean_matched_iou": 0.6817870546680388,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "subgroup_recall": {
+              "bench": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              },
+              "neutral": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              },
+              "partial_visible": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              }
+            },
+            "scenes": {
+              "gameplay": {
+                "tp": 47,
+                "fp": 8,
+                "fn": 13,
+                "precision": 0.8545454545454545,
+                "recall": 0.7833333333333333,
+                "f1": 0.8173913043478261
+              },
+              "other": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null
+              }
+            }
+          },
+          "ap50": 0.8019361349588611,
+          "ap75": 0.13377337733773378,
+          "raw_cap_candidates": 1600,
+          "threshold_candidates": 55
+        },
+        "per_slot_peak3x3": {
+          "selected_threshold": 0.5,
+          "operating_status": "calibrated_candidate_threshold",
+          "metrics": {
+            "tp": 47,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.8545454545454545,
+            "recall": 0.7833333333333333,
+            "f1": 0.8173913043478261,
+            "mean_matched_iou": 0.6817870546680388,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "subgroup_recall": {
+              "bench": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              },
+              "neutral": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              },
+              "partial_visible": {
+                "refs": 0,
+                "hits": 0,
+                "recall": null
+              }
+            },
+            "scenes": {
+              "gameplay": {
+                "tp": 47,
+                "fp": 8,
+                "fn": 13,
+                "precision": 0.8545454545454545,
+                "recall": 0.7833333333333333,
+                "f1": 0.8173913043478261
+              },
+              "other": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null
+              }
+            }
+          },
+          "ap50": 0.7828606559823917,
+          "ap75": 0.13377337733773378,
+          "raw_cap_candidates": 1600,
+          "threshold_candidates": 55
+        }
+      }
+    }
+  },
+  "resource_common_model": {
+    "1152x640": {
+      "raw_slot": {
+        "p50_ms": 35.259,
+        "p95_ms": 35.823,
+        "timed_calls": 10,
+        "raw_candidates": 100
+      },
+      "per_slot_peak3x3": {
+        "p50_ms": 32.177,
+        "p95_ms": 33.916,
+        "timed_calls": 10,
+        "raw_candidates": 100
+      }
+    },
+    "1280x720": {
+      "raw_slot": {
+        "p50_ms": 44.002,
+        "p95_ms": 59.826,
+        "timed_calls": 10,
+        "raw_candidates": 100
+      },
+      "per_slot_peak3x3": {
+        "p50_ms": 38.295,
+        "p95_ms": 90.967,
+        "timed_calls": 10,
+        "raw_candidates": 100
+      }
+    }
+  }
+}

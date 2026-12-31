@@ -1,0 +1,129 @@
+{
+  "scope": "Four prior publisher Set19 prelaunch editorial rasters, one conservative creator family, exact hash, blind manually coarse partial refs. Whole delivered raster bilinear normalized to640 then unchanged ridge, round restore, no verified viewport/native/current live. Primary visible refs38; optional mixed40 excludes one healthbar-only partial. Max cardinality IoU\u2265.5 / center\u226412 delivered pixels. Unknown unmatched, no precision or semantic/occupancy claim. 12 warmed calls per cap full read/decode/resize/geometry/restore.",
+  "frames": 4,
+  "caps": {
+    "8": {
+      "proposals": 32,
+      "subsets": {
+        "visible": {
+          "refs": 38,
+          "iou_matches": 20,
+          "center_matches": 20,
+          "iou_missed": 18,
+          "iou_unmatched_unknown": 12,
+          "center_missed": 18,
+          "center_unmatched_unknown": 12
+        },
+        "mixed_visible_plus_partial_body": {
+          "refs": 40,
+          "iou_matches": 21,
+          "center_matches": 21,
+          "iou_missed": 19,
+          "iou_unmatched_unknown": 11,
+          "center_missed": 19,
+          "center_unmatched_unknown": 11
+        },
+        "visible_board": {
+          "refs": 21,
+          "iou_matches": 8,
+          "center_matches": 8
+        },
+        "visible_bench": {
+          "refs": 17,
+          "iou_matches": 12,
+          "center_matches": 12
+        },
+        "partial_body_only": {
+          "refs": 2,
+          "iou_matches": 1,
+          "center_matches": 1
+        }
+      },
+      "p50_ms": 19.182,
+      "p95_ms": 21.181,
+      "warmed_calls": 12
+    },
+    "16": {
+      "proposals": 64,
+      "subsets": {
+        "visible": {
+          "refs": 38,
+          "iou_matches": 29,
+          "center_matches": 27,
+          "iou_missed": 9,
+          "iou_unmatched_unknown": 35,
+          "center_missed": 11,
+          "center_unmatched_unknown": 37
+        },
+        "mixed_visible_plus_partial_body": {
+          "refs": 40,
+          "iou_matches": 30,
+          "center_matches": 28,
+          "iou_missed": 10,
+          "iou_unmatched_unknown": 34,
+          "center_missed": 12,
+          "center_unmatched_unknown": 36
+        },
+        "visible_board": {
+          "refs": 21,
+          "iou_matches": 13,
+          "center_matches": 11
+        },
+        "visible_bench": {
+          "refs": 17,
+          "iou_matches": 16,
+          "center_matches": 16
+        },
+        "partial_body_only": {
+          "refs": 2,
+          "iou_matches": 1,
+          "center_matches": 1
+        }
+      },
+      "p50_ms": 19.171,
+      "p95_ms": 19.516,
+      "warmed_calls": 12
+    },
+    "40": {
+      "proposals": 159,
+      "subsets": {
+        "visible": {
+          "refs": 38,
+          "iou_matches": 31,
+          "center_matches": 30,
+          "iou_missed": 7,
+          "iou_unmatched_unknown": 128,
+          "center_missed": 8,
+          "center_unmatched_unknown": 129
+        },
+        "mixed_visible_plus_partial_body": {
+          "refs": 40,
+          "iou_matches": 32,
+          "center_matches": 31,
+          "iou_missed": 8,
+          "iou_unmatched_unknown": 127,
+          "center_missed": 9,
+          "center_unmatched_unknown": 128
+        },
+        "visible_board": {
+          "refs": 21,
+          "iou_matches": 15,
+          "center_matches": 13
+        },
+        "visible_bench": {
+          "refs": 17,
+          "iou_matches": 16,
+          "center_matches": 17
+        },
+        "partial_body_only": {
+          "refs": 2,
+          "iou_matches": 1,
+          "center_matches": 1
+        }
+      },
+      "p50_ms": 19.019,
+      "p95_ms": 19.832,
+      "warmed_calls": 12
+    }
+  }
+}

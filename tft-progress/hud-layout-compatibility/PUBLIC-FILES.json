@@ -1,0 +1,55 @@
+{
+  "scope": "Generic opt-in strict version and visual compatibility plus source-claim diagnostic-only route. Existing metadata-only static audit and generated counterfactual fixtures. No actual source pixels, benchmark historical video, raw annotations, predictor change, real qualification or approval claims.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 4411,
+      "sha256": "a46d5d64fc38f467b45ffe9b7c659d6dc39ae093211d9d493a03cd7aa82ceb2f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7122,
+      "sha256": "c5ad24300fcee131b348d92d65bb504fcc2602404e92f18cd42dd856bf4baa93"
+    },
+    {
+      "path": "layout_gate.py",
+      "bytes": 12455,
+      "sha256": "a565534416dd67f7064766881feb2d9fd478178f33f796c16edcfa5a87534ebf"
+    },
+    {
+      "path": "diagnostic_gate.py",
+      "bytes": 7125,
+      "sha256": "649a2b5d9c4226c2fae89ee55af9df8472397a1b956d2c208eb2293a4a177e68"
+    },
+    {
+      "path": "test_layout.py",
+      "bytes": 7306,
+      "sha256": "956d723671f6f9e40bf6319e4cb4fe2fa89d6e2796a5f73ee4820f7a1591a3e5"
+    },
+    {
+      "path": "fixture_report.py",
+      "bytes": 3008,
+      "sha256": "9555a387ef363c150931e79c543bcce093f8a1664fcc513f35bc41463e953a09"
+    },
+    {
+      "path": "fixture-report.json",
+      "bytes": 5684,
+      "sha256": "20f2eefc552fe1ea7d6a12fe693cf0dff92df1ce5b7e4b6830aaf9d863ca5eac"
+    },
+    {
+      "path": "audit_old_metadata.py",
+      "bytes": 1662,
+      "sha256": "9f68c35266be8ff82a7c0535827895f32f95b2e3acdd9b0e9b316c6fca5e2750"
+    },
+    {
+      "path": "old_metadata.json",
+      "bytes": 1040,
+      "sha256": "3f5719a941614e44af3385790f8059a90250ec5b2ef3cd2e55071d1bb5a417e5"
+    }
+  ],
+  "related_existing_workspace_reference_pins": {
+    "tft-progress/LOCAL-HUD-BENCHMARK-V2.2.md": "fa516f5f4c2bcc85743763029232b00b483bc5cb2a4983038ce51b41943bc49c",
+    "tft-public-footage/native-direct/README.md": "5a33fb0f4a23041ab02fffe9e5abfd51b684725fab47e625f790f65ddb146dd5",
+    "tft-public-footage/native-direct/native720_stage_track_v1_frozen.py": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c"
+  }
+}

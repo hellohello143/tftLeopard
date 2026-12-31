@@ -1,0 +1,20 @@
+{
+  "scope": "Own source, documentation and generated fixtures/tests only; no footage, source-local readback values, labels, trained weights, performance or qualification claim",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5120,
+      "sha256": "f7553edad188c772f48cb9a194cc3fac83d767dcd51111013213e919baa84875"
+    },
+    {
+      "path": "hud_epoch_audit.py",
+      "bytes": 9926,
+      "sha256": "c17e1bf3d58fd8bb7e362e8dd9e21e2453c92e169825d95ec7e75fc109926ba1"
+    },
+    {
+      "path": "test_hud_epoch_audit.py",
+      "bytes": 5494,
+      "sha256": "51653e5d2d98dac034c285761d6113dc0e4dced470a1df2e47d0ff8d74621496"
+    }
+  ]
+}

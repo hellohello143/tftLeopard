@@ -1,0 +1,311 @@
+{
+  "scope": "Fresh entirely generated-only abstract geometry common/crowd cohorts, same architecture and raw decoder, 160 updates and same seed. Original vs fixed negative-slot focal weight1/4. No previous locked source access, no gameplay accuracy or default change.",
+  "cohorts": {
+    "common": {
+      "same_sealed_source": true,
+      "common_seed": 20270102,
+      "updates": 160,
+      "split_counts": {
+        "calibration": {
+          "authorized_real_frames": 0,
+          "bodies": 25,
+          "frames": 12,
+          "generated_frames": 12,
+          "negative_frames": 3
+        },
+        "locked_test": {
+          "authorized_real_frames": 0,
+          "bodies": 27,
+          "frames": 16,
+          "generated_frames": 16,
+          "negative_frames": 4
+        },
+        "train": {
+          "authorized_real_frames": 0,
+          "bodies": 63,
+          "frames": 32,
+          "generated_frames": 32,
+          "negative_frames": 8
+        }
+      },
+      "arms": {
+        "original": {
+          "threshold": 0.4,
+          "status": "calibrated_candidate_threshold",
+          "train_seconds": 1.98,
+          "metrics": {
+            "f1": 0.9090909090909091,
+            "fn": 2,
+            "fp": 3,
+            "mean_matched_iou": 0.7696663249742994,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 0.8928571428571429,
+            "recall": 0.9259259259259259,
+            "scenes": {
+              "gameplay": {
+                "f1": 0.9090909090909091,
+                "fn": 2,
+                "fp": 3,
+                "precision": 0.8928571428571429,
+                "recall": 0.9259259259259259,
+                "tp": 25
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 9,
+                "recall": 1.0,
+                "refs": 9
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 25
+          },
+          "threshold_candidates": 28,
+          "ap50": 0.9758777534068107,
+          "ap75": 0.38365548090682
+        },
+        "weighted": {
+          "threshold": 0.6,
+          "status": "calibrated_candidate_threshold",
+          "train_seconds": 2.6,
+          "metrics": {
+            "f1": 0.8135593220338984,
+            "fn": 3,
+            "fp": 8,
+            "mean_matched_iou": 0.7624852132670957,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 0.75,
+            "recall": 0.8888888888888888,
+            "scenes": {
+              "gameplay": {
+                "f1": 0.8135593220338984,
+                "fn": 3,
+                "fp": 8,
+                "precision": 0.75,
+                "recall": 0.8888888888888888,
+                "tp": 24
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 8,
+                "recall": 0.8888888888888888,
+                "refs": 9
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 24
+          },
+          "threshold_candidates": 32,
+          "ap50": 0.8862630513389518,
+          "ap75": 0.2037755539209785
+        }
+      }
+    },
+    "crowd": {
+      "same_sealed_source": true,
+      "common_seed": 20270102,
+      "updates": 160,
+      "split_counts": {
+        "calibration": {
+          "authorized_real_frames": 0,
+          "bodies": 45,
+          "frames": 12,
+          "generated_frames": 12,
+          "negative_frames": 3
+        },
+        "locked_test": {
+          "authorized_real_frames": 0,
+          "bodies": 60,
+          "frames": 16,
+          "generated_frames": 16,
+          "negative_frames": 4
+        },
+        "train": {
+          "authorized_real_frames": 0,
+          "bodies": 120,
+          "frames": 32,
+          "generated_frames": 32,
+          "negative_frames": 8
+        }
+      },
+      "arms": {
+        "original": {
+          "threshold": 0.3,
+          "status": "calibrated_candidate_threshold",
+          "train_seconds": 2.58,
+          "metrics": {
+            "f1": 0.7741935483870968,
+            "fn": 12,
+            "fp": 16,
+            "mean_matched_iou": 0.6783803157356804,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 0.75,
+            "recall": 0.8,
+            "scenes": {
+              "gameplay": {
+                "f1": 0.7741935483870968,
+                "fn": 12,
+                "fp": 16,
+                "precision": 0.75,
+                "recall": 0.8,
+                "tp": 48
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 48
+          },
+          "threshold_candidates": 64,
+          "ap50": 0.7352669249529684,
+          "ap75": 0.20950199714634474
+        },
+        "weighted": {
+          "threshold": 0.4,
+          "status": "calibrated_candidate_threshold",
+          "train_seconds": 2.67,
+          "metrics": {
+            "f1": 0.6504065040650406,
+            "fn": 20,
+            "fp": 23,
+            "mean_matched_iou": 0.7325589449036333,
+            "negative_frames": 4,
+            "negative_frames_with_false_regions": 0,
+            "precision": 0.6349206349206349,
+            "recall": 0.6666666666666666,
+            "scenes": {
+              "gameplay": {
+                "f1": 0.6504065040650406,
+                "fn": 20,
+                "fp": 23,
+                "precision": 0.6349206349206349,
+                "recall": 0.6666666666666666,
+                "tp": 40
+              },
+              "other": {
+                "f1": null,
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "recall": null,
+                "tp": 0
+              }
+            },
+            "subgroup_recall": {
+              "bench": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "neutral": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              },
+              "partial_visible": {
+                "hits": 0,
+                "recall": null,
+                "refs": 0
+              }
+            },
+            "tp": 40
+          },
+          "threshold_candidates": 63,
+          "ap50": 0.5118317988964095,
+          "ap75": 0.17512725213201474
+        }
+      }
+    }
+  },
+  "resource_common": {
+    "1152x640": {
+      "original": {
+        "p50_ms": 48.521,
+        "p95_ms": 64.316,
+        "timed_calls": 10,
+        "candidates": 100
+      },
+      "weighted": {
+        "p50_ms": 47.663,
+        "p95_ms": 53.412,
+        "timed_calls": 10,
+        "candidates": 100
+      }
+    },
+    "1280x720": {
+      "original": {
+        "p50_ms": 50.999,
+        "p95_ms": 52.596,
+        "timed_calls": 10,
+        "candidates": 100
+      },
+      "weighted": {
+        "p50_ms": 49.108,
+        "p95_ms": 52.504,
+        "timed_calls": 10,
+        "candidates": 100
+      }
+    }
+  }
+}

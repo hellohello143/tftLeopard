@@ -1,0 +1,55 @@
+{
+  "scope": "Original generated-only development trace, fresh generated comparison code, tests and aggregate. No actual source images, private rows or trained checkpoints.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e9ca56a38ded3ca64d99733997090dc38502691252e96e00f61e0f78c93b4d62",
+      "bytes": 3721
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "84387de7741f19e5d4277be67ccf5502de4662001d51e76b726e7d2c1804acc6",
+      "bytes": 2335
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "844f8fe22d4ac6df252105046c73f3fc2b64b8c86743f1fe1bb5fbbefc487cb1",
+      "bytes": 666
+    },
+    {
+      "path": "diagnose.py",
+      "sha256": "6dee0d3999578bbb337ee2a2d929b2a2a64744c6e9b50d7d215b7b79e9e96644",
+      "bytes": 5991
+    },
+    {
+      "path": "fresh_fixtures.py",
+      "sha256": "a3fa49778738c5ec40b1ad5f20378cc72bb14c0e5750a53aca69cfba58f49d16",
+      "bytes": 1580
+    },
+    {
+      "path": "fresh_compare.py",
+      "sha256": "755be17eef6c156107b827e7431af28fcf5e38870a16fa90ca18977eebf93b42",
+      "bytes": 6092
+    },
+    {
+      "path": "test_peak.py",
+      "sha256": "0b2645cf321def724ba84ec8f49ac9d42a72e3ca4c734506f652207d62d36f5e",
+      "bytes": 1269
+    },
+    {
+      "path": "public/dev-diagnosis.json",
+      "sha256": "84155a48e230634f4806f56b74f8af729b42c7b0e545b277f36e14fe1300c117",
+      "bytes": 8652
+    },
+    {
+      "path": "public/dev-peak-comparison.json",
+      "sha256": "9eeea6bbcc84d86f76a1f64a5d5835471ba3dfb293e68d7ec194e99c9ed8e426",
+      "bytes": 14083
+    },
+    {
+      "path": "public/fresh-comparison.json",
+      "sha256": "a586caa68c8a608018614751afd4a4f3d22648b2556ec0abe14a433ae6ddb2fe",
+      "bytes": 8661
+    }
+  ]
+}

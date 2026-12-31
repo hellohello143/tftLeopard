@@ -1,0 +1,77 @@
+{
+  "scope": "Rejected small-vocabulary CTC synthetic-only training/ablation. No actual footage, model/default promotion, raw renders/prediction rows or private weights exported.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2644,
+      "sha256": "b0bf244b5630e14d10d3f084c44730b4812c9d140a0d9ed1f38aa78e68af48bd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5500,
+      "sha256": "6aa90dcbdb1e4ec9888fe0d330d5adec70fc4f15a35e551fe1e78c6b621b683f"
+    },
+    {
+      "path": "generator.py",
+      "bytes": 5256,
+      "sha256": "2d73108d72614131d40705118819488ac10bc9089b66f5691a3e92bcdc16343f"
+    },
+    {
+      "path": "model.py",
+      "bytes": 1339,
+      "sha256": "a6b6defcf52c4c1246e9502cc6504a103603fbf095b3936fe7acaaf72caa0cfc"
+    },
+    {
+      "path": "train.py",
+      "bytes": 2197,
+      "sha256": "0ba4615630cd2bebcafaa3ad3dfa34fe9eb267fe4d92368feac2e2180a41828e"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 4883,
+      "sha256": "79dfd87c58f839f2894e09cb0fb18aa49c02ed9319feb94887b90e91e25e1b54"
+    },
+    {
+      "path": "raw_diagnostic.py",
+      "bytes": 1659,
+      "sha256": "64f8d858a55c2e544c1bd3aa1aeb0c1f1fe48eb6b45f01f9aa9d42b443cb7862"
+    },
+    {
+      "path": "test_numeric.py",
+      "bytes": 1886,
+      "sha256": "5f75a141f355e4282f8083d16c39585c6b426760c5c872ed8371bcc6a7d325dd"
+    },
+    {
+      "path": "train.json",
+      "bytes": 1808,
+      "sha256": "8200caf089100eabd5e1384015d0d6faa20b58f915895772deac521bb5742d32"
+    },
+    {
+      "path": "evaluation.json",
+      "bytes": 20632,
+      "sha256": "c3e7372396c919d53705ae278b05b4fbc91d9986e33158f63e5b5891db13ed50"
+    },
+    {
+      "path": "raw-diagnostic.json",
+      "bytes": 5373,
+      "sha256": "71c798df7bfc98b925aabdaf3b086532b0bf78dbcd00fbc6edafe0449fa4ca1c"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5",
+    "tft-vnext-train/pretrained-ocr/model-manifest.json": "8a721e1aaec52a1c1e52e4b6c0ba8f31932f954f475212c417abc52a7d55815f",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-direct/level-ctc-marginal-audit/marginal.py": "618d1271f5e20076458efb0742064d577c6f8a0e3c725c5be32d9921d31f8181",
+    "tft-vnext-train/sequence-ocr/README.md": "ec6207a96126bcf70bf6be6230437216cbb14e39dbd4f90050d5e206f826efc1",
+    "tft-vnext-train/sequence-ocr/font-licenses/fonts-dejavu-core.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "tft-vnext-train/sequence-ocr/font-licenses/fonts-liberation.txt": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+    "tft-vnext-train/sequence-ocr/font-licenses/fonts-open-sans.txt": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0",
+    "tft-vnext-train/sequence-ocr/font-licenses/fonts-noto-core.txt": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+  },
+  "font_licenses_local_debian": {
+    "dejavu-core": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "liberation": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+    "open-sans": "94d4b78643f99d7cfa872145b38da578299f401405ca5cba66a5c95bf13933b0",
+    "noto-core": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+  }
+}

@@ -1,0 +1,4 @@
+7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f  ../body-training-contract-v2/contract.py
+a495b2d2cf390328c20cfc0cf7e74fec25a56e2e8aba045353b521511300e87c  ../thumbnail-ridges-fast/fast_ridges.py
+04a0e5d45f3a2587427a163f2f85e0c7d069828c6ada9ad59bc461ffa6ef5ce4  ../native-scaled-ridges/highres_frame.py
+04bad3856d467a6561ab70257dacdf4a700e57b0429f9160686e86dedc16a421  ../native-scaled-ridges/native_ridge.py

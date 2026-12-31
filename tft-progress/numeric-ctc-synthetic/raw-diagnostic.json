@@ -1,0 +1,189 @@
+{
+  "scope": "Post-study explanatory raw literal categories on previously fixed generated split only. No raw strings, no refit or selection change.",
+  "counts": {
+    "calibration/phase.round_raw/generic": {
+      "crops": 200,
+      "blank_views": 31,
+      "unknown_marker_views": 0,
+      "hyphen_views": 208,
+      "strict_grammar_views": 193,
+      "visible": 136,
+      "exact_literal_views": 187,
+      "both_exact_literal": 92,
+      "both_same_grammar": 95,
+      "both_same_grammar_correct": 92,
+      "both_same_grammar_negative_false": 3
+    },
+    "calibration/all/generic": {
+      "crops": 600,
+      "blank_views": 101,
+      "unknown_marker_views": 0,
+      "hyphen_views": 208,
+      "strict_grammar_views": 770,
+      "visible": 408,
+      "exact_literal_views": 657,
+      "both_exact_literal": 325,
+      "both_same_grammar": 366,
+      "both_same_grammar_correct": 325,
+      "both_same_grammar_negative_false": 33
+    },
+    "calibration/phase.round_raw/head": {
+      "crops": 200,
+      "blank_views": 0,
+      "unknown_marker_views": 400,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 136,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "calibration/all/head": {
+      "crops": 600,
+      "blank_views": 0,
+      "unknown_marker_views": 1200,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 408,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "calibration/lobby.level/generic": {
+      "crops": 200,
+      "blank_views": 38,
+      "unknown_marker_views": 0,
+      "hyphen_views": 0,
+      "strict_grammar_views": 286,
+      "visible": 136,
+      "exact_literal_views": 238,
+      "both_exact_literal": 117,
+      "both_same_grammar": 135,
+      "both_same_grammar_correct": 117,
+      "both_same_grammar_negative_false": 13
+    },
+    "calibration/lobby.level/head": {
+      "crops": 200,
+      "blank_views": 0,
+      "unknown_marker_views": 400,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 136,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "calibration/economy.gold/generic": {
+      "crops": 200,
+      "blank_views": 32,
+      "unknown_marker_views": 0,
+      "hyphen_views": 0,
+      "strict_grammar_views": 291,
+      "visible": 136,
+      "exact_literal_views": 232,
+      "both_exact_literal": 116,
+      "both_same_grammar": 136,
+      "both_same_grammar_correct": 116,
+      "both_same_grammar_negative_false": 17
+    },
+    "calibration/economy.gold/head": {
+      "crops": 200,
+      "blank_views": 0,
+      "unknown_marker_views": 400,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 136,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "test/phase.round_raw/generic": {
+      "crops": 300,
+      "blank_views": 43,
+      "unknown_marker_views": 0,
+      "hyphen_views": 271,
+      "strict_grammar_views": 254,
+      "visible": 200,
+      "exact_literal_views": 244,
+      "both_exact_literal": 116,
+      "both_same_grammar": 120,
+      "both_same_grammar_correct": 116,
+      "both_same_grammar_negative_false": 4
+    },
+    "test/all/generic": {
+      "crops": 900,
+      "blank_views": 141,
+      "unknown_marker_views": 0,
+      "hyphen_views": 274,
+      "strict_grammar_views": 1115,
+      "visible": 600,
+      "exact_literal_views": 931,
+      "both_exact_literal": 454,
+      "both_same_grammar": 524,
+      "both_same_grammar_correct": 455,
+      "both_same_grammar_negative_false": 55
+    },
+    "test/phase.round_raw/head": {
+      "crops": 300,
+      "blank_views": 0,
+      "unknown_marker_views": 600,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 200,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "test/all/head": {
+      "crops": 900,
+      "blank_views": 0,
+      "unknown_marker_views": 1800,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 600,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "test/lobby.level/generic": {
+      "crops": 300,
+      "blank_views": 53,
+      "unknown_marker_views": 0,
+      "hyphen_views": 1,
+      "strict_grammar_views": 425,
+      "visible": 200,
+      "exact_literal_views": 349,
+      "both_exact_literal": 171,
+      "both_same_grammar": 201,
+      "both_same_grammar_correct": 171,
+      "both_same_grammar_negative_false": 23
+    },
+    "test/lobby.level/head": {
+      "crops": 300,
+      "blank_views": 0,
+      "unknown_marker_views": 600,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 200,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    },
+    "test/economy.gold/generic": {
+      "crops": 300,
+      "blank_views": 45,
+      "unknown_marker_views": 0,
+      "hyphen_views": 2,
+      "strict_grammar_views": 436,
+      "visible": 200,
+      "exact_literal_views": 338,
+      "both_exact_literal": 167,
+      "both_same_grammar": 203,
+      "both_same_grammar_correct": 168,
+      "both_same_grammar_negative_false": 28
+    },
+    "test/economy.gold/head": {
+      "crops": 300,
+      "blank_views": 0,
+      "unknown_marker_views": 600,
+      "hyphen_views": 0,
+      "strict_grammar_views": 0,
+      "visible": 200,
+      "exact_literal_views": 0,
+      "both_exact_literal": 0
+    }
+  }
+}

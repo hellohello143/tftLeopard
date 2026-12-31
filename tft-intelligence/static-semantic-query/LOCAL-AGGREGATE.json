@@ -1,0 +1,508 @@
+{
+  "scope": "local pinned derived static metadata and catalog equality only",
+  "cases": [
+    {
+      "case": "current_candidate_champion_cost_3",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "filters": {
+          "cost": 3
+        },
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "66c547d619290d5306d767fdf8c266873d1359fea9ec6c01c337aa313f29bf4f",
+        "local_manifest_sha256": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+        "local_derived_rows_sha256": "a4d0f817ebdc3da9fb8c99cb037a4c7b95c5a6e508c0392613d30a6a9e03e3cf",
+        "all_snapshot_definitions": 94,
+        "matching_definitions": 16,
+        "not_matching_definitions": 78,
+        "unresolved_definitions": 0,
+        "coverage": {
+          "provider_id": {
+            "valid": 94,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 94,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 94,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "tier": {
+            "valid": 94,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "cost": {
+            "valid": 94,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "ambiguous_multiple"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 11.2802,
+      "wall_p95_ms": 13.1215
+    },
+    {
+      "case": "older_snapshot_champion_cost_3",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "14.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "filters": {
+          "cost": 3
+        },
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "14.24.1",
+        "locale": "en_US",
+        "kind": "champion",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "e345fc753e2dcd48d85ce5e2a53da9a85fedfe6ede726dbde48d2365edb5cdd7",
+        "local_manifest_sha256": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+        "local_derived_rows_sha256": "a4d0f817ebdc3da9fb8c99cb037a4c7b95c5a6e508c0392613d30a6a9e03e3cf",
+        "all_snapshot_definitions": 159,
+        "matching_definitions": 0,
+        "not_matching_definitions": 0,
+        "unresolved_definitions": 159,
+        "coverage": {
+          "provider_id": {
+            "valid": 159,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 159,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 159,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "tier": {
+            "valid": 159,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "cost": {
+            "valid": 0,
+            "missing": 159,
+            "null": 0,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "unknown_possible_additional"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 13.0496,
+      "wall_p95_ms": 13.2832
+    },
+    {
+      "case": "current_candidate_trait_coverage",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "trait",
+        "filters": {},
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "trait",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "0f8886fd2209eb1219e67df793f7fcb8fa585b41e8d85433fe2ba6d3ccf3e439",
+        "local_manifest_sha256": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+        "local_derived_rows_sha256": "a4d0f817ebdc3da9fb8c99cb037a4c7b95c5a6e508c0392613d30a6a9e03e3cf",
+        "all_snapshot_definitions": 50,
+        "matching_definitions": 50,
+        "not_matching_definitions": 0,
+        "unresolved_definitions": 0,
+        "coverage": {
+          "provider_id": {
+            "valid": 50,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 50,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 50,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "ambiguous_multiple"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 10.0808,
+      "wall_p95_ms": 10.3461
+    },
+    {
+      "case": "current_candidate_provider_items",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "item",
+        "filters": {},
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "item",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "d78c80e49edcd1fc5fdf63858ea0ee0fceeec7ff1d638bca7c4683b514e0f5a9",
+        "local_manifest_sha256": "9c539091b8b5995c1737abe31a24e06ceca290ea58886e95459f002f4c7d31be",
+        "local_derived_rows_sha256": "2063bbab6295af231cbdfb09392d4c41401a094e250bf7ddfef9060398046110",
+        "all_snapshot_definitions": 170,
+        "matching_definitions": 170,
+        "not_matching_definitions": 0,
+        "unresolved_definitions": 0,
+        "coverage": {
+          "provider_id": {
+            "valid": 170,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 170,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 170,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "ambiguous_multiple"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 6.2494,
+      "wall_p95_ms": 9.3669
+    },
+    {
+      "case": "older_snapshot_provider_items",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "14.24.1",
+        "locale": "en_US",
+        "kind": "item",
+        "filters": {},
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "14.24.1",
+        "locale": "en_US",
+        "kind": "item",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "b6c6221664ce6b9fbc4e61b650a134a1c97bcd7e4d450e66a8aad0542f1dba01",
+        "local_manifest_sha256": "9c539091b8b5995c1737abe31a24e06ceca290ea58886e95459f002f4c7d31be",
+        "local_derived_rows_sha256": "2063bbab6295af231cbdfb09392d4c41401a094e250bf7ddfef9060398046110",
+        "all_snapshot_definitions": 340,
+        "matching_definitions": 340,
+        "not_matching_definitions": 0,
+        "unresolved_definitions": 0,
+        "coverage": {
+          "provider_id": {
+            "valid": 340,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 340,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 315,
+            "missing": 0,
+            "null": 25,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "ambiguous_multiple"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 10.1675,
+      "wall_p95_ms": 10.7703
+    },
+    {
+      "case": "current_candidate_unlock_field_not_in_combat",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "unlockable",
+        "filters": {
+          "fieldInCombat": false
+        },
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "unlockable",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "407bd303d40f78991858a0a29ac5d015763559b12d27581a4b7207d0379b28e6",
+        "local_manifest_sha256": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+        "local_derived_rows_sha256": "a4d0f817ebdc3da9fb8c99cb037a4c7b95c5a6e508c0392613d30a6a9e03e3cf",
+        "all_snapshot_definitions": 32,
+        "matching_definitions": 8,
+        "not_matching_definitions": 24,
+        "unresolved_definitions": 0,
+        "coverage": {
+          "provider_id": {
+            "valid": 32,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 32,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 0,
+            "missing": 0,
+            "null": 32,
+            "invalid": 0
+          },
+          "requiredPlayerLevel": {
+            "valid": 32,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "fieldInCombat": {
+            "valid": 32,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "requiresPostCombatUnlock": {
+            "valid": 32,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "ambiguous_multiple"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 9.8661,
+      "wall_p95_ms": 10.3633
+    },
+    {
+      "case": "current_candidate_stage_2_static_definition",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "stage-round-data",
+        "filters": {
+          "stage": 2
+        },
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.1",
+        "locale": "en_US",
+        "kind": "stage-round-data",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_reference_definitions",
+        "source_sha256": "194d1459d8046f907e2079550ebff76c85205bc223e3eb3f338368c7ec607561",
+        "local_manifest_sha256": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+        "local_derived_rows_sha256": "a4d0f817ebdc3da9fb8c99cb037a4c7b95c5a6e508c0392613d30a6a9e03e3cf",
+        "all_snapshot_definitions": 53,
+        "matching_definitions": 7,
+        "not_matching_definitions": 46,
+        "unresolved_definitions": 0,
+        "coverage": {
+          "provider_id": {
+            "valid": 53,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "provider_key": {
+            "valid": 53,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "name": {
+            "valid": 53,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "stage": {
+            "valid": 53,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "round": {
+            "valid": 53,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          },
+          "mode": {
+            "valid": 53,
+            "missing": 0,
+            "null": 0,
+            "invalid": 0
+          }
+        },
+        "ambiguous_provider_id_groups": 0,
+        "query_result_unique_definition": false,
+        "query_resolution": "ambiguous_multiple"
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 10.3415,
+      "wall_p95_ms": 11.2408
+    },
+    {
+      "case": "exact_adjacent_version_unavailable",
+      "request": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.2",
+        "locale": "en_US",
+        "kind": "champion",
+        "filters": {},
+        "mode": "coverage",
+        "offset": 0,
+        "limit": 20
+      },
+      "aggregate": {
+        "scope": "static_provider_reference_only",
+        "version": "16.24.2",
+        "locale": "en_US",
+        "kind": "champion",
+        "verified_game_build": false,
+        "verified_set_queue_mapping": false,
+        "terminal_or_temporal_observation": false,
+        "rights_verified": false,
+        "status": "exact_snapshot_unavailable",
+        "matching_definitions": null,
+        "unresolved_definitions": null,
+        "not_matching_definitions": null
+      },
+      "repeat_count": 10,
+      "wall_p50_ms": 7.8478,
+      "wall_p95_ms": 7.9778
+    }
+  ],
+  "current_gameplay_measured": false,
+  "rights_verified": false,
+  "local_rows_exported": false,
+  "terminal_payloads_read": false,
+  "source_http_bytes_revalidated": false,
+  "note": "Wall time includes local checksum/row parse/catalog selection/parity/filtering, repeated warm filesystem checks; no model or network timing."
+}

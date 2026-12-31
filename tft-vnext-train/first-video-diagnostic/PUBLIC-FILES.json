@@ -1,0 +1,30 @@
+{
+  "scope": "Own source and generated test, historical noncommercial diagnostic aggregate and speed-only aggregate, no data/frames/raw labels/weight/private config, no current-set performance claim",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5702,
+      "sha256": "286e984edd37db61f29eb37a49771ab9d59fcbed938720c90a994b2772e094ec"
+    },
+    {
+      "path": "video_hud_bench.py",
+      "bytes": 16144,
+      "sha256": "38bd48b9bf1a047502a59591f0dfc4a0dc0f29d6a83fdc05152fd1b98c1ed634"
+    },
+    {
+      "path": "test_video_hud_bench.py",
+      "bytes": 3658,
+      "sha256": "965442f7979a4dc47f231789929f9d974d3f42596f57153e66fce3afbe4e8edf"
+    },
+    {
+      "path": "PUBLIC-HISTORICAL-SHORT-VIDEO-AGGREGATE.json",
+      "bytes": 4333,
+      "sha256": "bc2689b9a38ca77419ae5761cb8df8b09cdc7e6d738760e65637aaf24676a541"
+    },
+    {
+      "path": "PUBLIC-HISTORICAL-DENSE-THROUGHPUT.json",
+      "bytes": 1098,
+      "sha256": "7e278c671b9895543fc8875556ba8121d5eb515832b3a4bfc92f4c7ed3a02e17"
+    }
+  ]
+}

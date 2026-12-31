@@ -1,0 +1,60 @@
+{
+  "scope": "4800 purely generated training glyph crops, no actual images, fixed epochs, no test-driven weight selection.",
+  "seed": 172935,
+  "order_seed": 284783,
+  "weight_seed": 5155,
+  "epochs": 10,
+  "parameter_count": 8632,
+  "alphabet": [
+    "",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "-",
+    ",",
+    "/",
+    ".",
+    "?"
+  ],
+  "epoch_loss": [
+    12.968233,
+    3.132926,
+    3.096198,
+    3.096746,
+    3.074012,
+    3.040905,
+    2.907432,
+    2.732685,
+    2.660648,
+    2.620877
+  ],
+  "elapsed_seconds": 20.662,
+  "weights_sha256": "1ab0fc5b22cc70c447aab6743770f6bd31c7c2f7a6c5f8957f0dd220f5b4b951",
+  "weights_bytes": 34836,
+  "weights_distributed": false,
+  "font_hashes": {
+    "train": {
+      "DejaVuSans-Bold.ttf": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "DejaVuSerif.ttf": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+      "LiberationSans-Regular.ttf": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+      "LiberationSerif-Bold.ttf": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd"
+    },
+    "calibration": {
+      "OpenSans-Regular.ttf": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+      "OpenSans-Bold.ttf": "5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323",
+      "OpenSans-BoldItalic.ttf": "3ca680f2444cc9e50447d057c006464566e92f2e77b0b6e26491e5bd757ed4e7"
+    },
+    "test": {
+      "NotoSans-Regular.ttf": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+      "NotoSans-Bold.ttf": "e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5",
+      "NotoSerif-Regular.ttf": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f"
+    }
+  }
+}

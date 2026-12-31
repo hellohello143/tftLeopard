@@ -1,0 +1,185 @@
+{
+  "schema": "tftleopard-short-video-diagnostic-aggregate/1",
+  "scope": "historical_noncommercial_video_only_excerpt_diagnostic",
+  "source_sha256": "06a52ef2c3ea46f10c78dda4df7993c3bd812a65538a55ae03c883f1d3eab569",
+  "sample_sha256": "0eebf381240d20280965a16ff0ee9a5531ea485587e295173ca6a95ddc448b3f",
+  "truth_sha256": "032f18637d979112676b46b89a33ece12b2f5116acf73289f6b5fe07a2f73f6a",
+  "predictions_sha256": "d17adddd6ad44ce89279bbc56a76d9e3b13eb7a1869cd5a2ffc90793e00a5b39",
+  "model_entry_sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c",
+  "source_probe": {
+    "format": {
+      "duration": "30.066667",
+      "size": "15087654"
+    },
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "avg_frame_rate": "30/1",
+        "codec_name": "h264",
+        "codec_type": "video",
+        "duration": "30.066667",
+        "height": 720,
+        "index": 0,
+        "nb_frames": "902",
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "width": 1280
+      }
+    ]
+  },
+  "requested_duration_seconds": 12,
+  "requested_cadence_ms": 1000,
+  "sampled_frames": 12,
+  "actual_pts_samples": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      1
+    ]
+  ],
+  "sampled_field_counts": {
+    "phase.round_raw": {
+      "readable": 12,
+      "correct": 0,
+      "wrong": 0,
+      "abstain_readable": 12,
+      "hidden": 0,
+      "hidden_emitted": 0,
+      "hidden_withheld": 0,
+      "unknown": 0,
+      "unknown_emitted": 0,
+      "unknown_withheld": 0
+    },
+    "lobby.level": {
+      "readable": 12,
+      "correct": 0,
+      "wrong": 12,
+      "abstain_readable": 0,
+      "hidden": 0,
+      "hidden_emitted": 0,
+      "hidden_withheld": 0,
+      "unknown": 0,
+      "unknown_emitted": 0,
+      "unknown_withheld": 0
+    },
+    "economy.gold": {
+      "readable": 12,
+      "correct": 0,
+      "wrong": 0,
+      "abstain_readable": 12,
+      "hidden": 0,
+      "hidden_emitted": 0,
+      "hidden_withheld": 0,
+      "unknown": 0,
+      "unknown_emitted": 0,
+      "unknown_withheld": 0
+    }
+  },
+  "sampled_field_end_to_end_readable_accuracy": {
+    "phase.round_raw": 0.0,
+    "lobby.level": 0.0,
+    "economy.gold": 0.0
+  },
+  "sample_window_weighted_counts_seconds": {
+    "phase.round_raw": {
+      "readable": 12.0,
+      "correct": 0.0,
+      "wrong": 0.0,
+      "abstain_readable": 12.0,
+      "hidden": 0.0,
+      "hidden_emitted": 0.0,
+      "hidden_withheld": 0.0,
+      "unknown": 0.0,
+      "unknown_emitted": 0.0,
+      "unknown_withheld": 0.0
+    },
+    "lobby.level": {
+      "readable": 12.0,
+      "correct": 0.0,
+      "wrong": 12.0,
+      "abstain_readable": 0.0,
+      "hidden": 0.0,
+      "hidden_emitted": 0.0,
+      "hidden_withheld": 0.0,
+      "unknown": 0.0,
+      "unknown_emitted": 0.0,
+      "unknown_withheld": 0.0
+    },
+    "economy.gold": {
+      "readable": 12.0,
+      "correct": 0.0,
+      "wrong": 0.0,
+      "abstain_readable": 12.0,
+      "hidden": 0.0,
+      "hidden_emitted": 0.0,
+      "hidden_withheld": 0.0,
+      "unknown": 0.0,
+      "unknown_emitted": 0.0,
+      "unknown_withheld": 0.0
+    }
+  },
+  "sample_window_weighted_accuracy": {
+    "phase.round_raw": 0.0,
+    "lobby.level": 0.0,
+    "economy.gold": 0.0
+  },
+  "sample_weight_interpretation": "each sample is weighted by time to next selected PTS, clipped to requested window; not continuous field truth",
+  "frames_with_any_readable": 12,
+  "frames_all_readable_correct": 0,
+  "frame_sampling_and_png_export_ms": 3111.662502,
+  "model_configure_ms": 1005.194418,
+  "prediction_loop_ms": 829.93141,
+  "first_prediction_ms": 105.314207,
+  "warm_decoded_prediction_p50_ms": 58.239188,
+  "warm_decoded_prediction_p95_ms": 153.868543,
+  "whole_predicted_frame_p95_ms": 153.868543,
+  "full_loop_throughput_frames_per_second": 14.459026198321617,
+  "sample_decode_plus_configure_plus_prediction_ms": 4946.78833,
+  "no_frame_independence_or_qualification_claimed": true,
+  "gameplay_event_or_training_label_produced": false
+}

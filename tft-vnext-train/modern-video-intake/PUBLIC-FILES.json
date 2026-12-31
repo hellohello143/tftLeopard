@@ -1,0 +1,15 @@
+{
+  "scope": "First-party source-check and capture/label plan for current video only; no source files, raw pixels, third-party audio, private rows, source ownership claims or benchmark results",
+  "files": [
+    {
+      "path": "SHORT-CLIP-CHECKLIST.md",
+      "bytes": 6173,
+      "sha256": "28ff617a36098565262d7fa8807f7ad1aed1eedc253a8f817584403a2c392f58"
+    },
+    {
+      "path": "SOURCE-CHECK.md",
+      "bytes": 3745,
+      "sha256": "0ee74febbbd8e5d649a733960d0dcd60fb08fec723a17f4cd6bddacf7851925b"
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "scope": "Generated train/calibration only; no prior locked split opened. Slot trace exact parity with current V2 raw decoder; per-slot candidate cardinality diagnostics, not gameplay or score calibration claims.",
+  "data": {
+    "common/train": {
+      "frames": 32,
+      "sealed_threshold": 0.5,
+      "counts": {
+        "raw": {
+          "tp": 57,
+          "fp": 3143,
+          "fn": 0
+        },
+        "sealed": {
+          "tp": 57,
+          "fp": 0,
+          "fn": 0
+        },
+        "peak_raw": {
+          "tp": 57,
+          "fp": 3143,
+          "fn": 0
+        },
+        "peak_sealed": {
+          "tp": 57,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "slots": {
+        "raw": {
+          "0": {
+            "candidates": 1449,
+            "fp": 1393,
+            "duplicate_like_overlap": 49,
+            "tp": 56,
+            "partial_geometry_overlap": 141,
+            "no_box_overlap": 1203
+          },
+          "1": {
+            "candidates": 935,
+            "fp": 934,
+            "no_box_overlap": 892,
+            "partial_geometry_overlap": 30,
+            "duplicate_like_overlap": 12,
+            "tp": 1
+          },
+          "2": {
+            "candidates": 222,
+            "fp": 222,
+            "no_box_overlap": 201,
+            "partial_geometry_overlap": 20,
+            "duplicate_like_overlap": 1
+          },
+          "3": {
+            "candidates": 594,
+            "fp": 594,
+            "no_box_overlap": 578,
+            "partial_geometry_overlap": 16
+          }
+        },
+        "sealed": {
+          "0": {
+            "candidates": 57,
+            "tp": 57
+          },
+          "1": {},
+          "2": {},
+          "3": {}
+        },
+        "peak_raw": {
+          "0": {
+            "candidates": 1057,
+            "tp": 55,
+            "fp": 1002,
+            "no_box_overlap": 997,
+            "duplicate_like_overlap": 2,
+            "partial_geometry_overlap": 3
+          },
+          "1": {
+            "candidates": 822,
+            "fp": 820,
+            "no_box_overlap": 761,
+            "partial_geometry_overlap": 41,
+            "duplicate_like_overlap": 18,
+            "tp": 2
+          },
+          "2": {
+            "candidates": 571,
+            "fp": 571,
+            "no_box_overlap": 540,
+            "partial_geometry_overlap": 30,
+            "duplicate_like_overlap": 1
+          },
+          "3": {
+            "candidates": 750,
+            "fp": 750,
+            "no_box_overlap": 700,
+            "partial_geometry_overlap": 50
+          }
+        },
+        "peak_sealed": {
+          "0": {
+            "candidates": 57,
+            "tp": 57
+          },
+          "1": {},
+          "2": {},
+          "3": {}
+        }
+      },
+      "slot_target_positive_counts": [
+        57,
+        0,
+        0,
+        0
+      ],
+      "slot_target_negative_counts": [
+        12231,
+        12288,
+        12288,
+        12288
+      ],
+      "focal_unnormalized_positive_negative_sums": [
+        [
+          0.6454105754849024,
+          0.3630682854563929
+        ],
+        [
+          0.0,
+          0.04272463050438091
+        ],
+        [
+          0.0,
+          0.02315449429443106
+        ],
+        [
+          0.0,
+          0.034830961434636265
+        ]
+      ]
+    },
+    "common/calibration": {
+      "frames": 12,
+      "sealed_threshold": 0.5,
+      "counts": {
+        "raw": {
+          "tp": 18,
+          "fp": 1182,
+          "fn": 1
+        },
+        "sealed": {
+          "tp": 15,
+          "fp": 4,
+          "fn": 4
+        },
+        "peak_raw": {
+          "tp": 18,
+          "fp": 1182,
+          "fn": 1
+        },
+        "peak_sealed": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 4
+        }
+      },
+      "slots": {
+        "raw": {
+          "0": {
+            "candidates": 537,
+            "tp": 17,
+            "fp": 520,
+            "duplicate_like_overlap": 21,
+            "partial_geometry_overlap": 43,
+            "no_box_overlap": 456
+          },
+          "1": {
+            "candidates": 337,
+            "fp": 336,
+            "no_box_overlap": 325,
+            "partial_geometry_overlap": 10,
+            "tp": 1,
+            "duplicate_like_overlap": 1
+          },
+          "2": {
+            "candidates": 84,
+            "fp": 84,
+            "no_box_overlap": 78,
+            "partial_geometry_overlap": 6
+          },
+          "3": {
+            "candidates": 242,
+            "fp": 242,
+            "no_box_overlap": 231,
+            "partial_geometry_overlap": 10,
+            "duplicate_like_overlap": 1
+          }
+        },
+        "sealed": {
+          "0": {
+            "candidates": 19,
+            "tp": 15,
+            "fp": 4,
+            "duplicate_like_overlap": 3,
+            "partial_geometry_overlap": 1
+          },
+          "1": {},
+          "2": {},
+          "3": {}
+        },
+        "peak_raw": {
+          "0": {
+            "candidates": 383,
+            "tp": 16,
+            "fp": 367,
+            "no_box_overlap": 363,
+            "partial_geometry_overlap": 2,
+            "duplicate_like_overlap": 2
+          },
+          "1": {
+            "candidates": 315,
+            "fp": 313,
+            "no_box_overlap": 299,
+            "partial_geometry_overlap": 13,
+            "tp": 2,
+            "duplicate_like_overlap": 1
+          },
+          "2": {
+            "candidates": 213,
+            "fp": 213,
+            "no_box_overlap": 204,
+            "partial_geometry_overlap": 8,
+            "duplicate_like_overlap": 1
+          },
+          "3": {
+            "candidates": 289,
+            "fp": 289,
+            "no_box_overlap": 270,
+            "duplicate_like_overlap": 2,
+            "partial_geometry_overlap": 17
+          }
+        },
+        "peak_sealed": {
+          "0": {
+            "candidates": 16,
+            "tp": 15,
+            "fp": 1,
+            "partial_geometry_overlap": 1
+          },
+          "1": {},
+          "2": {},
+          "3": {}
+        }
+      },
+      "slot_target_positive_counts": [
+        19,
+        0,
+        0,
+        0
+      ],
+      "slot_target_negative_counts": [
+        4589,
+        4608,
+        4608,
+        4608
+      ],
+      "focal_unnormalized_positive_negative_sums": [
+        [
+          3.4237754343776032,
+          1.02593780355528
+        ],
+        [
+          0.0,
+          0.014037563058082014
+        ],
+        [
+          0.0,
+          0.007609344145748764
+        ],
+        [
+          0.0,
+          0.011450620309915394
+        ]
+      ]
+    },
+    "crowd/train": {
+      "frames": 32,
+      "sealed_threshold": 0.3,
+      "counts": {
+        "raw": {
+          "tp": 110,
+          "fp": 3090,
+          "fn": 10
+        },
+        "sealed": {
+          "tp": 110,
+          "fp": 10,
+          "fn": 10
+        },
+        "peak_raw": {
+          "tp": 110,
+          "fp": 3090,
+          "fn": 10
+        },
+        "peak_sealed": {
+          "tp": 110,
+          "fp": 10,
+          "fn": 10
+        }
+      },
+      "slots": {
+        "raw": {
+          "0": {
+            "candidates": 791,
+            "tp": 48,
+            "fp": 743,
+            "partial_geometry_overlap": 73,
+            "no_box_overlap": 654,
+            "duplicate_like_overlap": 16
+          },
+          "1": {
+            "candidates": 1068,
+            "tp": 19,
+            "fp": 1049,
+            "no_box_overlap": 1028,
+            "partial_geometry_overlap": 21
+          },
+          "2": {
+            "candidates": 309,
+            "tp": 20,
+            "fp": 289,
+            "no_box_overlap": 267,
+            "partial_geometry_overlap": 22
+          },
+          "3": {
+            "candidates": 1032,
+            "tp": 23,
+            "fp": 1009,
+            "no_box_overlap": 973,
+            "partial_geometry_overlap": 35,
+            "duplicate_like_overlap": 1
+          }
+        },
+        "sealed": {
+          "0": {
+            "candidates": 48,
+            "tp": 48
+          },
+          "1": {
+            "candidates": 24,
+            "tp": 19,
+            "fp": 5,
+            "partial_geometry_overlap": 5
+          },
+          "2": {
+            "candidates": 24,
+            "tp": 20,
+            "fp": 4,
+            "partial_geometry_overlap": 4
+          },
+          "3": {
+            "candidates": 24,
+            "tp": 23,
+            "fp": 1,
+            "partial_geometry_overlap": 1
+          }
+        },
+        "peak_raw": {
+          "0": {
+            "candidates": 786,
+            "tp": 48,
+            "fp": 738,
+            "no_box_overlap": 738
+          },
+          "1": {
+            "candidates": 864,
+            "tp": 19,
+            "fp": 845,
+            "no_box_overlap": 818,
+            "partial_geometry_overlap": 27
+          },
+          "2": {
+            "candidates": 654,
+            "tp": 20,
+            "fp": 634,
+            "no_box_overlap": 618,
+            "partial_geometry_overlap": 16
+          },
+          "3": {
+            "candidates": 896,
+            "tp": 23,
+            "fp": 873,
+            "no_box_overlap": 845,
+            "partial_geometry_overlap": 28
+          }
+        },
+        "peak_sealed": {
+          "0": {
+            "candidates": 48,
+            "tp": 48
+          },
+          "1": {
+            "candidates": 24,
+            "tp": 19,
+            "fp": 5,
+            "partial_geometry_overlap": 5
+          },
+          "2": {
+            "candidates": 24,
+            "tp": 20,
+            "fp": 4,
+            "partial_geometry_overlap": 4
+          },
+          "3": {
+            "candidates": 24,
+            "tp": 23,
+            "fp": 1,
+            "partial_geometry_overlap": 1
+          }
+        }
+      },
+      "slot_target_positive_counts": [
+        48,
+        24,
+        24,
+        24
+      ],
+      "slot_target_negative_counts": [
+        12240,
+        12264,
+        12264,
+        12264
+      ],
+      "focal_unnormalized_positive_negative_sums": [
+        [
+          0.2578950227762107,
+          0.10973505896981806
+        ],
+        [
+          0.00554440406995127,
+          0.0832513760542497
+        ],
+        [
+          0.003762363750865916,
+          0.048659143853001297
+        ],
+        [
+          0.003443108464125544,
+          0.08283124316949397
+        ]
+      ]
+    },
+    "crowd/calibration": {
+      "frames": 12,
+      "sealed_threshold": 0.3,
+      "counts": {
+        "raw": {
+          "tp": 36,
+          "fp": 1164,
+          "fn": 9
+        },
+        "sealed": {
+          "tp": 36,
+          "fp": 11,
+          "fn": 9
+        },
+        "peak_raw": {
+          "tp": 36,
+          "fp": 1164,
+          "fn": 9
+        },
+        "peak_sealed": {
+          "tp": 36,
+          "fp": 9,
+          "fn": 9
+        }
+      },
+      "slots": {
+        "raw": {
+          "0": {
+            "candidates": 293,
+            "tp": 18,
+            "fp": 275,
+            "partial_geometry_overlap": 25,
+            "no_box_overlap": 243,
+            "duplicate_like_overlap": 7
+          },
+          "1": {
+            "candidates": 402,
+            "tp": 6,
+            "fp": 396,
+            "partial_geometry_overlap": 7,
+            "no_box_overlap": 389
+          },
+          "2": {
+            "candidates": 116,
+            "tp": 4,
+            "fp": 112,
+            "partial_geometry_overlap": 14,
+            "no_box_overlap": 98
+          },
+          "3": {
+            "candidates": 389,
+            "tp": 8,
+            "fp": 381,
+            "partial_geometry_overlap": 13,
+            "no_box_overlap": 368
+          }
+        },
+        "sealed": {
+          "0": {
+            "candidates": 20,
+            "tp": 18,
+            "fp": 2,
+            "duplicate_like_overlap": 2
+          },
+          "1": {
+            "candidates": 9,
+            "tp": 6,
+            "fp": 3,
+            "partial_geometry_overlap": 3
+          },
+          "2": {
+            "candidates": 9,
+            "tp": 4,
+            "fp": 5,
+            "partial_geometry_overlap": 5
+          },
+          "3": {
+            "candidates": 9,
+            "tp": 8,
+            "fp": 1,
+            "partial_geometry_overlap": 1
+          }
+        },
+        "peak_raw": {
+          "0": {
+            "candidates": 312,
+            "tp": 18,
+            "fp": 294,
+            "no_box_overlap": 294
+          },
+          "1": {
+            "candidates": 323,
+            "tp": 6,
+            "fp": 317,
+            "partial_geometry_overlap": 7,
+            "no_box_overlap": 310
+          },
+          "2": {
+            "candidates": 235,
+            "tp": 4,
+            "fp": 231,
+            "partial_geometry_overlap": 9,
+            "no_box_overlap": 222
+          },
+          "3": {
+            "candidates": 330,
+            "tp": 8,
+            "fp": 322,
+            "partial_geometry_overlap": 11,
+            "no_box_overlap": 311
+          }
+        },
+        "peak_sealed": {
+          "0": {
+            "candidates": 18,
+            "tp": 18
+          },
+          "1": {
+            "candidates": 9,
+            "tp": 6,
+            "fp": 3,
+            "partial_geometry_overlap": 3
+          },
+          "2": {
+            "candidates": 9,
+            "tp": 4,
+            "fp": 5,
+            "partial_geometry_overlap": 5
+          },
+          "3": {
+            "candidates": 9,
+            "tp": 8,
+            "fp": 1,
+            "partial_geometry_overlap": 1
+          }
+        }
+      },
+      "slot_target_positive_counts": [
+        18,
+        9,
+        9,
+        9
+      ],
+      "slot_target_negative_counts": [
+        4590,
+        4599,
+        4599,
+        4599
+      ],
+      "focal_unnormalized_positive_negative_sums": [
+        [
+          4.103632255573757,
+          0.7398174377158284
+        ],
+        [
+          0.0038004588714102283,
+          0.03162882931064814
+        ],
+        [
+          0.002635882905451581,
+          0.01824679842684418
+        ],
+        [
+          0.0029731453796557616,
+          0.03233899350743741
+        ]
+      ]
+    }
+  }
+}

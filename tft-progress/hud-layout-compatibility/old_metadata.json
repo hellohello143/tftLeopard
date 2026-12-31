@@ -1,0 +1,29 @@
+{
+  "scope": "Only metadata of nine previously designated live-development and sixteen staged historical private research previews. Not historical video benchmark, no pixels, labels or forward data accessed. No source identities. No verified actual per-recording native layout signatures established.",
+  "counts": {
+    "old_live_development_preview": {
+      "rows": 9,
+      "explicit_set_id_present": 0,
+      "source_patch_claim_present": 2,
+      "capture_date_verified": 0,
+      "explicit_native_client_build_present": 0,
+      "explicit_reviewed_layout_version_present": 0,
+      "static_preview_scope": 9,
+      "dimensions": {
+        "1280x720": 9
+      }
+    },
+    "old_official_staged_preview": {
+      "rows": 16,
+      "explicit_set_id_present": 0,
+      "source_patch_claim_present": 0,
+      "capture_date_verified": 0,
+      "explicit_native_client_build_present": 0,
+      "explicit_reviewed_layout_version_present": 0,
+      "static_preview_scope": 16,
+      "dimensions": {
+        "1280x720": 16
+      }
+    }
+  }
+}

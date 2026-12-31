@@ -1,0 +1,170 @@
+{
+  "scope": "Synthetic counterfactual metadata/anchor receipts with predefined supported profile oracle. No actual source/model inference, not real diagnostic false-accept rates. Deliberately falsified dual receipt illustrates trust limitation.",
+  "counts": {
+    "metadata_only": {
+      "correct_route": 7,
+      "supported_false_reject": 2,
+      "wrong_profile_accept": 1,
+      "correct_unsupported_reject": 1,
+      "unsupported_false_accept": 2
+    },
+    "visual_only": {
+      "correct_route": 7,
+      "supported_false_reject": 2,
+      "wrong_profile_accept": 1,
+      "unsupported_false_accept": 2,
+      "correct_unsupported_reject": 1
+    },
+    "both": {
+      "correct_route": 2,
+      "supported_false_reject": 8,
+      "correct_unsupported_reject": 2,
+      "unsupported_false_accept": 1
+    }
+  },
+  "cases": [
+    {
+      "generated_scenario": "supported_A",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "correct_route",
+        "both": "correct_route"
+      },
+      "both_reason": "independent_metadata_and_visual_profile_match",
+      "predictor_invoked": true
+    },
+    {
+      "generated_scenario": "supported_B",
+      "oracle_supported_profile": "B",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "correct_route",
+        "both": "correct_route"
+      },
+      "both_reason": "independent_metadata_and_visual_profile_match",
+      "predictor_invoked": true
+    },
+    {
+      "generated_scenario": "metadata_absent",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "supported_false_reject",
+        "visual_only": "correct_route",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "source_scope_mismatch",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "visual_anchor_occluded",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "supported_false_reject",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "required_visual_anchors_missing_or_occluded",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "wrong_metadata_profile",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "wrong_profile_accept",
+        "visual_only": "correct_route",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "metadata_visual_profile_contradiction",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "wrong_visual_profile",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "wrong_profile_accept",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "metadata_visual_profile_contradiction",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "unsupported_era_visual_mimic",
+      "oracle_supported_profile": null,
+      "route_outcome": {
+        "metadata_only": "correct_unsupported_reject",
+        "visual_only": "unsupported_false_accept",
+        "both": "correct_unsupported_reject"
+      },
+      "both_reason": "no_independently_reviewed_exact_compatible_signature",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "unsupported_geometry_modern_claim",
+      "oracle_supported_profile": null,
+      "route_outcome": {
+        "metadata_only": "unsupported_false_accept",
+        "visual_only": "correct_unsupported_reject",
+        "both": "correct_unsupported_reject"
+      },
+      "both_reason": "structural_geometry_contradiction_or_no_profile",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "source_metadata_unverified",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "supported_false_reject",
+        "visual_only": "correct_route",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "missing_independent_layout_or_build_review",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "conflicting_visual_reviewer",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "correct_route",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "distinct independent structural reviewer required",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "visual_frame_mismatch",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "correct_route",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "source_visual_frame_provenance_mismatch",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "ambiguous_visual_profiles",
+      "oracle_supported_profile": "A",
+      "route_outcome": {
+        "metadata_only": "correct_route",
+        "visual_only": "supported_false_reject",
+        "both": "supported_false_reject"
+      },
+      "both_reason": "multiple_or_unresolved_visual_profile_matches",
+      "predictor_invoked": false
+    },
+    {
+      "generated_scenario": "both_review_receipts_intentionally_false",
+      "oracle_supported_profile": null,
+      "route_outcome": {
+        "metadata_only": "unsupported_false_accept",
+        "visual_only": "unsupported_false_accept",
+        "both": "unsupported_false_accept"
+      },
+      "both_reason": "independent_metadata_and_visual_profile_match",
+      "predictor_invoked": true
+    }
+  ]
+}

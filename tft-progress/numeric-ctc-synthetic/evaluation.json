@@ -1,0 +1,823 @@
+{
+  "scope": "Purely generated independent font-family split, unconstrained short CTC greedy literal with exact transcript mass; no actual footage or qualification. Fixed generic two-view current tiny baseline, no grammar forcing.",
+  "calibration_cases": 600,
+  "locked_generated_test_cases": 900,
+  "calibration_head": {
+    "phase.round_raw": {
+      "threshold": null,
+      "calibration_only_grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.05,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.1,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.2,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.98,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        }
+      ]
+    },
+    "lobby.level": {
+      "threshold": null,
+      "calibration_only_grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.05,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.1,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.2,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.98,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        }
+      ]
+    },
+    "economy.gold": {
+      "threshold": null,
+      "calibration_only_grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.05,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.1,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.2,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.98,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 136,
+            "negative_withheld": 64
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        }
+      ]
+    }
+  },
+  "calibration_increment": {
+    "phase.round_raw": {
+      "threshold": null,
+      "calibration_only_grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.05,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.1,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.2,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.98,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 58,
+            "negative_withheld": 62
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        }
+      ]
+    },
+    "lobby.level": {
+      "threshold": null,
+      "calibration_only_grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.05,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.1,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.2,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.98,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 33,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        }
+      ]
+    },
+    "economy.gold": {
+      "threshold": null,
+      "calibration_only_grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.05,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.1,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.2,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        },
+        {
+          "threshold": 0.98,
+          "accepted": 0,
+          "counts": {
+            "readable_abstain": 28,
+            "negative_withheld": 60
+          },
+          "font_groups_accepting": 0,
+          "eligible": false
+        }
+      ]
+    }
+  },
+  "locked_test_counts": {
+    "phase.round_raw/generic_fixed": {
+      "readable_correct": 102,
+      "readable_abstain": 98,
+      "negative_withheld": 96,
+      "negative_false_accept": 4
+    },
+    "all/generic_fixed": {
+      "readable_correct": 412,
+      "readable_abstain": 186,
+      "negative_withheld": 277,
+      "negative_false_accept": 23,
+      "readable_wrong": 2
+    },
+    "repeated/generic_fixed": {
+      "readable_correct": 148,
+      "readable_abstain": 77
+    },
+    "phase.round_raw/head_calibrated": {
+      "readable_abstain": 200,
+      "negative_withheld": 100
+    },
+    "all/head_calibrated": {
+      "readable_abstain": 600,
+      "negative_withheld": 300
+    },
+    "repeated/head_calibrated": {
+      "readable_abstain": 225
+    },
+    "phase.round_raw/agreement": {
+      "readable_abstain": 200,
+      "negative_withheld": 100
+    },
+    "all/agreement": {
+      "readable_abstain": 600,
+      "negative_withheld": 300
+    },
+    "repeated/agreement": {
+      "readable_abstain": 225
+    },
+    "phase.round_raw/generic_then_calibrated_increment": {
+      "readable_correct": 102,
+      "readable_abstain": 98,
+      "negative_withheld": 96,
+      "negative_false_accept": 4
+    },
+    "all/generic_then_calibrated_increment": {
+      "readable_correct": 412,
+      "readable_abstain": 186,
+      "negative_withheld": 277,
+      "negative_false_accept": 23,
+      "readable_wrong": 2
+    },
+    "repeated/generic_then_calibrated_increment": {
+      "readable_correct": 148,
+      "readable_abstain": 77
+    },
+    "lobby.level/generic_fixed": {
+      "readable_correct": 156,
+      "readable_abstain": 44,
+      "negative_withheld": 91,
+      "negative_false_accept": 9
+    },
+    "lobby.level/head_calibrated": {
+      "readable_abstain": 200,
+      "negative_withheld": 100
+    },
+    "lobby.level/agreement": {
+      "readable_abstain": 200,
+      "negative_withheld": 100
+    },
+    "lobby.level/generic_then_calibrated_increment": {
+      "readable_correct": 156,
+      "readable_abstain": 44,
+      "negative_withheld": 91,
+      "negative_false_accept": 9
+    },
+    "economy.gold/generic_fixed": {
+      "readable_abstain": 44,
+      "readable_correct": 154,
+      "negative_false_accept": 10,
+      "negative_withheld": 90,
+      "readable_wrong": 2
+    },
+    "economy.gold/head_calibrated": {
+      "readable_abstain": 200,
+      "negative_withheld": 100
+    },
+    "economy.gold/agreement": {
+      "readable_abstain": 200,
+      "negative_withheld": 100
+    },
+    "economy.gold/generic_then_calibrated_increment": {
+      "readable_abstain": 44,
+      "readable_correct": 154,
+      "negative_false_accept": 10,
+      "negative_withheld": 90,
+      "readable_wrong": 2
+    },
+    "valid/generic_fixed": {
+      "readable_abstain": 109,
+      "readable_correct": 264,
+      "readable_wrong": 2
+    },
+    "valid/head_calibrated": {
+      "readable_abstain": 375
+    },
+    "valid/agreement": {
+      "readable_abstain": 375
+    },
+    "valid/generic_then_calibrated_increment": {
+      "readable_abstain": 109,
+      "readable_correct": 264,
+      "readable_wrong": 2
+    },
+    "malformed/generic_fixed": {
+      "negative_withheld": 66,
+      "negative_false_accept": 9
+    },
+    "malformed/head_calibrated": {
+      "negative_withheld": 75
+    },
+    "malformed/agreement": {
+      "negative_withheld": 75
+    },
+    "malformed/generic_then_calibrated_increment": {
+      "negative_withheld": 66,
+      "negative_false_accept": 9
+    },
+    "truncated/generic_fixed": {
+      "negative_withheld": 62,
+      "negative_false_accept": 13
+    },
+    "truncated/head_calibrated": {
+      "negative_withheld": 75
+    },
+    "truncated/agreement": {
+      "negative_withheld": 75
+    },
+    "truncated/generic_then_calibrated_increment": {
+      "negative_withheld": 62,
+      "negative_false_accept": 13
+    },
+    "blank/generic_fixed": {
+      "negative_withheld": 75
+    },
+    "blank/head_calibrated": {
+      "negative_withheld": 75
+    },
+    "blank/agreement": {
+      "negative_withheld": 75
+    },
+    "blank/generic_then_calibrated_increment": {
+      "negative_withheld": 75
+    },
+    "object/generic_fixed": {
+      "negative_withheld": 74,
+      "negative_false_accept": 1
+    },
+    "object/head_calibrated": {
+      "negative_withheld": 75
+    },
+    "object/agreement": {
+      "negative_withheld": 75
+    },
+    "object/generic_then_calibrated_increment": {
+      "negative_withheld": 74,
+      "negative_false_accept": 1
+    }
+  },
+  "crop_cpu_ms_paired_first_calls": {
+    "head": {
+      "n": 900,
+      "p50": 1.521,
+      "p95_nearest_rank": 1.904
+    },
+    "generic": {
+      "n": 900,
+      "p50": 4.413,
+      "p95_nearest_rank": 5.574
+    }
+  },
+  "model_parameters": 8632,
+  "weights_sha256": "1ab0fc5b22cc70c447aab6743770f6bd31c7c2f7a6c5f8957f0dd220f5b4b951"
+}
