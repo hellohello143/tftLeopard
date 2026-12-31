@@ -1,0 +1,12 @@
+{
+  "scope": "Post-disclosure prior gold development evidence only; aggregate predicates, no coordinates/source IDs/values.",
+  "counts": {
+    "two_pair_visible_miss": 1,
+    "identical_token_rect": 1,
+    "identical_guard_rect": 1,
+    "nested_coin_bboxes": 1,
+    "old_coin_iou_below_merge_threshold": 1,
+    "both_original_numeric_readbacks_match_reference": 1,
+    "single_component_lineage_verified": 1
+  }
+}

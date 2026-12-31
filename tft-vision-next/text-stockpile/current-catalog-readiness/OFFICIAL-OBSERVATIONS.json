@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "url": "https://developer.riotgames.com/docs/tft",
+      "scope": "official developer documentation; selected paraphrased facts",
+      "observed_utc": "2026-12-31T06:44:32Z",
+      "facts": {
+        "unreal_migration_start_marketing_patch": "19.1",
+        "new_tft_top_level_version_example": "19.1.0",
+        "tft_schedule_separate_from_lol": true,
+        "current_live_set_exports_only": true,
+        "removed_locales": [
+          "el_GR",
+          "id_ID",
+          "ro_RO"
+        ],
+        "removed_json_kinds": [
+          "anomalies",
+          "hero-augments",
+          "six-cost-drop-rates-data",
+          "region-portals"
+        ],
+        "regional_client_and_catalog_versions_can_differ": true
+      },
+      "canonical_observed_json_sha256": "c1647fafff157a0b0d9c220a36fc5101c70e8213b5ac6d8d3d61097d154ce2cc",
+      "checksum_basis": "canonical selected observed JSON / parsed web representation; not raw HTTP bytes"
+    },
+    {
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/",
+      "scope": "official public marketing-patch notes; selected facts",
+      "observed_utc": "2026-12-31T06:44:32Z",
+      "facts": {
+        "set_label": "Prismatic Tour",
+        "marketing_patch": "19.2",
+        "published_utc": "2026-12-15T19:00:00Z",
+        "mid_patch_update_date": "2026-12-18",
+        "next_patch_expected_date": "2027-01-06",
+        "reported_locale": "en-US"
+      },
+      "canonical_observed_json_sha256": "555fedbfc6d0f3d72d8218004d524c12dc91fbe9bd176c43ebed08ebe7563bbd",
+      "checksum_basis": "canonical selected observed JSON / parsed web representation; not raw HTTP bytes"
+    },
+    {
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/",
+      "scope": "official publication listing; selected facts",
+      "observed_utc": "2026-12-31T06:44:32Z",
+      "facts": {
+        "latest_listed_marketing_patch": "19.2",
+        "published_date": "2026-12-15",
+        "listing_scope": "official en-us game update index"
+      },
+      "canonical_observed_json_sha256": "4be5fdc2493972f22928d98c7451653d93d8d4b0aab3dc4908f803c55d4afb09",
+      "checksum_basis": "canonical selected observed JSON / parsed web representation; not raw HTTP bytes"
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/api/versions.json",
+      "scope": "generic CDN version list; complete parsed web metadata list hash",
+      "observed_utc": "2026-12-31T06:44:32Z",
+      "facts": {
+        "count": 505,
+        "first_version": "16.24.1",
+        "contains_19_namespace": false
+      },
+      "canonical_observed_json_sha256": "fe8d5a851924f3f2f23a4d06917a646a9b8ad4d949fbc3d8b5c60837691d87dc",
+      "checksum_basis": "canonical selected observed JSON / parsed web representation; not raw HTTP bytes"
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/realms/na.json",
+      "scope": "generic NA realm metadata; complete parsed object hash",
+      "observed_utc": "2026-12-31T06:44:32Z",
+      "facts": {
+        "realm": "NA",
+        "v": "16.24.1",
+        "locale": "en_US",
+        "explicit_tft_key_present": false
+      },
+      "canonical_observed_json_sha256": "8b2ab68ea3d038b49a050469dd306cc52753cfec332d2beaae44599663fcb516",
+      "checksum_basis": "canonical selected observed JSON / parsed web representation; not raw HTTP bytes"
+    },
+    {
+      "url": "https://ddragon.leagueoflegends.com/cdn/languages.json",
+      "scope": "generic CDN language list; complete parsed web metadata list hash",
+      "observed_utc": "2026-12-31T06:44:32Z",
+      "facts": {
+        "count": 28,
+        "en_US_declared": true,
+        "includes_removed_tft_locale_tokens": [
+          "el_GR",
+          "id_ID",
+          "ro_RO"
+        ]
+      },
+      "canonical_observed_json_sha256": "75ca0cd0a9ae4bdd9122389ff664a5293a2dc608206f01b0a7be5721958f817d",
+      "checksum_basis": "canonical selected observed JSON / parsed web representation; not raw HTTP bytes"
+    }
+  ]
+}

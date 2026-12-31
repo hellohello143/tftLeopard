@@ -1,0 +1,106 @@
+{
+  "scope": "Same previously designated live-development and staged references plus three correlated 640 transforms. Gold numeric oracle uses independently reviewed old source tight ROI only; not a coin/scene-admitted prediction. No new or heldout sources, threshold change, training or model promotion.",
+  "counts": {
+    "live_dev/plain": {
+      "baseline_hidden_withheld": 7,
+      "adaptive_hidden_withheld": 7,
+      "baseline_correct": 2,
+      "adaptive_correct": 2,
+      "oracle_correct": 2
+    },
+    "live_dev/jpeg73": {
+      "baseline_hidden_withheld": 7,
+      "adaptive_hidden_withheld": 7,
+      "baseline_abstain": 1,
+      "adaptive_correct": 2,
+      "oracle_correct": 2,
+      "baseline_correct": 1
+    },
+    "live_dev/dim70": {
+      "baseline_hidden_withheld": 7,
+      "adaptive_hidden_withheld": 7,
+      "baseline_correct": 2,
+      "adaptive_correct": 2,
+      "oracle_correct": 2
+    },
+    "staged/plain": {
+      "baseline_hidden_withheld": 10,
+      "adaptive_hidden_withheld": 10,
+      "baseline_correct": 6,
+      "adaptive_correct": 6,
+      "oracle_correct": 6
+    },
+    "staged/jpeg73": {
+      "baseline_hidden_withheld": 10,
+      "adaptive_hidden_withheld": 10,
+      "baseline_correct": 5,
+      "adaptive_correct": 5,
+      "oracle_correct": 5,
+      "oracle_abstain": 1,
+      "baseline_abstain": 1,
+      "adaptive_abstain": 1
+    },
+    "staged/dim70": {
+      "baseline_hidden_withheld": 10,
+      "adaptive_hidden_withheld": 10,
+      "baseline_correct": 5,
+      "adaptive_correct": 5,
+      "oracle_correct": 6,
+      "baseline_abstain": 1,
+      "adaptive_abstain": 1
+    }
+  },
+  "readable_first_failure": {
+    "live_dev/plain/baseline": {
+      "correct": 2
+    },
+    "live_dev/plain/adaptive": {
+      "correct": 2
+    },
+    "live_dev/jpeg73/baseline": {
+      "no_admitted_coin_token_geometry": 1,
+      "oracle_when_withheld_correct": 1,
+      "adaptive_geometry_pair_count_1": 1,
+      "correct": 1
+    },
+    "live_dev/jpeg73/adaptive": {
+      "correct": 2
+    },
+    "live_dev/dim70/baseline": {
+      "correct": 2
+    },
+    "live_dev/dim70/adaptive": {
+      "correct": 2
+    },
+    "staged/plain/baseline": {
+      "correct": 6
+    },
+    "staged/plain/adaptive": {
+      "correct": 6
+    },
+    "staged/jpeg73/baseline": {
+      "correct": 5,
+      "no_admitted_coin_token_geometry": 1,
+      "oracle_when_withheld_correct": 1,
+      "adaptive_geometry_pair_count_0": 1
+    },
+    "staged/jpeg73/adaptive": {
+      "correct": 5,
+      "no_admitted_coin_token_geometry": 1,
+      "oracle_when_withheld_correct": 1,
+      "adaptive_geometry_pair_count_0": 1
+    },
+    "staged/dim70/baseline": {
+      "correct": 5,
+      "no_admitted_coin_token_geometry": 1,
+      "oracle_when_withheld_correct": 1,
+      "adaptive_geometry_pair_count_2": 1
+    },
+    "staged/dim70/adaptive": {
+      "correct": 5,
+      "multiple_adaptive_candidates": 1,
+      "oracle_when_withheld_correct": 1,
+      "adaptive_geometry_pair_count_2": 1
+    }
+  }
+}

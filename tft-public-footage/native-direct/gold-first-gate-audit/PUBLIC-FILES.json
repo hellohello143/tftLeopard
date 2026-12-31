@@ -1,0 +1,63 @@
+{
+  "scope": "Source-only exact nested component lineage candidate on correlated historical development control. Canonical strengthened replay only. No new source footage, private coordinate/label/prediction rows, model assets, default promotion or qualification claim.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 3555,
+      "sha256": "9362bf31297b52a7f817a26fecb3402b922ef55d3ea9f042139c9d8a9b0a2401"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6301,
+      "sha256": "bd2c58664e58c903384a33010156b9927397f61e88ea1d1d9d92a6019e0a3192"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 3424,
+      "sha256": "9afadd3945524e7a7c60e4d1ea3f179e610efa284ffcf9fec605f40202817833"
+    },
+    {
+      "path": "same_coin.py",
+      "bytes": 4139,
+      "sha256": "76b7bd4f6d81d17d6c718fdae7592ed314897513de55f1682b6a3dd1384beb1b"
+    },
+    {
+      "path": "test_lineage.py",
+      "bytes": 2622,
+      "sha256": "b8e41f3ca74daeb84b9e3815474786a41e842d94abb67227e4cb9d8b350b50ad"
+    },
+    {
+      "path": "pair_evidence.py",
+      "bytes": 1573,
+      "sha256": "2194aa4640b1542990a6f6a347c789ccd643db0e2c74d84fb42ab3019d98b376"
+    },
+    {
+      "path": "compare.py",
+      "bytes": 4806,
+      "sha256": "63e964130fd190eee761c8fb3e81cf3a2fa02e775ecb86749339a7d2bbbbb742"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 3005,
+      "sha256": "83ffe8f818f44b7968237f3f29f4e78dc83e01af2ea072e3892e67a84c2865c0"
+    },
+    {
+      "path": "pair_evidence.json",
+      "bytes": 415,
+      "sha256": "1b38d5407d90cb7a4f8230c89931d9d80701b96ecfc3f54a3ecda6923adfe855"
+    },
+    {
+      "path": "canonical.json",
+      "bytes": 5247,
+      "sha256": "9a53d05acf9d9c889e7b133ef2bbdf890c1d26e3586f640b599f73f87bc23962"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/lowres_gold_adaptive_candidate.py": "85bfe777222d6643e266d95be43a6cf1fd66eff87ce7e32ae23c3c6b6cf89e44",
+    "tft-public-footage/native-direct/lowres_source_predictor.py": "84ee38e415e4c6bf6309a8086f0e40eb587c13d7098f776ff57b84c9e6f1813e",
+    "tft-public-footage/native-direct/eval_lowres_gold_adaptive_dev.py": "cab43c2ed850b70196fc19212487e9cf616ef3317744566477fa46236c57252a",
+    "tft-public-footage/native-direct/eval_lowres_gold_adaptive_negatives.py": "32f7cf73c3aaea2925bc5093f76d6f2d177299d1b8bd7c18a99fcf51d236ac6e",
+    "tft-public-footage/native-direct/eval_stage_crosscheck.py": "191c8b3e86c91c98a2623a255e5210d80e1dbe8bd27292d8e84fc285f520ddec",
+    "tft-public-footage/native-direct/eval_lowres_dev.py": "23b19cf4f9471a6442a9b7b4d8dfb10d5d694dc21056220bd47b0b170f6f6ee1"
+  }
+}

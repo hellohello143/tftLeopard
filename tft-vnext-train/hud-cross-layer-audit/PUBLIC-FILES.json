@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated tests only. No private native video, stills, review, claim or contradiction reports.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8646,
+      "sha256": "a7947bcddf6a72d5afb60eb6d3d2d97aa52fa3fb5e2e789914cbc47066977a54"
+    },
+    {
+      "path": "cross_layer.py",
+      "bytes": 13666,
+      "sha256": "bf2de8927b7491875c9cdb24b46a99dfcf4998a0f42b019dfe4b4a06abe88a82"
+    },
+    {
+      "path": "test_cross_layer.py",
+      "bytes": 10177,
+      "sha256": "bd8db30367ce76ca4aee12b9fb0df5c8033aff959cc0e6335c91c595a58f71c9"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "status": "metadata_readiness_only_not_exact_game_build_resolved",
+  "requested_scope": {
+    "marketing_patch": "19.2",
+    "set_id": "19",
+    "channel": "live_global",
+    "platform": "pc",
+    "region": "NA",
+    "locale": "en_US",
+    "queue": "ranked",
+    "cdn_version": "16.24.1",
+    "client_build": null
+  },
+  "official_observation_manifest_sha256": "bcb8a7c0787a0876c0859469ea140b9e1bf3a9471300cb82f51051c308f1d54a",
+  "official_observed_marketing_patch": "19.2",
+  "official_observed_mid_patch_date": "2026-12-18",
+  "official_observation_utc": "2026-12-31T06:44:32Z",
+  "generic_latest_cdn_label": "16.24.1",
+  "generic_na_realm_cdn_label": "16.24.1",
+  "generic_na_realm_has_explicit_tft_key": false,
+  "generic_language_list_is_not_tft_locale_manifest": true,
+  "version_labels_not_interchangeable": true,
+  "version_catalog": {
+    "status": "canonical_observation_matches_local_list",
+    "local_count": 505,
+    "local_first_version": "16.24.1",
+    "local_canonical_list_sha256": "fe8d5a851924f3f2f23a4d06917a646a9b8ad4d949fbc3d8b5c60837691d87dc",
+    "local_declared_response_sha256": "fe8d5a851924f3f2f23a4d06917a646a9b8ad4d949fbc3d8b5c60837691d87dc"
+  },
+  "archive_manifest_pins": {
+    "riot_static_manifest_sha256": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+    "items_manifest_sha256": "9c539091b8b5995c1737abe31a24e06ceca290ea58886e95459f002f4c7d31be"
+  },
+  "exact_response_metadata_count": 8,
+  "required_core_metadata_count": 8,
+  "snapshots": [
+    {
+      "kind": "champion",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-champion.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "66c547d619290d5306d767fdf8c266873d1359fea9ec6c01c337aa313f29bf4f",
+        "bytes": 14926,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 94
+      }
+    },
+    {
+      "kind": "trait",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-trait.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "0f8886fd2209eb1219e67df793f7fcb8fa585b41e8d85433fe2ba6d3ccf3e439",
+        "bytes": 6516,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 50
+      }
+    },
+    {
+      "kind": "item",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-item.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "d78c80e49edcd1fc5fdf63858ea0ee0fceeec7ff1d638bca7c4683b514e0f5a9",
+        "bytes": 25257,
+        "provider_reported_version": "16.24.1",
+        "archive": "items_manifest"
+      }
+    },
+    {
+      "kind": "augments",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-augments.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "b8abe63eccececcb9160289f4e43ebf0102d75ec339917fe115e18831d9ece35",
+        "bytes": 87342,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 346
+      }
+    },
+    {
+      "kind": "encounters",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-encounters.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "dc83c8220571ce87ec043e7bcc75e365a96123f0f7c10bfd1811f4fbc09f7ae6",
+        "bytes": 1295,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 25
+      }
+    },
+    {
+      "kind": "queues",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-queues.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "9c668a2e1dda04b2d72af22461f086284a105c86e8b662e34645d9924db28a99",
+        "bytes": 802,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 6
+      }
+    },
+    {
+      "kind": "unlockable",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-unlockable.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "407bd303d40f78991858a0a29ac5d015763559b12d27581a4b7207d0379b28e6",
+        "bytes": 8248,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 32
+      }
+    },
+    {
+      "kind": "stage-round-data",
+      "official_endpoint": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/tft-stage-round-data.json",
+      "status": "recorded_response_metadata_present",
+      "snapshot": {
+        "response_sha256": "194d1459d8046f907e2079550ebff76c85205bc223e3eb3f338368c7ec607561",
+        "bytes": 8637,
+        "provider_reported_version": "16.24.1",
+        "archive": "riot_static_manifest",
+        "declared_key_rows": 53
+      }
+    }
+  ],
+  "unresolved_reasons": [
+    "tft_client_build_not_verified",
+    "set_queue_membership_not_verified",
+    "post_hotfix_snapshot_mapping_not_verified",
+    "client_build_declaration_not_supplied"
+  ],
+  "raw_response_bytes_revalidated": false,
+  "entity_payload_rows_read": 0,
+  "verified_game_build": null,
+  "set_queue_membership_verified": false,
+  "post_hotfix_mapping_verified": false,
+  "global_pc_build_verified": false,
+  "rights_verified": false
+}

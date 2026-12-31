@@ -1,0 +1,215 @@
+{
+  "scope": "Historical development/staged readbacks and previously generated controls only. Existing adaptive candidate compared with exact same nested component lineage candidate. 145 correlated cases; no qualification, no new source or training; two balanced warm decoded full-frame calls each.",
+  "counts": {
+    "live_dev/plain": {
+      "cases": 9,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_field_exact": 18,
+      "unchanged_full_record": 9,
+      "old_correct": 2,
+      "new_correct": 2
+    },
+    "live_dev/jpeg73": {
+      "cases": 9,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_field_exact": 18,
+      "unchanged_full_record": 9,
+      "old_correct": 2,
+      "new_correct": 2
+    },
+    "live_dev/dim70": {
+      "cases": 9,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 7,
+      "new_hidden_withheld": 7,
+      "other_field_exact": 18,
+      "unchanged_full_record": 9,
+      "old_correct": 2,
+      "new_correct": 2
+    },
+    "generated_positive": {
+      "cases": 18,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_abstain": 5,
+      "new_abstain": 5,
+      "other_field_exact": 36,
+      "unchanged_full_record": 18,
+      "old_correct": 13,
+      "new_correct": 13
+    },
+    "generated_erased_neighbor": {
+      "cases": 4,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 4,
+      "new_hidden_withheld": 4,
+      "other_field_exact": 8,
+      "unchanged_full_record": 4
+    },
+    "generated_negative": {
+      "cases": 48,
+      "lineage_attempted": 7,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 48,
+      "new_hidden_withheld": 48,
+      "other_field_exact": 96,
+      "unchanged_full_record": 48
+    },
+    "staged/plain": {
+      "cases": 16,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 10,
+      "new_hidden_withheld": 10,
+      "other_field_exact": 32,
+      "unchanged_full_record": 16,
+      "old_correct": 6,
+      "new_correct": 6
+    },
+    "staged/jpeg73": {
+      "cases": 16,
+      "lineage_attempted": 0,
+      "lineage_verified": 0,
+      "numeric_views": 0,
+      "old_hidden_withheld": 10,
+      "new_hidden_withheld": 10,
+      "other_field_exact": 32,
+      "unchanged_full_record": 16,
+      "old_correct": 5,
+      "new_correct": 5,
+      "old_abstain": 1,
+      "new_abstain": 1
+    },
+    "staged/dim70": {
+      "cases": 16,
+      "lineage_attempted": 1,
+      "lineage_verified": 1,
+      "numeric_views": 2,
+      "old_hidden_withheld": 10,
+      "new_hidden_withheld": 10,
+      "other_field_exact": 32,
+      "unchanged_full_record": 15,
+      "old_correct": 5,
+      "new_correct": 6,
+      "old_abstain": 1,
+      "proven_duplicate_lineage": 1
+    }
+  },
+  "full_frame_ms": {
+    "live_dev/plain/new": {
+      "n": 18,
+      "p50": 31.742,
+      "p95_nearest_rank": 95.515
+    },
+    "all/new": {
+      "n": 290,
+      "p50": 40.926,
+      "p95_nearest_rank": 96.394
+    },
+    "live_dev/plain/old": {
+      "n": 18,
+      "p50": 32.42,
+      "p95_nearest_rank": 94.014
+    },
+    "all/old": {
+      "n": 290,
+      "p50": 39.847,
+      "p95_nearest_rank": 95.572
+    },
+    "live_dev/jpeg73/old": {
+      "n": 18,
+      "p50": 28.79,
+      "p95_nearest_rank": 100.699
+    },
+    "live_dev/jpeg73/new": {
+      "n": 18,
+      "p50": 29.237,
+      "p95_nearest_rank": 118.912
+    },
+    "live_dev/dim70/new": {
+      "n": 18,
+      "p50": 31.407,
+      "p95_nearest_rank": 74.538
+    },
+    "live_dev/dim70/old": {
+      "n": 18,
+      "p50": 31.348,
+      "p95_nearest_rank": 76.624
+    },
+    "generated_positive/new": {
+      "n": 36,
+      "p50": 60.78,
+      "p95_nearest_rank": 80.677
+    },
+    "generated_positive/old": {
+      "n": 36,
+      "p50": 60.816,
+      "p95_nearest_rank": 84.35
+    },
+    "generated_erased_neighbor/old": {
+      "n": 8,
+      "p50": 60.049,
+      "p95_nearest_rank": 103.7
+    },
+    "generated_erased_neighbor/new": {
+      "n": 8,
+      "p50": 63.341,
+      "p95_nearest_rank": 72.669
+    },
+    "generated_negative/old": {
+      "n": 96,
+      "p50": 46.092,
+      "p95_nearest_rank": 97.252
+    },
+    "generated_negative/new": {
+      "n": 96,
+      "p50": 46.935,
+      "p95_nearest_rank": 101.835
+    },
+    "staged/plain/old": {
+      "n": 32,
+      "p50": 29.95,
+      "p95_nearest_rank": 89.623
+    },
+    "staged/plain/new": {
+      "n": 32,
+      "p50": 29.946,
+      "p95_nearest_rank": 93.726
+    },
+    "staged/jpeg73/new": {
+      "n": 32,
+      "p50": 27.71,
+      "p95_nearest_rank": 95.394
+    },
+    "staged/jpeg73/old": {
+      "n": 32,
+      "p50": 26.709,
+      "p95_nearest_rank": 95.364
+    },
+    "staged/dim70/old": {
+      "n": 32,
+      "p50": 27.2,
+      "p95_nearest_rank": 81.268
+    },
+    "staged/dim70/new": {
+      "n": 32,
+      "p50": 27.152,
+      "p95_nearest_rank": 80.52
+    }
+  }
+}

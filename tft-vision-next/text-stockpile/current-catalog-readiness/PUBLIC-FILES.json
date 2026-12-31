@@ -1,0 +1,34 @@
+{
+  "scope": "first-party current-catalog metadata audit code, selected official factual metadata observations, source provenance and generated tests; no assets or gameplay rows",
+  "existing_workspace_dependencies": {
+    "tft-intelligence/reference/riot_static/manifest.json": "d7a6a7a590c86613e45de0fe960a4eb5a104f4f2a5d4264f16df906fff843fd3",
+    "tft-intelligence/workstreams/items/items_manifest.json": "9c539091b8b5995c1737abe31a24e06ceca290ea58886e95459f002f4c7d31be"
+  },
+  "files": [
+    {
+      "path": "readiness.py",
+      "sha256": "902e0bf551270369c0c651711b523b7ff65f58fb23159cf638ab9b65e9a52701",
+      "bytes": 11289
+    },
+    {
+      "path": "test_readiness.py",
+      "sha256": "9464e09502cee5b63c260177d8c7d3fa73a3d9a337ad71d3446dfe95cdb0c427",
+      "bytes": 5289
+    },
+    {
+      "path": "README.md",
+      "sha256": "20233259978eb51ee021fc5ca28f1a113d70f12a4933ea74d4011bd775b75204",
+      "bytes": 5387
+    },
+    {
+      "path": "OFFICIAL-OBSERVATIONS.json",
+      "sha256": "bcb8a7c0787a0876c0859469ea140b9e1bf3a9471300cb82f51051c308f1d54a",
+      "bytes": 4075
+    },
+    {
+      "path": "LOCAL-CHECK.json",
+      "sha256": "d669204636a05b468e7a0e1fa4d5edf4ce2f1f80fce2c6dbb9410396a0f7a48e",
+      "bytes": 5713
+    }
+  ]
+}
