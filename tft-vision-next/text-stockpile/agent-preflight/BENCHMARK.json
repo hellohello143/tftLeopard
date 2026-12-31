@@ -1,0 +1,10 @@
+{
+  "benchmark": "four local terminal exports; schema and metadata only",
+  "cases": 12,
+  "corpus_decisions": 48,
+  "accepted": 7,
+  "rejected": 41,
+  "terminal_rows_read": 0,
+  "local_coverage_queries_executed": 0,
+  "case_sweep_wall_ms": 13.53
+}

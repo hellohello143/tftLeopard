@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated tests only. No private captures, identifiers, matches or reports.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7551,
+      "sha256": "d720cdcc830bcafdde901b8ab94025a04921961152e10012c243a1f0e559c33b"
+    },
+    {
+      "path": "roster_audit.py",
+      "bytes": 10691,
+      "sha256": "1b55173a7fb660e93c18ae4e3b96de372696482026de4a2ef648bdb2e5b48b23"
+    },
+    {
+      "path": "test_roster_audit.py",
+      "bytes": 9151,
+      "sha256": "219a04c3b97957ff3136b422f825843e0c376e57ba9103011b37da854dcbd005"
+    }
+  ]
+}

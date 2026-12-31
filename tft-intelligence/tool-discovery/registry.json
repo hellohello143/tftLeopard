@@ -1,0 +1,419 @@
+{
+  "baseline_commit": "a479cb873e9322b9f3f9b5e8f986b686be0ce1e4",
+  "pins": {
+    "tft-intelligence/AGENT_GUIDE.md": {
+      "bytes": 4227,
+      "git_blob_sha1": "70484ee011b84ea0e98b8f5eeccb4cd836afb0de",
+      "provenance": "published_baseline",
+      "sha256": "4eeba4cf1bb0732b40d6de85854068ccf14a57a73c39aa6f20b29e2c2eda42d1"
+    },
+    "tft-intelligence/agent_catalog.py": {
+      "bytes": 4524,
+      "git_blob_sha1": "7b10048d329fe89b4b1b5647c4e528eb661985d0",
+      "provenance": "published_baseline",
+      "sha256": "132640d01c122abc9d059d462b451aa807ff97a3e2c1a8c30187c251c4ad9d9b"
+    },
+    "tft-intelligence/workstreams/schema/agent-tools.json": {
+      "bytes": 1249,
+      "git_blob_sha1": "dcf79bfe05511f67046958ff513b03c28155afa1",
+      "provenance": "published_baseline",
+      "sha256": "bce892228b3aab719e51084e64a5291ae3656ae0d0da5075b71ece197aec89e7"
+    },
+    "tft-intelligence/workstreams/schema/tftdb.py": {
+      "bytes": 11281,
+      "git_blob_sha1": "bc45a9f83e6554761d27fa598f9513fd854f9492",
+      "provenance": "published_baseline",
+      "sha256": "1967dfd6e0e1b4063289a15c1548864a0b1cc421a0849ce6d61a5c1868d41770"
+    },
+    "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/README.md": {
+      "bytes": 4862,
+      "git_blob_sha1": "5ac2a097e2679b4022d421ba9f1eb84d98d73109",
+      "provenance": "published_baseline",
+      "sha256": "7b609512947e07b92f3c65c2f1d07e9398fa467380d636518a4e32e7680d6567"
+    },
+    "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/frame_reader.py": {
+      "bytes": 3882,
+      "git_blob_sha1": "1d2de17dc9b8f82217108fd8fe2b4b147d0007ff",
+      "provenance": "published_baseline",
+      "sha256": "6d772ba0c08aca2577d0ccedaf3aebd4fa2944b136acb3fd287e65df3557088c"
+    },
+    "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/README.md": {
+      "bytes": 3356,
+      "git_blob_sha1": "4da339f2a291de25eceb281f750ff350f6950f2a",
+      "provenance": "published_baseline",
+      "sha256": "41a8684b7ee5e74574139437bdb7e99c864874df949ec17f388d00fadc12d17b"
+    },
+    "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/recovery_reader.py": {
+      "bytes": 2130,
+      "git_blob_sha1": "c51096653ef59bd074599efa860d0b92d0227156",
+      "provenance": "published_baseline",
+      "sha256": "009141445bb0e103026cbbe6ddea4cc3501b034127604c360d16e84b0e8aafb3"
+    },
+    "tft-vision-next/text-stockpile/STOCKPILE-QUERY-V2-REPORT.md": {
+      "bytes": 6109,
+      "git_blob_sha1": "c392e536ac116dce76cbcd2e5b45b773783536a8",
+      "provenance": "published_baseline",
+      "sha256": "f9143998d60cc98df97e42da4bc46a02f67d40bcfcfca0c29312a06ca32aec87"
+    },
+    "tft-vision-next/text-stockpile/agent-preflight/README.md": {
+      "bytes": 4798,
+      "git_blob_sha1": "7533bf3dd3c5bc5662b048808e624b5959a8799f",
+      "provenance": "pending_dependency",
+      "sha256": "3db806750dea1cbfdd55361703865915b71b0c061219fa52e1348ce28ba82f1f"
+    },
+    "tft-vision-next/text-stockpile/agent-preflight/preflight.py": {
+      "bytes": 7835,
+      "git_blob_sha1": "e0933606284fd0c833cb095ead0ec807f7a72919",
+      "provenance": "pending_dependency",
+      "sha256": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191"
+    },
+    "tft-vision-next/text-stockpile/query_v2.py": {
+      "bytes": 16486,
+      "git_blob_sha1": "34cf1e193d23fdd37f82c1cb381f78511aaa4d9d",
+      "provenance": "published_baseline",
+      "sha256": "9dd8da6c0f1e5134cc3ce7a645b3faf2974405e610c2f6ab53d6acbe24926720"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/README.md": {
+      "bytes": 6138,
+      "git_blob_sha1": "993eded65a8cfc04cd130b4a4c2f896e19a32e54",
+      "provenance": "published_baseline",
+      "sha256": "b98b2c999a1b825aa0171a0f756260c0fa2a67a280ec71308654698698cbeb17"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/editor.css": {
+      "bytes": 3455,
+      "git_blob_sha1": "1b95adb10634bdce49bbaacad273891dadd39ad3",
+      "provenance": "published_baseline",
+      "sha256": "d211a0888f9981c7e885a1064215d6f5f337e4af3b97102a0ef436159f7eb24a"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/editor.js": {
+      "bytes": 10544,
+      "git_blob_sha1": "fc68bda7384e7b1129a04ae7c0f0752cd9491c10",
+      "provenance": "published_baseline",
+      "sha256": "3e21b8a65b41dba2dc4b3e8e0e6594e512da38d0c1dcc43402119a5c79868188"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/geometry.js": {
+      "bytes": 9572,
+      "git_blob_sha1": "2de3fd370bd6cae29c299d1557c048c70c6feb2a",
+      "provenance": "published_baseline",
+      "sha256": "83c7dbb16a084329ba82d79d2fdc7596b128ae6d6008f38ad3ac8d9e6ee304eb"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/index.html": {
+      "bytes": 5150,
+      "git_blob_sha1": "7e012cd7a0edac24bb0aa87a57796ff1da041018",
+      "provenance": "published_baseline",
+      "sha256": "10cdcef6c8668778849e2e8e0b77b5cec8b375dd717597abaa5d7cad56b8b246"
+    },
+    "tft-vnext-train/temporal-body-intake/README.md": {
+      "bytes": 6998,
+      "git_blob_sha1": "be866c58ebeda2a0af98240d80d132a3b0f9846e",
+      "provenance": "published_baseline",
+      "sha256": "734ccf24a43f0d5af023e7a472278a6f1daed88fb6e0a1955f3b8423d7c19468"
+    },
+    "tft-vnext-train/temporal-body-intake/body_intake_bridge.py": {
+      "bytes": 11250,
+      "git_blob_sha1": "e933d90d470b03349da1a2ed54380d6beb18e6eb",
+      "provenance": "published_baseline",
+      "sha256": "639a3f7f610be9bb2059c2d09e85c0ec3ba60bf3cd87e30a5ba87fa782d85395"
+    },
+    "tft-vnext-train/temporal-frame-shards/README.md": {
+      "bytes": 5962,
+      "git_blob_sha1": "7b0faaaf8f9638fdc5904eb848cb2c046476e831",
+      "provenance": "published_baseline",
+      "sha256": "7d5da4c0eb73bfa87527c0a0b4990b836721c2c85e2c563c2bcb38e4eedc029a"
+    },
+    "tft-vnext-train/temporal-frame-shards/frame_shards.py": {
+      "bytes": 11284,
+      "git_blob_sha1": "9b31cda199f5fe096427ab914583493cd9e839ff",
+      "provenance": "published_baseline",
+      "sha256": "76f935806c5300929c50c4dd487e36600d6cdb851fed1de5028943e80953edc1"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge/README.md": {
+      "bytes": 6206,
+      "git_blob_sha1": "ef2fe6f7c2adc688caf4c8582d1fe2117c846127",
+      "provenance": "published_baseline",
+      "sha256": "24f5e4aa71881f1f8b9d6fb50e4b30b8090963fe68469915a3da3602b7232c8c"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge/native_frame_bridge.py": {
+      "bytes": 11713,
+      "git_blob_sha1": "49b0fe285a0ef4131892fec78a84840e6075af34",
+      "provenance": "published_baseline",
+      "sha256": "3a30c1bd9b80ed06b43f23b8d43828d8796a2e68ebd48fd0320768fe8ce595a8"
+    },
+    "tft-vnext-train/temporal-review-brackets/README.md": {
+      "bytes": 6115,
+      "git_blob_sha1": "662aa12aa42519f73f3fc2c3d56bca2079415523",
+      "provenance": "published_baseline",
+      "sha256": "dc9b8d78f3ad9c51fc5a16b68187e062fc682a0367fffda5d256bad40fbf72b3"
+    },
+    "tft-vnext-train/temporal-review-brackets/review_brackets.py": {
+      "bytes": 9302,
+      "git_blob_sha1": "7a7c50e888840333f4f1e64d2669480e91388c64",
+      "provenance": "published_baseline",
+      "sha256": "ccf64c9627d19bd1029dee9cab389051d772be672235a1962dc7f55d23c52ea9"
+    }
+  },
+  "schema_version": 1,
+  "tools": [
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "reference_catalog",
+      "id": "catalog-describe",
+      "limitations": "Metadata counts from existing catalog; references include external benchmark locators. Not gameplay, or actual media availability.",
+      "permission": "local_reference_review",
+      "read_only_argv_template": [
+        "python",
+        "tft-intelligence/agent_catalog.py",
+        "--db",
+        "{trusted_prebuilt_catalog_sqlite}",
+        "stats"
+      ],
+      "required_inputs": [
+        "trusted_prebuilt_catalog_sqlite"
+      ],
+      "source_files": [
+        "tft-intelligence/agent_catalog.py",
+        "tft-intelligence/AGENT_GUIDE.md"
+      ],
+      "status": "supported",
+      "task": "discover_reference"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "mixed_source_schema",
+      "id": "atlas-verify",
+      "limitations": "Existing examples are generated. Completed authorized games only. Inspection and evidence query are not live decision tools.",
+      "permission": "authorized_local_database",
+      "read_only_argv_template": [
+        "python",
+        "tft-intelligence/workstreams/schema/tftdb.py",
+        "verify",
+        "{authorized_atlas_sqlite}"
+      ],
+      "required_inputs": [
+        "authorized_atlas_sqlite"
+      ],
+      "source_files": [
+        "tft-intelligence/workstreams/schema/tftdb.py",
+        "tft-intelligence/workstreams/schema/agent-tools.json"
+      ],
+      "status": "supported",
+      "task": "validate_evidence"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "historical_terminal_variants",
+      "id": "terminal-stockpile",
+      "limitations": "Catalog discovery is metadata-only. Subsequent local row/coverage queries require separate review. Source-local variants are not globally unique games.",
+      "permission": "authorized_local_corpus",
+      "read_only_argv_template": [
+        "python",
+        "tft-vision-next/text-stockpile/query_v2.py",
+        "--root",
+        "{authorized_stockpile_dir}",
+        "catalogs"
+      ],
+      "required_inputs": [
+        "authorized_stockpile_dir"
+      ],
+      "source_files": [
+        "tft-vision-next/text-stockpile/query_v2.py",
+        "tft-vision-next/text-stockpile/STOCKPILE-QUERY-V2-REPORT.md"
+      ],
+      "status": "supported",
+      "task": "query_terminal"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [
+        "terminal-stockpile"
+      ],
+      "evidence": "historical_terminal_variants",
+      "id": "terminal-preflight",
+      "limitations": "Metadata-only feasibility; never runs terminal query or grants rights. Patch/build/revision are distinct. Must include companion preflight release.",
+      "permission": "authorized_local_corpus",
+      "read_only_argv_template": [
+        "python",
+        "tft-vision-next/text-stockpile/agent-preflight/preflight.py",
+        "--root",
+        "{authorized_stockpile_dir}"
+      ],
+      "required_inputs": [
+        "authorized_stockpile_dir",
+        "typed_request_json_stdin"
+      ],
+      "source_files": [
+        "tft-vision-next/text-stockpile/agent-preflight/preflight.py",
+        "tft-vision-next/text-stockpile/agent-preflight/README.md",
+        "tft-vision-next/text-stockpile/query_v2.py"
+      ],
+      "status": "pending_dependency",
+      "task": "query_terminal"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [],
+      "evidence": "generated_software_tests",
+      "id": "native-frame-review",
+      "limitations": "Draft exact PTS and raster locators require human timestamp/context review; fixture opt-in; no gameplay qualification. Writes private output.",
+      "permission": "exact_active_analysis_grant",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "completed_local_video",
+        "exact_active_analysis_grant",
+        "local_registry",
+        "private_destination",
+        "decoder_prerequisites"
+      ],
+      "source_files": [
+        "tft-vnext-train/temporal-native-frame-bridge/native_frame_bridge.py",
+        "tft-vnext-train/temporal-native-frame-bridge/README.md"
+      ],
+      "status": "draft_workflow",
+      "task": "prepare_review"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [
+        "native-frame-review"
+      ],
+      "evidence": "generated_software_tests",
+      "id": "sharded-frame-review",
+      "limitations": "Draft shards do not establish continuity across a boundary; batch export requires reviewed index and queue.",
+      "permission": "exact_active_analysis_grant",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "completed_local_video",
+        "exact_active_analysis_grant",
+        "local_registry",
+        "private_destination",
+        "decoder_prerequisites",
+        "reviewed_indices_and_queues_for_export"
+      ],
+      "source_files": [
+        "tft-vnext-train/temporal-frame-shards/frame_shards.py",
+        "tft-vnext-train/temporal-frame-shards/README.md"
+      ],
+      "status": "draft_workflow",
+      "task": "prepare_review"
+    },
+    {
+      "access": "read_local",
+      "depends_on": [],
+      "evidence": "generated_software_tests",
+      "id": "temporal-brackets",
+      "limitations": "Produces bounded private review queue, not transition truth; retrospective output is not decision-time evidence.",
+      "permission": "human_reviewed_local_evidence",
+      "read_only_argv_template": [
+        "python",
+        "tft-vnext-train/temporal-review-brackets/review_brackets.py",
+        "{private_reviewed_timestamp_index}",
+        "{private_human_readings_receipt}"
+      ],
+      "required_inputs": [
+        "private_reviewed_timestamp_index",
+        "private_human_readings_receipt"
+      ],
+      "source_files": [
+        "tft-vnext-train/temporal-review-brackets/review_brackets.py",
+        "tft-vnext-train/temporal-review-brackets/README.md"
+      ],
+      "status": "draft_workflow",
+      "task": "prepare_review"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [
+        "native-frame-review"
+      ],
+      "evidence": "generated_software_tests",
+      "id": "body-intake",
+      "limitations": "Lossless native PPM-to-PNG and occurrence links, diagnostic only, not approved training labels.",
+      "permission": "exact_active_analysis_grant",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "exact_export_receipt_and_sha",
+        "active_same_asset_grant",
+        "local_registry",
+        "explicit_conservative_group_ids",
+        "private_destination"
+      ],
+      "source_files": [
+        "tft-vnext-train/temporal-body-intake/body_intake_bridge.py",
+        "tft-vnext-train/temporal-body-intake/README.md"
+      ],
+      "status": "draft_workflow",
+      "task": "prepare_annotation"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [
+        "body-intake"
+      ],
+      "evidence": "generated_software_tests",
+      "id": "body-editor",
+      "limitations": "Private geometry draft; browser interaction not verified in released test environment. No identity or training admission.",
+      "permission": "authorized_local_media",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "private_body_intake",
+        "exact_intake_png_or_supported_jpeg",
+        "local_browser",
+        "independent_human_reviewer"
+      ],
+      "source_files": [
+        "tft-vnext-train/entity-localization/body-label-editor/index.html",
+        "tft-vnext-train/entity-localization/body-label-editor/editor.js",
+        "tft-vnext-train/entity-localization/body-label-editor/geometry.js",
+        "tft-vnext-train/entity-localization/body-label-editor/editor.css",
+        "tft-vnext-train/entity-localization/body-label-editor/README.md"
+      ],
+      "status": "draft_workflow",
+      "task": "prepare_annotation"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [],
+      "evidence": "retained_diagnostic_stills",
+      "id": "frame-ocr-cache",
+      "limitations": "Optional dedicated-process exact frame-local cache; parity evidence on seven retained stills only, not a validated gameplay model or default.",
+      "permission": "authorized_local_media",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "frozen_native640_prerequisites",
+        "authorized_private_diagnostic_stills",
+        "independent_baseline"
+      ],
+      "source_files": [
+        "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/frame_reader.py",
+        "tft-public-footage/native-direct/exact-frame-ocr-cache-v1/README.md"
+      ],
+      "status": "experimental_opt_in",
+      "task": "evaluate_hud"
+    },
+    {
+      "access": "write_local_private",
+      "depends_on": [
+        "frame-ocr-cache"
+      ],
+      "evidence": "retained_diagnostic_stills",
+      "id": "recovery-only-ocr-cache",
+      "limitations": "Negative archival result; slower median in both runs. No default, do not recommend as candidate.",
+      "permission": "authorized_local_media",
+      "read_only_argv_template": null,
+      "required_inputs": [
+        "frozen_native640_prerequisites",
+        "authorized_private_diagnostic_stills",
+        "independent_baseline"
+      ],
+      "source_files": [
+        "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/recovery_reader.py",
+        "tft-public-footage/native-direct/exact-recovery-ocr-cache-v1/README.md"
+      ],
+      "status": "rejected_experiment",
+      "task": "evaluate_hud"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Original source, generated tests, protocol hashes, aggregate counts only; private sources, rows and model predictions excluded.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f6303c6f2808a6d9b0ea8193f57207a2df9e65dd8e23df605adbb77ee2b811bb",
+      "bytes": 3168
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "b59b2b44ac04e508161277bd2c4c3226147c16c60e265732e87a492048bc1215",
+      "bytes": 2723
+    },
+    {
+      "path": "PROTOCOL.lock",
+      "sha256": "f01d5362eed2b549a6a1c4f0f9e0a2fa47ffe7f118472d6618eab6784504db30",
+      "bytes": 495
+    },
+    {
+      "path": "audit.py",
+      "sha256": "64cf40cd6f32bcfcd2694dc389ab5e87fec7e31361dbada312c3c3ae89417b5f",
+      "bytes": 4360
+    },
+    {
+      "path": "radial.py",
+      "sha256": "7673a321c0162f02b25678d374eadabf634f9497b415104224976f055c4506dd",
+      "bytes": 3366
+    },
+    {
+      "path": "test_radial.py",
+      "sha256": "346d4193cdac666ec1bc3b88e419514bf594c54dbdc533688e380870b874eb30",
+      "bytes": 1162
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "b92bd4da0192059f09a3389453dcdb77eace9ef58655d2dbdccebb15dffe9433",
+      "bytes": 8955
+    }
+  ]
+}

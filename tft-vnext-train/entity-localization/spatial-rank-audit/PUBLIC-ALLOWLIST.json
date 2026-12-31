@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "da9f9b183996a8cb93a8102f79aff29c07f9acee74c2e7a8ac0f89b5e469ca4e",
+      "bytes": 2087
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "65af339aa2e2c4ffaa5ef684660ecbac95fb6090f0b8aa03f40db2872cbbd022",
+      "bytes": 1656
+    },
+    {
+      "path": "PROTOCOL.lock",
+      "sha256": "2f29501cf2266da56bafe13c48e06b7a5879dc616961f51ec1911724278ca169",
+      "bytes": 496
+    },
+    {
+      "path": "audit.py",
+      "sha256": "0b919136843c0d059c1881db4b2016222e719b44a0219857e7cc8e5daeeccb72",
+      "bytes": 3119
+    },
+    {
+      "path": "routing.py",
+      "sha256": "401db081a1114002c78324f0071e0eb0b91457c9fd5b82e33618f6693ae9b202",
+      "bytes": 840
+    },
+    {
+      "path": "test_spatial.py",
+      "sha256": "fafe5f96808e8c4035375dc59715af21b001d6e6dc50b7a08ae84dbe78851f7d",
+      "bytes": 1090
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "449208b69438b6566c393b5138da7c97b74298b3a8765295470e1e9f7fb3d8af",
+      "bytes": 1134
+    }
+  ],
+  "scope": "Source code, tests, protocol and evidence hashes, aggregate only. No source media, boxes or raw predictions."
+}

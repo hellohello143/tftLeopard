@@ -1,0 +1,145 @@
+{
+  "old_dev_staged_and_correlated_generated_only": {
+    "live_dev_plain": {
+      "new_reads": 1,
+      "third_agrees": 1,
+      "third_unparsed": 0,
+      "third_conflicts": 0,
+      "frames": 9,
+      "base_hidden_withheld": 7,
+      "guard_hidden_withheld": 7,
+      "outputs_changed": 0,
+      "base_correct": 1,
+      "guard_correct": 1,
+      "base_abstain": 1,
+      "guard_abstain": 1
+    },
+    "live_dev_jpeg": {
+      "new_reads": 1,
+      "third_agrees": 1,
+      "third_unparsed": 0,
+      "third_conflicts": 0,
+      "frames": 9,
+      "base_hidden_withheld": 7,
+      "guard_hidden_withheld": 7,
+      "outputs_changed": 0,
+      "base_correct": 2,
+      "guard_correct": 2
+    },
+    "gates_live_dev_plain": {
+      "correct": 1,
+      "insufficient_lexical_corroboration": 1
+    },
+    "gates_live_dev_jpeg": {
+      "correct": 2
+    },
+    "gates_en": {
+      "no_complete_lexical_parse": 2,
+      "insufficient_lexical_corroboration": 3,
+      "correct": 1
+    },
+    "generated_locale": {
+      "new_reads": 21,
+      "third_agrees": 20,
+      "third_unparsed": 1,
+      "third_conflicts": 0,
+      "frames": 60,
+      "base_abstain": 33,
+      "guard_abstain": 33,
+      "outputs_changed": 0,
+      "base_correct": 27,
+      "guard_correct": 27
+    },
+    "gates_es": {
+      "correct": 4,
+      "no_row": 2
+    },
+    "gates_pt": {
+      "correct": 5,
+      "no_row": 1
+    },
+    "gates_fr": {
+      "correct": 5,
+      "independent_digit_not_verified": 1
+    },
+    "gates_de": {
+      "correct": 5,
+      "no_row": 1
+    },
+    "gates_cn": {
+      "correct": 6
+    },
+    "gates_tw": {
+      "insufficient_lexical_corroboration": 1,
+      "correct": 1,
+      "no_complete_lexical_parse": 4
+    },
+    "gates_jp": {
+      "no_complete_lexical_parse": 4,
+      "no_row": 2
+    },
+    "gates_kr": {
+      "no_complete_lexical_parse": 6
+    },
+    "gates_ru": {
+      "no_complete_lexical_parse": 3,
+      "no_row": 3
+    },
+    "generated_nonlevel": {
+      "new_reads": 0,
+      "third_agrees": 0,
+      "third_unparsed": 0,
+      "third_conflicts": 0,
+      "frames": 30,
+      "base_hidden_withheld": 30,
+      "guard_hidden_withheld": 30,
+      "outputs_changed": 0
+    },
+    "generated_malformed": {
+      "new_reads": 0,
+      "third_agrees": 0,
+      "third_unparsed": 0,
+      "third_conflicts": 0,
+      "frames": 70,
+      "base_hidden_withheld": 70,
+      "guard_hidden_withheld": 70,
+      "outputs_changed": 0
+    },
+    "staged_plain": {
+      "new_reads": 6,
+      "third_agrees": 4,
+      "third_unparsed": 2,
+      "third_conflicts": 0,
+      "frames": 16,
+      "base_hidden_withheld": 10,
+      "guard_hidden_withheld": 10,
+      "outputs_changed": 0,
+      "base_correct": 6,
+      "guard_correct": 6
+    },
+    "staged_jpeg": {
+      "new_reads": 2,
+      "third_agrees": 2,
+      "third_unparsed": 0,
+      "third_conflicts": 0,
+      "frames": 16,
+      "base_hidden_withheld": 10,
+      "guard_hidden_withheld": 10,
+      "outputs_changed": 0,
+      "base_abstain": 2,
+      "guard_abstain": 2,
+      "base_correct": 4,
+      "guard_correct": 4
+    },
+    "gates_staged_plain": {
+      "correct": 6
+    },
+    "gates_staged_jpeg": {
+      "no_complete_lexical_parse": 1,
+      "insufficient_lexical_corroboration": 1,
+      "correct": 4
+    }
+  },
+  "qualifying_new_sources": 0,
+  "trained_on_sources": false
+}

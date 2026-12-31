@@ -1,0 +1,45 @@
+{
+  "scope": "Source-only historical development diagnostic, no promotion or held-out claims. No media, raw records or weights.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 1521,
+      "sha256": "03b36c7103808f112a6cc8570b4e2653cefb08b09d90da9c320bc41b8cae74d8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3666,
+      "sha256": "703d5ba393ab9186264838357061687a3be91221826233f397b4c9fa7d5d8f9c"
+    },
+    {
+      "path": "third_view.py",
+      "bytes": 1872,
+      "sha256": "86fc3d651eaa5b8ab37a086bd57827f2bb1672b6d227b2755432608bf0ee5959"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 3571,
+      "sha256": "37e5f2ce7ef198449ca9079d7307d23ec31a2a0378c5e6fd6db18f59efe0d0e4"
+    },
+    {
+      "path": "test_third_view.py",
+      "bytes": 1623,
+      "sha256": "7d6633efbcbd8c882d9224540de8daebb906ad12a554ba64b5791a6a2e75d9e2"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 2208,
+      "sha256": "8294cb30e581e6bbf19057e49baa346d8244993a0763514169b254fb0a3c0971"
+    },
+    {
+      "path": "aggregate-with-gates.json",
+      "bytes": 3360,
+      "sha256": "1488c49cd06ecd0e947003ca8927846e1aad3d42afb9d6c0d381b135e22bad8d"
+    }
+  ],
+  "existing_parent_dependencies": {
+    "lowres_level_semantic_guard_v2.py": "2ba1e5e8398c7984dd80bba0e10ebcddb4db3ca7224d73422880478a5688e25c",
+    "eval_lowres_level_semantic_v2_dev.py": "5b022f8ed710f7bbaaf8fe6e2cd3f5cd0e1dc4e8d3f6e6d615a235767256622a",
+    "eval_lowres_level_semantic_v2_negatives.py": "6a35f4e25884b280ee3e6d39a78d1ec81d9d5d1e9533fb98ecbf8eff8f46efe7"
+  }
+}

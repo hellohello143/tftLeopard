@@ -1,0 +1,25 @@
+{
+  "scope": "first-party metadata registry, non-executing source pin checker, tests and documentation; no datasets or private rows",
+  "files": [
+    {
+      "path": "registry.json",
+      "bytes": 16926,
+      "sha256": "4249800c7ccdef4ad45c2422fb014938cd83c8c6de588a088bd1aae22cbc5dfd"
+    },
+    {
+      "path": "discover.py",
+      "bytes": 7504,
+      "sha256": "366e197050e74a87f08883454206be03b02e81144fc7023ba77a2b7cd67685b3"
+    },
+    {
+      "path": "test_discover.py",
+      "bytes": 3095,
+      "sha256": "032eb86f0e4aa26f6c744fcd7416ae7149cb25801a8ccd3e85304e4f3f76ef42"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4873,
+      "sha256": "f3064dba52d7abacbf7a53c851d4bf55980723865ec056fa551506afe7858aa2"
+    }
+  ]
+}

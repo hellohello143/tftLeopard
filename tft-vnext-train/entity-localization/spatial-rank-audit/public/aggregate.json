@@ -1,0 +1,66 @@
+{
+  "arena-skin-review": {
+    "totals": {
+      "frames": 5,
+      "reviewed_partial_boxes": 58,
+      "candidate_pool": 193,
+      "prefix8": 10,
+      "routed8": 9,
+      "proposals_per_arm_cap8": 40,
+      "prefix16": 13,
+      "routed16": 11,
+      "proposals_per_arm_cap16": 80,
+      "pool_unaltered": 18,
+      "pool_size": 22,
+      "pool_center": 57
+    },
+    "per_frame_paired_deltas": {
+      "8": [
+        0,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "16": [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "fresh-board-review": {
+    "totals": {
+      "frames": 5,
+      "reviewed_partial_boxes": 50,
+      "candidate_pool": 160,
+      "prefix8": 25,
+      "routed8": 22,
+      "proposals_per_arm_cap8": 40,
+      "prefix16": 33,
+      "routed16": 31,
+      "proposals_per_arm_cap16": 80,
+      "pool_unaltered": 33,
+      "pool_size": 39,
+      "pool_center": 48
+    },
+    "per_frame_paired_deltas": {
+      "8": [
+        0,
+        0,
+        -2,
+        -1,
+        0
+      ],
+      "16": [
+        0,
+        -2,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

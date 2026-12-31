@@ -1,0 +1,30 @@
+{
+  "scope": "first-party source, documentation, generated tests and aggregate metadata-only run; no datasets or publisher rows",
+  "files": [
+    {
+      "path": "preflight.py",
+      "bytes": 7835,
+      "sha256": "735a5f596fd2e07d77c93fa871eecee3cecc656ecaa48fe7bab939c288d4c191"
+    },
+    {
+      "path": "test_preflight.py",
+      "bytes": 5251,
+      "sha256": "adcb094798f57c6d557af853164a549ecf58e3ef3c967e6c95a6b18978db8b3e"
+    },
+    {
+      "path": "benchmark_preflight.py",
+      "bytes": 2322,
+      "sha256": "9cdc1649fd896bf4e232d005b371bcd84ab0b6e21f39cf2fc64123d9e5e80516"
+    },
+    {
+      "path": "BENCHMARK.json",
+      "bytes": 249,
+      "sha256": "8747baa5a586cd11c4dfbe58b5334773a45bd0572193629e41162a5f8013e40e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4798,
+      "sha256": "3db806750dea1cbfdd55361703865915b71b0c061219fa52e1348ce28ba82f1f"
+    }
+  ]
+}
