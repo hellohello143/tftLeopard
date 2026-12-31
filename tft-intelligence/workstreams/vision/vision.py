@@ -8,7 +8,7 @@ from queue import Queue
 import numpy as np
 from PIL import Image, ImageOps
 
-VERSION = "tft-vision/0.2.0"
+VERSION = "tft-vision/0.3.0"
 def sha(path):
     h=hashlib.sha256()
     with open(path,'rb') as f:
@@ -56,7 +56,7 @@ def samples(path, step):
         proc.wait(); proc.stdout.close(); thread.join(5); proc.stderr.close()
 
 def validate_rect(rect):
-    if not isinstance(rect,list) or len(rect)!=4 or not all(isinstance(v,(float,int)) and math.isfinite(v) for v in rect) or not(0<=rect[0]<rect[2]<=1 and 0<=rect[1]<rect[3]<=1):raise ValueError('Expected normalized XYXY nonempty rectangle')
+    if not isinstance(rect,list) or len(rect)!=4 or not all(type(v) in (float,int) and math.isfinite(v) for v in rect) or not(0<=rect[0]<rect[2]<=1 and 0<=rect[1]<rect[3]<=1):raise ValueError('Expected normalized XYXY nonempty rectangle')
     return rect
 def pix(rect,outer):
     a,b,c,d=validate_rect(rect);x,y,X,Y=outer
@@ -95,34 +95,146 @@ def template_score(crop,template):
     a=np.asarray(crop.resize((32,32),Image.Resampling.BILINEAR),dtype=float)
     b=np.asarray(template.resize((32,32),Image.Resampling.BILINEAR),dtype=float)
     return 1.-float(np.mean(np.abs(a-b)))/255.
-def read_profile(path,digest):
-    if path is None:return {}
-    p=json.loads(path.read_text())
-    if p.get('asset_sha256')!=digest:raise ValueError('Calibration profile does not match source digest')
-    if p.get('source_class') not in ('synthetic_fixture','authorized_gameplay'):raise ValueError('Unknown source class')
-    if not isinstance(p.get('frame_size'),list) or len(p['frame_size'])!=2:raise ValueError('Missing encoded frame_size')
-    end=-1
-    for seg in p['segments']:
-        if not (0<=seg['start_us']<seg['end_us'] and seg['start_us']>=end): raise ValueError('Overlapping or invalid segment intervals')
-        end=seg['end_us'];validate_rect(seg['viewport'])
-        for mask in seg.get('occlusions',[]):validate_rect(mask)
-        fields=set()
-        for field in seg.get('fields',[]):
-            if field['field'] in fields:raise ValueError('Duplicate field in segment')
-            fields.add(field['field']);validate_rect(field['rect'])
-            if field['kind'] not in ('ocr','template','region'):raise ValueError('Unknown field extractor')
-            if field['kind']=='template':
-                if not field.get('templates'):raise ValueError('No reference templates')
-                field['_templates']=[];field['_template_hashes']={}
-                for ident,name in field['templates'].items():
-                    ref=(path.parent/name).resolve()
-                    if not ref.is_relative_to(path.parent.resolve()):raise ValueError('Template outside calibration directory')
-                    digest_ref=sha(ref);pinned=field.get('template_sha256',{}).get(ident)
-                    if p.get('source_class')=='authorized_gameplay' and not pinned:raise ValueError('Real gameplay template references must be hash-pinned')
-                    if pinned and digest_ref!=pinned:raise ValueError('Reference template digest mismatch')
-                    field['_template_hashes'][ident]=digest_ref
-                    with Image.open(ref) as im:field['_templates'].append((ident,im.convert('RGB')))
-    return p
+def prepare_field(field, directory, source_class, references):
+    """Check the calibration once, sharing decoded reference assets across cells."""
+    kind = field.get("kind")
+    if kind not in ("ocr", "template", "region"):
+        raise ValueError("Unknown field extractor")
+    validate_rect(field["rect"])
+    if "preprocess" in field and (kind != "ocr" or field["preprocess"] not in ("native", "hud")):
+        raise ValueError("Expected native or hud preprocessing for OCR only")
+    radius = field.get("search_radius_px", 0)
+    if type(radius) is not int or not 0 <= radius <= 12 or (radius and kind != "template"):
+        raise ValueError("Template search radius must be an integer from 0 to 12 pixels")
+    for key in ("min_score", "min_margin"):
+        v = field.get(key, 0)
+        if type(v) not in (int, float) or not 0 <= v <= 1:
+            raise ValueError(f"Invalid {key}")
+    if kind != "template":
+        return
+    templates = field.get("templates")
+    if not isinstance(templates, dict) or not templates:
+        raise ValueError("No reference templates")
+    field["_templates"] = []
+    field["_template_hashes"] = {}
+    for ident, name in templates.items():
+        if not ident.strip() or not isinstance(name, str) or not name:
+            raise ValueError("Invalid template ID or path")
+        ref = (directory / name).resolve()
+        if not ref.is_relative_to(directory):
+            raise ValueError("Template outside calibration directory")
+        pinned = field.get("template_sha256", {}).get(ident)
+        if source_class == "authorized_gameplay" and not pinned:
+            raise ValueError("Real gameplay template references must be hash-pinned")
+        if ref not in references:
+            data = ref.read_bytes()
+            digest = hashlib.sha256(data).hexdigest()
+            if pinned and digest != pinned:
+                raise ValueError("Reference template digest mismatch")
+            with Image.open(io.BytesIO(data)) as image:
+                references[ref] = digest, image.convert("RGB")
+        digest, target = references[ref]
+        if pinned and digest != pinned:
+            raise ValueError("Reference template digest mismatch")
+        field["_template_hashes"][ident] = digest
+        field["_templates"].append((ident, target))
+
+
+def read_profile(path, digest):
+    if path is None:
+        return {}
+    data = path.read_bytes()
+    profile = json.loads(data)
+    profile["_cal_sha"] = hashlib.sha256(data).hexdigest()
+    if profile.get("asset_sha256") != digest:
+        raise ValueError("Calibration profile does not match source digest")
+    if profile.get("source_class") not in ("synthetic_fixture", "authorized_gameplay"):
+        raise ValueError("Unknown source class")
+    size = profile.get("frame_size")
+    if not isinstance(size, list) or len(size) != 2 or any(type(v) is not int or v <= 0 for v in size):
+        raise ValueError("Missing encoded frame_size")
+    end = -1
+    references = {}
+    directory = path.parent.resolve()
+    for seg in profile["segments"]:
+        if not (0 <= seg["start_us"] < seg["end_us"] and seg["start_us"] >= end):
+            raise ValueError("Overlapping or invalid segment intervals")
+        end = seg["end_us"]
+        validate_rect(seg["viewport"])
+        for mask in seg.get("occlusions", []):
+            validate_rect(mask)
+        if "board_grid" in seg:
+            from board_grid import board_fields
+            seg.setdefault("fields", []).extend(board_fields(seg["board_grid"]))
+        names = set()
+        for field in seg.get("fields", []):
+            name = field.get("field")
+            if not isinstance(name, str) or not name.strip():
+                raise ValueError("Missing field name")
+            if name in names:
+                raise ValueError("Duplicate field in segment")
+            names.add(name)
+            prepare_field(field, directory, profile["source_class"], references)
+    return profile
+
+
+def observe_field(image, viewport, masks, field):
+    """Return one source-bound observation. Mask checks precede every reader."""
+    box = pix(field["rect"], viewport)
+    crop, digest = evidence_box(image, box)
+    kind = field["kind"]
+    obs = dict(field=field["field"], status="unknown", value=None, reason=None,
+               method=kind, bbox_xyxy_px=box, roi_rgb_sha256=digest,
+               raw_score=None, probability=None)
+    if kind == "template":
+        obs["reference_assets_sha256"] = field["_template_hashes"]
+    if any(overlap(box, mask) for mask in masks):
+        obs["reason"] = "declared_occlusion"
+    elif kind == "region":
+        obs["reason"] = "detector_not_installed"
+    elif kind == "ocr":
+        if field.get("preprocess") == "hud":
+            from hud_ocr import read_hud
+            obs["method"] = "ocr_hud"
+            value, score, reason = read_hud(crop, field, ocr)
+        else:
+            value, score, reason = ocr(crop, field)
+        obs.update(value=value, raw_score=score, reason=reason)
+    elif field.get("search_radius_px", 0):
+        from icon_search import search_icon
+        radius = field["search_radius_px"]
+        window = [box[0]-radius, box[1]-radius, box[2]+radius, box[3]+radius]
+        obs["method"] = "template_search"
+        if (window[0] < viewport[0] or window[1] < viewport[1]
+                or window[2] > viewport[2] or window[3] > viewport[3]):
+            obs["reason"] = "search_outside_viewport"
+        elif any(overlap(window, mask) for mask in masks):
+            obs["reason"] = "search_window_occluded"
+        else:
+            match, value, score, reason = search_icon(
+                image, box, field["_templates"], radius,
+                field.get("min_score", .94), field.get("min_margin", .035))
+            obs.update(value=value, raw_score=round(score, 6), reason=reason,
+                       search_window_xyxy_px=window, search_rgb_sha256=evidence_box(image, window)[1],
+                       bbox_xyxy_px=match, roi_rgb_sha256=evidence_box(image, match)[1])
+    else:
+        scores = sorted(((template_score(crop, target), ident)
+                         for ident, target in field["_templates"]), reverse=True)
+        score, ident = scores[0]
+        obs["raw_score"] = round(score, 6)
+        if score < field.get("min_score", .94):
+            obs["reason"] = "low_template_similarity"
+        elif (all(lo == hi for lo, hi in crop.getextrema())
+              or len(scores) > 1 and (score == scores[1][0]
+                                     or score - scores[1][0] < field.get("min_margin", .035))):
+            obs["reason"] = "ambiguous_templates"
+        else:
+            obs["value"] = ident
+    if obs["value"] is not None:
+        obs["status"] = "machine_candidate"
+    return obs
+
+
 def decode(path, profile_path, interval):
     asset=sha(path); p=read_profile(profile_path,asset); prev=None; first=None; last=None
     for ordinal,(pts,base,im) in enumerate(samples(path,interval)):
@@ -132,30 +244,12 @@ def decode(path, profile_path, interval):
         thumb=np.array(im.convert('L').resize((32,18)),dtype=float)
         diff=float(abs(thumb-prev).mean()/255) if prev is not None else None;prev=thumb
         row={'schema_version':VERSION,'source_class':p.get('source_class','unreviewed_local'),'asset_sha256':asset,'calibration_sha256':None if not profile_path else p.get('_cal_sha'),'sample_index':ordinal,'pts':pts,'time_base':str(base),'source_time_us':t,'elapsed_us':us,'frame_size':size,'view':'unknown','calibration_status':'no_matching_reviewed_interval','segment_id':None,'scene_cut_candidate':bool(diff is not None and diff>=.28),'scene_change_score':None if diff is None else round(diff,6),'observations':[]}
-        if profile_path:
-            if not p.get('_cal_sha'):p['_cal_sha']=sha(profile_path)
-            row['calibration_sha256']=p['_cal_sha']
         if not seg:yield row;continue
         if list(size)!=p['frame_size']:row['calibration_status']='resolution_mismatch';yield row;continue
         row.update(view=seg['view'],segment_id=seg['segment_id'],calibration_status='manually_reviewed_interval')
         viewport=pix(seg['viewport'],outer); masks=[pix(m,viewport) for m in seg.get('occlusions',[])]
         row['viewport_xyxy_px']=viewport
-        for field in seg.get('fields',[]):
-            box=pix(field['rect'],viewport);name=field['field']; crop,ch=evidence_box(im,box)
-            obs={'field':name,'status':'unknown','value':None,'reason':None,'method':field['kind'],'bbox_xyxy_px':box,'roi_rgb_sha256':ch,'raw_score':None,'probability':None}
-            if field['kind']=='template':obs['reference_assets_sha256']=field['_template_hashes']
-            if any(overlap(box,m) for m in masks):obs['reason']='declared_occlusion'
-            elif field['kind']=='region': obs['reason']='detector_not_installed'
-            elif field['kind']=='ocr':
-                v,s,r=ocr(crop,field);obs.update(value=v,raw_score=s,reason=r)
-                if v is not None:obs['status']='machine_candidate'
-            else:
-                scores=sorted(((template_score(crop,target),ident) for ident,target in field['_templates']),reverse=True)
-                s,ident=scores[0];obs['raw_score']=round(s,6)
-                if s<field.get('min_score',.94):obs['reason']='low_template_similarity'
-                elif len(scores)>1 and s-scores[1][0]<field.get('min_margin',.035):obs['reason']='ambiguous_templates'
-                else:obs.update(status='machine_candidate',value=ident)
-            row['observations'].append(obs)
+        row["observations"] = [observe_field(im, viewport, masks, field) for field in seg.get("fields", [])]
         yield row
 
 def main():

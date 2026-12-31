@@ -43,6 +43,17 @@ class Integration(unittest.TestCase):
             self.assertEqual(pointer['roi_rgb_sha256'],self.rows[0]['observations'][0]['roi_rgb_sha256'])
             self.assertEqual(evidence[0]['bbox'],[.1,.185,.3,.345])
             self.assertTrue(all(f['access']=='retrospective' and f['available_ms'] is None for f in d['facts']))
+    def test_legacy_and_mixed_version_evidence(self):
+        rows = [dict(r, schema_version="tft-vision/0.2.0") for r in self.rows]
+        def normalize(records):
+            return build(records, self.m, "1"*64, "2"*64)
+        self.assertEqual(normalize(rows)["runs"][0]["version"], "tft-vision/0.2.0")
+        rows[-1]["schema_version"] = "tft-vision/0.3.0"
+        with self.assertRaisesRegex(ValueError, "Mixed extractor"):
+            normalize(rows)
+        with self.assertRaisesRegex(ValueError, "Empty observation"):
+            normalize([])
+
     def test_missing_mapping_or_rights_fails(self):
         for mutation in ({'rights':'unknown'},{'rights_reviewed':False},{'canonical_game_key':''},{'calibration_sha256':'0'*64},{'dataset_class':'real'},{'spans':[]}):
             m={**self.m,**mutation}
