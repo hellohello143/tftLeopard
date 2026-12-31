@@ -1,0 +1,72 @@
+{
+  "scope": "Six December publication-date-claimed paired edited publisher previews (six underlying frames, not 12 independent), frozen old route trace only. Unknown native capture/date/patch, one source patch claim. Old initial highres predictor, not current guarded default. No new inference, labels, score or tuning.",
+  "source_rasters": {
+    "high_delivered": [
+      1280,
+      720
+    ],
+    "low_delivered": [
+      480,
+      360
+    ],
+    "actual_native_unknown": true,
+    "deterministic_downsample_not_established": true
+  },
+  "unique_source_hashes_verified": 12,
+  "counts": {
+    "high_source_row_hash_verified": 18,
+    "high_outer_verified": 6,
+    "high_tight_verified": 6,
+    "low_source_row_hash_verified": 18,
+    "low_outer_verified": 6,
+    "low_tight_verified": 6,
+    "paired_visibility_agreement": 18,
+    "visible_stage_value_pair_agreement": 5,
+    "older_operational_exact": 2,
+    "hidden_primary_withheld": 12,
+    "older_operational_abstain": 4
+  },
+  "stage_tight_box_high_to_low_pixel_ratios_median": {
+    "width": 2.367,
+    "height": 1.929
+  },
+  "miss_support": {
+    "misses": 4,
+    "with_any_full_tight_proposal": 2,
+    "with_any_eligible_full_tight_proposal": 0,
+    "with_any_attempted_full_tight_proposal": 0,
+    "no_operational_ocr_attempt": 3,
+    "recorded_anchor_withheld": 3,
+    "operational_attempt_readback_exact": 0,
+    "existing_allfields_diagnostic_attempt_readback_exact": 1,
+    "existing_allfields_diagnostic_final_exact": 0
+  },
+  "unlinked_approximate_roi_support": [
+    {
+      "tight_reference_coverage_max": 0.44,
+      "outer_reference_coverage_max": 0.291,
+      "eligible_tight_coverage_max": 0.44,
+      "attempted_tight_coverage_max": 0.44
+    },
+    {
+      "tight_reference_coverage_max": 0.759,
+      "outer_reference_coverage_max": 0.51,
+      "eligible_tight_coverage_max": 0,
+      "attempted_tight_coverage_max": 0
+    },
+    {
+      "tight_reference_coverage_max": 1.0,
+      "outer_reference_coverage_max": 0.52,
+      "eligible_tight_coverage_max": 0,
+      "attempted_tight_coverage_max": 0
+    },
+    {
+      "tight_reference_coverage_max": 1.0,
+      "outer_reference_coverage_max": 0.571,
+      "eligible_tight_coverage_max": 0,
+      "attempted_tight_coverage_max": 0
+    }
+  ],
+  "roi_support_not_glyph_completeness": true,
+  "model_changed": false
+}

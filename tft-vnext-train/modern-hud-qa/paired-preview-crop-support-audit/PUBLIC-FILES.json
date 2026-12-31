@@ -1,0 +1,28 @@
+{
+  "scope": "Existing private derivative trace aggregate and source-safe generated tests, no raw media or label rows, no inference or promotion",
+  "files": [
+    {
+      "path": "audit.py",
+      "bytes": 7411,
+      "sha256": "178b74ee6abd0dc1394398d7c3503e81e9f39b020aa4022d39948b024c3c9780"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 1250,
+      "sha256": "221bd9804274e9219f5bc2a4215f8807d3e2e33fcf613821b25961f0edad7eaf"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 2344,
+      "sha256": "0a286636caf9e17894642134efdff8a1e93327f3482fbec2ef133fc35f12ba67"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1496,
+      "sha256": "0bd754e705951e1ed29ed82c0452f705a4f56af43cbd47f8a98db2a2728b9f94"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-highres/predictor.py": "bbfce09aa2d3e7a0a9345ec68fbf5ab98b22ac5b131df227682bc4371e8e4737"
+  }
+}

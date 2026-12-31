@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "item_shapes_sat.py",
+      "sha256": "a1a52dfa7c00a135bea30c0d315f70f56bd4721b878236c9f52cc16b739c7570",
+      "bytes": 2182
+    },
+    {
+      "path": "sat_dispatch.py",
+      "sha256": "b13e7aac3ea7013382d520754511fbf33ae4b340138908a5181f12bf2a8fb9bf",
+      "bytes": 782
+    },
+    {
+      "path": "test_sat.py",
+      "sha256": "337f2205c67ca4c5eb7d4f75a2dc64e4a0cabedfb89b37fa217f2f6dd74f69e0",
+      "bytes": 1080
+    },
+    {
+      "path": "test_gate.py",
+      "sha256": "5e8bdf84ac96f6aee663fa686b0bec5fc616df8612e089ef55dea65720745291",
+      "bytes": 705
+    },
+    {
+      "path": "pilot.py",
+      "sha256": "11ed69959f8ed827208698a6e5df21663118d49d2088fbc510d09663e52748ae",
+      "bytes": 2499
+    },
+    {
+      "path": "PILOT.json",
+      "sha256": "a8835a165e57a31ef61781a187d071b773b9dcc3f57ba2dac0750d19ecf58628",
+      "bytes": 646
+    },
+    {
+      "path": "SCREEN-PROTOCOL.md",
+      "sha256": "8c69ea5ce9860b769aed0b618fad4a366a812a79ff842c08ea0e02391531c8ca",
+      "bytes": 362
+    },
+    {
+      "path": "benchmark_sat.py",
+      "sha256": "1b60d0033a123ef488e23a9112254ba5da6f7007666c08f6774221ae5e92848a",
+      "bytes": 6499
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "924e863e87fa94f7f0c8cf56b77c1394c04b8b8151044c5dd870c7142be702e6",
+      "bytes": 5622
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "62cc1d89deae697677d2728192be8bc4e660c3a11833535f90010ebf0345adb5",
+      "bytes": 1005
+    },
+    {
+      "path": "README.md",
+      "sha256": "057536cc43181f0340c15084e44933871c915ec23938e70985943bee9ae135b3",
+      "bytes": 2677
+    }
+  ],
+  "scope": "Eleven source-safe source/test/protocol/aggregate files only. No private rasters, source labels, candidate rows, or weights."
+}

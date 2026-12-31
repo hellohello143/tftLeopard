@@ -1,0 +1,7 @@
+# Paired December preview crop support audit
+
+This is a replay of an older high-resolution predictor trace, not the current default. Six high 1280×720 previews and six low 480×360 counterparts, paired publisher derivatives of six publication-date-claimed December frames, are not twelve independent samples. No native recording, source capture date or deterministic resampling pipeline was established. Exact source file and frozen outer/tight crop hashes were checked: 12 distinct delivery rasters and 24 visible crop hashes. All 18 visibility labels agree, but only five of six visible stage labels agree. The derivatives must not be treated as interchangeable truth.
+
+Older operational output: two of six visible stage values exact, four abstained, 12 hidden fields withheld. Three of four stage misses had no operational OCR attempt and an anchor-withheld disposition. Two misses had an exact full-tight proposal, but none had an eligible or attempted full-tight proposal. One existing all-fields diagnostic had an internally exact attempted readback; none of four final outputs exact. No new inference, route change, or accuracy claim. Rectangle overlap measures geometric support only; it does not establish glyph completeness.
+
+Run audit.py against the exact existing private receipts to reproduce aggregate only. Four generated tests verify crop hashing, null semantics, strict value type and coverage. No source rows, raw images, labels, model weights or predicted text are included. 

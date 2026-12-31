@@ -1,0 +1,259 @@
+{
+  "scope": "two existing manually indexed same-raster current-context previews, reused private calibration, no independent rater, no new labels/source",
+  "cases": [
+    {
+      "source_context": "same-source rendered development preview, not native/independent",
+      "scope": "exact manually indexed same-raster static geometry only; no occupancy/identity/owner/native or timing inference",
+      "status": "conditional_loo_diagnostic_only",
+      "frame_size": [
+        1000,
+        525
+      ],
+      "grid_rows": 4,
+      "grid_columns": 7,
+      "fit_centers": 10,
+      "heldback_centers": 11,
+      "fit_row_span": 3,
+      "fit_column_span": 6,
+      "fit_plane_spread_singular_ratio": 0.38309605835620064,
+      "fit_screen_spread_singular_ratio": 0.2695294961690702,
+      "fit_rmse_px": 1.999420832921456,
+      "heldback_rmse_px": 2.0063455605007605,
+      "max_fit_or_heldback_residual_px": 3.62904329080143,
+      "mapper_existing_supported_cells": 28,
+      "all_projected_cells": 28,
+      "true_nearest_screen_center_spacing_px": {
+        "min": 41.913804497897566,
+        "median": 45.540349667997354,
+        "max": 51.588294058755125
+      },
+      "loo_attempts": 10,
+      "loo_valid": 10,
+      "loo_failure_categories": {},
+      "independent_rater_verified": false,
+      "review_anchor_uncertainty_px": null,
+      "confidence_or_guaranteed_uncertainty_bound": false,
+      "occupancy_or_absolute_grid_inferred": false,
+      "loo_dropped_anchor_error_px": {
+        "min": 0.3023903025008616,
+        "median": 3.751888743698789,
+        "max": 7.8927935546764845
+      },
+      "loo_heldback_rmse_px": {
+        "min": 1.9978820306109373,
+        "median": 2.036232160340985,
+        "max": 3.289859836996477
+      },
+      "per_cell_max_loo_drift_px": {
+        "min": 0.5278665014049916,
+        "median": 1.7841274391726047,
+        "max": 5.172537380868823
+      },
+      "conditional_empirical_screen_envelope_px": {
+        "min": 4.156909792206421,
+        "median": 5.413170729974034,
+        "max": 8.801580671670253
+      },
+      "conditional_envelope_over_half_local_spacing_cells": 0,
+      "conditional_radius_sweep": [
+        {
+          "hypothetical_contact_radius_px": 0.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 2.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 4.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 8.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 12.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        }
+      ],
+      "conditional_envelope_definition": "max center movement from valid leave-one-fit-anchor fits + largest full-fit/withheld residual; then hypothetical point radius; engineering sensitivity only, no asserted true coverage",
+      "profile_bytes_verified": true,
+      "source_raster_bytes_and_header_dimensions_verified": true,
+      "source_pixels_reannotated": false,
+      "qualification": false
+    },
+    {
+      "source_context": "distinct creator dated-publication preview, capture patch/native unverified",
+      "scope": "exact manually indexed same-raster static geometry only; no occupancy/identity/owner/native or timing inference",
+      "status": "conditional_loo_diagnostic_only",
+      "frame_size": [
+        1280,
+        720
+      ],
+      "grid_rows": 4,
+      "grid_columns": 7,
+      "fit_centers": 10,
+      "heldback_centers": 11,
+      "fit_row_span": 3,
+      "fit_column_span": 6,
+      "fit_plane_spread_singular_ratio": 0.40374462772332326,
+      "fit_screen_spread_singular_ratio": 0.29224775988895546,
+      "fit_rmse_px": 2.060979874819035,
+      "heldback_rmse_px": 2.682709789432866,
+      "max_fit_or_heldback_residual_px": 4.639790744639568,
+      "mapper_existing_supported_cells": 28,
+      "all_projected_cells": 28,
+      "true_nearest_screen_center_spacing_px": {
+        "min": 55.6797685741267,
+        "median": 60.64642424804895,
+        "max": 80.23201382423953
+      },
+      "loo_attempts": 10,
+      "loo_valid": 10,
+      "loo_failure_categories": {},
+      "independent_rater_verified": false,
+      "review_anchor_uncertainty_px": null,
+      "confidence_or_guaranteed_uncertainty_bound": false,
+      "occupancy_or_absolute_grid_inferred": false,
+      "loo_dropped_anchor_error_px": {
+        "min": 1.02314273267164,
+        "median": 3.345606760474814,
+        "max": 11.282966816893381
+      },
+      "loo_heldback_rmse_px": {
+        "min": 2.224378751363351,
+        "median": 2.7494226758827547,
+        "max": 3.48989537487485
+      },
+      "per_cell_max_loo_drift_px": {
+        "min": 0.6925984010356679,
+        "median": 1.381094942916822,
+        "max": 9.556958365832283
+      },
+      "conditional_empirical_screen_envelope_px": {
+        "min": 5.332389145675236,
+        "median": 6.02088568755639,
+        "max": 14.196749110471853
+      },
+      "conditional_envelope_over_half_local_spacing_cells": 0,
+      "conditional_radius_sweep": [
+        {
+          "hypothetical_contact_radius_px": 0.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 2.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 4.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 8.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        },
+        {
+          "hypothetical_contact_radius_px": 12.0,
+          "supported_center_points": 28,
+          "center_unique_cell_under_envelope": 28,
+          "center_multi_cell_possible": 0,
+          "center_other_unique_or_unresolved": 0,
+          "heldback_unique_expected_cell": 11,
+          "heldback_multi_cell_possible": 0,
+          "heldback_unique_other_or_unresolved": 0,
+          "heldback_outside_mapper_support": 0,
+          "hypothetical_nearest_pair_midpoints": 20,
+          "hypothetical_midpoints_multi_cell_possible": 20
+        }
+      ],
+      "conditional_envelope_definition": "max center movement from valid leave-one-fit-anchor fits + largest full-fit/withheld residual; then hypothetical point radius; engineering sensitivity only, no asserted true coverage",
+      "profile_bytes_verified": true,
+      "source_raster_bytes_and_header_dimensions_verified": true,
+      "source_pixels_reannotated": false,
+      "qualification": false
+    }
+  ]
+}

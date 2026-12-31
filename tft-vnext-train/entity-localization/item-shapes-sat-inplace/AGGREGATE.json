@@ -1,0 +1,231 @@
+{
+  "scope": "67 already disclosed exact developer rasters, raw/payload parity; paired full CPU/wall on additional 45, no accuracy qualification",
+  "frames": 67,
+  "counts": {
+    "rectangle_values": 99239328,
+    "score_planes": 402,
+    "stable_top_indices": 36984,
+    "sat_values": 56256885,
+    "payloads": 402,
+    "candidate_rows": 16147
+  },
+  "full_timing": {
+    "prior": {
+      "calls": 45,
+      "cpu_p50_ms": 76.591,
+      "cpu_p95_ms": 123.248,
+      "cpu_total_s": 3.708,
+      "wall_p50_ms": 76.613,
+      "wall_p95_ms": 123.259
+    },
+    "inplace": {
+      "calls": 45,
+      "cpu_p50_ms": 71.385,
+      "cpu_p95_ms": 130.406,
+      "cpu_total_s": 3.34,
+      "wall_p50_ms": 71.392,
+      "wall_p95_ms": 136.362
+    }
+  },
+  "full_paired": {
+    "pairs": 45,
+    "cpu_inplace_faster": 35,
+    "wall_inplace_faster": 35,
+    "median_cpu_delta_ms": 8.436,
+    "median_wall_delta_ms": 8.435
+  },
+  "AA_noise": {
+    "pairs": 45,
+    "median_abs_cpu_ms": 11.49,
+    "median_abs_wall_ms": 12.13,
+    "p95_abs_wall_ms": 42.544
+  },
+  "five_source_blocks": [
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 4,
+      "wall_inplace_faster": 4,
+      "median_cpu_delta_ms": 4.524,
+      "median_wall_delta_ms": 4.524
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 4,
+      "wall_inplace_faster": 4,
+      "median_cpu_delta_ms": 2.637,
+      "median_wall_delta_ms": 2.752
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 3,
+      "wall_inplace_faster": 3,
+      "median_cpu_delta_ms": 14.012,
+      "median_wall_delta_ms": 14.008
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 5,
+      "wall_inplace_faster": 5,
+      "median_cpu_delta_ms": 6.326,
+      "median_wall_delta_ms": 6.327
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 4,
+      "wall_inplace_faster": 4,
+      "median_cpu_delta_ms": 12.505,
+      "median_wall_delta_ms": 12.506
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 3,
+      "wall_inplace_faster": 3,
+      "median_cpu_delta_ms": 10.065,
+      "median_wall_delta_ms": 10.065
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 3,
+      "wall_inplace_faster": 3,
+      "median_cpu_delta_ms": 7.848,
+      "median_wall_delta_ms": 7.864
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 5,
+      "wall_inplace_faster": 5,
+      "median_cpu_delta_ms": 10.05,
+      "median_wall_delta_ms": 10.045
+    },
+    {
+      "pairs": 5,
+      "cpu_inplace_faster": 4,
+      "wall_inplace_faster": 4,
+      "median_cpu_delta_ms": 5.317,
+      "median_wall_delta_ms": 5.3
+    }
+  ],
+  "profile": {
+    "prior": {
+      "total_ms": 226.781,
+      "selected": {
+        "_arraypad_impl.py:_pad_simple": {
+          "calls": 9,
+          "own_ms": 4.623,
+          "cumulative_ms": 4.819
+        },
+        "_arraypad_impl.py:pad": {
+          "calls": 9,
+          "own_ms": 0.316,
+          "cumulative_ms": 6.762
+        },
+        "proposals.py:_sat": {
+          "calls": 9,
+          "own_ms": 0.218,
+          "cumulative_ms": 50.732
+        }
+      },
+      "hot": [
+        {
+          "name": "<method 'resize' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 43.97
+        },
+        {
+          "name": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "file": "~",
+          "own_ms": 43.741
+        },
+        {
+          "name": "rect_grid",
+          "file": "item_shapes_stride.py",
+          "own_ms": 33.162
+        },
+        {
+          "name": "<built-in method scipy.ndimage._nd_image.min_or_max_filter1d>",
+          "file": "~",
+          "own_ms": 19.72
+        },
+        {
+          "name": "<method 'decode' of 'ImagingDecoder' objects>",
+          "file": "~",
+          "own_ms": 15.35
+        },
+        {
+          "name": "item_shapes_channels",
+          "file": "item_shapes_channels.py",
+          "own_ms": 8.193
+        },
+        {
+          "name": "<built-in method numpy.asarray>",
+          "file": "~",
+          "own_ms": 6.489
+        },
+        {
+          "name": "<method 'copy' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 5.379
+        }
+      ]
+    },
+    "inplace": {
+      "total_ms": 195.373,
+      "selected": {
+        "item_shapes_sat.py:sat_inplace": {
+          "calls": 9,
+          "own_ms": 0.803,
+          "cumulative_ms": 37.093
+        },
+        "fromnumeric.py:cumsum": {
+          "calls": 18,
+          "own_ms": 0.091,
+          "cumulative_ms": 36.21
+        }
+      },
+      "hot": [
+        {
+          "name": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "file": "~",
+          "own_ms": 36.027
+        },
+        {
+          "name": "<method 'resize' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 34.793
+        },
+        {
+          "name": "rect_grid",
+          "file": "item_shapes_stride.py",
+          "own_ms": 33.197
+        },
+        {
+          "name": "<method 'decode' of 'ImagingDecoder' objects>",
+          "file": "~",
+          "own_ms": 18.397
+        },
+        {
+          "name": "<built-in method scipy.ndimage._nd_image.min_or_max_filter1d>",
+          "file": "~",
+          "own_ms": 13.574
+        },
+        {
+          "name": "item_shapes_sat",
+          "file": "item_shapes_sat.py",
+          "own_ms": 8.141
+        },
+        {
+          "name": "ious",
+          "file": "proposals.py",
+          "own_ms": 7.534
+        },
+        {
+          "name": "<method 'copy' of 'ImagingCore' objects>",
+          "file": "~",
+          "own_ms": 5.403
+        }
+      ]
+    }
+  },
+  "default_changed": false,
+  "qualified": false
+}

@@ -1,0 +1,28 @@
+{
+  "scope": "Source-only geometry sensitivity diagnostic, generated tests and aggregate; no raw profile coordinates or images; no accuracy qualification",
+  "files": [
+    {
+      "path": "certificate.py",
+      "bytes": 9913,
+      "sha256": "76a0b1be18769ee8e4eeb6689721fcde88ca0432d84d0c87a5dc93e8daea5d96"
+    },
+    {
+      "path": "test_certificate.py",
+      "bytes": 3136,
+      "sha256": "d68e2c46e446f2880e21e5f61ff83e728ae15fbe59e08b5a6b7b4d6d69078405"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 10607,
+      "sha256": "641252fc10accbaa1f6cd9dbb92c7f5ab21d6420db8cefd5d6153a4158d7ec0a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1504,
+      "sha256": "0b63396bae9476f3abdabdd14600084ad288d9fa54d3c74eee4143c1d3744a00"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/board-coordinate-map/board_coordinates.py": "9dc879d8680182d39cad1fb705fa1946983675597e7fe0338a5bf72e9c910732"
+  }
+}

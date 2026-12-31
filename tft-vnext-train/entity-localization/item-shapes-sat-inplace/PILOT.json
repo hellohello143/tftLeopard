@@ -1,0 +1,24 @@
+{
+  "scope": "fixed three source-representative CPU screen; each timed call three SAT planes; no source output, safety check before full benchmark",
+  "profile_total_ms": 424.039,
+  "profile_sat_cumulative_ms": 109.981,
+  "profile_sat_fraction": 0.2594,
+  "planes_exact": 9,
+  "prior": {
+    "calls": 30,
+    "cpu_total_ms": 580.74,
+    "cpu_p50_ms": 16.956,
+    "cpu_p95_ms": 35.264,
+    "wall_p50_ms": 16.968
+  },
+  "inplace": {
+    "calls": 30,
+    "cpu_total_ms": 370.423,
+    "cpu_p50_ms": 11.942,
+    "cpu_p95_ms": 19.502,
+    "wall_p50_ms": 11.956
+  },
+  "relative_cpu_gain": 0.3622,
+  "continue_to_full": true,
+  "qualification": false
+}

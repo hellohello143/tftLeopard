@@ -1,0 +1,1 @@
+Before timing, fixed three dimension representatives first each from frozen 45; baseline profile plus 10 interleaved pairs per source, three SAT planes per call, raw bit parity each. Proceed to full parity/AB-A/A only if SAT profile fraction >=15% and isolated process CPU total reduction >=10%, otherwise stop. These are decision gates, not recognition claims.
