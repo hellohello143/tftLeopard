@@ -1,0 +1,20 @@
+{
+  "scope": "Opt-in source-only current standard candidate admission and generated tests, no qualification or production integration",
+  "files": [
+    {
+      "path": "admission.py",
+      "bytes": 5022,
+      "sha256": "1c2f31652e12c0690e8c48698a3fecc5443e40dbffeb61305ce00a12d5b2b82b"
+    },
+    {
+      "path": "test_admission.py",
+      "bytes": 3618,
+      "sha256": "84d51666794208ae36b7c8a9d2592c403dc8d079794193ab8c012e620384039b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1180,
+      "sha256": "8c334455e5746f0283e3de4bcda056ff6932f02db9349ae97906b5722b12519f"
+    }
+  ]
+}

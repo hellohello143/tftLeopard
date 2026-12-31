@@ -1,0 +1,38 @@
+{
+  "scope": "Source-only geometry ceiling and aggregate for existing references, no pixel/row release or inference",
+  "files": [
+    {
+      "path": "audit.py",
+      "bytes": 4762,
+      "sha256": "8c8cf13da7534d70edf2bcfd266ea1f053977b9d49bc26c6215eddc3dbcc56a5"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 739,
+      "sha256": "441f4cd90eb6979151e9350803e7952aa5460115c2f2bd232888bd531b0515f9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1770,
+      "sha256": "66b1ea36262790b1a4a88616952522bd2395b8d4748f38db562640f0faa1f57e"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1787,
+      "sha256": "e353ae5a70c51854ed89517c4f65d2a419a9cd1cbff80fc9d9c958508c230758"
+    },
+    {
+      "path": "prior_size_ceiling.py",
+      "bytes": 2254,
+      "sha256": "3e860eba1328be50fb9322fab7f8048f5d14255a264b324f24c3ae2769ab5959"
+    },
+    {
+      "path": "PRIOR-SIZE-AGGREGATE.json",
+      "bytes": 825,
+      "sha256": "db4b8d00e248046a20a11678fbb5e509903d32ac2e4619f8d150df27e7a10f6a"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/entity-localization/fast-region-proposals/item_shapes.py": "bd3e68035d8008ee863839713b7e94e7dfb912f880de28874040ed2ac359f0e1"
+  }
+}

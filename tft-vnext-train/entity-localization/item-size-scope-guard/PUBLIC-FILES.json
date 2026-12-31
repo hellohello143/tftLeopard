@@ -1,0 +1,20 @@
+{
+  "scope": "Optional source metadata guard and generated tests; no actual source qualification or default change",
+  "files": [
+    {
+      "path": "scope_guard.py",
+      "bytes": 3344,
+      "sha256": "60b4f6dd6b5d5b19d3d8c9710e1718eb6a834866288bc7d19b5dc8d234baa959"
+    },
+    {
+      "path": "test_scope_guard.py",
+      "bytes": 2027,
+      "sha256": "e3ba9c6fcc2cb1bd86e95d2fd4af9dab3d9ae48d985656dffb187595e756af15"
+    },
+    {
+      "path": "README.md",
+      "bytes": 922,
+      "sha256": "34c56a9830d3bf52ecad8418e5abf143503f119e2374b66c14d66bcdee1727e1"
+    }
+  ]
+}

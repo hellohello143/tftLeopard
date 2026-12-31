@@ -1,0 +1,28 @@
+{
+  "scope": "Already exposed frozen nonexhaustive approximate item-like refs; ideal unconstrained-center area/Iou upper bound, parity sides; no detector output, identity, occupancy, training or qualification",
+  "prior_count": 116,
+  "prior_normalized_median": 0.014453125,
+  "cohorts": {
+    "editorial_world": {
+      "references": 29,
+      "fixed_median_side_px": 15,
+      "ideal_iou_ceiling_ge_0_5": 29,
+      "min_bound": 0.862,
+      "max_bound": 1.0
+    },
+    "crowd_1600": {
+      "references": 6,
+      "fixed_median_side_px": 23,
+      "ideal_iou_ceiling_ge_0_5": 0,
+      "min_bound": 0.293,
+      "max_bound": 0.323
+    },
+    "cropped_combat_1280": {
+      "references": 7,
+      "fixed_median_side_px": 18,
+      "ideal_iou_ceiling_ge_0_5": 0,
+      "min_bound": 0.264,
+      "max_bound": 0.289
+    }
+  }
+}
