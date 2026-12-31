@@ -1,0 +1,45 @@
+{
+  "scope": "Four existing December-context edited PC-style static previews, source date/patch claims not capture confirmation. Three uploader groups; one group previously used for other module development. No training, independent heldout score or qualifying native/live claim. Single manual reviewer, frozen before predictions.",
+  "displayed_raster": [
+    1280,
+    720
+  ],
+  "route": "as-delivered automatic frozen native720_viewport_exact, no forced viewport, no threshold changes",
+  "frames": 4,
+  "visible": 4,
+  "hidden": 8,
+  "by_field": {
+    "phase.round_raw": {
+      "correct": 2,
+      "abstain": 2
+    },
+    "lobby.level": {
+      "withheld_hidden": 4
+    },
+    "economy.gold": {
+      "withheld_hidden": 4
+    }
+  },
+  "separate_date_claim_strata": {
+    "exact_publication_date_claim": {
+      "correct": 2,
+      "withheld_hidden": 6,
+      "abstain": 1
+    },
+    "relative_listing_claim_only": {
+      "abstain": 1,
+      "withheld_hidden": 2
+    }
+  },
+  "routes": {
+    "research_candidate_only": 4
+  },
+  "elapsed_ms_four_calls": {
+    "median": 44.357,
+    "max": 103.484,
+    "not_warm_speed_benchmark": true
+  },
+  "freeze_sha256": "facca997fa84d02be2f008bfba3d05b23fc260ed3737da90f4fb2957fa6f09c9",
+  "raw_prediction_sha256": "0323ae4642ef646ced967423efadb246a85c1c8b046c508a91cb5da9a04a4e55",
+  "model_changed": false
+}

@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a5ddfed10d9985dce098e206837e6ffb3e5dabd05122fa004f386312a374fc9b",
+      "bytes": 3387
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "4152de8f5c52c4507ee3a5c8f4801c80096b5e840461975e42e46377d38934b9",
+      "bytes": 3045
+    },
+    {
+      "path": "audit.py",
+      "sha256": "9e41e6668875dc4bac8efb17ccf82f79e0ba0c4728920467c5bb6ac38442200f",
+      "bytes": 5132
+    },
+    {
+      "path": "test_audit.py",
+      "sha256": "b34c17b734f9f73419fa205a12155b0bd62ebc7ea73bf1bca00bcd50caebe7f5",
+      "bytes": 658
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "f8620b56920ba468d14550507cd61cbe975ce9ff0aa8017929ec6d0fb381777f",
+      "bytes": 7434
+    }
+  ],
+  "allowed_scope": "Five files only. No private source media, per-frame records, coordinates or weights."
+}

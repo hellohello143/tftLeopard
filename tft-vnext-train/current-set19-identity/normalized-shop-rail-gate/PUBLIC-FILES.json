@@ -1,0 +1,39 @@
+{
+  "scope": "First-party source, protocol, generated tests and aggregate diagnostic only; no raw media/source rows or trusted observations. No default change.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 2783,
+      "sha256": "82568d6436886ea737b65f7b4640f18c278bb9e1e778b0960e514afdc6829094"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2809,
+      "sha256": "c2addc54f9d2860df36faf5d9bd35228c2d4aad051d90d982489d6477ed22f75"
+    },
+    {
+      "path": "rail_gate.py",
+      "bytes": 2406,
+      "sha256": "3b8573a7e03d6b6e849a9a7699714db5b9c89a0204e5eb7ab98833c1fd5e9038"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 4529,
+      "sha256": "3050b5b4f39b221173e13e13a84545d510cd70ade7bbd969202ee47ff200a22a"
+    },
+    {
+      "path": "test_rail.py",
+      "bytes": 1913,
+      "sha256": "dbd110e94ae1d61defafc6641c7f6c0c207a0796f2024b19a63e86b4063da1ed"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1554,
+      "sha256": "f2e4ffb0e4d265dcef7813ddeefddee51284ea251ce32bfb3d7d49bfe76ab843"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-set19-identity/fast_shop_geometry.py": "5109d9fbd2210d9bcd7c358b124f7781db2f0b6db974b49698698dc2b827657c",
+    "tft-vnext-train/current-set19-identity/auto_shop_geometry.py": "172c326b864aaaba81e7e32331eb01d482e3c23bd8dbbabad46641de0ae30aa6"
+  }
+}

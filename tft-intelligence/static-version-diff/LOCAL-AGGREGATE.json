@@ -1,0 +1,2422 @@
+{
+  "scope": "archived Data Dragon en_US exact provider IDs only; not live patch changes",
+  "locale": "en_US",
+  "versions": [
+    "16.1.1",
+    "16.2.1",
+    "16.3.1",
+    "16.4.1",
+    "16.5.1",
+    "16.6.1",
+    "16.7.1",
+    "16.8.1",
+    "16.9.1",
+    "16.10.1",
+    "16.11.1",
+    "16.12.1",
+    "16.13.1",
+    "16.14.1",
+    "16.15.1",
+    "16.16.1",
+    "16.17.1",
+    "16.18.1",
+    "16.19.1",
+    "16.20.1",
+    "16.21.1",
+    "16.22.1",
+    "16.23.1",
+    "16.24.1"
+  ],
+  "snapshots": [
+    {
+      "version": "16.1.1",
+      "kind": "champion",
+      "rows": 264,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.1.1",
+      "kind": "item",
+      "rows": 593,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.1.1",
+      "kind": "trait",
+      "rows": 274,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.2.1",
+      "kind": "champion",
+      "rows": 260,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.2.1",
+      "kind": "item",
+      "rows": 558,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.2.1",
+      "kind": "trait",
+      "rows": 278,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.3.1",
+      "kind": "champion",
+      "rows": 260,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.3.1",
+      "kind": "item",
+      "rows": 558,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.3.1",
+      "kind": "trait",
+      "rows": 278,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.4.1",
+      "kind": "champion",
+      "rows": 260,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.4.1",
+      "kind": "item",
+      "rows": 558,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.4.1",
+      "kind": "trait",
+      "rows": 278,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.5.1",
+      "kind": "champion",
+      "rows": 260,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.5.1",
+      "kind": "item",
+      "rows": 558,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.5.1",
+      "kind": "trait",
+      "rows": 278,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.6.1",
+      "kind": "champion",
+      "rows": 260,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.6.1",
+      "kind": "item",
+      "rows": 558,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.6.1",
+      "kind": "trait",
+      "rows": 278,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.7.1",
+      "kind": "champion",
+      "rows": 260,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.7.1",
+      "kind": "item",
+      "rows": 561,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.7.1",
+      "kind": "trait",
+      "rows": 278,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.8.1",
+      "kind": "champion",
+      "rows": 325,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.8.1",
+      "kind": "item",
+      "rows": 923,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.8.1",
+      "kind": "trait",
+      "rows": 322,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.9.1",
+      "kind": "champion",
+      "rows": 326,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.9.1",
+      "kind": "item",
+      "rows": 941,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.9.1",
+      "kind": "trait",
+      "rows": 322,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.10.1",
+      "kind": "champion",
+      "rows": 168,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.10.1",
+      "kind": "item",
+      "rows": 770,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.10.1",
+      "kind": "trait",
+      "rows": 236,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.11.1",
+      "kind": "champion",
+      "rows": 168,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.11.1",
+      "kind": "item",
+      "rows": 770,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.11.1",
+      "kind": "trait",
+      "rows": 236,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.12.1",
+      "kind": "champion",
+      "rows": 170,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.12.1",
+      "kind": "item",
+      "rows": 854,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.12.1",
+      "kind": "trait",
+      "rows": 266,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.13.1",
+      "kind": "champion",
+      "rows": 170,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.13.1",
+      "kind": "item",
+      "rows": 854,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.13.1",
+      "kind": "trait",
+      "rows": 266,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.14.1",
+      "kind": "champion",
+      "rows": 270,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.14.1",
+      "kind": "item",
+      "rows": 1007,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.14.1",
+      "kind": "trait",
+      "rows": 319,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.15.1",
+      "kind": "champion",
+      "rows": 270,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.15.1",
+      "kind": "item",
+      "rows": 1032,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.15.1",
+      "kind": "trait",
+      "rows": 319,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.16.1",
+      "kind": "champion",
+      "rows": 270,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.16.1",
+      "kind": "item",
+      "rows": 1032,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.16.1",
+      "kind": "trait",
+      "rows": 319,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.17.1",
+      "kind": "champion",
+      "rows": 334,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.17.1",
+      "kind": "item",
+      "rows": 1189,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.17.1",
+      "kind": "trait",
+      "rows": 355,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.18.1",
+      "kind": "champion",
+      "rows": 334,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.18.1",
+      "kind": "item",
+      "rows": 1187,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.18.1",
+      "kind": "trait",
+      "rows": 355,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.19.1",
+      "kind": "champion",
+      "rows": 344,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.19.1",
+      "kind": "item",
+      "rows": 1188,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.19.1",
+      "kind": "trait",
+      "rows": 355,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.20.1",
+      "kind": "champion",
+      "rows": 344,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.20.1",
+      "kind": "item",
+      "rows": 1188,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.20.1",
+      "kind": "trait",
+      "rows": 355,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.21.1",
+      "kind": "champion",
+      "rows": 344,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.21.1",
+      "kind": "item",
+      "rows": 1188,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.21.1",
+      "kind": "trait",
+      "rows": 355,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.22.1",
+      "kind": "champion",
+      "rows": 344,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.22.1",
+      "kind": "item",
+      "rows": 1188,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.22.1",
+      "kind": "trait",
+      "rows": 355,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.23.1",
+      "kind": "champion",
+      "rows": 94,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.23.1",
+      "kind": "item",
+      "rows": 171,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.23.1",
+      "kind": "trait",
+      "rows": 50,
+      "source": "historical_provider_rows"
+    },
+    {
+      "version": "16.24.1",
+      "kind": "champion",
+      "rows": 94,
+      "source": "current_reference_derived_rows"
+    },
+    {
+      "version": "16.24.1",
+      "kind": "item",
+      "rows": 170,
+      "source": "current_publisher_item_derived_rows"
+    },
+    {
+      "version": "16.24.1",
+      "kind": "trait",
+      "rows": 50,
+      "source": "current_reference_derived_rows"
+    }
+  ],
+  "adjacent_version_transitions": [
+    {
+      "left": "16.1.1",
+      "right": "16.2.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 264,
+          "right_rows": 260,
+          "counts": {
+            "exact_id_pairs_unambiguous": 202,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 62,
+            "right_only_provider_ids": 58,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 202,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 202
+              },
+              "name": {
+                "equal": 202
+              },
+              "cost": {
+                "equal": 202
+              },
+              "tier": {
+                "equal": 202
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 593,
+          "right_rows": 558,
+          "counts": {
+            "exact_id_pairs_unambiguous": 538,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 55,
+            "right_only_provider_ids": 20,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 526,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 538
+              },
+              "name": {
+                "equal": 526,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 274,
+          "right_rows": 278,
+          "counts": {
+            "exact_id_pairs_unambiguous": 245,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 29,
+            "right_only_provider_ids": 33,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 245,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 245
+              },
+              "name": {
+                "equal": 245
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.2.1",
+      "right": "16.3.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 260,
+          "right_rows": 260,
+          "counts": {
+            "exact_id_pairs_unambiguous": 260,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 260,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 260
+              },
+              "name": {
+                "equal": 260
+              },
+              "cost": {
+                "equal": 260
+              },
+              "tier": {
+                "equal": 260
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 558,
+          "right_rows": 558,
+          "counts": {
+            "exact_id_pairs_unambiguous": 558,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 546,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 558
+              },
+              "name": {
+                "equal": 546,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 278,
+          "right_rows": 278,
+          "counts": {
+            "exact_id_pairs_unambiguous": 278,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 278,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 278
+              },
+              "name": {
+                "equal": 278
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.3.1",
+      "right": "16.4.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 260,
+          "right_rows": 260,
+          "counts": {
+            "exact_id_pairs_unambiguous": 260,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 260,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 260
+              },
+              "name": {
+                "equal": 260
+              },
+              "cost": {
+                "equal": 260
+              },
+              "tier": {
+                "equal": 260
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 558,
+          "right_rows": 558,
+          "counts": {
+            "exact_id_pairs_unambiguous": 558,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 546,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 558
+              },
+              "name": {
+                "equal": 546,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 278,
+          "right_rows": 278,
+          "counts": {
+            "exact_id_pairs_unambiguous": 278,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 278,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 278
+              },
+              "name": {
+                "equal": 278
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.4.1",
+      "right": "16.5.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 260,
+          "right_rows": 260,
+          "counts": {
+            "exact_id_pairs_unambiguous": 260,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 260,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 260
+              },
+              "name": {
+                "equal": 260
+              },
+              "cost": {
+                "equal": 260
+              },
+              "tier": {
+                "equal": 260
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 558,
+          "right_rows": 558,
+          "counts": {
+            "exact_id_pairs_unambiguous": 558,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 546,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 558
+              },
+              "name": {
+                "equal": 546,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 278,
+          "right_rows": 278,
+          "counts": {
+            "exact_id_pairs_unambiguous": 278,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 278,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 278
+              },
+              "name": {
+                "equal": 278
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.5.1",
+      "right": "16.6.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 260,
+          "right_rows": 260,
+          "counts": {
+            "exact_id_pairs_unambiguous": 260,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 260,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 260
+              },
+              "name": {
+                "equal": 260
+              },
+              "cost": {
+                "equal": 260
+              },
+              "tier": {
+                "equal": 260
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 558,
+          "right_rows": 558,
+          "counts": {
+            "exact_id_pairs_unambiguous": 558,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 546,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 558
+              },
+              "name": {
+                "equal": 546,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 278,
+          "right_rows": 278,
+          "counts": {
+            "exact_id_pairs_unambiguous": 278,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 278,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 278
+              },
+              "name": {
+                "equal": 278
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.6.1",
+      "right": "16.7.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 260,
+          "right_rows": 260,
+          "counts": {
+            "exact_id_pairs_unambiguous": 260,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 260,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 260
+              },
+              "name": {
+                "equal": 260
+              },
+              "cost": {
+                "equal": 260
+              },
+              "tier": {
+                "equal": 260
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 558,
+          "right_rows": 561,
+          "counts": {
+            "exact_id_pairs_unambiguous": 558,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 3,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 546,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 558
+              },
+              "name": {
+                "equal": 546,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 278,
+          "right_rows": 278,
+          "counts": {
+            "exact_id_pairs_unambiguous": 278,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 278,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 278
+              },
+              "name": {
+                "equal": 278
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.7.1",
+      "right": "16.8.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 260,
+          "right_rows": 325,
+          "counts": {
+            "exact_id_pairs_unambiguous": 260,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 65,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 260,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 260
+              },
+              "name": {
+                "equal": 260
+              },
+              "cost": {
+                "equal": 260
+              },
+              "tier": {
+                "equal": 260
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 561,
+          "right_rows": 923,
+          "counts": {
+            "exact_id_pairs_unambiguous": 561,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 362,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 549,
+            "pairs_with_no_observed_difference_but_unknown_field": 12,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 561
+              },
+              "name": {
+                "equal": 549,
+                "unknown_invalid_value__invalid_value": 12
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 278,
+          "right_rows": 322,
+          "counts": {
+            "exact_id_pairs_unambiguous": 278,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 44,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 278,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 278
+              },
+              "name": {
+                "equal": 278
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.8.1",
+      "right": "16.9.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 325,
+          "right_rows": 326,
+          "counts": {
+            "exact_id_pairs_unambiguous": 325,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 1,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 325,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 325
+              },
+              "name": {
+                "equal": 325
+              },
+              "cost": {
+                "equal": 325
+              },
+              "tier": {
+                "equal": 325
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 923,
+          "right_rows": 941,
+          "counts": {
+            "exact_id_pairs_unambiguous": 922,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 1,
+            "right_only_provider_ids": 19,
+            "pairs_with_any_observed_field_difference": 1,
+            "fully_known_equal_pairs": 908,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 922
+              },
+              "name": {
+                "equal": 908,
+                "unknown_invalid_value__invalid_value": 13,
+                "different": 1
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 322,
+          "right_rows": 322,
+          "counts": {
+            "exact_id_pairs_unambiguous": 322,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 322,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 322
+              },
+              "name": {
+                "equal": 322
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.9.1",
+      "right": "16.10.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 326,
+          "right_rows": 168,
+          "counts": {
+            "exact_id_pairs_unambiguous": 168,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 158,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 1,
+            "fully_known_equal_pairs": 167,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 168
+              },
+              "name": {
+                "equal": 168
+              },
+              "cost": {
+                "equal": 167,
+                "different": 1
+              },
+              "tier": {
+                "equal": 167,
+                "different": 1
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 941,
+          "right_rows": 770,
+          "counts": {
+            "exact_id_pairs_unambiguous": 766,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 175,
+            "right_only_provider_ids": 4,
+            "pairs_with_any_observed_field_difference": 1,
+            "fully_known_equal_pairs": 752,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 766
+              },
+              "name": {
+                "equal": 752,
+                "unknown_invalid_value__invalid_value": 13,
+                "different": 1
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 322,
+          "right_rows": 236,
+          "counts": {
+            "exact_id_pairs_unambiguous": 236,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 86,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 236,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 236
+              },
+              "name": {
+                "equal": 236
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.10.1",
+      "right": "16.11.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 168,
+          "right_rows": 168,
+          "counts": {
+            "exact_id_pairs_unambiguous": 168,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 168,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 168
+              },
+              "name": {
+                "equal": 168
+              },
+              "cost": {
+                "equal": 168
+              },
+              "tier": {
+                "equal": 168
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 770,
+          "right_rows": 770,
+          "counts": {
+            "exact_id_pairs_unambiguous": 770,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 1,
+            "fully_known_equal_pairs": 756,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 770
+              },
+              "name": {
+                "equal": 756,
+                "unknown_invalid_value__invalid_value": 13,
+                "different": 1
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 236,
+          "right_rows": 236,
+          "counts": {
+            "exact_id_pairs_unambiguous": 236,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 236,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 236
+              },
+              "name": {
+                "equal": 236
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.11.1",
+      "right": "16.12.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 168,
+          "right_rows": 170,
+          "counts": {
+            "exact_id_pairs_unambiguous": 168,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 2,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 168,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 168
+              },
+              "name": {
+                "equal": 168
+              },
+              "cost": {
+                "equal": 168
+              },
+              "tier": {
+                "equal": 168
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 770,
+          "right_rows": 854,
+          "counts": {
+            "exact_id_pairs_unambiguous": 769,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 1,
+            "right_only_provider_ids": 85,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 756,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 769
+              },
+              "name": {
+                "equal": 756,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 236,
+          "right_rows": 266,
+          "counts": {
+            "exact_id_pairs_unambiguous": 236,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 30,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 236,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 236
+              },
+              "name": {
+                "equal": 236
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.12.1",
+      "right": "16.13.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 170,
+          "right_rows": 170,
+          "counts": {
+            "exact_id_pairs_unambiguous": 170,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 170,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 170
+              },
+              "name": {
+                "equal": 170
+              },
+              "cost": {
+                "equal": 170
+              },
+              "tier": {
+                "equal": 170
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 854,
+          "right_rows": 854,
+          "counts": {
+            "exact_id_pairs_unambiguous": 854,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 841,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 854
+              },
+              "name": {
+                "equal": 841,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 266,
+          "right_rows": 266,
+          "counts": {
+            "exact_id_pairs_unambiguous": 266,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 266,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 266
+              },
+              "name": {
+                "equal": 266
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.13.1",
+      "right": "16.14.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 170,
+          "right_rows": 270,
+          "counts": {
+            "exact_id_pairs_unambiguous": 170,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 100,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 170,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 170
+              },
+              "name": {
+                "equal": 170
+              },
+              "cost": {
+                "equal": 170
+              },
+              "tier": {
+                "equal": 170
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 854,
+          "right_rows": 1007,
+          "counts": {
+            "exact_id_pairs_unambiguous": 854,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 153,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 841,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 854
+              },
+              "name": {
+                "equal": 841,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 266,
+          "right_rows": 319,
+          "counts": {
+            "exact_id_pairs_unambiguous": 266,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 53,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 266,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 266
+              },
+              "name": {
+                "equal": 266
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.14.1",
+      "right": "16.15.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 270,
+          "right_rows": 270,
+          "counts": {
+            "exact_id_pairs_unambiguous": 270,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 270,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 270
+              },
+              "name": {
+                "equal": 270
+              },
+              "cost": {
+                "equal": 270
+              },
+              "tier": {
+                "equal": 270
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1007,
+          "right_rows": 1032,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1007,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 25,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 994,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1007
+              },
+              "name": {
+                "equal": 994,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 319,
+          "right_rows": 319,
+          "counts": {
+            "exact_id_pairs_unambiguous": 319,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 319,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 319
+              },
+              "name": {
+                "equal": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.15.1",
+      "right": "16.16.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 270,
+          "right_rows": 270,
+          "counts": {
+            "exact_id_pairs_unambiguous": 270,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 270,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 270
+              },
+              "name": {
+                "equal": 270
+              },
+              "cost": {
+                "equal": 270
+              },
+              "tier": {
+                "equal": 270
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1032,
+          "right_rows": 1032,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1032,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 1019,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1032
+              },
+              "name": {
+                "equal": 1019,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 319,
+          "right_rows": 319,
+          "counts": {
+            "exact_id_pairs_unambiguous": 319,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 319,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 319
+              },
+              "name": {
+                "equal": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.16.1",
+      "right": "16.17.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 270,
+          "right_rows": 334,
+          "counts": {
+            "exact_id_pairs_unambiguous": 270,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 64,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 270,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 270
+              },
+              "name": {
+                "equal": 270
+              },
+              "cost": {
+                "equal": 270
+              },
+              "tier": {
+                "equal": 270
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1032,
+          "right_rows": 1189,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1032,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 157,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 1019,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1032
+              },
+              "name": {
+                "equal": 1019,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 319,
+          "right_rows": 355,
+          "counts": {
+            "exact_id_pairs_unambiguous": 319,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 36,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 319,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 319
+              },
+              "name": {
+                "equal": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.17.1",
+      "right": "16.18.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 334,
+          "right_rows": 334,
+          "counts": {
+            "exact_id_pairs_unambiguous": 334,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 334,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 334
+              },
+              "name": {
+                "equal": 334
+              },
+              "cost": {
+                "equal": 334
+              },
+              "tier": {
+                "equal": 334
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1189,
+          "right_rows": 1187,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1187,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 2,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 1174,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1187
+              },
+              "name": {
+                "equal": 1174,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 355,
+          "right_rows": 355,
+          "counts": {
+            "exact_id_pairs_unambiguous": 355,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 355,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 355
+              },
+              "name": {
+                "equal": 355
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.18.1",
+      "right": "16.19.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 334,
+          "right_rows": 344,
+          "counts": {
+            "exact_id_pairs_unambiguous": 334,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 10,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 334,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 334
+              },
+              "name": {
+                "equal": 334
+              },
+              "cost": {
+                "equal": 334
+              },
+              "tier": {
+                "equal": 334
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1187,
+          "right_rows": 1188,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1187,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 1,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 1174,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1187
+              },
+              "name": {
+                "equal": 1174,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 355,
+          "right_rows": 355,
+          "counts": {
+            "exact_id_pairs_unambiguous": 355,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 355,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 355
+              },
+              "name": {
+                "equal": 355
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.19.1",
+      "right": "16.20.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 344,
+          "right_rows": 344,
+          "counts": {
+            "exact_id_pairs_unambiguous": 344,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 344,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 344
+              },
+              "name": {
+                "equal": 344
+              },
+              "cost": {
+                "equal": 344
+              },
+              "tier": {
+                "equal": 344
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1188,
+          "right_rows": 1188,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1188,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 2,
+            "fully_known_equal_pairs": 1173,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1188
+              },
+              "name": {
+                "equal": 1173,
+                "unknown_invalid_value__invalid_value": 13,
+                "different": 2
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 355,
+          "right_rows": 355,
+          "counts": {
+            "exact_id_pairs_unambiguous": 355,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 355,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 355
+              },
+              "name": {
+                "equal": 355
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.20.1",
+      "right": "16.21.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 344,
+          "right_rows": 344,
+          "counts": {
+            "exact_id_pairs_unambiguous": 344,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 344,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 344
+              },
+              "name": {
+                "equal": 344
+              },
+              "cost": {
+                "equal": 344
+              },
+              "tier": {
+                "equal": 344
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1188,
+          "right_rows": 1188,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1188,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 1175,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1188
+              },
+              "name": {
+                "equal": 1175,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 355,
+          "right_rows": 355,
+          "counts": {
+            "exact_id_pairs_unambiguous": 355,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 355,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 355
+              },
+              "name": {
+                "equal": 355
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.21.1",
+      "right": "16.22.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 344,
+          "right_rows": 344,
+          "counts": {
+            "exact_id_pairs_unambiguous": 344,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 344,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 344
+              },
+              "name": {
+                "equal": 344
+              },
+              "cost": {
+                "equal": 344
+              },
+              "tier": {
+                "equal": 344
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1188,
+          "right_rows": 1188,
+          "counts": {
+            "exact_id_pairs_unambiguous": 1188,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 1175,
+            "pairs_with_no_observed_difference_but_unknown_field": 13,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 1188
+              },
+              "name": {
+                "equal": 1175,
+                "unknown_invalid_value__invalid_value": 13
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 355,
+          "right_rows": 355,
+          "counts": {
+            "exact_id_pairs_unambiguous": 355,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 355,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 355
+              },
+              "name": {
+                "equal": 355
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.22.1",
+      "right": "16.23.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 344,
+          "right_rows": 94,
+          "counts": {
+            "exact_id_pairs_unambiguous": 0,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 344,
+            "right_only_provider_ids": 94,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 0,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {},
+              "name": {},
+              "cost": {},
+              "tier": {}
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 1188,
+          "right_rows": 171,
+          "counts": {
+            "exact_id_pairs_unambiguous": 124,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 1064,
+            "right_only_provider_ids": 47,
+            "pairs_with_any_observed_field_difference": 123,
+            "fully_known_equal_pairs": 1,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "different": 123,
+                "equal": 1
+              },
+              "name": {
+                "equal": 123,
+                "different": 1
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 355,
+          "right_rows": 50,
+          "counts": {
+            "exact_id_pairs_unambiguous": 0,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 355,
+            "right_only_provider_ids": 50,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 0,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {},
+              "name": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "left": "16.23.1",
+      "right": "16.24.1",
+      "kinds": {
+        "champion": {
+          "status": "static_provider_reference_only",
+          "left_rows": 94,
+          "right_rows": 94,
+          "counts": {
+            "exact_id_pairs_unambiguous": 94,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 94,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 94
+              },
+              "name": {
+                "equal": 94
+              },
+              "cost": {
+                "equal": 94
+              },
+              "tier": {
+                "equal": 94
+              }
+            }
+          }
+        },
+        "item": {
+          "status": "static_provider_reference_only",
+          "left_rows": 171,
+          "right_rows": 170,
+          "counts": {
+            "exact_id_pairs_unambiguous": 170,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 1,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 1,
+            "fully_known_equal_pairs": 169,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 170
+              },
+              "name": {
+                "equal": 169,
+                "different": 1
+              }
+            }
+          }
+        },
+        "trait": {
+          "status": "static_provider_reference_only",
+          "left_rows": 50,
+          "right_rows": 50,
+          "counts": {
+            "exact_id_pairs_unambiguous": 50,
+            "ambiguous_id_keys": 0,
+            "invalid_left_id_rows": 0,
+            "invalid_right_id_rows": 0,
+            "left_only_provider_ids": 0,
+            "right_only_provider_ids": 0,
+            "pairs_with_any_observed_field_difference": 0,
+            "fully_known_equal_pairs": 50,
+            "pairs_with_no_observed_difference_but_unknown_field": 0,
+            "field_comparisons": {
+              "provider_key": {
+                "equal": 50
+              },
+              "name": {
+                "equal": 50
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "live_patch_verified": false,
+  "membership_change_semantics": "presence in archived endpoint, not game roster or mechanic change; no cross-locale mapping",
+  "uncompared_fields": [
+    "images (historical raw vs current derived URL shape), item descriptions/stats, traits mechanics, other provider fields"
+  ],
+  "snapshot_rights_cleared": false
+}

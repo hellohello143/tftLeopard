@@ -1,0 +1,66 @@
+{
+  "scope": "Previously disclosed 3 misses, 15 fixed existing view crops; no new independent gameplay or calibration; no change to recognition, thresholds or model defaults.",
+  "greedy_decision_and_score_replayed": 15,
+  "posterior_algorithm": "exact CTC target marginal on row normalized model probabilities; finite unconstrained width-4/top-5 prefix shortlist plus greedy and empty. Not global top-k; no grammar forcing.",
+  "literal_caution": "stage uses canonical stage string, level uses integer digit-only probe, NOT manually verified full label spelling; separately grammar-semantic match in finite list.",
+  "by_field": {
+    "level": {
+      "views": 5,
+      "counts": {
+        "greedy_parses_correct": 3,
+        "greedy_guard_passes": 0,
+        "listed_semantic_match": 3,
+        "listed_semantic_top_mass_matches": 3,
+        "canonical_probe_in_finite_set": 2,
+        "best_finite_candidate_is_not_greedy": 0,
+        "greedy_error_correct_candidate_in_finite_set": 0
+      },
+      "distribution": {
+        "canonical_probe_marginal": {
+          "minimum": 7.828267289236615e-14,
+          "median": 0.012810291682904719,
+          "maximum": 0.8796863609121316
+        },
+        "greedy_exact_marginal": {
+          "minimum": 0.17222912945864657,
+          "median": 0.5040998700223728,
+          "maximum": 0.8796863609121316
+        },
+        "unlisted_residual": {
+          "minimum": 0.0007010993740200755,
+          "median": 0.13864061138085193,
+          "maximum": 0.49096207724208785
+        }
+      }
+    },
+    "stage": {
+      "views": 10,
+      "counts": {
+        "greedy_parses_correct": 2,
+        "greedy_guard_passes": 1,
+        "listed_semantic_match": 2,
+        "listed_semantic_top_mass_matches": 2,
+        "canonical_probe_in_finite_set": 2,
+        "best_finite_candidate_is_not_greedy": 0,
+        "greedy_error_correct_candidate_in_finite_set": 0
+      },
+      "distribution": {
+        "canonical_probe_marginal": {
+          "minimum": 3.3870492610066986e-08,
+          "median": 2.6875070256581836e-06,
+          "maximum": 0.7722202765371498
+        },
+        "greedy_exact_marginal": {
+          "minimum": 0.0663695007838826,
+          "median": 0.3615653701290845,
+          "maximum": 0.7722202765371498
+        },
+        "unlisted_residual": {
+          "minimum": 0.0032523548105964917,
+          "median": 0.4055663412538756,
+          "maximum": 0.8877311643132707
+        }
+      }
+    }
+  }
+}

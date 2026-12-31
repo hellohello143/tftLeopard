@@ -1,0 +1,152 @@
+{
+  "scope": "4 disclosed publisher-resized 1024x576 Set19 prelaunch stills; same conservative creator/unknown session; new partial per-square item-like geometry manual approximate; not independent/current-live; no known item/holder/equipment identity",
+  "frames": 4,
+  "old_item_audit_exact_source_overlap": 0,
+  "verified_identity_refs": 0,
+  "verified_holder_refs": 0,
+  "verified_equipped_refs": 0,
+  "qualification": false,
+  "changed_default": false,
+  "caps": {
+    "16": {
+      "proposals": 64,
+      "subsets": {
+        "primary_visible_all": {
+          "references": 32,
+          "iou_matches": 5,
+          "center_matches": 14
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 5,
+          "center_matches": 14
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 0
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "visible_plus_partial": {
+          "references": 38,
+          "iou_matches": 5,
+          "center_matches": 15
+        }
+      },
+      "iou_unmatched_proposals_unknown": 59,
+      "center_unmatched_proposals_unknown": 50,
+      "warmed_calls": 12,
+      "median_ms": 134.106,
+      "p95_ms": 163.37
+    },
+    "32": {
+      "proposals": 128,
+      "subsets": {
+        "primary_visible_all": {
+          "references": 32,
+          "iou_matches": 6,
+          "center_matches": 22
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 6,
+          "center_matches": 21
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 3
+        },
+        "visible_plus_partial": {
+          "references": 38,
+          "iou_matches": 6,
+          "center_matches": 25
+        }
+      },
+      "iou_unmatched_proposals_unknown": 122,
+      "center_unmatched_proposals_unknown": 106,
+      "warmed_calls": 12,
+      "median_ms": 130.611,
+      "p95_ms": 193.512
+    },
+    "64": {
+      "proposals": 256,
+      "subsets": {
+        "primary_visible_all": {
+          "references": 32,
+          "iou_matches": 11,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 11,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 3
+        },
+        "visible_plus_partial": {
+          "references": 38,
+          "iou_matches": 11,
+          "center_matches": 33
+        }
+      },
+      "iou_unmatched_proposals_unknown": 245,
+      "center_unmatched_proposals_unknown": 226,
+      "warmed_calls": 12,
+      "median_ms": 126.71,
+      "p95_ms": 242.18
+    },
+    "128": {
+      "proposals": 512,
+      "subsets": {
+        "primary_visible_all": {
+          "references": 32,
+          "iou_matches": 11,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 11,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 1,
+          "center_matches": 5
+        },
+        "visible_plus_partial": {
+          "references": 38,
+          "iou_matches": 12,
+          "center_matches": 35
+        }
+      },
+      "iou_unmatched_proposals_unknown": 501,
+      "center_unmatched_proposals_unknown": 482,
+      "warmed_calls": 12,
+      "median_ms": 135.376,
+      "p95_ms": 196.324
+    }
+  }
+}

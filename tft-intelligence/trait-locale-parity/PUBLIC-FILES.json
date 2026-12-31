@@ -1,0 +1,25 @@
+{
+  "scope": "First-party trait locale parity tool, tests, aggregate only and docs; no raw source rows or media; local private inputs pinned inside tool, no verified current live patch or qualification.",
+  "files": [
+    {
+      "path": "bridge.py",
+      "bytes": 6013,
+      "sha256": "01091dfd74591bac702782c69e29bec553fea32a12e32c6a6bf52f5f172d36aa"
+    },
+    {
+      "path": "test_bridge.py",
+      "bytes": 2859,
+      "sha256": "c1764564ab4a5c629aa2770bad7cb9143b958a0c342ff71d51aec44fc59d9cce"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2369,
+      "sha256": "20148112ce57b9ec754a6aa892e79365a5d6996820204bf146e2f64c97879fbc"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 1138,
+      "sha256": "8c8fc75d7516ab4868b4ef579d8bc9049893f6038122273fd13c905eb4616705"
+    }
+  ]
+}

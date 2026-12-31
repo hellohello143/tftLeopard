@@ -1,0 +1,30 @@
+{
+  "scope": "Four source/aggregate/test files, no source images, rows, labels, logits or private assets; no training or promotion",
+  "files": [
+    {
+      "path": "audit.py",
+      "bytes": 7281,
+      "sha256": "bd36cf040a02a9909157c15c640e4a82151a3caf442936d38fdcc7ea908575e7"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 1562,
+      "sha256": "5cc1b9c973cab914c9caba5a7351c569bae996cd0bea4e176a17ac0db5d04d92"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 2466,
+      "sha256": "2b33fa99991171343e624485190572288680b48df7f32006a3f0a8e338b30edc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2415,
+      "sha256": "9bb782a4c55926fefb0d7806070d8499ae743e105c6b1636018b5a9ae68da395"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/modern-hud-qa/frozen-roi-recovery/replay.py": "96e2b46c5f337a25bdf3bf04da66178800c7234012bc7b99e41b97a194506f56",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/replay.py": "5bcd0442d33a9a6402637cb08135dad11f0ebd9e52a99e2e9d659ddf7bb5fc34",
+    "tft-public-footage/native-direct/level-ctc-marginal-audit/marginal.py": "618d1271f5e20076458efb0742064d577c6f8a0e3c725c5be32d9921d31f8181"
+  }
+}

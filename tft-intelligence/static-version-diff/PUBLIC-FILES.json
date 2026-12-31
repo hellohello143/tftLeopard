@@ -1,0 +1,25 @@
+{
+  "scope": "Source-only typed static provider version census, tests and aggregate; no individual records, private DB, raw data or media, no verified live patch or gameplay.",
+  "files": [
+    {
+      "path": "diff.py",
+      "bytes": 8771,
+      "sha256": "36f43e7b47cb1c4db6f1b98f76acc085fe0eb7d1a1197c8cba906ef4e9020f0c"
+    },
+    {
+      "path": "test_diff.py",
+      "bytes": 2656,
+      "sha256": "a27ac0c0997706fbf479bd07b31f28340d77e43cf63107e2a56953d0641f8c53"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3073,
+      "sha256": "62b19fd2dc5e9adadf07c640b6722dd2b37554b6a4fd3e950de3af25cbac8fe0"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 71098,
+      "sha256": "870f6bff58b1696c28118b69c078be6b7040efec91c680707943e16588f04851"
+    }
+  ]
+}

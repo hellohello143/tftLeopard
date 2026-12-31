@@ -1,0 +1,45 @@
+{
+  "scope": "Predeclared next-match December26 rendered source related to calibration, same creator; claimed patch19.2 not verified. No independent creator or qualification, no training or default change, no trusted observations.",
+  "creator_groups": 1,
+  "claimed_matches": 1,
+  "frames": 3,
+  "by_manual_presence": {
+    "visible_complete": {
+      "frames": 1,
+      "layout_candidates": 0,
+      "default_layouts": 0,
+      "rail_or_gap_support_withheld": 1,
+      "indexed_boxes": 5,
+      "unindexed_boxes": 0,
+      "occluded_unbounded_slots": 0,
+      "unscored_geometry_proposals": 0
+    },
+    "visible_partial": {
+      "frames": 1,
+      "layout_candidates": 0,
+      "default_layouts": 0,
+      "rail_or_gap_support_withheld": 1,
+      "indexed_boxes": 3,
+      "unindexed_boxes": 0,
+      "occluded_unbounded_slots": 2,
+      "unscored_geometry_proposals": 0
+    },
+    "verified_not_visible": {
+      "frames": 1,
+      "layout_candidates": 0,
+      "default_layouts": 0,
+      "rail_or_gap_support_withheld": 1,
+      "indexed_boxes": 0,
+      "unindexed_boxes": 0,
+      "occluded_unbounded_slots": 0,
+      "unscored_geometry_proposals": 0,
+      "false_geometry_proposals": 0
+    }
+  },
+  "manual_receipt_sha256": "10c40547ebd3ad059941b8e2cc44c3a506edd48d72bde12ae81084bdd99840d9",
+  "timing_ms_decode_hash_geometry": {
+    "median": 5.854371,
+    "max": 10.87023
+  },
+  "trusted_observations": 0
+}

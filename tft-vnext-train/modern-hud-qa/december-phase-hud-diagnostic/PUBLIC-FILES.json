@@ -1,0 +1,29 @@
+{
+  "scope": "Source/aggregate/logic-only tests; no private source media, URLs, row truth/prediction artifacts or model weights. No qualification or default change.",
+  "files": [
+    {
+      "path": "replay.py",
+      "bytes": 5424,
+      "sha256": "26d5249ef0866a83acf964855ca31ea0e523dc2d494cd615691ca363af4f2079"
+    },
+    {
+      "path": "test_replay.py",
+      "bytes": 908,
+      "sha256": "ca7c3ee5dd244eeff18937d81debbe0220a3640999032d88a69e80a802ab7899"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 1354,
+      "sha256": "1c2340ccc0a52f7a1009a7e8cabe9f91af82e5826e842f0c87fe9f17243046f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2792,
+      "sha256": "074da50036bf5d33fe457b5a433fdec426722a715b465540c804a975a9094cc9"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/replay.py": "5bcd0442d33a9a6402637cb08135dad11f0ebd9e52a99e2e9d659ddf7bb5fc34",
+    "tft-public-footage/native-direct/native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d"
+  }
+}

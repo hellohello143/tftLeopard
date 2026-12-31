@@ -1,0 +1,31 @@
+{
+  "scope": "Next-match negative aggregate and evaluator/protocol only; no raw images/coordinates/label rows or trusted facts. Same-creator linked diagnostic. No default change.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2661,
+      "sha256": "8d26bee580bdda0e0ea8ad151f0907348fb401ce472d5c0fd053188aa09bb803"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 1848,
+      "sha256": "f73c861fc6b8aaaa3845ea3f47a6b15128407790e044a8faa9a2d044b87040c4"
+    },
+    {
+      "path": "evaluate_transfer.py",
+      "bytes": 5216,
+      "sha256": "d79e24f3fa279afc86dbea61c1827b857d3d6321ba9e10a92d94eb7b0d9fff02"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1420,
+      "sha256": "146565914befe70930416285ce90ef53f0642b41d663bb6c2578bc7ed4212d0c"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/rail_gate.py": "3b8573a7e03d6b6e849a9a7699714db5b9c89a0204e5eb7ab98833c1fd5e9038",
+    "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/PUBLIC-FILES.json": "63faa4000a8cd8b159d17574729ad8a92d2b08bc610ad0b4270a2cf6ac2257ec",
+    "tft-vnext-train/current-set19-identity/fast_shop_geometry.py": "5109d9fbd2210d9bcd7c358b124f7781db2f0b6db974b49698698dc2b827657c",
+    "tft-vnext-train/current-set19-identity/auto_shop_geometry.py": "172c326b864aaaba81e7e32331eb01d482e3c23bd8dbbabad46641de0ae30aa6"
+  }
+}

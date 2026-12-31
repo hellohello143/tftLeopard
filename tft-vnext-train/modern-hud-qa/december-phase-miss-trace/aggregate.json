@@ -1,0 +1,60 @@
+{
+  "scope": "Trace-only diagnostic on previously disclosed four December-context static preview frames; no source-native or independent live qualification, no new inference/tuning/default changes.",
+  "identity_route_frames": 4,
+  "stage_misses": [
+    {
+      "phase_context": "augment selection darkened UI",
+      "exact_publication_date_claim": true,
+      "normal_proposal_count": 3,
+      "normal_fully_inside_approx_manual_field": 1,
+      "normal_candidate_semantically_correct": true,
+      "independent_confirmation_attempted": true,
+      "independent_confirmation_view_count": 2,
+      "independent_accepted_readings": 0,
+      "expanded_track_candidates_with_location_and_rail_support": 0,
+      "track_field_coverage_max_approx": null,
+      "track_valid_raw_correct_below_reliability_gate": 0,
+      "track_invalid_full_token": 0,
+      "recorded_default_abstention_reason": "fast_sequence_missing_independent_exact_support"
+    },
+    {
+      "phase_context": "scouting",
+      "exact_publication_date_claim": false,
+      "normal_proposal_count": 3,
+      "normal_fully_inside_approx_manual_field": 0,
+      "normal_candidate_semantically_correct": false,
+      "independent_confirmation_attempted": false,
+      "independent_confirmation_view_count": 0,
+      "independent_accepted_readings": 0,
+      "expanded_track_candidates_with_location_and_rail_support": 2,
+      "track_field_coverage_max_approx": 0.58,
+      "track_valid_raw_correct_below_reliability_gate": 1,
+      "track_invalid_full_token": 1,
+      "recorded_default_abstention_reason": "stage_conflict_or_withheld"
+    }
+  ],
+  "paired_counts": {
+    "pre_independent_guard": {
+      "exact": 3,
+      "hidden_economy_level_withheld": 8,
+      "abstain": 1
+    },
+    "guard_no_track": {
+      "exact": 2,
+      "hidden_economy_level_withheld": 8,
+      "abstain": 2
+    },
+    "default_guard_and_track": {
+      "exact": 2,
+      "hidden_economy_level_withheld": 8,
+      "abstain": 2
+    }
+  },
+  "default_to_pre_guard_transition": {
+    "exact -> exact": 2,
+    "abstain -> exact": 1,
+    "abstain -> abstain": 1
+  },
+  "comparison": "Pre-independent-confirmation exact base selector reconstructed from recorded first-stage proposals only; default value reconstructed from same trace, then compared. No model variants rerun. Guard/track downstream of identical hidden economy/level decision. No hidden-STAGE observations.",
+  "no_actual_variant_inference": true
+}

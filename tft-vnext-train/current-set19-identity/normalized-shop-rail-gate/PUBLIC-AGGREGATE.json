@@ -1,0 +1,43 @@
+{
+  "scope": "Rendered same-family December preexisting development stills, one calibration plus three correlated, plus one previous no-shop review; no independent scene group; no native qualification, no trusted status/candidates published. No prediction-driven rectangle refinement. Exact captured patch unknown (publisher claims 19.1c).",
+  "groups": {
+    "calibration_one": {
+      "stills": 1,
+      "proposed_layouts": 1,
+      "withheld_layouts": 0,
+      "default_layouts": 0,
+      "reviewed_card_boxes": 5,
+      "matched_iou_ge_0_5": 5,
+      "exact_box": 5,
+      "visible_empty_box_proposals": 2,
+      "template_ungated_exact_box": 5
+    },
+    "within_group_other_three": {
+      "stills": 3,
+      "proposed_layouts": 3,
+      "withheld_layouts": 0,
+      "default_layouts": 0,
+      "reviewed_card_boxes": 15,
+      "matched_iou_ge_0_5": 15,
+      "exact_box": 15,
+      "visible_empty_box_proposals": 1,
+      "template_ungated_exact_box": 15
+    },
+    "known_no_shop_challenge": {
+      "stills": 1,
+      "proposed_layouts": 0,
+      "withheld_layouts": 1,
+      "default_layouts": 0,
+      "unconfirmed_geometry_emissions_on_no_shop": 0
+    }
+  },
+  "source_groups": 1,
+  "timing_ms_including_decode_sha_median": 8.719019,
+  "timing_ms_max": 71.433626,
+  "private_input_hashes": [
+    "44d5b7921685cdcd43a40fd7e279d6aa0de958f461409c996b9c17af0c26ea6c",
+    "4690e2890f11af7641560e4d68f61a665fdbeb91aab7d2bb5e36185869965634",
+    "7a2234b00598b368db4bb97de5022dc5f2f9d96898ca0117e659d4ae090f967c"
+  ],
+  "trusted_observations": 0
+}

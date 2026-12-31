@@ -1,0 +1,1380 @@
+{
+  "schema": "tftleopard-public-benchmark-registry-extension/1",
+  "scope": "versioned additive exact-pinned public aggregates; no pooling or qualification",
+  "total_indexed_records": 17,
+  "new_result_records": 6,
+  "actual_current_live_records": 0,
+  "qualified_records": 0,
+  "records": [
+    {
+      "id": "historical_video_hud",
+      "evidence_class": "historical_real_video",
+      "metric_family": "hud_exact",
+      "sample_count": 12,
+      "sample_unit": "selected_native_rendition_pts",
+      "source_group_count": 1,
+      "source_group_basis": "one historical clip, not independent games",
+      "arms": {
+        "frozen_native720": {
+          "role": "frozen_research_baseline_not_production",
+          "hud": {
+            "visible_fields": 36,
+            "correct_fields": 0,
+            "wrong_accepted_fields": 12,
+            "abstained_visible_fields": 24,
+            "visible_exact_fraction": 0.0,
+            "hidden_fields": 0,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "timing": {
+            "timed_calls": 11,
+            "p50": 58.239188,
+            "p95": 153.868543,
+            "unit": "ms_per_call",
+            "scope": "warm decoded three-field HUD calls, excludes extraction"
+          },
+          "throughput": {
+            "value": 14.459026198321617,
+            "unit": "sampled_decoded_frames_per_second",
+            "scope": "prediction_loop_only"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "2020 historic layout, constant HUD values, not current-set accuracy; one visual review before prediction.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 1028,
+        "manifest_sha256": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+        "aggregate_relative_path": "PUBLIC-HISTORICAL-SHORT-VIDEO-AGGREGATE.json",
+        "aggregate_bytes": 4333,
+        "aggregate_sha256": "bc2689b9a38ca77419ae5761cb8df8b09cdc7e6d738760e65637aaf24676a541"
+      },
+      "public_source_commitments": {
+        "source_asset_sha256": "06a52ef2c3ea46f10c78dda4df7993c3bd812a65538a55ae03c883f1d3eab569",
+        "frozen_model_entry_sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c",
+        "sample_receipt_sha256": "0eebf381240d20280965a16ff0ee9a5531ea485587e295173ca6a95ddc448b3f"
+      },
+      "query_scope": "historical"
+    },
+    {
+      "id": "historical_video_speed",
+      "evidence_class": "historical_real_video",
+      "metric_family": "latency_only",
+      "sample_count": 45,
+      "sample_unit": "selected_native_rendition_pts",
+      "source_group_count": 1,
+      "source_group_basis": "same historic clip as historical_video_hud",
+      "arms": {
+        "frozen_native720": {
+          "role": "frozen_research_baseline_not_production",
+          "timing": {
+            "timed_calls": 44,
+            "p50": 55.882244,
+            "p95": 64.069318,
+            "unit": "ms_per_call",
+            "scope": "warm decoded HUD calls"
+          },
+          "throughput": {
+            "value": 17.578614873423312,
+            "unit": "sampled_decoded_frames_per_second",
+            "scope": "prediction_loop_only"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Overlapping dense samples; speed-only; no new accuracy denominator or source-frame-rate claim.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 1028,
+        "manifest_sha256": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+        "aggregate_relative_path": "PUBLIC-HISTORICAL-DENSE-THROUGHPUT.json",
+        "aggregate_bytes": 1098,
+        "aggregate_sha256": "7e278c671b9895543fc8875556ba8121d5eb515832b3a4bfc92f4c7ed3a02e17"
+      },
+      "public_source_commitments": {
+        "source_asset_sha256": "06a52ef2c3ea46f10c78dda4df7993c3bd812a65538a55ae03c883f1d3eab569",
+        "frozen_model_entry_sha256": "5d5abc4f0ae85b2ad5ecd5ff03c63a9270a19d2a43b6defd56ea625f3809267c",
+        "sample_receipt_sha256": "38b44161fbd887ac14f4adf48c774984ebad50cf0e6ed591163f4a4832080d00"
+      },
+      "query_scope": "historical"
+    },
+    {
+      "id": "prelaunch_editorial_resize",
+      "evidence_class": "prelaunch_real_stills",
+      "metric_family": "hud_exact",
+      "sample_count": 4,
+      "sample_unit": "publisher_resized_stills",
+      "source_group_count": 1,
+      "source_group_basis": "one conservative creator family",
+      "arms": {
+        "raw": {
+          "role": "unchanged_research_route",
+          "hud": {
+            "visible_fields": 9,
+            "correct_fields": 0,
+            "wrong_accepted_fields": 0,
+            "abstained_visible_fields": 9,
+            "visible_exact_fraction": 0.0,
+            "hidden_fields": 3,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "timing": {
+            "timed_calls": 4,
+            "median": 0.016,
+            "max": 0.037,
+            "unit": "ms_per_single_decoded_frame_call",
+            "scope": "not_warmed; raw unsupported refusals not inference throughput"
+          }
+        },
+        "transformed": {
+          "role": "unchanged_research_route",
+          "hud": {
+            "visible_fields": 9,
+            "correct_fields": 6,
+            "wrong_accepted_fields": 0,
+            "abstained_visible_fields": 3,
+            "visible_exact_fraction": 0.6666666666666666,
+            "hidden_fields": 3,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "timing": {
+            "timed_calls": 4,
+            "median": 45.235,
+            "max": 59.82,
+            "unit": "ms_per_single_decoded_frame_call",
+            "scope": "not_warmed; raw unsupported refusals not inference throughput"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Raw source 1024x576 unsupported; separate explicit 640x360 transform, not native; no measured current-live patch/identity.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 3105,
+        "manifest_sha256": "7955f43fedc0ce8c71b72e46fe397fa2d42902317e3db19c66f9f7758ce82209",
+        "aggregate_relative_path": "aggregate.json",
+        "aggregate_bytes": 4297,
+        "aggregate_sha256": "9ac354b7323597ddcc7bdf06935e73b9368242372f5a33616c3354f83fa7b70b"
+      },
+      "public_source_commitments": {
+        "raw_review_sha256": "fd2c1722b67c7e9464e72d5ca9f90e408b715d008f41fc54e55a088bf6ea0988",
+        "transformed_review_sha256": "7af78552273e99a0c3ca02d92a20841544ede7a5c2ff9fd5fe607bfe06274137"
+      },
+      "query_scope": "real_rendered_dev"
+    },
+    {
+      "id": "generated_body_common",
+      "evidence_class": "generated",
+      "metric_family": "body_detection",
+      "sample_count": 16,
+      "sample_unit": "locked_generated_frames",
+      "source_group_count": null,
+      "source_group_basis": "generated fixtures, no real creator/match grouping",
+      "arms": {
+        "v1": {
+          "role": "generated_trained_candidate",
+          "geometry": {
+            "reference_boxes": 33,
+            "tp": 33,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "ap50": 1.0,
+            "ap75": 0.30990099009900984
+          },
+          "threshold": 0.1
+        },
+        "v2": {
+          "role": "generated_trained_candidate",
+          "geometry": {
+            "reference_boxes": 33,
+            "tp": 29,
+            "fp": 4,
+            "fn": 4,
+            "precision": 0.8787878787878788,
+            "recall": 0.8787878787878788,
+            "f1": 0.8787878787878788,
+            "ap50": 0.9409841729514564,
+            "ap75": 0.2035189896698648
+          },
+          "threshold": 0.5
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Original generated abstract geometry; crowd has no admissible v1 comparison; no actual body or identity accuracy.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/generated-learning.json",
+        "aggregate_bytes": 6721,
+        "aggregate_sha256": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506"
+      },
+      "public_source_commitments": {},
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "generated_body_crowd",
+      "evidence_class": "generated",
+      "metric_family": "body_detection",
+      "sample_count": 16,
+      "sample_unit": "locked_generated_frames",
+      "source_group_count": null,
+      "source_group_basis": "generated fixtures, no real creator/match grouping",
+      "arms": {
+        "v2": {
+          "role": "generated_trained_candidate",
+          "geometry": {
+            "reference_boxes": 60,
+            "tp": 52,
+            "fp": 11,
+            "fn": 8,
+            "precision": 0.8253968253968254,
+            "recall": 0.8666666666666667,
+            "f1": 0.8455284552845529,
+            "ap50": 0.8389518568523462,
+            "ap75": 0.42269845034437137
+          },
+          "threshold": 0.3
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Original generated abstract geometry; crowd has no admissible v1 comparison; no actual body or identity accuracy.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/generated-learning.json",
+        "aggregate_bytes": 6721,
+        "aggregate_sha256": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506"
+      },
+      "public_source_commitments": {},
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "generated_detector_resource_1152x640",
+      "evidence_class": "generated",
+      "metric_family": "latency_only",
+      "sample_count": 10,
+      "sample_unit": "warm_calls_per_arm",
+      "source_group_count": null,
+      "source_group_basis": "synthetic noise inputs, not source groups",
+      "arms": {
+        "v1": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 36.863,
+            "p95": 44.324,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 400136,
+            "unit": "KiB_process_peak_RSS"
+          }
+        },
+        "v2": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 43.727,
+            "p95": 48.58,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 406568,
+            "unit": "KiB_process_peak_RSS"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "No scene, identity, file decode or gameplay throughput; fresh process memory includes model/runtime.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/resource.json",
+        "aggregate_bytes": 2516,
+        "aggregate_sha256": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab"
+      },
+      "public_source_commitments": {},
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "generated_detector_resource_1280x720",
+      "evidence_class": "generated",
+      "metric_family": "latency_only",
+      "sample_count": 10,
+      "sample_unit": "warm_calls_per_arm",
+      "source_group_count": null,
+      "source_group_basis": "synthetic noise inputs, not source groups",
+      "arms": {
+        "v1": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 44.891,
+            "p95": 102.731,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 420700,
+            "unit": "KiB_process_peak_RSS"
+          }
+        },
+        "v2": {
+          "role": "generated_trained_raw_candidate_model",
+          "timing": {
+            "timed_calls": 10,
+            "p50": 43.599,
+            "p95": 51.047,
+            "unit": "ms_per_call",
+            "scope": "generated noise inputs, raw cap100 detector only"
+          },
+          "process_peak_memory": {
+            "value": 428532,
+            "unit": "KiB_process_peak_RSS"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "No scene, identity, file decode or gameplay throughput; fresh process memory includes model/runtime.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 1598,
+        "manifest_sha256": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+        "aggregate_relative_path": "public/resource.json",
+        "aggregate_bytes": 2516,
+        "aggregate_sha256": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab"
+      },
+      "public_source_commitments": {},
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "reader_batch_generated",
+      "evidence_class": "generated",
+      "metric_family": "reader_parity",
+      "sample_count": 188,
+      "sample_unit": "exact_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "not independent gameplay observations",
+      "arms": {
+        "seq": {
+          "role": "unchanged_reader_baseline",
+          "timing": {
+            "timed_calls": 376,
+            "p50": 39.21,
+            "p95": 53.448,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          }
+        },
+        "same_width_batch3": {
+          "role": "opt_in_engineering_candidate",
+          "timing": {
+            "timed_calls": 376,
+            "p50": 37.64,
+            "p95": 51.58,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          },
+          "parity": {
+            "posterior_bitwise_matched": 564,
+            "posterior_denominator": 564,
+            "guard_matched": 188,
+            "guard_denominator": 188
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Paired implementation parity only, not recognition correctness; no promotion; retained crops reused previous diagnostics.",
+      "artifact": {
+        "manifest_path": "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 3596,
+        "manifest_sha256": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+        "aggregate_relative_path": "compare.json",
+        "aggregate_bytes": 3424,
+        "aggregate_sha256": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f"
+      },
+      "public_source_commitments": {},
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "reader_batch_retained_diagnostic",
+      "evidence_class": "retained_development_diagnostic",
+      "metric_family": "reader_parity",
+      "sample_count": 60,
+      "sample_unit": "exact_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "not independent gameplay observations",
+      "arms": {
+        "seq": {
+          "role": "unchanged_reader_baseline",
+          "timing": {
+            "timed_calls": 120,
+            "p50": 27.746,
+            "p95": 32.487,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          }
+        },
+        "same_width_batch3": {
+          "role": "opt_in_engineering_candidate",
+          "timing": {
+            "timed_calls": 120,
+            "p50": 26.12,
+            "p95": 31.888,
+            "unit": "ms_per_call",
+            "scope": "three-view crop pipeline only, not whole frame or HUD"
+          },
+          "parity": {
+            "posterior_bitwise_matched": 180,
+            "posterior_denominator": 180,
+            "guard_matched": 60,
+            "guard_denominator": 60
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Paired implementation parity only, not recognition correctness; no promotion; retained crops reused previous diagnostics.",
+      "artifact": {
+        "manifest_path": "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 3596,
+        "manifest_sha256": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+        "aggregate_relative_path": "compare.json",
+        "aggregate_bytes": 3424,
+        "aggregate_sha256": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f"
+      },
+      "public_source_commitments": {},
+      "query_scope": "retained_diagnostic"
+    },
+    {
+      "id": "generated_resolution_matched_identity",
+      "evidence_class": "generated",
+      "metric_family": "identity_retrieval",
+      "sample_count": 255,
+      "sample_unit": "locked_generated_pose_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "same canonical reference assets, disjoint hard-OOV classes; not real source groups",
+      "arms": {
+        "uniform": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 231,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 103,
+            "known_top3_correct": 158,
+            "known_correct_accepted": 24,
+            "known_wrong_accepted": 2,
+            "known_withheld": 205,
+            "hard_unknown_false_accepted": 1,
+            "known_correct_accept_fraction": 0.1038961038961039,
+            "hard_unknown_false_accept_fraction": 0.041666666666666664
+          },
+          "timing": {
+            "timed_calls": 510,
+            "p50": 0.6268039999999999,
+            "p95": 0.78418,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        },
+        "matched": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 231,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 105,
+            "known_top3_correct": 156,
+            "known_correct_accepted": 23,
+            "known_wrong_accepted": 4,
+            "known_withheld": 204,
+            "hard_unknown_false_accepted": 2,
+            "known_correct_accept_fraction": 0.09956709956709957,
+            "hard_unknown_false_accept_fraction": 0.08333333333333333
+          },
+          "timing": {
+            "timed_calls": 510,
+            "p50": 0.6296235,
+            "p95": 0.854277,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Negative controlled generated pose/raster result. Uniform and matched gallery both fail 95/5 pilot; no trusted actual identity, no promotion.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 1161,
+        "manifest_sha256": "6c779d3d88d3326d60059125b3c204387c3fcd6ca850c0d87733eac7cc3a1ee5",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 6716,
+        "aggregate_sha256": "b0f4e8611fd0039ccc459ce579cb4b572ca43c5bcd6788595bbae533ca416f6c"
+      },
+      "public_source_commitments": {
+        "source_selection_sha256": "0ef063a867fc00d2ff1496b45f053850d16a36c5d73fc7dcc39bd8521799ec17",
+        "threshold_freeze_sha256": "e3c47aa6c11e32b0c467d9f8130aa07f75c32c9d97f17cf4d35b083639337086",
+        "source_asset_manifest_sha256": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427"
+      },
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "generated_gradient_palette_identity",
+      "evidence_class": "generated",
+      "metric_family": "identity_retrieval",
+      "sample_count": 249,
+      "sample_unit": "locked_generated_pose_crop_cases",
+      "source_group_count": null,
+      "source_group_basis": "same canonical reference assets, disjoint hard-OOV classes; not real source groups",
+      "arms": {
+        "palette": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 225,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 134,
+            "known_top3_correct": 170,
+            "known_correct_accepted": 35,
+            "known_wrong_accepted": 1,
+            "known_withheld": 189,
+            "hard_unknown_false_accepted": 0,
+            "known_correct_accept_fraction": 0.15555555555555556,
+            "hard_unknown_false_accept_fraction": 0.0
+          },
+          "timing": {
+            "timed_calls": 498,
+            "p50": 1.1646394999999998,
+            "p95": 4.600593,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        },
+        "palette_gradient": {
+          "role": "controlled_exact_reference_lookup_diagnostic",
+          "identity": {
+            "known_cases": 225,
+            "hard_unknown_cases": 24,
+            "known_top1_correct": 123,
+            "known_top3_correct": 161,
+            "known_correct_accepted": 9,
+            "known_wrong_accepted": 0,
+            "known_withheld": 216,
+            "hard_unknown_false_accepted": 0,
+            "known_correct_accept_fraction": 0.04,
+            "hard_unknown_false_accept_fraction": 0.0
+          },
+          "timing": {
+            "timed_calls": 498,
+            "p50": 1.7582445,
+            "p95": 6.395556,
+            "unit": "ms_per_call",
+            "scope": "warm already-decoded generated native crop feature plus exact lookup"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Negative exploratory generated pose contrast. Both fixed descriptors fail 95/5 pilot; no trusted actual identity, no promotion.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-FILES.json",
+        "manifest_bytes": 1315,
+        "manifest_sha256": "6e8ba0a51cee40bbbee85114584557bbbf5d1cc926a6811201140a1c56021c95",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 6575,
+        "aggregate_sha256": "62613444eac216b8b23e5700191c68b9eb87154836f339d89dc0a87f3911b4c3"
+      },
+      "public_source_commitments": {
+        "source_selection_sha256": "a74fcd43aed9fda2bab635646313c6199e053b6cd94d34c296fb30a082fe687e",
+        "threshold_freeze_sha256": "6e16b14797bb232dae1777b555af5a8ce7503f4bcc2cedf09ddb5afd69cfcc4c",
+        "source_asset_manifest_sha256": "1472ae9caa1cca79a6411db1fad89939a470755ac4e4ac9a4ad2108994409427"
+      },
+      "query_scope": "synthetic"
+    },
+    {
+      "id": "editorial_shop_names_prices",
+      "evidence_class": "prelaunch_real_stills",
+      "query_scope": "real_rendered_dev",
+      "metric_family": "shop_name_price",
+      "sample_count": 4,
+      "sample_unit": "rendered_stills",
+      "source_group_count": 1,
+      "source_group_basis": "one prelaunch conservative creator group, overlapping earlier editorial HUD/body/contact",
+      "source_relation": "fanstanza_prelaunch",
+      "raster_dimensions": [
+        1024,
+        576
+      ],
+      "arms": {
+        "native_default": {
+          "role": "unsupported_native_route",
+          "counts": {
+            "name_exact": 0,
+            "name_grounded_exact": 0,
+            "name_opportunities": 12,
+            "name_withheld": 12,
+            "name_wrong": 0,
+            "pair_exact": 0,
+            "pair_grounded_exact": 0,
+            "pair_opportunities": 12,
+            "price_exact": 0,
+            "price_grounded_exact": 0,
+            "price_opportunities": 13,
+            "price_withheld": 13,
+            "price_wrong": 0
+          },
+          "status_counts": {
+            "hidden": {
+              "name_unscorable": 5,
+              "price_unscorable": 5,
+              "slots": 5
+            },
+            "partial": {
+              "name_unscorable": 1,
+              "price_opportunities": 1,
+              "price_withheld": 1,
+              "slots": 1
+            },
+            "visible_empty": {
+              "name_unscorable": 2,
+              "price_unscorable": 2,
+              "slots": 2
+            },
+            "visible_occupied": {
+              "name_opportunities": 12,
+              "name_withheld": 12,
+              "price_opportunities": 12,
+              "price_withheld": 12,
+              "slots": 12
+            }
+          },
+          "name_exact_fraction": 0.0,
+          "price_exact_fraction": 0.0,
+          "layout": {
+            "unsupported_native_size": 4
+          }
+        },
+        "resized_art_upper": {
+          "role": "whole_frame_resized_unchanged",
+          "counts": {
+            "name_exact": 0,
+            "name_grounded_exact": 0,
+            "name_opportunities": 12,
+            "name_withheld": 12,
+            "name_wrong": 0,
+            "pair_exact": 0,
+            "pair_grounded_exact": 0,
+            "pair_opportunities": 12,
+            "price_exact": 0,
+            "price_grounded_exact": 0,
+            "price_opportunities": 13,
+            "price_withheld": 13,
+            "price_wrong": 0
+          },
+          "status_counts": {
+            "hidden": {
+              "name_unscorable": 5,
+              "price_unscorable": 5,
+              "slots": 5
+            },
+            "partial": {
+              "name_unscorable": 1,
+              "price_opportunities": 1,
+              "price_withheld": 1,
+              "slots": 1
+            },
+            "visible_empty": {
+              "name_unscorable": 2,
+              "price_unscorable": 2,
+              "slots": 2
+            },
+            "visible_occupied": {
+              "name_opportunities": 12,
+              "name_withheld": 12,
+              "price_opportunities": 12,
+              "price_withheld": 12,
+              "slots": 12
+            }
+          },
+          "name_exact_fraction": 0.0,
+          "price_exact_fraction": 0.0,
+          "layout": {
+            "divider_support_withheld": 2,
+            "localized_profile_candidate": 2
+          },
+          "shared_inference_call": true
+        },
+        "resized_fused": {
+          "role": "whole_frame_resized_unchanged",
+          "counts": {
+            "name_exact": 0,
+            "name_grounded_exact": 0,
+            "name_opportunities": 12,
+            "name_withheld": 12,
+            "name_wrong": 0,
+            "pair_exact": 0,
+            "pair_grounded_exact": 0,
+            "pair_opportunities": 12,
+            "price_exact": 0,
+            "price_grounded_exact": 0,
+            "price_opportunities": 13,
+            "price_withheld": 13,
+            "price_wrong": 0
+          },
+          "status_counts": {
+            "hidden": {
+              "name_unscorable": 5,
+              "price_unscorable": 5,
+              "slots": 5
+            },
+            "partial": {
+              "name_unscorable": 1,
+              "price_opportunities": 1,
+              "price_withheld": 1,
+              "slots": 1
+            },
+            "visible_empty": {
+              "name_unscorable": 2,
+              "price_unscorable": 2,
+              "slots": 2
+            },
+            "visible_occupied": {
+              "name_opportunities": 12,
+              "name_withheld": 12,
+              "price_opportunities": 12,
+              "price_withheld": 12,
+              "slots": 12
+            }
+          },
+          "name_exact_fraction": 0.0,
+          "price_exact_fraction": 0.0,
+          "layout": {
+            "divider_support_withheld": 2,
+            "localized_profile_candidate": 2
+          },
+          "shared_inference_call": true
+        },
+        "reviewed_card_single_art_and_price": {
+          "role": "reviewed_card_geometry_assisted",
+          "counts": {
+            "name_exact": 6,
+            "name_grounded_exact": 6,
+            "name_opportunities": 12,
+            "name_withheld": 6,
+            "name_wrong": 0,
+            "pair_exact": 6,
+            "pair_grounded_exact": 6,
+            "pair_opportunities": 12,
+            "price_exact": 11,
+            "price_grounded_exact": 11,
+            "price_opportunities": 13,
+            "price_withheld": 2,
+            "price_wrong": 0
+          },
+          "status_counts": {
+            "hidden": {
+              "name_unscorable": 5,
+              "price_unscorable": 5,
+              "slots": 5
+            },
+            "partial": {
+              "name_unscorable": 1,
+              "price_exact": 1,
+              "price_opportunities": 1,
+              "slots": 1
+            },
+            "visible_empty": {
+              "name_unscorable": 2,
+              "price_unscorable": 2,
+              "slots": 2
+            },
+            "visible_occupied": {
+              "name_exact": 6,
+              "name_opportunities": 12,
+              "name_withheld": 6,
+              "price_exact": 10,
+              "price_opportunities": 12,
+              "price_withheld": 2,
+              "slots": 12
+            }
+          },
+          "name_exact_fraction": 0.5,
+          "price_exact_fraction": 0.8461538461538461
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Unmodified native refusal, full-frame 640x360 transform and supplied-card assisted arm distinct. Later 19.2 reference vs exact capture build unknown. Not deployed body or current native.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/editorial-shop-transfer/PUBLIC-FILES.json",
+        "manifest_bytes": 3504,
+        "manifest_sha256": "9e725bbbbb7ac2ebf8b59ef93d5e26301a473348aa8e298caab7e639b425013f",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 5781,
+        "aggregate_sha256": "857fe8279e3a8add38bf8411605d3bdb3677ce6a7487d4971bb61167ba4c7328"
+      }
+    },
+    {
+      "id": "rendered_shop_rail_initial",
+      "evidence_class": "retained_development_diagnostic",
+      "query_scope": "real_rendered_dev",
+      "metric_family": "shop_geometry",
+      "sample_count": 5,
+      "sample_unit": "rendered_stills",
+      "source_group_count": 1,
+      "source_group_basis": "one claimed match, one creator; 1 calibration 3 correlated and 1 absent shop",
+      "source_relation": "penguin_dec12",
+      "raster_dimensions": [
+        1000,
+        525
+      ],
+      "arms": {
+        "frozen_rail_gate": {
+          "role": "single_family_development",
+          "by_split": {
+            "calibration_one": {
+              "stills": 1,
+              "proposed_layouts": 1,
+              "withheld_layouts": 0,
+              "default_layouts": 0,
+              "reviewed_card_boxes": 5,
+              "matched_iou_ge_0_5": 5,
+              "exact_box": 5,
+              "visible_empty_box_proposals": 2,
+              "template_ungated_exact_box": 5
+            },
+            "within_group_other_three": {
+              "stills": 3,
+              "proposed_layouts": 3,
+              "withheld_layouts": 0,
+              "default_layouts": 0,
+              "reviewed_card_boxes": 15,
+              "matched_iou_ge_0_5": 15,
+              "exact_box": 15,
+              "visible_empty_box_proposals": 1,
+              "template_ungated_exact_box": 15
+            },
+            "known_no_shop_challenge": {
+              "stills": 1,
+              "proposed_layouts": 0,
+              "withheld_layouts": 1,
+              "default_layouts": 0,
+              "unconfirmed_geometry_emissions_on_no_shop": 0
+            }
+          }
+        },
+        "original_native_router": {
+          "role": "unsupported_native_size",
+          "unsupported_frames": 5
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Template equal to manual rectangles by construction, not independent; no semantic shop truth, native unverified.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/PUBLIC-FILES.json",
+        "manifest_bytes": 1377,
+        "manifest_sha256": "63faa4000a8cd8b159d17574729ad8a92d2b08bc610ad0b4270a2cf6ac2257ec",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 1554,
+        "aggregate_sha256": "f2e4ffb0e4d265dcef7813ddeefddee51284ea251ce32bfb3d7d49bfe76ab843"
+      }
+    },
+    {
+      "id": "rendered_shop_rail_transfer_rejected",
+      "evidence_class": "retained_development_diagnostic",
+      "query_scope": "real_rendered_dev",
+      "metric_family": "shop_geometry",
+      "sample_count": 3,
+      "sample_unit": "rendered_stills",
+      "source_group_count": 1,
+      "source_group_basis": "same creator different claimed match from Dec12 calibration; not independent creator",
+      "source_relation": "penguin_dec26",
+      "raster_dimensions": [
+        768,
+        403
+      ],
+      "arms": {
+        "frozen_rail_gate": {
+          "role": "rejected_next_match_transfer",
+          "by_review_presence": {
+            "visible_complete": {
+              "frames": 1,
+              "layout_candidates": 0,
+              "default_layouts": 0,
+              "rail_or_gap_support_withheld": 1,
+              "indexed_boxes": 5,
+              "unindexed_boxes": 0,
+              "occluded_unbounded_slots": 0,
+              "unscored_geometry_proposals": 0
+            },
+            "visible_partial": {
+              "frames": 1,
+              "layout_candidates": 0,
+              "default_layouts": 0,
+              "rail_or_gap_support_withheld": 1,
+              "indexed_boxes": 3,
+              "unindexed_boxes": 0,
+              "occluded_unbounded_slots": 2,
+              "unscored_geometry_proposals": 0
+            },
+            "verified_not_visible": {
+              "frames": 1,
+              "layout_candidates": 0,
+              "default_layouts": 0,
+              "rail_or_gap_support_withheld": 1,
+              "indexed_boxes": 0,
+              "unindexed_boxes": 0,
+              "occluded_unbounded_slots": 0,
+              "unscored_geometry_proposals": 0,
+              "false_geometry_proposals": 0
+            }
+          },
+          "indexed_box_denominator": 8,
+          "matched_iou_ge_0_5": 0,
+          "exact_boxes": 0,
+          "recall": 0.0
+        },
+        "original_native_router": {
+          "role": "unsupported_native_size",
+          "unsupported_frames": 3
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Independent source-only reviewer; 8 bounded boxes, 2 unbounded occluded. Compatible observed content but all withheld. Exact build/native unknown; rejected transfer.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/next-source-review/PUBLIC-FILES.json",
+        "manifest_bytes": 1422,
+        "manifest_sha256": "ec7f8d1d8d90cedf98f363cd8d4c0a2d0b821a20bd0cec0055a95711f80ff235",
+        "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+        "aggregate_bytes": 1420,
+        "aggregate_sha256": "146565914befe70930416285ce90ef53f0642b41d663bb6c2578bc7ed4212d0c"
+      }
+    },
+    {
+      "id": "editorial_contact_proxy",
+      "evidence_class": "prelaunch_real_stills",
+      "query_scope": "real_rendered_dev",
+      "metric_family": "contact_proxy",
+      "sample_count": 1,
+      "sample_unit": "rendered_still",
+      "source_group_count": 1,
+      "source_group_basis": "same prelaunch family and earlier matched body/hand traced geometry",
+      "source_relation": "fanstanza_prelaunch",
+      "raster_dimensions": [
+        1024,
+        576
+      ],
+      "arms": {
+        "all/approx_support_oracle": {
+          "role": "approximate_visual_reference_oracle",
+          "proxy_metrics": {
+            "max_euclidean_px": 0.0,
+            "mean_abs_x_px": 0.0,
+            "mean_abs_y_px": 0.0,
+            "mean_signed_y_px": 0.0,
+            "median_euclidean_px": 0.0,
+            "pad_denominator": 7,
+            "point_error_denominator": 7,
+            "r12": {
+              "correct": 5,
+              "withheld": 2,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 7,
+              "withheld": 0,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "all/machine_bottom": {
+          "role": "machine_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 21.024,
+            "mean_abs_x_px": 4.786,
+            "mean_abs_y_px": 12.429,
+            "mean_signed_y_px": 12.429,
+            "median_euclidean_px": 13.124,
+            "pad_denominator": 7,
+            "point_error_denominator": 7,
+            "r12": {
+              "correct": 0,
+              "withheld": 7,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 0,
+              "withheld": 7,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "all/machine_center": {
+          "role": "machine_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 16.378,
+            "mean_abs_x_px": 4.786,
+            "mean_abs_y_px": 11.357,
+            "mean_signed_y_px": -11.357,
+            "median_euclidean_px": 13.01,
+            "pad_denominator": 7,
+            "point_error_denominator": 7,
+            "r12": {
+              "correct": 1,
+              "withheld": 6,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 3,
+              "withheld": 4,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "all/manual_bottom": {
+          "role": "manual_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 18.248,
+            "mean_abs_x_px": 2.5,
+            "mean_abs_y_px": 10.286,
+            "mean_signed_y_px": 10.286,
+            "median_euclidean_px": 11.18,
+            "pad_denominator": 7,
+            "point_error_denominator": 7,
+            "r12": {
+              "correct": 1,
+              "withheld": 6,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 1,
+              "withheld": 6,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "all/manual_center": {
+          "role": "manual_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 17.564,
+            "mean_abs_x_px": 2.5,
+            "mean_abs_y_px": 11.929,
+            "mean_signed_y_px": -11.929,
+            "median_euclidean_px": 11.673,
+            "pad_denominator": 7,
+            "point_error_denominator": 7,
+            "r12": {
+              "correct": 1,
+              "withheld": 6,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 4,
+              "withheld": 3,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "conservative/approx_support_oracle": {
+          "role": "approximate_visual_reference_oracle",
+          "proxy_metrics": {
+            "max_euclidean_px": 0.0,
+            "mean_abs_x_px": 0.0,
+            "mean_abs_y_px": 0.0,
+            "mean_signed_y_px": 0.0,
+            "median_euclidean_px": 0.0,
+            "pad_denominator": 2,
+            "point_error_denominator": 2,
+            "r12": {
+              "correct": 1,
+              "withheld": 1,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 2,
+              "withheld": 0,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "conservative/machine_bottom": {
+          "role": "machine_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 15.042,
+            "mean_abs_x_px": 3.0,
+            "mean_abs_y_px": 12.5,
+            "mean_signed_y_px": 12.5,
+            "median_euclidean_px": 13.026,
+            "pad_denominator": 2,
+            "point_error_denominator": 2,
+            "r12": {
+              "correct": 0,
+              "withheld": 2,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 0,
+              "withheld": 2,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "conservative/machine_center": {
+          "role": "machine_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 13.01,
+            "mean_abs_x_px": 3.0,
+            "mean_abs_y_px": 11.25,
+            "mean_signed_y_px": -11.25,
+            "median_euclidean_px": 11.993,
+            "pad_denominator": 2,
+            "point_error_denominator": 2,
+            "r12": {
+              "correct": 0,
+              "withheld": 2,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 1,
+              "withheld": 1,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "conservative/manual_bottom": {
+          "role": "manual_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 11.18,
+            "mean_abs_x_px": 2.0,
+            "mean_abs_y_px": 8.0,
+            "mean_signed_y_px": 8.0,
+            "median_euclidean_px": 8.283,
+            "pad_denominator": 2,
+            "point_error_denominator": 2,
+            "r12": {
+              "correct": 0,
+              "withheld": 2,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 0,
+              "withheld": 2,
+              "wrong_pad": 0
+            }
+          }
+        },
+        "conservative/manual_center": {
+          "role": "manual_bbox_proxy",
+          "proxy_metrics": {
+            "max_euclidean_px": 15.133,
+            "mean_abs_x_px": 2.0,
+            "mean_abs_y_px": 13.25,
+            "mean_signed_y_px": -13.25,
+            "median_euclidean_px": 13.403,
+            "pad_denominator": 2,
+            "point_error_denominator": 2,
+            "r12": {
+              "correct": 0,
+              "withheld": 2,
+              "wrong_pad": 0
+            },
+            "r8": {
+              "correct": 1,
+              "withheld": 1,
+              "wrong_pad": 0
+            }
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "7 approximate visual support refs, 2-reference conservative overlapping subset. No anatomical foot-contact, ownership, support stationarity or new game claim. No pooling.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/board-coordinate-map/editorial-contact-proxy/PUBLIC-ALLOWLIST.json",
+        "manifest_bytes": 856,
+        "manifest_sha256": "733714775303bc6af62d759540e846f1c4f92d38b731dcfa6e438f74d1c18b69",
+        "aggregate_relative_path": "AGGREGATE.json",
+        "aggregate_bytes": 7434,
+        "aggregate_sha256": "f8620b56920ba468d14550507cd61cbe975ce9ff0aa8017929ec6d0fb381777f"
+      }
+    },
+    {
+      "id": "editorial_fixed_miss_ctc",
+      "evidence_class": "prelaunch_real_stills",
+      "query_scope": "real_rendered_dev",
+      "metric_family": "ctc_miss_diagnostic",
+      "sample_count": 15,
+      "sample_unit": "previous_miss_view_crops",
+      "source_group_count": 1,
+      "source_group_basis": "3 prior misses, overlapping four editorial frames/creator",
+      "source_relation": "fanstanza_prelaunch",
+      "raster_dimensions": [
+        640,
+        360
+      ],
+      "arms": {
+        "level": {
+          "role": "fixed_previous_miss_views",
+          "views": 5,
+          "counts": {
+            "greedy_parses_correct": 3,
+            "greedy_guard_passes": 0,
+            "listed_semantic_match": 3,
+            "listed_semantic_top_mass_matches": 3,
+            "canonical_probe_in_finite_set": 2,
+            "best_finite_candidate_is_not_greedy": 0,
+            "greedy_error_correct_candidate_in_finite_set": 0
+          },
+          "conditional_mass_distribution": {
+            "canonical_probe_marginal": {
+              "minimum": 7.828267289236615e-14,
+              "median": 0.012810291682904719,
+              "maximum": 0.8796863609121316
+            },
+            "greedy_exact_marginal": {
+              "minimum": 0.17222912945864657,
+              "median": 0.5040998700223728,
+              "maximum": 0.8796863609121316
+            },
+            "unlisted_residual": {
+              "minimum": 0.0007010993740200755,
+              "median": 0.13864061138085193,
+              "maximum": 0.49096207724208785
+            }
+          }
+        },
+        "stage": {
+          "role": "fixed_previous_miss_views",
+          "views": 10,
+          "counts": {
+            "greedy_parses_correct": 2,
+            "greedy_guard_passes": 1,
+            "listed_semantic_match": 2,
+            "listed_semantic_top_mass_matches": 2,
+            "canonical_probe_in_finite_set": 2,
+            "best_finite_candidate_is_not_greedy": 0,
+            "greedy_error_correct_candidate_in_finite_set": 0
+          },
+          "conditional_mass_distribution": {
+            "canonical_probe_marginal": {
+              "minimum": 3.3870492610066986e-08,
+              "median": 2.6875070256581836e-06,
+              "maximum": 0.7722202765371498
+            },
+            "greedy_exact_marginal": {
+              "minimum": 0.0663695007838826,
+              "median": 0.3615653701290845,
+              "maximum": 0.7722202765371498
+            },
+            "unlisted_residual": {
+              "minimum": 0.0032523548105964917,
+              "median": 0.4055663412538756,
+              "maximum": 0.8877311643132707
+            }
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Five views per prior miss; bounded shortlist no global top-k, no new decoder recovery, probability conditional not calibrated; no new independent frame.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/modern-hud-qa/editorial-miss-ctc/PUBLIC-FILES.json",
+        "manifest_bytes": 1201,
+        "manifest_sha256": "bcf2aba6182b2cc75d269a5e7c2a8eb1b1745462257716088059ba5e3c38af27",
+        "aggregate_relative_path": "aggregate.json",
+        "aggregate_bytes": 2466,
+        "aggregate_sha256": "2b33fa99991171343e624485190572288680b48df7f32006a3f0a8e338b30edc"
+      }
+    },
+    {
+      "id": "december_phase_hud_static",
+      "evidence_class": "live_listing_capture_unverified",
+      "query_scope": "real_rendered_dev",
+      "metric_family": "hud_exact",
+      "sample_count": 4,
+      "sample_unit": "edited_static_previews",
+      "source_group_count": 3,
+      "source_group_basis": "three conservative uploader groups; one previously used elsewhere",
+      "source_relation": "december_phase",
+      "raster_dimensions": [
+        1280,
+        720
+      ],
+      "arms": {
+        "frozen_native720_viewport_exact": {
+          "role": "unchanged_research_route",
+          "hud": {
+            "visible_fields": 4,
+            "correct_fields": 2,
+            "wrong_accepted_fields": 0,
+            "abstained_visible_fields": 2,
+            "visible_exact_fraction": 0.5,
+            "hidden_fields": 8,
+            "hidden_false_accepts": 0,
+            "hidden_scope": "automatic_visibility"
+          },
+          "date_claim_strata": {
+            "exact_publication_date_claim": {
+              "visible_fields": 3,
+              "correct_fields": 2,
+              "wrong_accepted_fields": 0,
+              "abstained_visible_fields": 1,
+              "visible_exact_fraction": 0.6666666666666666,
+              "hidden_fields": 6,
+              "hidden_false_accepts": 0,
+              "hidden_scope": "automatic_visibility"
+            },
+            "relative_listing_claim_only": {
+              "visible_fields": 1,
+              "correct_fields": 0,
+              "wrong_accepted_fields": 0,
+              "abstained_visible_fields": 1,
+              "visible_exact_fraction": 0.0,
+              "hidden_fields": 2,
+              "hidden_false_accepts": 0,
+              "hidden_scope": "automatic_visibility"
+            }
+          },
+          "timing": {
+            "median_ms": 44.357,
+            "max_ms": 103.484,
+            "scope": "four calls, not warmed speed"
+          }
+        }
+      },
+      "qualified": false,
+      "production_default_promoted": false,
+      "limitations": "Three exact publication date claims and one relative listing claim; neither verifies capture date/patch nor native current live game. Single reviewer, stage visible only and 8 hidden gold/level.",
+      "artifact": {
+        "manifest_path": "tft-vnext-train/modern-hud-qa/december-phase-hud-diagnostic/PUBLIC-FILES.json",
+        "manifest_bytes": 1089,
+        "manifest_sha256": "4d5269ebc161170c0bcafae175585ee2f3935009a65a6bdca5a2c1a56cfeb32a",
+        "aggregate_relative_path": "aggregate.json",
+        "aggregate_bytes": 1354,
+        "aggregate_sha256": "1c2340ccc0a52f7a1009a7e8cabe9f91af82e5826e842f0c87fe9f17243046f5"
+      }
+    }
+  ],
+  "cross_scope_ranking_or_pooling_performed": false
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "Source-safe trace reproduction, generated tests and aggregate-only prior-dev diagnosis. No raw media, rows, labels, source references or weights. No new inference or promotion.",
+  "files": [
+    {
+      "path": "trace.py",
+      "bytes": 6504,
+      "sha256": "0fb236bdc13293a7d48af3c6cf6907d1e2c06060af97b4ae87cd8b16426b9e76"
+    },
+    {
+      "path": "test_trace.py",
+      "bytes": 862,
+      "sha256": "1ab91a2d4e5697881f909e80abddfc33836b4d9a8fa90d65bd401b7ac9785cbe"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 2452,
+      "sha256": "b1f99d2dbe504f3b5840685961b8f101cdf9b16e3308216014699c47d2ebccdc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3196,
+      "sha256": "67b4597a901180863ed1fc024d4782454ce6bd00a1d233ccbaea1169ec38dc84"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/native_direct_predictor.py": "f6c6d22592010bbc9835b5f40a9f7ab54ad6cb3ebcc9951b8dbb1dfd50bcf8f0",
+    "tft-public-footage/native-direct/native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "tft-public-footage/native-direct/native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c"
+  }
+}

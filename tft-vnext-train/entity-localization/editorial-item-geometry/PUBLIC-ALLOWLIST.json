@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "5e0d7757d1f0956dfff2b5d353a528feeef763f71f914e32d80874d316bdd151",
+      "bytes": 4689
+    },
+    {
+      "path": "test_audit.py",
+      "sha256": "4a8710ba97deda2cf8dc6d00fec2f71b5727785da99c022a0ddc98cb95b21da0",
+      "bytes": 468
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "6df03fb250e4cf83e61a10e7e65c0fd584eae307858429f869952663471817b1",
+      "bytes": 3980
+    },
+    {
+      "path": "README.md",
+      "sha256": "3371a44f34e9f5067b64f4f3375a11839e87f7c35e723cb49a8122a3b1149b86",
+      "bytes": 3116
+    }
+  ],
+  "scope": "Only four source-safe files. No raw source media, private review coordinates or predictions."
+}

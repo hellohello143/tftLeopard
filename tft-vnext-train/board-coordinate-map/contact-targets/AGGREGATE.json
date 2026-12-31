@@ -1,0 +1,13 @@
+{
+  "sources": 2,
+  "old_review_records": 18,
+  "single_reviewer_sources": 2,
+  "old_visible_yes": 15,
+  "old_visible_unknown": 2,
+  "visible_records_within_fixed_contact_centered_roi_template": 15,
+  "old_visible_no": 1,
+  "eligible_two_review_independent_crop_training_targets": 0,
+  "trained": false,
+  "qualified": false,
+  "scope": "old two development previews metadata only; no source pixels or prediction evaluated"
+}

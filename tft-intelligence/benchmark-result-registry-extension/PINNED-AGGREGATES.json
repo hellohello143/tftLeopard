@@ -1,0 +1,69 @@
+{
+  "schema": "tftleopard-public-additive-registry-pins/1",
+  "prior_registry": {
+    "manifest_path": "tft-intelligence/benchmark-result-registry/PUBLIC-FILES.json",
+    "manifest_bytes": 3312,
+    "manifest_sha256": "e9a200472000cf0de277deefac18c61647cd0a5306434b5e4078afb663534476",
+    "aggregate_relative_path": "REGISTRY.json",
+    "aggregate_bytes": 24115,
+    "aggregate_sha256": "3ca8ed4f3f861cfa9a122d15c1e5048dad677e476095d3935cb6d11f74189577"
+  },
+  "prior_pins": {
+    "manifest_path": "tft-intelligence/benchmark-result-registry/PUBLIC-FILES.json",
+    "manifest_bytes": 3312,
+    "manifest_sha256": "e9a200472000cf0de277deefac18c61647cd0a5306434b5e4078afb663534476",
+    "aggregate_relative_path": "PINNED-AGGREGATES.json",
+    "aggregate_bytes": 3740,
+    "aggregate_sha256": "2e555de0c2710628d7f1d59658b724aa5330bbfeb835b5a16660dbcd9e0e548b"
+  },
+  "sources": {
+    "editorial_shop": {
+      "manifest_path": "tft-vnext-train/current-set19-identity/editorial-shop-transfer/PUBLIC-FILES.json",
+      "manifest_bytes": 3504,
+      "manifest_sha256": "9e725bbbbb7ac2ebf8b59ef93d5e26301a473348aa8e298caab7e639b425013f",
+      "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+      "aggregate_bytes": 5781,
+      "aggregate_sha256": "857fe8279e3a8add38bf8411605d3bdb3677ce6a7487d4971bb61167ba4c7328"
+    },
+    "rail_initial": {
+      "manifest_path": "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/PUBLIC-FILES.json",
+      "manifest_bytes": 1377,
+      "manifest_sha256": "63faa4000a8cd8b159d17574729ad8a92d2b08bc610ad0b4270a2cf6ac2257ec",
+      "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+      "aggregate_bytes": 1554,
+      "aggregate_sha256": "f2e4ffb0e4d265dcef7813ddeefddee51284ea251ce32bfb3d7d49bfe76ab843"
+    },
+    "rail_transfer": {
+      "manifest_path": "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/next-source-review/PUBLIC-FILES.json",
+      "manifest_bytes": 1422,
+      "manifest_sha256": "ec7f8d1d8d90cedf98f363cd8d4c0a2d0b821a20bd0cec0055a95711f80ff235",
+      "aggregate_relative_path": "PUBLIC-AGGREGATE.json",
+      "aggregate_bytes": 1420,
+      "aggregate_sha256": "146565914befe70930416285ce90ef53f0642b41d663bb6c2578bc7ed4212d0c"
+    },
+    "contact_proxy": {
+      "manifest_path": "tft-vnext-train/board-coordinate-map/editorial-contact-proxy/PUBLIC-ALLOWLIST.json",
+      "manifest_bytes": 856,
+      "manifest_sha256": "733714775303bc6af62d759540e846f1c4f92d38b731dcfa6e438f74d1c18b69",
+      "aggregate_relative_path": "AGGREGATE.json",
+      "aggregate_bytes": 7434,
+      "aggregate_sha256": "f8620b56920ba468d14550507cd61cbe975ce9ff0aa8017929ec6d0fb381777f"
+    },
+    "ctc_miss": {
+      "manifest_path": "tft-vnext-train/modern-hud-qa/editorial-miss-ctc/PUBLIC-FILES.json",
+      "manifest_bytes": 1201,
+      "manifest_sha256": "bcf2aba6182b2cc75d269a5e7c2a8eb1b1745462257716088059ba5e3c38af27",
+      "aggregate_relative_path": "aggregate.json",
+      "aggregate_bytes": 2466,
+      "aggregate_sha256": "2b33fa99991171343e624485190572288680b48df7f32006a3f0a8e338b30edc"
+    },
+    "december_phase": {
+      "manifest_path": "tft-vnext-train/modern-hud-qa/december-phase-hud-diagnostic/PUBLIC-FILES.json",
+      "manifest_bytes": 1089,
+      "manifest_sha256": "4d5269ebc161170c0bcafae175585ee2f3935009a65a6bdca5a2c1a56cfeb32a",
+      "aggregate_relative_path": "aggregate.json",
+      "aggregate_bytes": 1354,
+      "aggregate_sha256": "1c2340ccc0a52f7a1009a7e8cabe9f91af82e5826e842f0c87fe9f17243046f5"
+    }
+  }
+}

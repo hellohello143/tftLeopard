@@ -1,0 +1,66 @@
+{
+  "scope": "local static provider trait reference only; not live client/build/region/set membership",
+  "version": "16.24.1",
+  "locales": [
+    "en_US",
+    "ko_KR"
+  ],
+  "snapshot_counts": {
+    "en_US": 50,
+    "ko_KR": 50
+  },
+  "provider_key_union": 50,
+  "shared_exact_keys": 50,
+  "missing_keys": {
+    "en_US": 0,
+    "ko_KR": 0
+  },
+  "by_locale_field_status": {
+    "en_US": {
+      "id": {
+        "present": 50
+      },
+      "name": {
+        "present": 50
+      },
+      "image": {
+        "present": 50
+      }
+    },
+    "ko_KR": {
+      "id": {
+        "present": 50
+      },
+      "name": {
+        "present": 50
+      },
+      "image": {
+        "present": 50
+      }
+    }
+  },
+  "cross_locale_field_status": {
+    "id": {
+      "equal": 50
+    },
+    "name": {
+      "different": 45,
+      "equal": 5
+    },
+    "image": {
+      "equal": 50
+    }
+  },
+  "duplicate_provider_ids": {
+    "en_US": 0,
+    "ko_KR": 0
+  },
+  "duplicate_exact_names": {
+    "en_US": 0,
+    "ko_KR": 0
+  },
+  "bridge_verified_pairs": 50,
+  "unverified_union_keys": 0,
+  "live_build_verified": false,
+  "rights_clearance_claimed": false
+}
