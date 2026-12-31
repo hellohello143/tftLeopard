@@ -1,0 +1,15 @@
+{
+  "scope": "General source-only research proposals, no source media, tests or measured claims.",
+  "files": [
+    {
+      "path": "REAL-EVIDENCE-EXPERIMENTS.md",
+      "bytes": 6483,
+      "sha256": "e4cf98eb16dc1708d5250acca1a1aa8067bd7152839cc5571272c27897b407ee"
+    },
+    {
+      "path": "SCREENSHOT-EXTRACTION-EXPERIMENTS.md",
+      "bytes": 5935,
+      "sha256": "f2d546fcdc97235ea0a66365a57bedf21bfe7060573ab1ee973e92889c3a7038"
+    }
+  ]
+}

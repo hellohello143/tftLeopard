@@ -1,0 +1,32 @@
+{
+  "scope": "Existing Atlas private snapshot adapter, generated contract tests and aggregate actual integration counts; no source rows/literals/media/private database or identity qualification.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2577,
+      "sha256": "6b6445d00e942f5556897382c5d66caaf4d5c6f2dda6167fe7ff546a3829f50f"
+    },
+    {
+      "path": "snapshot.py",
+      "bytes": 9036,
+      "sha256": "3dd1c5eb14925080b122e081137e1e6e7c9e0bde40e6c62ff2f347c17d0841b4"
+    },
+    {
+      "path": "test_snapshot.py",
+      "bytes": 1802,
+      "sha256": "3ffe0fb27b8a1fae4f25ee60d3617c882346e661c735c04205b34d701b3b98c8"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1159,
+      "sha256": "d502892f90b34fe770067e2ae7d008db5e925093ca79cc34f607dc32b1d53d4d"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/still-evidence-atlas/still_builder.py": "9ff26bbb535bd3259cbca5ffb1a7dfdbfadcabe2e622d86ca9269e77c1f6770e",
+    "tft-vnext-train/still-evidence-atlas/still_store.py": "430ddb8e713feb17156224a232a4e165696a57d646ef37ee9322c5cb6e59555a",
+    "tft-vnext-train/still-evidence-atlas/still_contract.py": "55d80df3cc8dbc58a92c7e89eb80cc3e1ec0692c9ef18461f80351b18310870c",
+    "tft-intelligence/workstreams/schema/contract.py": "03f35d844ce441014ee0be4a590326e754bffb2e045f9c367ceb90938c1b5b62",
+    "tft-intelligence/workstreams/schema/checks.py": "7eb4ea5468a84ee86e1959f1462280ee118eaa2b114b2b725e66aa753d2816e7"
+  }
+}

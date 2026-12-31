@@ -1,0 +1,111 @@
+{
+  "scope": "one actual visible reviewed outer panel on four already-disclosed 1024x576 Set19 prelaunch development rasters; old distinct creator outer-panel size prior; no semantic or live qualification",
+  "positive_panel": 1,
+  "no_verified_panel": 3,
+  "world_cap": 64,
+  "panel_cap": 8,
+  "arms": {
+    "world_unchanged": {
+      "proposals": 256,
+      "subsets": {
+        "visible_all": {
+          "references": 32,
+          "iou_matches": 11,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 11,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 3
+        }
+      },
+      "unmatched_iou_unknown": 245
+    },
+    "panel_route_only": {
+      "proposals": 8,
+      "subsets": {
+        "visible_all": {
+          "references": 32,
+          "iou_matches": 0,
+          "center_matches": 0
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 0,
+          "center_matches": 0
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 0
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 0
+        }
+      },
+      "unmatched_iou_unknown": 8
+    },
+    "world_plus_panel": {
+      "proposals": 264,
+      "subsets": {
+        "visible_all": {
+          "references": 32,
+          "iou_matches": 11,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 11,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 3
+        }
+      },
+      "unmatched_iou_unknown": 253
+    }
+  },
+  "timing": {
+    "world": {
+      "calls": 12,
+      "median_ms": 149.255,
+      "p95_ms": 161.823
+    },
+    "combined": {
+      "calls": 12,
+      "median_ms": 149.407,
+      "p95_ms": 185.988
+    },
+    "panel_positive_only": {
+      "calls": 12,
+      "median_ms": 5.942,
+      "p95_ms": 10.176
+    },
+    "combined_positive_only": {
+      "calls": 3,
+      "median_ms": 147.446,
+      "p95_ms": 174.935
+    }
+  },
+  "qualified": false,
+  "default_changed": false
+}

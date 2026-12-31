@@ -1,0 +1,125 @@
+{
+  "scope": "Exact CPU geometry output parity; 22 disclosed development rasters, no new recognition/accuracy claim; full file decode and unchanged payload, no default",
+  "frames": 22,
+  "rect_plane_bitwise_matches": 792,
+  "score_plane_bitwise_matches": 132,
+  "rectangle_values_bitwise_matches": 32586048,
+  "stable_top_indices": 12144,
+  "serialized_payload_matches": 132,
+  "candidate_rows_equal": 5302,
+  "thread_budget": 1,
+  "timing": {
+    "all": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 22,
+          "median_ms": 130.949,
+          "p95_ms": 279.35
+        },
+        "warm": {
+          "calls": 66,
+          "median_ms": 134.234,
+          "p95_ms": 254.346
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 22,
+          "median_ms": 104.436,
+          "p95_ms": 150.991
+        },
+        "warm": {
+          "calls": 66,
+          "median_ms": 100.423,
+          "p95_ms": 138.334
+        }
+      }
+    },
+    "editorial": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 4,
+          "median_ms": 122.112,
+          "p95_ms": 127.398
+        },
+        "warm": {
+          "calls": 12,
+          "median_ms": 131.088,
+          "p95_ms": 318.173
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 4,
+          "median_ms": 85.974,
+          "p95_ms": 105.577
+        },
+        "warm": {
+          "calls": 12,
+          "median_ms": 98.856,
+          "p95_ms": 144.769
+        }
+      }
+    },
+    "prior": {
+      "baseline": {
+        "fresh_frame": {
+          "calls": 18,
+          "median_ms": 137.952,
+          "p95_ms": 284.687
+        },
+        "warm": {
+          "calls": 54,
+          "median_ms": 135.617,
+          "p95_ms": 232.792
+        }
+      },
+      "stride": {
+        "fresh_frame": {
+          "calls": 18,
+          "median_ms": 108.9,
+          "p95_ms": 154.233
+        },
+        "warm": {
+          "calls": 54,
+          "median_ms": 100.423,
+          "p95_ms": 130.975
+        }
+      }
+    }
+  },
+  "profile": {
+    "baseline": {
+      "total_profile_ms": 546.837,
+      "selected": {
+        "item_shapes": {
+          "calls": 4,
+          "own_ms": 34.035,
+          "cumulative_ms": 536.36
+        },
+        "_rect": {
+          "calls": 144,
+          "own_ms": 182.703,
+          "cumulative_ms": 182.703
+        }
+      }
+    },
+    "stride": {
+      "total_profile_ms": 395.828,
+      "selected": {
+        "item_shapes_stride": {
+          "calls": 4,
+          "own_ms": 15.927,
+          "cumulative_ms": 388.599
+        },
+        "rect_grid": {
+          "calls": 144,
+          "own_ms": 45.045,
+          "cumulative_ms": 45.337
+        }
+      }
+    }
+  },
+  "qualified": false,
+  "default_changed": false
+}

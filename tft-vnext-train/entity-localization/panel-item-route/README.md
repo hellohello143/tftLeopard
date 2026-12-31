@@ -1,0 +1,13 @@
+# Separate review-gated panel proposal route: failed transfer
+
+Prior evidence from a distinct creator's two-review native development panel provided a broad width-based slot size prior: two visible squares occupied about 0.59 of outer-panel width, so the fixed size hint is 0.30 panel width. The group vertically lay about 55–67% down its panel, so a deliberately broad 45–75% height band was frozen. A visible outer panel rectangle was manually reviewed on one previously disclosed Set19 prelaunch editorial screenshot; the exact input and rule were frozen before running this route. Three other stills lacked a verified selected detail panel and the route returned without reading pixels. No current individual item coordinates, item count, label or owner were provided to the new route. We reuse the original multiscale `slot_discovery.discover` unchanged with cap8, existing score/size factors, and bounded native-pixel crop. World `item_shapes` cap64 unchanged. No automatic panel recognition, no ownership, no occupied or empty slot assertion.
+
+| Route | Proposals | Visible all IoU / center | World IoU / center | Panel IoU / center |
+|---|---:|---:|---:|---:|
+| Unchanged world | 256 | 11/32 / 30/32 | 11/29 / 29/29 | 0/3 / 1/3 |
+| Separate panel only | 8 | 0/32 / 0/32 | 0/29 / 0/29 | 0/3 / 0/3 |
+| Combined | 264 | 11/32 / 30/32 | 11/29 / 29/29 | 0/3 / 1/3 |
+
+The six partial positions remain sensitivity-only: unchanged world and combined 0/6 IoU, 3/6 centers. Eight additional proposals unmatched relative to selected visible refs, unknown not false positives. Combined 253 IoU-unmatched unknown. Individual subset matches recomputed separately. **The transfer failed.** Size range alone plus broad ROI edge discovery does not make a robust selected-item proposal detector; no reason to promote or increase cap. Could use verified panel layout/row anchors and a separately frozen source set, but do not tune against the three now-exposed squares.
+
+Timing, warmed image-memory runs, excludes file decoding/identity: positive panel only 12 calls median 5.942 ms, p95 10.176 ms; world/combined 12 calls each on four frames, median 149.255/149.407 ms, p95 161.823/185.988 ms. Combined three positive-panel calls 147.446/174.935 ms. Shared CPU, nonqualifying. Four generated tests pass, including no-pixel-read on unverified/partial inputs and bounded ROI. Source hashes (including distinct prior review and underlying raster) and frozen item-reference hash verified. No default/push. Replay privately with `python -B audit_route.py`; tests `python -B -m unittest -v test_panel_route`. Only source, tests and aggregate allowed, no private source rows or review coordinates.

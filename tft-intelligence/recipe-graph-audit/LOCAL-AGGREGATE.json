@@ -1,0 +1,49 @@
+{
+  "scope": "archived external CommunityDragon16.24 en_US graph; listing compatibility only, not live playable recipe proof",
+  "definitions": 1917,
+  "recipe_rows": 199,
+  "mutators": 35,
+  "distinct_outputs": 199,
+  "duplicate_output_keys": 0,
+  "distinct_components": 22,
+  "component_occurrences": 398,
+  "components_also_recipe_outputs": 0,
+  "identical_input_multiset_rows": 20,
+  "cross_namespace_ref_occurrences": 0,
+  "dangling_ref_occurrences": 0,
+  "invalid_recipe_shape_rows": 0,
+  "mutator_listing_mismatches": 0,
+  "definition_count_mutator_metadata_mismatches": 0,
+  "missing_or_malformed_evidence_rows": 0,
+  "distinct_nonempty_evidence_descriptors": 1,
+  "global_cycle": false,
+  "maximum_dependency_edge_depth": 1,
+  "mutators_with_cycle": 0,
+  "exact_multiset_mutator_keys": 1896,
+  "multirow_query_keys": 0,
+  "multioutput_query_keys": 0,
+  "set19_listing_count": 0,
+  "verified_live_recipe_bridge": false,
+  "scope_warning": "uniform evidence is one retained source-derived provenance category, not independent validations",
+  "audit_and_index_build_ms": 31.79146,
+  "actual_query_comparison": {
+    "exhaustive_query_key_count": 1896,
+    "outputs_mismatched": 0,
+    "existing_full_file_parse_and_scan": {
+      "median_ms": 2.7469495000000004,
+      "p95_ms": 4.217535,
+      "total_ms": 5569.322383
+    },
+    "private_prebuilt_index_lookup_only": {
+      "median_ms": 0.004587,
+      "p95_ms": 0.00653,
+      "total_ms": 9.080529
+    },
+    "negative_existing_query_row_counts": {
+      "wrong_mutator": 0,
+      "one_ingredient_only": 0,
+      "wrong_namespace": 0
+    },
+    "scope": "one local runtime; existing parsing I/O vs already materialized index, excludes startup and index build; no gameplay/model latency"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "size_only.py",
+      "sha256": "ae52dbbe590e6e7cd03b14873c29feb779dfcf742a21ffdbb26199fc86376fd3",
+      "bytes": 1566
+    },
+    {
+      "path": "test_size_only.py",
+      "sha256": "41c10820f2788170684b8fea682aa116e0aa893ff62302ebf069734c077932e7",
+      "bytes": 789
+    },
+    {
+      "path": "audit_size.py",
+      "sha256": "c6d8516129f9dd49930e5471d7cf443ad498db9c0d4bef24c58371ad484ebc0a",
+      "bytes": 5320
+    },
+    {
+      "path": "postprocess.py",
+      "sha256": "f3d5fb796da9c381cb2f332c87062e8788fd0986b9833b1fa97a62a7c1f7c30a",
+      "bytes": 1531
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "bf44dc2b222aed82bef2ed03cb9b484a3af09b32be90de8ae32e26e6cd7c5185",
+      "bytes": 1917
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "95839ceab4f5e75c2dca506ef77127e4c8f01e15a686564cea8b6e864e4dea18",
+      "bytes": 3582
+    },
+    {
+      "path": "README.md",
+      "sha256": "276ed75eb73191cafcb9f4e645f223437f21bf372c13c00ea0a81e4d2216009e",
+      "bytes": 3031
+    }
+  ],
+  "scope": "Only seven source-safe files. Private source labels, raw images, predictions and true geometry not included."
+}

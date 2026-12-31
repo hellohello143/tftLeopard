@@ -1,0 +1,64 @@
+{
+  "scope": "Eight December-publication-claimed non-game/edited preview controls, six uploader groups; all primary gameplay HUD fields absent, not occluded in-game fields. No current gameplay score, no viewport truth or generalization. Source and label freeze before one automatic as-delivered inference each; older stage selector reconstructed only from eligible exact trace; no new policy execution.",
+  "reviewed": 8,
+  "absent_field_opportunities": 24,
+  "route_status": {
+    "research_candidate_only": 6,
+    "unsupported_source_viewport": 2
+  },
+  "route_reasons": {
+    "complete_source_raster_aspect": 6,
+    "asymmetric_matte_or_displaced_viewport": 2
+  },
+  "strata": {
+    "non_game_video_preview": {
+      "reviewed": 2,
+      "admitted": 2,
+      "paired_exact": 2
+    },
+    "editorial_artwork_thumbnail": {
+      "reviewed": 6,
+      "admitted": 4,
+      "paired_exact": 4,
+      "unsupported_or_refused": 2
+    }
+  },
+  "admitted_default_field_counts": {
+    "non_game_video_preview": {
+      "phase.round_raw": {
+        "withheld": 2
+      },
+      "lobby.level": {
+        "withheld": 2
+      },
+      "economy.gold": {
+        "withheld": 2
+      }
+    },
+    "editorial_artwork_thumbnail": {
+      "phase.round_raw": {
+        "withheld": 4
+      },
+      "lobby.level": {
+        "withheld": 4
+      },
+      "economy.gold": {
+        "withheld": 4
+      }
+    }
+  },
+  "eligible_exact_paired_field_counts": {
+    "phase.round_raw:default_withheld": 6,
+    "phase.round_raw:earlier_withheld": 6,
+    "lobby.level:default_withheld": 6,
+    "lobby.level:earlier_withheld": 6,
+    "economy.gold:default_withheld": 6,
+    "economy.gold:earlier_withheld": 6
+  },
+  "default_to_earlier_stage_transition": {
+    "withheld -> withheld": 6
+  },
+  "freeze_sha256": "539f08050ab80b25697425e1344f89a561b011283a1ba001156f83f7065d090b",
+  "private_prediction_sha256": "ab6d13d80dd07f0b9e486ca5a320ba01a87a3d0c76c1585db12d3d70c10062ef",
+  "model_changed": false
+}

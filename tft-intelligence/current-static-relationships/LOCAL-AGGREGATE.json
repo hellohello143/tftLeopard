@@ -1,0 +1,64 @@
+{
+  "scope": "archived static source relationships only; no live build, mechanics or rights claim",
+  "publisher": {
+    "champions": 94,
+    "traits": 50,
+    "items_derived": 170,
+    "champion_rows_with_direct_trait_fields": 0,
+    "trait_rows_with_direct_champion_fields": 0,
+    "item_rows_with_direct_recipe_fields_in_derived_table": 0,
+    "raw_publisher_item_relationship_coverage": "unknown_raw_source_not_retained_in_this_audit"
+  },
+  "external_champion": {
+    "rows": 94,
+    "exact_shared_ids": 94,
+    "publisher_only": 0,
+    "external_only": 0,
+    "compared_typed_fields": {
+      "name__name": {
+        "equal": 94
+      },
+      "cost__cost": {
+        "equal": 90,
+        "different": 4
+      },
+      "tier__cost": {
+        "equal": 94
+      },
+      "cost__price": {
+        "equal": 94
+      }
+    },
+    "candidate_trait_status_by_champion": {
+      "normalized_candidate_only": 94
+    },
+    "source_trait_edge_occurrences": 192,
+    "literal_publisher_trait_id_edges": 0,
+    "dangling_normalized_trait_edge_occurrences": 0,
+    "ambiguous_normalized_trait_edge_occurrences": 0,
+    "normalized_candidate_trait_ids_used": 47,
+    "derived_trait_catalog_id_coverage": 50,
+    "derived_candidate_association_mismatches": 0,
+    "normalized_trait_key_collision_groups": 0,
+    "candidate_only": true
+  },
+  "external_item": {
+    "rows": 1917,
+    "exact_string_candidate_edges": 124,
+    "candidate_edge_invalid_or_dangling": 0,
+    "candidate_left_ambiguity_groups": 0,
+    "candidate_right_ambiguity_groups": 0,
+    "candidate_names_agree_in_derived_record": 124,
+    "candidate_typed_name_comparisons": {
+      "equal": 124
+    },
+    "recipe_rows": 199,
+    "dangling_recipe_ref_occurrences": 0,
+    "recipe_output_refs_with_candidate_link": 39,
+    "external_mutator_count": 35,
+    "set19_listing_count": 0,
+    "live_recipe_bridge_available": false
+  },
+  "exact_live_patch_verified": false,
+  "training_or_redistribution_rights_verified": false
+}

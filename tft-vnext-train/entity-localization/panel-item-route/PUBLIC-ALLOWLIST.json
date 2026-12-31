@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "path": "panel_route.py",
+      "sha256": "eb1d294b225429733c2b83cae05fea6e9d6195e8f17ac780de406a6388b0dae6",
+      "bytes": 1616
+    },
+    {
+      "path": "test_panel_route.py",
+      "sha256": "1a9d36e2a2fd5e54fc76708f91ef6458a7129fbd6ba9b193831dac62aaaf65bc",
+      "bytes": 1107
+    },
+    {
+      "path": "audit_route.py",
+      "sha256": "31537eeaf01a901f70c9bd07c0c973aa768ab3538fca2720d2721b449203b099",
+      "bytes": 4829
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "ccad1946569a9464ae144287196507ff4bf8af22d42132b38606d089341d4c7a",
+      "bytes": 2613
+    },
+    {
+      "path": "README.md",
+      "sha256": "8832ea1dafbeaa8ffce0bc5b0124ac27010c6fce7123e1f822e439e6dd87f0cd",
+      "bytes": 2685
+    }
+  ],
+  "scope": "Source-safe only, no private input rows/images/predictions."
+}

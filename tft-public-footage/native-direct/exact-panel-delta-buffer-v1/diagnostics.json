@@ -1,0 +1,115 @@
+{
+  "scope": "Previously disclosed December preview frames and generated viewport controls, engineering parity/efficiency only; no labels read or new accuracy. Timing excludes image decode/session startup. One dedicated shared reader, same CPU thread environment; alternate order. No default changed.",
+  "single_core_affinity": true,
+  "numpy_version": "2.3.5",
+  "candidate": "one reusable panel forward-difference work buffer per call, no pixel cache or skipped evidence",
+  "calls_per_case_per_arm": 16,
+  "results": {
+    "disclosed_december_previews": {
+      "paired_exact_outputs": 64,
+      "whole_route": {
+        "baseline": {
+          "n": 64,
+          "p50": 38.755,
+          "p95": 54.8
+        },
+        "candidate": {
+          "n": 64,
+          "p50": 36.251,
+          "p95": 49.566
+        }
+      },
+      "panel_micro": {
+        "baseline": {
+          "n": 48,
+          "p50": 5.426,
+          "p95": 7.533
+        },
+        "candidate": {
+          "n": 48,
+          "p50": 5.286,
+          "p95": 5.948
+        }
+      },
+      "baseline_profile": {
+        "passes": 12,
+        "profiled_total_self_ms": 571.477,
+        "hotspot_inclusive_nonadditive": {
+          "_function_base_impl.py:quantile": {
+            "calls": 1542,
+            "self_ms": 3.298,
+            "inclusive_ms": 166.942
+          },
+          "lowres_exact_geometry.py:panel_candidates_roi_fast": {
+            "calls": 12,
+            "self_ms": 10.319,
+            "inclusive_ms": 68.185
+          },
+          "lowres_exact_geometry.py:candidate_boxes_fast": {
+            "calls": 21,
+            "self_ms": 9.497,
+            "inclusive_ms": 216.452
+          },
+          "onnxruntime_inference_collection.py:run": {
+            "calls": 24,
+            "self_ms": 90.831,
+            "inclusive_ms": 94.599
+          },
+          "compact_pp_worker.py:read": {
+            "calls": 24,
+            "self_ms": 2.509,
+            "inclusive_ms": 106.169
+          }
+        }
+      }
+    },
+    "generated_geometry_controls": {
+      "paired_exact_outputs": 32,
+      "whole_route": {
+        "baseline": {
+          "n": 32,
+          "p50": 32.171,
+          "p95": 61.08
+        },
+        "candidate": {
+          "n": 32,
+          "p50": 31.362,
+          "p95": 54.982
+        }
+      },
+      "panel_micro": {
+        "baseline": {
+          "n": 12,
+          "p50": 4.965,
+          "p95": 7.553
+        },
+        "candidate": {
+          "n": 12,
+          "p50": 4.845,
+          "p95": 9.622
+        }
+      },
+      "baseline_profile": {
+        "passes": 6,
+        "profiled_total_self_ms": 164.343,
+        "hotspot_inclusive_nonadditive": {
+          "_function_base_impl.py:quantile": {
+            "calls": 132,
+            "self_ms": 0.344,
+            "inclusive_ms": 17.477
+          },
+          "lowres_exact_geometry.py:panel_candidates_roi_fast": {
+            "calls": 6,
+            "self_ms": 5.065,
+            "inclusive_ms": 36.349
+          },
+          "lowres_exact_geometry.py:candidate_boxes_fast": {
+            "calls": 6,
+            "self_ms": 1.133,
+            "inclusive_ms": 29.096
+          }
+        }
+      }
+    }
+  }
+}

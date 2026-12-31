@@ -1,0 +1,28 @@
+{
+  "scope": "Actual existing Atlas private diagnostic database, three source-exact static snapshots. No raw or literal values included in this aggregate; manual reviewed geometry/occupancy/literals only, canonical identity withheld, no missing-slot inference. Unknown index records are not board/ownership or absolute five-slot claims.",
+  "source_review_sha256": "37f5ace41a29a0e22d5f6f1dbdaf288b6c5c1ca92d3a3449295fa5bd043c83ce",
+  "counts": {
+    "snapshots": 3,
+    "absolute_slots_unreviewed": 5,
+    "indexed_slots": 10,
+    "geometry.shop_slot_known": 12,
+    "slot.occupied_known": 12,
+    "slot.visibility_known": 12,
+    "shop.identity_unknown": 13,
+    "printed-name_known": 9,
+    "printed-price_known": 9,
+    "observed_occupied": 9,
+    "printed-name_unknown": 4,
+    "printed-price_unknown": 4,
+    "observed_empty": 3,
+    "unindexed_records": 3,
+    "geometry.shop_slot_unknown": 1,
+    "slot.occupied_unknown": 1,
+    "slot.visibility_unknown": 1
+  },
+  "sqlite_exact_roundtrip": true,
+  "explicit_private_read_guard": true,
+  "source_bound_evidence_lookup_verified": 78,
+  "known_machine_facts": 0,
+  "current_live_qualification": false
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Off-scope control source harness, tests, aggregate and docs only; no raw source or private rows, model weights or labels. No gameplay accuracy or promotion.",
+  "files": [
+    {
+      "path": "replay.py",
+      "bytes": 6694,
+      "sha256": "76a493a755060791809661faba6e0df79531e96a3d323ba5bc684dadc003ba65"
+    },
+    {
+      "path": "test_replay.py",
+      "bytes": 1466,
+      "sha256": "0c6b359b64f3a7e2a01c85dbb373ef3cb1e7d80629107f38966580f075281fba"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 1973,
+      "sha256": "cc3f28ceb5e4f5a906acc73d09db6d9ae76f2255ed94528dd6b12c36ac718a65"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2045,
+      "sha256": "110130238a134ffed29ba4af48fbe7c70421cdee26858f0bf126d8b25b68c5c6"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/modern-hud-qa/december-phase-hud-diagnostic/replay.py": "26d5249ef0866a83acf964855ca31ea0e523dc2d494cd615691ca363af4f2079",
+    "tft-vnext-train/modern-hud-qa/december-phase-miss-trace/trace.py": "0fb236bdc13293a7d48af3c6cf6907d1e2c06060af97b4ae87cd8b16426b9e76"
+  }
+}

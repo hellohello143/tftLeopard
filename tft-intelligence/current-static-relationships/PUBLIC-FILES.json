@@ -1,0 +1,25 @@
+{
+  "scope": "First-party source-bound relationship readiness audit/opt-in query, tests, docs and aggregate only; no raw provider IDs/records/media, private inputs not bundled, no verified live build or mechanics.",
+  "files": [
+    {
+      "path": "relationships.py",
+      "bytes": 11762,
+      "sha256": "873c1dcc2b2f6cd4a47c8d3a6274d4d8c38f95cc9105bf84d9059f4271693232"
+    },
+    {
+      "path": "test_relationships.py",
+      "bytes": 2717,
+      "sha256": "f4454e88e18b198fbe3c8af4593ff177c283d7aa6db6751d4f51a858cf9e0150"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3156,
+      "sha256": "8e5c072e93fee5e3873bb707b6ac08d2673299f468ac2778af0e7828c952a14a"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 1983,
+      "sha256": "c24e470a09b391d20a6344343e31a0919331dc68f3103303279401a441b2d169"
+    }
+  ]
+}

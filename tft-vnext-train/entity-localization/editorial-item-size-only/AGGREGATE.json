@@ -1,0 +1,154 @@
+{
+  "scope": "same disclosed prelaunch 4-frame developer family; fixed cap, centers, no rerank; selected approximate body-adjacency-candidate world refs; no real semantics or precision",
+  "prior_sources": 18,
+  "prior_adjacency_candidate_refs": 116,
+  "prior_normalized_side_quantiles": [
+    0.01328125,
+    0.013671875,
+    0.014453125,
+    0.01640625,
+    0.0171875
+  ],
+  "target_visible_world_refs": 29,
+  "target_panel_refs": 3,
+  "target_partial_refs": 6,
+  "arms": {
+    "unchanged": {
+      "subsets": {
+        "primary_visible": {
+          "references": 32,
+          "iou_matches": 11,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 11,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 0,
+          "center_matches": 3
+        }
+      },
+      "proposals": 256,
+      "fixed_center_matched_world_pairs": 29,
+      "width_height_mae_px": [
+        3.655,
+        3.931
+      ],
+      "edge_ltrb_mae_px": [
+        2.207,
+        2.414,
+        2.138,
+        2.138
+      ],
+      "warmed_calls": 12,
+      "median_ms": 172.629,
+      "p95_ms": 207.883,
+      "unmatched_iou_unknown": 245,
+      "partial_full_extent_verified": 0
+    },
+    "fixed_prior_median": {
+      "subsets": {
+        "primary_visible": {
+          "references": 32,
+          "iou_matches": 28,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 28,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 2,
+          "center_matches": 3
+        }
+      },
+      "proposals": 256,
+      "fixed_center_matched_world_pairs": 29,
+      "width_height_mae_px": [
+        1.379,
+        0.69
+      ],
+      "edge_ltrb_mae_px": [
+        1.552,
+        1.724,
+        1.414,
+        1.103
+      ],
+      "warmed_calls": 12,
+      "median_ms": 164.966,
+      "p95_ms": 246.221,
+      "unmatched_iou_unknown": 228,
+      "partial_full_extent_verified": 0
+    },
+    "native_directional": {
+      "subsets": {
+        "primary_visible": {
+          "references": 32,
+          "iou_matches": 26,
+          "center_matches": 30
+        },
+        "world_visible": {
+          "references": 29,
+          "iou_matches": 26,
+          "center_matches": 29
+        },
+        "panel_visible": {
+          "references": 3,
+          "iou_matches": 0,
+          "center_matches": 1
+        },
+        "partial_only": {
+          "references": 6,
+          "iou_matches": 2,
+          "center_matches": 3
+        }
+      },
+      "proposals": 256,
+      "fixed_center_matched_world_pairs": 29,
+      "width_height_mae_px": [
+        2.345,
+        2.0
+      ],
+      "edge_ltrb_mae_px": [
+        1.897,
+        2.31,
+        1.552,
+        1.138
+      ],
+      "warmed_calls": 12,
+      "median_ms": 156.612,
+      "p95_ms": 193.81,
+      "unmatched_iou_unknown": 230,
+      "partial_full_extent_verified": 0
+    }
+  },
+  "qualified": false,
+  "default_changed": false,
+  "postprocess_only_timing_ms": {
+    "median": {
+      "calls": 48,
+      "median": 0.062,
+      "p95": 0.208
+    },
+    "directional": {
+      "calls": 48,
+      "median": 6.771,
+      "p95": 11.523
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "First-party pinned archive graph/query audit, tests, docs and aggregate only; no raw provider rows or media, no live change claim, no default modification.",
+  "files": [
+    {
+      "path": "audit.py",
+      "bytes": 8264,
+      "sha256": "f3e7500a70a45bc647e502a897efd3d00c61b55f1721174c9809dafb978dc762"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 2346,
+      "sha256": "93f589787aabf70b3d151980c91c104c4ffe90913ff106f4e422a4ca83ffa9ed"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2387,
+      "sha256": "2a0cb28cce990ba0b5898885a17b729347c63b0e6e5324d39ffcad5780bf95db"
+    },
+    {
+      "path": "LOCAL-AGGREGATE.json",
+      "bytes": 1752,
+      "sha256": "52bb8770bdfc0e4397982c6f5c5eccd99d102f71ea765f0e44d98ca6c2acfa11"
+    }
+  ]
+}

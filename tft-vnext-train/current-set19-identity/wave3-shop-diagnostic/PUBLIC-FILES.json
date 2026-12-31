@@ -1,0 +1,47 @@
+{
+  "scope": "Fixed source-bound rendered static shop diagnostic code, tests, protocol and aggregate counts only. No source rows, images, labels/literals/candidates, weights, current qualification or default change.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3323,
+      "sha256": "bbf6a60bad58f17266fc8a5d4bf5ed812f2a41d6904bc28d4e51629268763708"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 2546,
+      "sha256": "141fcfb656c3f1e1cbe2d7447a7024e75a86e204a67d8e208e7973fd2df42b74"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 8562,
+      "sha256": "393db9594018e47077c5fbc3a6b444eb1dd2b1b2cb5e0e53df532d7e29f28084"
+    },
+    {
+      "path": "test_evaluate.py",
+      "bytes": 1278,
+      "sha256": "698aa8dd934455b9f856805c7a92d5f13ccfceac5d8f6bf1e1c508e83ae58afc"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 2463,
+      "sha256": "73010085a366d28b1904d48753bd7cc800b73a535f4527a179b956d79c8960ad"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/current-set19-identity/3D-REFERENCE-CATALOG.json": "96cdc72eba739955e17764b7135ede1bca642f51851c94f989ea3baffc42f077",
+    "tft-vnext-train/current-set19-identity/PATCH-LANGUAGE-ALIASES.json": "06071c31a236224284977f0e20a2154b7cd26240ba39164718376085397ad11a",
+    "tft-vnext-train/current-set19-identity/PUBLIC-REFERENCE-AGGREGATE.json": "6a1e921ad00eba391b6b968a27adb75d248eaed94954b66ed2291f5d93a53cba",
+    "tft-vnext-train/current-set19-identity/SHOP-SOURCE-PROSPECTIVE-FREEZE.json": "ca7f74396b46f1505596e717763f4c8280afbe65bd19fb9c09dad7748a011fdc",
+    "tft-vnext-train/current-set19-identity/TRAIT-CATALOG.json": "40450749da046bb7f8070e6e4bfb0281b4b23e018665540ded0cc76be72303e7",
+    "tft-vnext-train/current-set19-identity/auto_shop_geometry.py": "172c326b864aaaba81e7e32331eb01d482e3c23bd8dbbabad46641de0ae30aa6",
+    "tft-vnext-train/current-set19-identity/catalog.json": "4041015cfacf0e29d95117f4e71c6376ddb3e41df7d78b2d062a69287d25da35",
+    "tft-vnext-train/current-set19-identity/evaluate_auto_shop.py": "b6d0e34c4af5da919887a884d1c4e4e2bc2efc366f2cce4260cee2f6e6210aa7",
+    "tft-vnext-train/current-set19-identity/fast_shop_geometry.py": "5109d9fbd2210d9bcd7c358b124f7781db2f0b6db974b49698698dc2b827657c",
+    "tft-vnext-train/current-set19-identity/icon_retrieval.py": "7d3f7cd3b51340f0dde0762e394a9fff30cb16e2be3f4c57aec392fd46b6e69a",
+    "tft-vnext-train/current-set19-identity/lazy_shop_transfer.py": "e7c69bb2020c5e5ac1313eaa929fef599f1043c285a0c42287b022cad4eedb9f",
+    "tft-vnext-train/current-set19-identity/shop_evidence_cascade.py": "8438a1144b2310ba3ea1b6ac1237351eb264bf99202542cc14e66aa5c75de371",
+    "tft-vnext-train/current-set19-identity/shop_source_evidence.py": "a887da77b3d0255589ad3ad2c5cca6db186db520d8a336acd8ec81407c97c46b",
+    "tft-vnext-train/current-set19-identity/trait_icon_diagnostic.py": "03ac43baf43bfef468f0a66b51e45ffa318bde4660e23dd061ab9e14070dbafa",
+    "tft-vnext-train/current-set19-identity/trait_shop_fusion.py": "697522ed2adbcea9c35db0e70570a8c91ee104fa85e951293047c3315245433b"
+  }
+}

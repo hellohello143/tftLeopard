@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "path": "item_shapes_stride.py",
+      "sha256": "09a519b28dc525d06afc44e614ccd762691f16efa20ba7e376f4b0dd521c8344",
+      "bytes": 2545
+    },
+    {
+      "path": "test_stride.py",
+      "sha256": "39b0f872faf801824eec4d786914e03e5c06c6be0e226ce3718d6cd3bdf16361",
+      "bytes": 1157
+    },
+    {
+      "path": "benchmark.py",
+      "sha256": "e908f2133f720af093767ec549bc372cc3339e2a1d18afaa336f6cc2da3b4e69",
+      "bytes": 5890
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "92d1a321b707166b437b2a678c23e6d5974e76c08376f518806e9e2c06849a8b",
+      "bytes": 1193
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "b0854587bd6f97a791f05c9ffc38dfc2d081932d7fc7336e414e35d8570d8fee",
+      "bytes": 2783
+    },
+    {
+      "path": "README.md",
+      "sha256": "a64c9bf5c33054d54c5368a847c4f527218d20cf5d2d882415757d6db89e925e",
+      "bytes": 2960
+    }
+  ],
+  "scope": "Six source-safe original files only; exact dependencies pinned in benchmark; no media or private rows."
+}

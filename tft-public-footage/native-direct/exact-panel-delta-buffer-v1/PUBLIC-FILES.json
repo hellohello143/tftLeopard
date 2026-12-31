@@ -1,0 +1,41 @@
+{
+  "scope": "Rejected exact scratch-buffer speed experiment source, generated tests, timing aggregates only; no private source images, labels, rows or model weights. Not supported or promoted.",
+  "files": [
+    {
+      "path": "worker.py",
+      "bytes": 2819,
+      "sha256": "5e5936e2c7b03e581dfda3a5f1a0bd73abc53bb3dac42de4fea5270aeb477bb7"
+    },
+    {
+      "path": "test_worker.py",
+      "bytes": 1306,
+      "sha256": "a1f5be52283daa95110ead504616612838cb9712f2953b7bde0a68db904ab5f9"
+    },
+    {
+      "path": "bench.py",
+      "bytes": 5158,
+      "sha256": "d556039fbc30015339bcba832a1eef7b297418763339d0639d12aa317af26401"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 3188,
+      "sha256": "9e79c4fdfc799c3931c49b034ebcf9fa9bf36d8c4b030d5f40b058df18c235ca"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 3198,
+      "sha256": "a3e4fc5d827addbc50a23c3b0159f332acf564e1e1a48ba38a6d306bf919abb3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3471,
+      "sha256": "96c7e77b5d6efdf21463061084bce0ac2f6c026e4be3b92984f0695ac4da61ad"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "tft-public-footage/native-direct/native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "tft-public-footage/native-direct/native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "tft-public-footage/native-direct/lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0"
+  }
+}

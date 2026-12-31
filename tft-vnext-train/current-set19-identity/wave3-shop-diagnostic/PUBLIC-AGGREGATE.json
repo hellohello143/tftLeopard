@@ -1,0 +1,71 @@
+{
+  "scope": "Three previously retained recent-listing static previews, separate uploader labels, source capture date/build/native unknown. Single fixed source-bound name/price route with measured displayed content review; no current-live qualification or training. Crop OCR separate assisted. Whole-slot envelope geometry vs manual visible card face box imperfect. Unknown/hidden/partial unscorable, unsupported counted against known truth. No source rows, text, pixels or candidate identities exported.",
+  "frames": 3,
+  "creator_group_labels": 3,
+  "displayed_raster": [
+    1280,
+    720
+  ],
+  "review_sha256": "37f5ace41a29a0e22d5f6f1dbdaf288b6c5c1ca92d3a3449295fa5bd043c83ce",
+  "layouts": {
+    "divider_support_withheld": 2,
+    "unsupported_windowed_viewport": 1
+  },
+  "by_review": {
+    "visible_complete": {
+      "stills": 2,
+      "layout_candidates": 0
+    },
+    "slot_status:visible_occupied": {
+      "slots": 9,
+      "literal_locale:ko_KR": 4,
+      "card_boxes": 7,
+      "identity_known": 7,
+      "identity_withheld": 7,
+      "price_known": 7,
+      "price_withheld": 7,
+      "literal_locale:en_US_printed_labels_mixed_ui_locale_unverified": 3,
+      "literal_locale:en_US_printed_labels_locale_unverified": 2,
+      "unindexed_name_literals": 2,
+      "unindexed_price_literals": 2
+    },
+    "slot_status:visible_empty": {
+      "slots": 3,
+      "literal_locale:ko_KR": 0,
+      "card_boxes": 3,
+      "identity_unscorable": 3,
+      "identity_unscorable_candidates": 0,
+      "price_unscorable": 3,
+      "price_unscorable_candidates": 0,
+      "empty_identity_candidates": 0,
+      "empty_price_candidates": 0,
+      "literal_locale:en_US_printed_labels_mixed_ui_locale_unverified": 0
+    },
+    "partial": {
+      "stills": 1,
+      "layout_candidates": 0
+    },
+    "slot_status:occluded_partial": {
+      "slots": 1,
+      "literal_locale:en_US_printed_labels_locale_unverified": 0,
+      "unindexed_name_literals": 0,
+      "unindexed_price_literals": 0
+    }
+  },
+  "assisted_literal_name_reader": {
+    "unsupported_non_english_bounded_literal": 4,
+    "literal_name_opportunities": 3,
+    "literal_exact_normalized": 3,
+    "canonical_exact": 3,
+    "canonical_withheld": 0,
+    "canonical_wrong": 0
+  },
+  "timing_ms_three_calls": {
+    "source_adapter_median": 14.326229,
+    "source_adapter_max": 63.001318,
+    "engine_call_count": 2,
+    "engine_median": 1.132206
+  },
+  "trusted_claims": 0,
+  "qualification": false
+}

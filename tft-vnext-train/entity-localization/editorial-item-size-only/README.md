@@ -1,0 +1,15 @@
+# World item-square size correction, fixed centers
+
+The prior distinct 18-raster development cohort contains 116 approximate world-body-adjacency-candidate icon boxes, not verified equipped-item labels. Its normalized mean-side quantile prior was frozen before the new size-only run: .01328/.01367/.01445/.01641/.01719 times delivered raster width. At 1024px these correspond to a 14–18px plausible side range. Each existing cap64 world proposal retains its exact half-open center and ranking position. One size per center is emitted; no reranking, NMS change, extra proposal or clipping. A separate verified outer panel boundary excludes panel centers from scale correction. Two fixed arms: prior median square side; choose one prior quantile side via native edge contrast across four boundaries. No current target label participates in correction.
+
+| Fixed proposal geometry | World IoU≥.50 | World center≤6px | Width/height MAE px | All visible IoU |
+|---|---:|---:|---:|---:|
+| Unchanged | 11/29 | 29/29 | 3.655/3.931 | 11/32 |
+| Prior median only | 28/29 | 29/29 | 1.379/.690 | 28/32 |
+| Native directional edge scale | 26/29 | 29/29 | 2.345/2.000 | 26/32 |
+
+Errors use the exact same 29 independent one-to-one center matches, not new best-size associations. Fixed median four boundary MAE l/t/r/b improved from 2.207/2.414/2.138/2.138 to 1.552/1.724/1.414/1.103 pixels. Four stills are the already disclosed single conservative Fanstanza creator family, publisher-resized 1024×576, prelaunch. **28/29 is a partial-reference geometry count, not accuracy on new sources, item identity or complete occupancy.** Three panel refs remain 0/3 IoU, 1/3 center in all arms. Six partly obscured approximate locations: IoU 0/6→2/6 in both experiments, center unchanged 3/6, full extent never verified. There are 228 unmatched proposals under the median arm, unknown not false positives. No known item/owner/equipment labels, no real precision. All 256 candidates remain non-authoritative. This is a promising very cheap geometry candidate, not a default promotion.
+
+48 warmed isolated size-postprocessor calls per arm, same existing proposal list/decoded RGB and alternating order: median-only median 0.062 ms/p95 0.208; directional median 6.771/p95 11.523. Separate 12 full in-memory world+postprocess calls per arm on shared CPU: baseline median 172.629/p95 207.883ms, fixed prior median 164.966/246.221, directional 156.612/193.810. Differences in shared CPU whole-stage timing are noisy; not evidence of actual speedup or qualification. Recommend prospective frozen comparison of the median candidate on new independent current native frames across arena skins and UI scales, including exhaustively reviewed negatives and partials. No further tuning this source.
+
+Four generated contract tests passed. Private replay python -B audit_size.py; separate isolated timing python -B postprocess.py. Only source-safe allowlisted code, protocol, aggregate and notes; no private source rows/coordinates, model parameters or images.

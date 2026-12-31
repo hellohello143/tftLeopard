@@ -1,0 +1,43 @@
+{
+  "scope": "One exact fixed replay of prior supplied-card branch, 4 same-family 1024x576 source-editorial stills, no new sample; parity including known/hidden/empty status counts. Actual capture/catalog version ambiguity cannot be adjudicated. No name OCR in original assisted arm; identity guard only portrait ranks. Prices use fixed single native crop and same existing complete-token OCR. Neither top-k nor price glyph signal is calibrated correctness. No new thresholds, choices, defaults or trusted facts.",
+  "source_stills": 4,
+  "source_families": 1,
+  "source_raster": [
+    1024,
+    576
+  ],
+  "reviewed_names": 12,
+  "reviewed_prices": 13,
+  "all_20_slot_prior_score_exact_parity": true,
+  "printed_name_alias_resolution": {
+    "unique_exact_alias": 12
+  },
+  "name_branch_reasons": {
+    "score_only": 5,
+    "accepted_correct": 6,
+    "score_and_margin": 1
+  },
+  "name_reference_top3_position_counts_all": {
+    "top1": 11,
+    "outside_top3": 1
+  },
+  "name_abstentions_by_truth_rank": {
+    "top1": 5,
+    "outside_top3": 1
+  },
+  "name_abstention_gate_by_truth_rank": {
+    "score_only": {
+      "top1": 5
+    },
+    "score_and_margin": {
+      "outside_top3": 1
+    }
+  },
+  "price_branch_reasons": {
+    "reader_no_token": 2,
+    "accepted_correct": 11
+  },
+  "prior_aggregate_sha256": "857fe8279e3a8add38bf8411605d3bdb3677ce6a7487d4971bb61167ba4c7328",
+  "trusted_claims": 0,
+  "qualification": false
+}
