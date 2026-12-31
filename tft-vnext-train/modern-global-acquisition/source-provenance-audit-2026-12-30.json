@@ -1,0 +1,118 @@
+{
+  "scope": "Private source-only diagnostic corpus audit; no image bytes, source-level labels or clip IDs public. All counts descriptive, not independent matches or licensed dataset.",
+  "physical_files": 115,
+  "manifest_rows": 115,
+  "sha256_match": 115,
+  "byte_size_match": 115,
+  "dimensions_match": 115,
+  "duplicate_byte_hashes": 0,
+  "missing_files": 0,
+  "distinct_visual_scenes": 108,
+  "same_scene_resolution_upgrades": 7,
+  "physical_rasters": {
+    "640x360": 57,
+    "1280x720": 57,
+    "2560x1440": 1
+  },
+  "highest_available_preview_per_scene": {
+    "640x360": 50,
+    "1280x720": 57,
+    "2560x1440": 1
+  },
+  "first_saved_scene_raster_distribution": {
+    "640x360": 57,
+    "1280x720": 50,
+    "2560x1440": 1
+  },
+  "normalized_source_asset_ids": 105,
+  "asset_id_type_counts": {
+    "twitch_vod": 91,
+    "youtube_video": 7,
+    "clip_uuid": 7
+  },
+  "distinct_scene_counts_by_asset_type": {
+    "twitch_vod": 92,
+    "youtube_video": 9,
+    "clip_uuid": 7
+  },
+  "creator_groups_provisional": 61,
+  "identified_creator_groups": 60,
+  "unresolved_creator_proxy_groups": 1,
+  "creator_group_scene_size_frequency": {
+    "1": 34,
+    "2": 17,
+    "3": 6,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+  },
+  "source_metadata_date_range": [
+    "2026-12-15",
+    "2026-12-30"
+  ],
+  "date_provenance": {
+    "explicit_publication_or_source_date": 47,
+    "cdn_path_session_epoch_inferred_not_capture_time": 54,
+    "clip_group_or_date_context_only": 7
+  },
+  "source_date_period": {
+    "dec15_17": 10,
+    "dec18_30": 98
+  },
+  "capture_patch_claim_provenance": {
+    "visible_patch_overlay_not_build": 1,
+    "creator_described": 3,
+    "index_described": 5,
+    "source_date_or_context_only": 38,
+    "no_explicit_patch_claim": 61
+  },
+  "scope_qualifiers": {
+    "exact_capture_patch_verified": 0,
+    "exact_frame_pts_verified": 0,
+    "native_game_capture_raster_verified": 0,
+    "affirmative_training_or_redistribution_permission": 0,
+    "mobile_android_out_of_domain": 1,
+    "postgame_results_non_game_HUD": 1
+  },
+  "primary_visual_scene_strata": {
+    "ordinary_board_shop": 38,
+    "unit_detail_panel": 16,
+    "damage_pane": 14,
+    "item_consumable_armory_tooltip": 7,
+    "other_hover_notice": 6,
+    "augment_choice": 2,
+    "placement_grid_drag_no_detail": 4,
+    "carousel_draft": 3,
+    "pc_planner_modal": 1,
+    "android_planner_out_of_domain": 1,
+    "postgame_result": 1,
+    "scout_early_cropped_missing_standard_own_shop": 10,
+    "extreme_shifted_windowed_embedded": 5
+  },
+  "pair_audit": {
+    "confirmed_seven_resolution_alternates_dhash_256_distance_range": [
+      0,
+      1
+    ],
+    "formerly_misclassified_pair_distance": 110,
+    "formerly_misclassified_same_vod_now_distinct_scene": 1,
+    "corrected_visual_scene_pair_comparisons": 5778,
+    "minimum_256bit_dhash_distance_across_distinct_scene_canonicals": 29,
+    "comparison_count_le_24": 0,
+    "caution": "coarse similarity screen and manual visual checks, not proof of independent matches or exact temporal identity; clips may share parent matches."
+  },
+  "rights_scope": "Private diagnostic only. Automated/mass VOD preview acquisition paused; seek player-owned or creator-permitted source with explicit scope. No current licensed corpus or gated 1000 benchmark claim.",
+  "coarse_visible_ui_language_counts": {
+    "mostly_english": 78,
+    "spanish": 7,
+    "portuguese": 7,
+    "russian": 3,
+    "traditional_chinese": 3,
+    "japanese": 3,
+    "korean": 2,
+    "french": 1,
+    "unknown": 4
+  },
+  "language_scope": "Coarse visible language only, not adjudicated locale per frame. Spanish includes explicitly mobile planner; traditional Chinese includes postgame."
+}
