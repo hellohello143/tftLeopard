@@ -1,0 +1,98 @@
+{
+  "scope": "Self-generated controlled row/label crop diagnostic. No game pixels, model training, gate tuning, or new accuracy qualification. Oracle timings for three magnification reads only; not full-frame.",
+  "vocabulary": {
+    "tiny": {
+      "symbols": 6906,
+      "complete_label_vocabulary": {
+        "en": true,
+        "tw": true,
+        "jp": false
+      }
+    },
+    "medium": {
+      "symbols": 18710,
+      "complete_label_vocabulary": {
+        "en": true,
+        "tw": true,
+        "jp": true
+      }
+    }
+  },
+  "counts": {
+    "en": {
+      "cases": 36,
+      "any_row": 36,
+      "whole_ink_covered": 36,
+      "complete_whole_and_digit_covered": 34,
+      "tiny_oracle_withheld": 7,
+      "tiny_proposed_withheld": 7,
+      "tiny_oracle_correct_without_proposed_correct": 0,
+      "medium_oracle_correct": 36,
+      "medium_proposed_correct": 35,
+      "medium_oracle_correct_without_proposed_correct": 1,
+      "medium_proposed_correct_and_geometry_complete": 33,
+      "tiny_oracle_correct": 28,
+      "tiny_proposed_correct": 28,
+      "tiny_proposed_correct_and_geometry_complete": 26,
+      "tiny_oracle_wrong": 1,
+      "tiny_proposed_wrong": 1,
+      "medium_proposed_withheld": 1
+    },
+    "tw": {
+      "cases": 36,
+      "any_row": 36,
+      "whole_ink_covered": 36,
+      "complete_whole_and_digit_covered": 36,
+      "tiny_oracle_withheld": 24,
+      "tiny_proposed_withheld": 24,
+      "tiny_oracle_correct_without_proposed_correct": 0,
+      "medium_oracle_wrong": 24,
+      "medium_proposed_wrong": 24,
+      "medium_oracle_correct_without_proposed_correct": 0,
+      "medium_oracle_withheld": 11,
+      "medium_proposed_withheld": 11,
+      "tiny_oracle_correct": 12,
+      "tiny_proposed_correct": 12,
+      "tiny_proposed_correct_and_geometry_complete": 12,
+      "medium_oracle_correct": 1,
+      "medium_proposed_correct": 1,
+      "medium_proposed_correct_and_geometry_complete": 1
+    },
+    "jp": {
+      "cases": 36,
+      "any_row": 26,
+      "whole_ink_covered": 26,
+      "complete_whole_and_digit_covered": 26,
+      "tiny_oracle_withheld": 36,
+      "tiny_proposed_withheld": 36,
+      "tiny_oracle_correct_without_proposed_correct": 0,
+      "medium_oracle_correct": 36,
+      "medium_oracle_accepted_new_jp_prefix": 36,
+      "medium_proposed_correct": 26,
+      "medium_oracle_correct_without_proposed_correct": 10,
+      "medium_proposed_correct_and_geometry_complete": 26,
+      "medium_proposed_withheld": 10
+    },
+    "negative": {
+      "cases": 80,
+      "any_row": 48,
+      "whole_ink_covered": 48,
+      "tiny_oracle_withheld": 80,
+      "tiny_proposed_withheld": 80,
+      "medium_oracle_withheld": 80,
+      "medium_proposed_withheld": 80
+    }
+  },
+  "oracle_three_views_ms": {
+    "tiny": {
+      "n": 188,
+      "p50": 10.249,
+      "p95": 13.154
+    },
+    "medium": {
+      "n": 188,
+      "p50": 208.317,
+      "p95": 269.304
+    }
+  }
+}

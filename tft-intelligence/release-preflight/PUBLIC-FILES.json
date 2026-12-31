@@ -1,0 +1,25 @@
+{
+  "scope": "first-party source-only package verifier, generated tests, docs and local aggregate; no private media or data",
+  "files": [
+    {
+      "path": "verify_packages.py",
+      "bytes": 13674,
+      "sha256": "fe762f3f827d8e1c19b83c06d7e441b8331835ed6036b4568be94dda12200d25"
+    },
+    {
+      "path": "test_verify_packages.py",
+      "bytes": 5717,
+      "sha256": "65400621e7dcdbe2ef6dd1fc03e7b5102f953a0c24b784c23758386df6215a98"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5763,
+      "sha256": "1958e6544fa489ae6b401ddcc8026c77e444ed1ac0417a1276d3d81ec93005bc"
+    },
+    {
+      "path": "LOCAL-CHECK.json",
+      "bytes": 559,
+      "sha256": "5b8664e751332147e5be9c8019f66b3b1ed6658dd7f298d6fbaa65093709b587"
+    }
+  ]
+}

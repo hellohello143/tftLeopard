@@ -1,0 +1,49 @@
+{
+  "scope": "Generated-only multilingual OCR component diagnosis, no source images or model change. No weights distributed. First result retained with original coarser mismatch and approximate digit geometry; canonical replication uses exact suffix raster and mismatch categories.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 1627,
+      "sha256": "1f1556f964aa6b349bd3c989925726473ee45551016e718c3bfb866bcbbbbada"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5457,
+      "sha256": "75fb2b5764dd3fbe3d68da72c7adbc2e5f71d2cbd28c585e290079c9b79ff0d0"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 6163,
+      "sha256": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8"
+    },
+    {
+      "path": "test_oracle.py",
+      "bytes": 1538,
+      "sha256": "03dfc9ee1a52371308ab3325c3d8e89e79ac01c31c5224fa7028b9fd1a002397"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 2916,
+      "sha256": "6a592bfdd75bf6b38ec163405377c7fcc73e6331a5e4db68986ad25d52f63941"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 2988,
+      "sha256": "e83cd4828ba8ae7c22f18c387d7af36203fee23966d34b54f4e3e3b42192ec93"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/lowres_level_semantic_guard_v2.py": "2ba1e5e8398c7984dd80bba0e10ebcddb4db3ca7224d73422880478a5688e25c",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-direct/lowres_localized_level_candidate.py": "6017f18c7a9563c940da7c20e57370ca7f0a35f5ab25b7d47a0cd2349983e68f",
+    "tft-public-footage/native-direct/lowres_source_v3.py": "45ec51262287ef4c0649637983837b9ea981d8e8955ab472e96d9ad772c8b0c5",
+    "tft-vnext-train/pretrained-ocr/medium_probe.py": "31e21429400327c0b34036b45fde57a429fef4f13d06b40e1c9e5bc6762dcda1",
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5",
+    "tft-vnext-train/pretrained-ocr/model-manifest.json": "8a721e1aaec52a1c1e52e4b6c0ba8f31932f954f475212c417abc52a7d55815f",
+    "tft-vnext-train/pretrained-ocr/MODEL_LICENSES.md": "7eb62bd5765467f8b6f1b610054b414c0e21cb9e32b1b70fb487b13363e6798a"
+  },
+  "font_sha256": {
+    "NotoSansCJK-Regular.ttc": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+    "NotoSansCJK-Bold.ttc": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb"
+  }
+}

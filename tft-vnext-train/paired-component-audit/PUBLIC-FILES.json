@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated tests only. No private cohort, traces, labels or source records.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9167,
+      "sha256": "c8c92013580d2c419e6e85ca23c785ac75f6d4f322add4f60e10fedf04e32332"
+    },
+    {
+      "path": "paired_eval.py",
+      "bytes": 12572,
+      "sha256": "bb1eab89045626173979e44fe12a7390718ccb1df822da4cbfc16ab44d5b01d5"
+    },
+    {
+      "path": "test_paired_eval.py",
+      "bytes": 8976,
+      "sha256": "e8e66fc844c6e17bd46061ec2d079748bc1bfa8d2decb97378f27a739bdd2a4d"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_class": "synthetic",
+  "source": "existing deliberately generated example release",
+  "game_count": 1,
+  "requested_fields": 5,
+  "assertions": 6,
+  "fields_with_no_assertion": 1,
+  "assertion_values_returned": 0,
+  "elapsed_ms": 1.96
+}

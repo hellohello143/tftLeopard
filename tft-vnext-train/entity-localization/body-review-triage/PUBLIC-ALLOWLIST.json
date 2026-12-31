@@ -1,0 +1,25 @@
+{
+  "scope": "Original local steward tool, generated tests and fictional schema examples only; no private source assets or rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "570e3690a80d013677fd1af246fb018e6bc956ee38846d65c109121a563f3946",
+      "bytes": 5784
+    },
+    {
+      "path": "triage.py",
+      "sha256": "8bc4e7ba07c60cc337979f34e82f1e135f425a26ef9613d22b4808750fcd6773",
+      "bytes": 8187
+    },
+    {
+      "path": "test_triage.py",
+      "sha256": "36badef863d795452304df3950d214354a22eb3353c9027e3d660fb1d8a76cee",
+      "bytes": 4425
+    },
+    {
+      "path": "hint-example.json",
+      "sha256": "9dcf93d55c87796cb1948dcfc7338a068d6e07d330490532d07c3c6eda3a9029",
+      "bytes": 797
+    }
+  ]
+}

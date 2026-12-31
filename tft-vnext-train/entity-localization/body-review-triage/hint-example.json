@@ -1,0 +1,26 @@
+{
+  "version":"tft-body-triage-hints/1.0",
+  "rows":[
+    {
+      "source_id":"fictional-training-example",
+      "source_sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind":"prelabel_observation_hint",
+      "scene_hint":"gameplay",
+      "crowding_hint":"crowded",
+      "scale_hint":"small",
+      "zone_hint":"mixed",
+      "empty_control_hint":"unknown",
+      "model_disagreement":"high"
+    },
+    {
+      "source_id":"fictional-heldout-example",
+      "source_sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "kind":"prelabel_observation_hint",
+      "scene_hint":"carousel",
+      "crowding_hint":"unknown",
+      "scale_hint":"unknown",
+      "zone_hint":"unknown",
+      "empty_control_hint":"candidate"
+    }
+  ]
+}

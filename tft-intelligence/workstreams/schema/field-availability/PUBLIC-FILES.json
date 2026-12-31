@@ -1,0 +1,25 @@
+{
+  "scope": "first-party metadata-only tool, docs, generated tests and generated-only aggregate; no datasets or raw evidence",
+  "files": [
+    {
+      "path": "availability.py",
+      "bytes": 9894,
+      "sha256": "0ba7a887f77464eb39bd84e9721a9405f7e66096de426742ab750c984fb9c4d7"
+    },
+    {
+      "path": "test_availability.py",
+      "bytes": 6853,
+      "sha256": "db8a1ecc9b86a292cd556db4588b38f30da53930c114b895cbdd466e78f95216"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5203,
+      "sha256": "8142a9a90940de0f4e42763d9a49b07fb7e6732f8b950cc6dd81e4da23b2501e"
+    },
+    {
+      "path": "GENERATED-CHECK.json",
+      "bytes": 250,
+      "sha256": "910c0067a089de56754d0b7112f6c6b795c04a74d1b610609bf70227f308f163"
+    }
+  ]
+}

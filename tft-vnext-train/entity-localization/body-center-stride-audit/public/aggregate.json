@@ -1,0 +1,708 @@
+{
+  "model_geometry": {
+    "torch": "2.6.0+cpu",
+    "torchvision": "0.21.0+cpu",
+    "generated_tensor_only": true,
+    "transformed_unpadded": [
+      1137,
+      640
+    ],
+    "padded": [
+      1152,
+      640
+    ],
+    "feature_shapes_hw": {
+      "0": [
+        20,
+        36
+      ],
+      "1": [
+        20,
+        36
+      ],
+      "pool": [
+        10,
+        18
+      ]
+    },
+    "padded_lattice_strides_xy": {
+      "0": [
+        32,
+        32
+      ],
+      "1": [
+        32,
+        32
+      ],
+      "pool": [
+        64,
+        64
+      ]
+    },
+    "anchor_sizes": [
+      [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      [
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    ],
+    "anchor_aspect_ratios": [
+      [
+        0.5,
+        1.0,
+        2.0
+      ],
+      [
+        0.5,
+        1.0,
+        2.0
+      ],
+      [
+        0.5,
+        1.0,
+        2.0
+      ]
+    ],
+    "total_anchors": 24300
+  },
+  "corpora": {
+    "arena-skin-review": {
+      "frames": 5,
+      "center_targets": {
+        "native4": {
+          "cells": 58,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 0
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            },
+            "field": {
+              "references": 50,
+              "positive": 0
+            },
+            "bench": {
+              "references": 8,
+              "positive": 0
+            },
+            "clear": {
+              "references": 35,
+              "positive": 0
+            },
+            "partial": {
+              "references": 23,
+              "positive": 0
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 1.5811,
+          "midpoint_error_p95_px": 2.2757,
+          "midpoint_error_max_px": 2.8284,
+          "midpoint_within8_px": 58,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native8": {
+          "cells": 58,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 0
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            },
+            "field": {
+              "references": 50,
+              "positive": 0
+            },
+            "bench": {
+              "references": 8,
+              "positive": 0
+            },
+            "clear": {
+              "references": 35,
+              "positive": 0
+            },
+            "partial": {
+              "references": 23,
+              "positive": 0
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 3.2582,
+          "midpoint_error_p95_px": 4.6259,
+          "midpoint_error_max_px": 5.0,
+          "midpoint_within8_px": 58,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native16": {
+          "cells": 58,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 0
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            },
+            "field": {
+              "references": 50,
+              "positive": 0
+            },
+            "bench": {
+              "references": 8,
+              "positive": 0
+            },
+            "clear": {
+              "references": 35,
+              "positive": 0
+            },
+            "partial": {
+              "references": 23,
+              "positive": 0
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 6.5192,
+          "midpoint_error_p95_px": 9.5038,
+          "midpoint_error_max_px": 10.6301,
+          "midpoint_within8_px": 42,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native32": {
+          "cells": 55,
+          "collision_excess": 3,
+          "colliding_boxes": 6,
+          "collision_pairs": 3,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 4
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 2
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 6
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            },
+            "field": {
+              "references": 50,
+              "positive": 6
+            },
+            "bench": {
+              "references": 8,
+              "positive": 0
+            },
+            "clear": {
+              "references": 35,
+              "positive": 3
+            },
+            "partial": {
+              "references": 23,
+              "positive": 3
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 13.4999,
+          "midpoint_error_p95_px": 19.1386,
+          "midpoint_error_max_px": 20.6155,
+          "midpoint_within8_px": 8,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native64": {
+          "cells": 43,
+          "collision_excess": 15,
+          "colliding_boxes": 29,
+          "collision_pairs": 16,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 20
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 9
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 7
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 22
+            },
+            "field": {
+              "references": 50,
+              "positive": 25
+            },
+            "bench": {
+              "references": 8,
+              "positive": 4
+            },
+            "clear": {
+              "references": 35,
+              "positive": 16
+            },
+            "partial": {
+              "references": 23,
+              "positive": 13
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 28.0623,
+          "midpoint_error_p95_px": 40.4022,
+          "midpoint_error_max_px": 43.1856,
+          "midpoint_within8_px": 1,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "current_transform32": {
+          "cells": 58,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 0
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            },
+            "field": {
+              "references": 50,
+              "positive": 0
+            },
+            "bench": {
+              "references": 8,
+              "positive": 0
+            },
+            "clear": {
+              "references": 35,
+              "positive": 0
+            },
+            "partial": {
+              "references": 23,
+              "positive": 0
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 7.5453,
+          "midpoint_error_p95_px": 10.7494,
+          "midpoint_error_max_px": 11.166,
+          "midpoint_within8_px": 34,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "current_transform64": {
+          "cells": 54,
+          "collision_excess": 4,
+          "colliding_boxes": 8,
+          "collision_pairs": 4,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 37,
+              "positive": 6
+            },
+            "medium_16_lt24": {
+              "references": 21,
+              "positive": 2
+            },
+            "near_reviewed_neighbor_le24": {
+              "references": 8,
+              "positive": 4
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 4
+            },
+            "field": {
+              "references": 50,
+              "positive": 8
+            },
+            "bench": {
+              "references": 8,
+              "positive": 0
+            },
+            "clear": {
+              "references": 35,
+              "positive": 3
+            },
+            "partial": {
+              "references": 23,
+              "positive": 5
+            }
+          },
+          "references": 58,
+          "midpoint_error_median_px": 15.5592,
+          "midpoint_error_p95_px": 20.4937,
+          "midpoint_error_max_px": 22.8289,
+          "midpoint_within8_px": 11,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        }
+      },
+      "anchor_geometry": {
+        "subsets50": {
+          "large_ge24": {
+            "references": 37,
+            "positive": 28
+          },
+          "medium_16_lt24": {
+            "references": 21,
+            "positive": 8
+          },
+          "near_reviewed_neighbor_le24": {
+            "references": 8,
+            "positive": 7
+          },
+          "no_near_reviewed_neighbor": {
+            "references": 50,
+            "positive": 29
+          },
+          "field": {
+            "references": 50,
+            "positive": 32
+          },
+          "bench": {
+            "references": 8,
+            "positive": 4
+          },
+          "clear": {
+            "references": 35,
+            "positive": 22
+          },
+          "partial": {
+            "references": 23,
+            "positive": 14
+          }
+        },
+        "subsets70": {
+          "large_ge24": {
+            "references": 37,
+            "positive": 4
+          },
+          "medium_16_lt24": {
+            "references": 21,
+            "positive": 0
+          },
+          "near_reviewed_neighbor_le24": {
+            "references": 8,
+            "positive": 1
+          },
+          "no_near_reviewed_neighbor": {
+            "references": 50,
+            "positive": 3
+          },
+          "field": {
+            "references": 50,
+            "positive": 4
+          },
+          "bench": {
+            "references": 8,
+            "positive": 0
+          },
+          "clear": {
+            "references": 35,
+            "positive": 2
+          },
+          "partial": {
+            "references": 23,
+            "positive": 2
+          }
+        },
+        "references": 58,
+        "anchor_best_iou_median": 0.5545,
+        "anchor_iou_ge50": 36,
+        "anchor_iou_ge70": 4
+      }
+    },
+    "fresh-board-review": {
+      "frames": 5,
+      "center_targets": {
+        "native4": {
+          "cells": 50,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 1.8028,
+          "midpoint_error_p95_px": 2.5,
+          "midpoint_error_max_px": 2.8284,
+          "midpoint_within8_px": 50,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native8": {
+          "cells": 50,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 2.9784,
+          "midpoint_error_p95_px": 4.6687,
+          "midpoint_error_max_px": 5.0,
+          "midpoint_within8_px": 50,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native16": {
+          "cells": 50,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 6.9004,
+          "midpoint_error_p95_px": 9.6074,
+          "midpoint_error_max_px": 10.2591,
+          "midpoint_within8_px": 35,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native32": {
+          "cells": 49,
+          "collision_excess": 1,
+          "colliding_boxes": 2,
+          "collision_pairs": 1,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 1
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 1
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 2
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 14.7774,
+          "midpoint_error_p95_px": 19.1305,
+          "midpoint_error_max_px": 20.0,
+          "midpoint_within8_px": 4,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "native64": {
+          "cells": 38,
+          "collision_excess": 12,
+          "colliding_boxes": 24,
+          "collision_pairs": 12,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 11
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 13
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 24
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 29.6268,
+          "midpoint_error_p95_px": 39.9308,
+          "midpoint_error_max_px": 42.4323,
+          "midpoint_within8_px": 0,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "current_transform32": {
+          "cells": 50,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 8.1242,
+          "midpoint_error_p95_px": 11.2332,
+          "midpoint_error_max_px": 11.8225,
+          "midpoint_within8_px": 23,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        },
+        "current_transform64": {
+          "cells": 50,
+          "collision_excess": 0,
+          "colliding_boxes": 0,
+          "collision_pairs": 0,
+          "subsets_colliding": {
+            "large_ge24": {
+              "references": 31,
+              "positive": 0
+            },
+            "medium_16_lt24": {
+              "references": 19,
+              "positive": 0
+            },
+            "no_near_reviewed_neighbor": {
+              "references": 50,
+              "positive": 0
+            }
+          },
+          "references": 50,
+          "midpoint_error_median_px": 16.6158,
+          "midpoint_error_p95_px": 21.8068,
+          "midpoint_error_max_px": 24.3207,
+          "midpoint_within8_px": 5,
+          "noncolliding_exact_offset_max_error_px": 0.0
+        }
+      },
+      "anchor_geometry": {
+        "subsets50": {
+          "large_ge24": {
+            "references": 31,
+            "positive": 24
+          },
+          "medium_16_lt24": {
+            "references": 19,
+            "positive": 8
+          },
+          "no_near_reviewed_neighbor": {
+            "references": 50,
+            "positive": 32
+          }
+        },
+        "subsets70": {
+          "large_ge24": {
+            "references": 31,
+            "positive": 5
+          },
+          "medium_16_lt24": {
+            "references": 19,
+            "positive": 0
+          },
+          "no_near_reviewed_neighbor": {
+            "references": 50,
+            "positive": 5
+          }
+        },
+        "references": 50,
+        "anchor_best_iou_median": 0.5428,
+        "anchor_iou_ge50": 32,
+        "anchor_iou_ge70": 5
+      }
+    }
+  }
+}

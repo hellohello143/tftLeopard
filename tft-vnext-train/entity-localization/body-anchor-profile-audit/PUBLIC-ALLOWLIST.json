@@ -1,0 +1,40 @@
+{
+  "scope": "Original code, generated geometry tests, protocol hashes and aggregate diagnostics only; excludes private sources, rows, feature tensors and model weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f131df63cbbd43cd1f613dd7a2a25ecf3167d5e93608eb0449751a7973dba10b",
+      "bytes": 3738
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "18dbe8129d13ce4bd3dca71927c37581168222d45babc22b4f0091c43b80ae63",
+      "bytes": 2358
+    },
+    {
+      "path": "PROTOCOL.lock",
+      "sha256": "2fef14ce2bbd3dc79d14c15753fb80cf862190810ce8714389d2823d776b276e",
+      "bytes": 605
+    },
+    {
+      "path": "profiles.py",
+      "sha256": "dd06d3725552f89fb5ccbf15862d2a0aecedfd833899082879fd3454a8acb497",
+      "bytes": 1000
+    },
+    {
+      "path": "audit.py",
+      "sha256": "1d602049f47bcf748db63dc89c2287ed6ac8dc5c32ff3f43e8aa11a307a624d8",
+      "bytes": 5657
+    },
+    {
+      "path": "test_profiles.py",
+      "sha256": "de158f3661859c0e3ec69fb9923504149490125b96896f0a9e0f920632459812",
+      "bytes": 1079
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "2ac251d4377deaa3da7959f87697c8e12bbcc76254ca30c0e9cbab46ff000756",
+      "bytes": 16819
+    }
+  ]
+}

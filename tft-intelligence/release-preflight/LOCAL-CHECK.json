@@ -1,0 +1,18 @@
+{
+  "manifest_count": 8,
+  "published_baseline_packages": 5,
+  "local_companion_packages": 3,
+  "payload_files": 39,
+  "dependency_pins": 28,
+  "unresolved_upstream_dependencies": 13,
+  "local_hashes_match": true,
+  "total_unique_bytes": 316746,
+  "trusted_complete_git_tree_supplied": false,
+  "full_verification_passed": false,
+  "independent_published_baseline_blob_verification": {
+    "revision": "a479cb873e9322b9f3f9b5e8f986b686be0ce1e4",
+    "requested_payload_and_dependency_blobs": 29,
+    "matched": 29,
+    "complete_tree_not_fetched": true
+  }
+}
