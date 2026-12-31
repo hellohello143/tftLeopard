@@ -24,6 +24,9 @@ CORE = (
     "tft-vnext-train/modern-hud-qa/code/test_audit_contract.py",
 )
 VISION = (
+    "tft-intelligence/workstreams/vision/test_board_grid.py",
+    "tft-intelligence/workstreams/vision/test_icon_search.py",
+    "tft-intelligence/workstreams/vision/test_calibrated_fields.py",
     "tft-progress/test_hud_benchmark_contract_v1.py",
     "tft-progress/test_local_hud_benchmark.py",
     "tft-progress/test_local_hud_benchmark_v2.py",
@@ -37,6 +40,8 @@ VISION = (
     "tft-vnext-train/temporal-roi-v6/test_roi.py",
 )
 VIDEO = (
+    "tft-intelligence/workstreams/vision/test_hud_ocr.py",
+    "tft-intelligence/workstreams/vision/test_calibration_demo.py",
     "tft-intelligence/workstreams/vision/test_vision.py",
     "tft-intelligence/workstreams/vision/test_integration.py",
     "tft-intelligence/workstreams/vision/test_grant_pipeline.py",

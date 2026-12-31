@@ -71,7 +71,11 @@ def prepare_inputs(root: Path) -> Path:
 
 
 def run_demo(root: Path) -> dict:
-    folder = prepare_inputs(root)
+    return extract_inputs(root, prepare_inputs(root))
+
+
+def extract_inputs(root: Path, folder: Path) -> dict:
+    """Register the generated fixture and build its evidence and sparse tracks."""
     registry = root / "registry.sqlite"
     media = folder / "fixture.mkv"
     with closing(connect(registry)) as db:
@@ -111,8 +115,8 @@ def run_demo(root: Path) -> dict:
     }
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+def demo_cli(run_example, description):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--out", type=Path, help="Keep the clip, registry and results in a new directory")
     args = parser.parse_args()
     missing = [tool for tool in ("ffmpeg", "ffprobe", "tesseract") if not shutil.which(tool)]
@@ -123,10 +127,14 @@ def main():
     with tempfile.TemporaryDirectory(dir=args.out.parent if args.out else None) as temp:
         work = Path(temp) / "demo"
         work.mkdir()
-        summary = run_demo(work)
+        summary = run_example(work)
         if args.out is not None:
             work.rename(args.out)
     print(json.dumps(summary, indent=2, allow_nan=False))
+
+
+def main():
+    demo_cli(run_demo, __doc__)
 
 
 if __name__ == "__main__":

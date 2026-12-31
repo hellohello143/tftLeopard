@@ -89,6 +89,16 @@ python tft-intelligence/workstreams/schema/tftdb.py verify demo-run/results/rele
 
 At **760 ms** the shape is visible, but the counter stays unknown. You can inspect all seven samples in `demo-run/results/observations.jsonl`. Omit `--out demo-run` to print the timeline without keeping files.
 
+### What if the crop is four pixels off?
+
+```sh
+python tft-intelligence/workstreams/vision/calibration_demo.py --out calibration-run
+```
+
+The demo deliberately shifts the expected icon position four pixels left. A fixed crop with a 0.99 similarity threshold withholds all five visible shapes. Searching within five pixels finds the correct shape and exact box in **5 of 5** samples. The demo also projects 28 board cells and leaves their contents unknown.
+
+This checks alignment on a generated clip. For completed recordings, [configure board corners, item templates and HUD contrast](tft-intelligence/workstreams/vision/README.md#calibrate-a-board-items-and-hud-text) in a source-specific profile.
+
 ## Results
 
 Reading a shop card is easier than recognizing the same unit on a crowded board. The chart counts a result only when the system returned the correct answer. Each row comes from a different small diagnostic sample.

@@ -27,6 +27,42 @@ The demo prints a timeline. Without `--out`, it removes the temporary files when
 | `results/release.json` and `results/release.sqlite` | Fifteen normalized records and their evidence pointers |
 | `results/verification.json` | Integrity checks and record counts |
 
+## Calibrate a board, items and HUD text
+
+Run `python calibration_demo.py --out calibration-run` to compare two readers on the same generated clip. The expected icon box starts four pixels left of the rendered icon. With a 0.99 similarity threshold the fixed reader withholds all five visible icons. A five-pixel search recovers all five exact boxes and IDs. Inspect `calibration-run/fixture/calibration.json` for a working profile and `results/observations.jsonl` under the same run for the pixel coordinates.
+
+The three options below work independently. Place `board_grid` beside `fields` in one reviewed segment. These example coordinates illustrate the format. Calibrate them to your own viewport before use.
+
+```json
+{
+  "board_grid": {
+    "prefix": "board",
+    "corners": [[0.24, 0.32], [0.76, 0.32], [0.87, 0.74], [0.13, 0.74]],
+    "rows": 4, "cols": 7, "stagger": 0.5,
+    "cell_size": [0.7, 0.7]
+  },
+  "fields": [
+    {
+      "field": "economy.gold", "kind": "ocr", "preprocess": "hud",
+      "rect": [0.46, 0.79, 0.53, 0.83], "pattern": "[0-9]{1,3}", "min_score": 0.7
+    },
+    {
+      "field": "item.slot0", "kind": "template",
+      "rect": [0.08, 0.55, 0.11, 0.60], "search_radius_px": 4,
+      "templates": {"component_a": "icons/component_a.png"},
+      "template_sha256": {"component_a": "REPLACE_WITH_SHA256_OF_LOCAL_PNG"},
+      "min_score": 0.97, "min_margin": 0.04
+    }
+  ]
+}
+```
+
+**Board.** Supply corners clockwise from top left in viewport fractions. Odd rows shift right by `stagger` cells. Each inner rectangle projects through the same perspective transform. The default grid emits `board.r0.c0` through `board.r3.c6` with source-pixel boxes and crop hashes. Geometry alone leaves every value unknown. To compare a small, reviewed set of local references at every cell, set `board_grid.extractor` to a template configuration without `field` or `rect`. The shared references are decoded once per profile.
+
+**Items.** A radius of zero keeps fixed-crop matching. A radius of 1 to 12 searches integer offsets in source pixels at the calibrated size. Search uses mean absolute RGB error at that size. Keep reference lists small and tune thresholds separately from the fixed 32×32 reader. If the search window crosses the viewport or a mask, the reader abstains. A flat crop or tied IDs cannot establish identity. The release preserves the search window and winning crop with separate pixel hashes. A match says nothing about the item's holder or when it was equipped.
+
+**HUD.** The default OCR path is unchanged. With `preprocess` set to `hud`, the reader also normalizes a high-contrast channel and corrects light-on-dark polarity. Both paths use the configured grammar and score threshold. Conflicting accepted readings become ambiguous. A blank crop stays unknown, while a legible zero remains a value. The extra OCR pass can increase runtime.
+
 ## Using private recordings
 
 The registry must contain a reviewed and unexpired `analyze_local` grant for the **exact media hash**, with matching family key and dataset class. Real captures require a completed game. The worker rechecks the grant and media before accepting output. This only authorizes local analysis: no training or publication occurs. Revocation blocks future processing; authorized custodians also need a purge policy for prior artifacts. The grant proof, registry and private recordings do not belong in a public repository. A capability to parse an accessible file is not permission to train on it.
@@ -42,7 +78,7 @@ The fixture is opt-in and excluded from train/dev/test. The identity marked “g
 | View | Reviewed source-bound intervals explicitly label screen role, viewport, visibility masks; independent brightness-change candidates | Camera cuts, HUD changes and phase boundaries differ. Unknown views emit no fields; two different games cannot be stitched by shared video ID. |
 | Calibrated ROI | Half-open XYXY in decoded **source pixels**, relative input viewport, no autorotation. Store a deterministic hash of `RGB:{W}x{H}:` + RGB bytes, not the crop itself | A window can be masked, absent, covered or simply not instrumented. None is evidence of an empty inventory. |
 | OCR | Tesseract word scores, regex gate per field, raw text or explicit reason. Nonmatches never become zero. | Raw engine score is not model accuracy or empirical probability. Configure language and numeric vocabulary per HUD. |
-| Template | Nearest licensed local icon prototype, static ROI, score from resized RGB distance, absolute and runner-up margin gates | Not a multiscale detector. Lookalike or unseen patches can score highly; candidate IDs require adjudication. |
+| Template | Local icon references, fixed or bounded position search, RGB similarity and runner-up margin | Not a multiscale detector. Lookalike or unseen patches can score highly; candidate IDs require adjudication. |
 | Sparse tracking | Same ROI and candidate at listed timestamps; closes on unknowns, gap, camera cut or view change | No causal buy/sell/equip event, persistent unit identity or continuous duration is implied. |
 | Review | Source-linked manually drawn bbox and label/status, human pseudonym; first-pass label marked unadjudicated | Never treat a single reviewer label as consensus. |
 | Normalization | Source and calibration hash, normalized XYXY, exact raw PTS pointer, explicit rights note, one-ms bucket around sampled instant | `perception.candidate.FIELD` describes **what the extractor produced**, not a verified gameplay fact. No game fact promotion by confidence threshold alone. |
@@ -70,7 +106,7 @@ The fixture is opt-in and excluded from train/dev/test. The identity marked “g
 | Segmentation / broadcasts | Unlabeled cut candidates → reviewed view and per-game spans. Detect shop/planning/combat/carousel/selection/replay/lobby/external/spectator, not exclusively board vs non-board. | Preserve replays and alternate perspectives as linked source spans, never count a replay as a new game. Unknown HUD/patch/locale takes abstention path. |
 | Model development | Frozen detection set by creator/game/time/patch; board/bench/shop/item macro-F1, per-unit/class AP, OCR exact match/CER, ID-switch/fragmentation, event temporal F1/range calibration, failure to abstain, slice reliability, reviewer agreement. | No calibrated model or real holdout result is shipped. Static bot/agent decision features and postgame truth must stay in different views. |
 
-**Fast baseline limits:** global luminance-difference is a shot-change heuristic, not a calibrated segmenter. Fixed ROIs are manual, referenced by source hash; no automatic camera/view recovery, no gameplay-trained item detector and no per-unit motion/re-ID model. Unreviewed gameplay can change scale, UI skin or overlay mid-span; models should abstain rather than interpolate. The pipeline performs sequential full decode so wall-clock cost grows with footage duration even for sparse samples; distributed operation should partition by source/PTS and dedup overlapping boundaries.
+**Fast baseline limits:** global luminance-difference is a shot-change heuristic, not a calibrated segmenter. Initial regions and board corners are calibrated manually and bound to the source hash. There is no automatic camera/view recovery, no gameplay-trained item detector and no per-unit motion/re-ID model. Unreviewed gameplay can change scale, UI skin or overlay mid-span; models should abstain rather than interpolate. The pipeline performs sequential full decode so wall-clock cost grows with footage duration even for sparse samples; distributed operation should partition by source/PTS and dedup overlapping boundaries.
 
 ## Inspect a track
 
@@ -84,6 +120,7 @@ python tracklets.py demo-run/results/observations.jsonl --max-gap-us 150000 --ou
 
 ```sh
 python -m unittest test_vision test_integration test_grant_pipeline
+python -m unittest test_board_grid test_icon_search test_hud_ocr test_calibrated_fields test_calibration_demo
 ```
 
 These tests generate fresh inputs, check source times and pixel coordinates, verify database lookups, and confirm that revocation blocks a second run. The expected observations include four clear counter readings, five shape readings, one covered counter and five board regions without an installed detector. Two unknown views have no observations.
