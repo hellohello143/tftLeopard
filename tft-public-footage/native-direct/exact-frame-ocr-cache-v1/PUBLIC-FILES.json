@@ -1,0 +1,35 @@
+{
+  "scope": "First-party code, generated tests, documentation and aggregate timing/read cardinality only; no private input paths, identities, media, labels or prediction rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4862,
+      "sha256": "7b609512947e07b92f3c65c2f1d07e9398fa467380d636518a4e32e7680d6567"
+    },
+    {
+      "path": "frame_reader.py",
+      "bytes": 3882,
+      "sha256": "6d772ba0c08aca2577d0ccedaf3aebd4fa2944b136acb3fd287e65df3557088c"
+    },
+    {
+      "path": "test_reader.py",
+      "bytes": 2816,
+      "sha256": "9569fd68a87a903c7a831a6071551f3d5ac753c1fad34fb63f494c380e366c43"
+    },
+    {
+      "path": "bench.py",
+      "bytes": 3745,
+      "sha256": "d5d3cdd887efea20006bf84d22be4f845204f66aba6f3352a0a3d864e1585d78"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 863,
+      "sha256": "4bb044c52886a08e407e9bbf3e883ecf60ff038ad6df547ec4da435270a7fb83"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 1460,
+      "sha256": "0cd08c4d8e47bd26a934bafb587c271f343929f3ff0454a5fb40cdb468120c2f"
+    }
+  ]
+}

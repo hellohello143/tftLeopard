@@ -1,0 +1,64 @@
+{
+  "repetition_strata": {
+    "confirmed_exact_repeats": {
+      "source_count": 1,
+      "baseline": {
+        "n": 6,
+        "p50_ms": 483.007,
+        "p95_nearest_rank_ms": 665.057
+      },
+      "candidate": {
+        "n": 6,
+        "p50_ms": 380.588,
+        "p95_nearest_rank_ms": 492.116
+      }
+    },
+    "no_exact_repeats": {
+      "source_count": 6,
+      "baseline": {
+        "n": 36,
+        "p50_ms": 88.89,
+        "p95_nearest_rank_ms": 194.313
+      },
+      "candidate": {
+        "n": 36,
+        "p50_ms": 90.442,
+        "p95_nearest_rank_ms": 208.428
+      }
+    }
+  },
+  "scope": "previously reviewed retained diagnostic engineering only; no labels/accuracy/qualifying benchmark",
+  "native_size": [
+    640,
+    360
+  ],
+  "source_count": 7,
+  "creator_group_count": 4,
+  "repeats_per_source_per_arm": 6,
+  "exact_nested_nontiming_record_parity": true,
+  "logical_read_count_parity": true,
+  "order": "interleaved alternating",
+  "warm_cpu_full_frame_excluding_decode": true,
+  "baseline": {
+    "n": 42,
+    "p50_ms": 102.338,
+    "p95_nearest_rank_ms": 492.264,
+    "logical_reads": 558,
+    "executed_reads": 558,
+    "hits": 0,
+    "bypasses": 0
+  },
+  "candidate": {
+    "n": 42,
+    "p50_ms": 100.959,
+    "p95_nearest_rank_ms": 385.397,
+    "logical_reads": 558,
+    "executed_reads": 390,
+    "hits": 168,
+    "bypasses": 0
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "architecture": "x86_64",
+  "qualified": false
+}

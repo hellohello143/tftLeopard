@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation, generated tests only.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5962,
+      "sha256": "7d5da4c0eb73bfa87527c0a0b4990b836721c2c85e2c563c2bcb38e4eedc029a"
+    },
+    {
+      "path": "frame_shards.py",
+      "bytes": 11284,
+      "sha256": "76f935806c5300929c50c4dd487e36600d6cdb851fed1de5028943e80953edc1"
+    },
+    {
+      "path": "test_frame_shards.py",
+      "bytes": 8706,
+      "sha256": "90942581fd133b59fcdbba2694b9608f674be467eac1fab167314e538a4233f9"
+    }
+  ]
+}

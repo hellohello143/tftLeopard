@@ -1,0 +1,62 @@
+{
+  "scope": "Local-file original body geometry editor, generated fixture tests and documentation only. No real source images, annotations, permission records, private receipts or models.",
+  "existing_dependency_pins": [
+    {
+      "path": "../body-training-contract-v2/contract.py",
+      "bytes": 9962,
+      "sha256": "7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f"
+    },
+    {
+      "path": "../body-training-contract-v2/intake.py",
+      "bytes": 2404,
+      "sha256": "0086ed8ffeb5c6d35df6422a75ee44f1e33b6e0c61ecc06ed2a3018716afb45a"
+    },
+    {
+      "path": "../body-review-receipts/review_receipts.py",
+      "bytes": 9631,
+      "sha256": "7b180ffff0a632f69aa571d107661670455cacdf1bc6811f721b4222b3c53865"
+    }
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 5150,
+      "sha256": "10cdcef6c8668778849e2e8e0b77b5cec8b375dd717597abaa5d7cad56b8b246"
+    },
+    {
+      "path": "editor.css",
+      "bytes": 3455,
+      "sha256": "d211a0888f9981c7e885a1064215d6f5f337e4af3b97102a0ef436159f7eb24a"
+    },
+    {
+      "path": "geometry.js",
+      "bytes": 9572,
+      "sha256": "83c7dbb16a084329ba82d79d2fdc7596b128ae6d6008f38ad3ac8d9e6ee304eb"
+    },
+    {
+      "path": "editor.js",
+      "bytes": 10544,
+      "sha256": "3e21b8a65b41dba2dc4b3e8e0e6594e512da38d0c1dcc43402119a5c79868188"
+    },
+    {
+      "path": "test_geometry.js",
+      "bytes": 6485,
+      "sha256": "a4d9757527a5a2740f8e4b6d0b7fa3d32e37707f6e49efc11636c2b9b6bc176c"
+    },
+    {
+      "path": "test_receipt_roundtrip.py",
+      "bytes": 3702,
+      "sha256": "6a24a694450194e57e741eed7cc82b07443647ba27907d921325a16e86234340"
+    },
+    {
+      "path": "browser_smoke.py",
+      "bytes": 5624,
+      "sha256": "614e343ffc2a16c80edc66999966d7bcdb945a0161f247e6d3419c55487a5dea"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6138,
+      "sha256": "b98b2c999a1b825aa0171a0f756260c0fa2a67a280ec71308654698698cbeb17"
+    }
+  ]
+}
