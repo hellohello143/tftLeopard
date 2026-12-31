@@ -1,0 +1,25 @@
+{
+  "scope": "Original code, generated tests and aggregate diagnostic only; no source assets, private reference rows, confidence or raw predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "64967bc287407f127b2a859fda1e22065d56c78b34c03ea4d7c7a6edc223d130",
+      "bytes": 991
+    },
+    {
+      "path": "score.py",
+      "sha256": "7b64f6c5f59b9f76f0e18391fc77dffc14afd7564be17887c86113bf56787bcf",
+      "bytes": 5400
+    },
+    {
+      "path": "test_score.py",
+      "sha256": "b5130ee93d0910fd930eead3f7efabba808df441325366bcbcca966258aa081e",
+      "bytes": 272
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "8d1a321b4f0ab64214d56c68ba018b44728097fe75bfbcb945e411699bac16bb",
+      "bytes": 4972
+    }
+  ]
+}

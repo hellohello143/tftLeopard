@@ -1,0 +1,42 @@
+{
+  "scope": "Same-scene 1280x720 source preview upgrade of already evaluated 640 static preview. Explicit upgrade hash and same-scene source-only review; no additional independent source/creator score and no previous 640 re-run. Stage/gold same scene visible, own level facecam-hidden, no badge guess. Frozen exact automatic viewport+stage-track. One source repeated twenty decoded full-frame calls, no file decode.",
+  "source_size": [
+    1280,
+    720
+  ],
+  "independent_source_count_added": 0,
+  "cross_raster_pair_count": 1,
+  "consensus_sha256": "07c7f4a89c2f6e4372fbfb5ef28f9707648d7578cfd038385f5725c6c97a54cd",
+  "source_sha256": "583ab8ef6a4473dd487ea222f41a9f5918502c91311adcc77bcf1d036a28b1c4",
+  "code_pins": {
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "d7c63db2355acd4074ee431cfa076255d929e112f07279b541768d655f6e21aa",
+  "counts": {
+    "correct": 1,
+    "hidden_withheld": 1,
+    "abstain": 1
+  },
+  "by_field": {
+    "phase.round_raw": {
+      "correct": 1
+    },
+    "lobby.level": {
+      "hidden_withheld": 1
+    },
+    "economy.gold": {
+      "abstain": 1
+    }
+  },
+  "route_reason": "complete_source_raster_aspect",
+  "full_frame_ms": {
+    "n": 20,
+    "p50": 56.122,
+    "p95_nearest_rank": 110.953
+  },
+  "accuracy_gate": false
+}

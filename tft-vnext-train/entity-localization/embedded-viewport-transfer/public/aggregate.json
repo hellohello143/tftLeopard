@@ -1,0 +1,71 @@
+{
+  "scope": "Three new 1280 embedded-display stills same creator/three VODs, exact game viewport unverified and approximate displayed rectangle not exact integer ratio; verified route abstains. Independent native-pixel body review before predictions. Separate uncalibrated full preview vs approximate displayed-crop normalization diagnostic, source preview raster coordinates only. Partial selected body IoU\u2265.50, no calibrated cell registration, actual occupancy, identity or deployment (highlighted drag not settled). Full bytes/hash/decode/geometry/JSON timing, no OCR. No original pixels/labels.",
+  "strict_unknown_viewport_abstained": 3,
+  "approximate_noninteger_rect_rejected": 3,
+  "preview_only_results": {
+    "full8": {
+      "frames": 3,
+      "refs": 42,
+      "props": 24,
+      "matches": 6,
+      "clear_refs": 30,
+      "clear_matches": 5,
+      "bench_refs": 18,
+      "bench_matches": 2,
+      "drag_display_matched": false,
+      "missed": 36,
+      "unmatched": 18,
+      "p50_ms": 36.0,
+      "p95_ms": 187.5,
+      "warm_calls": 9
+    },
+    "display8": {
+      "frames": 3,
+      "refs": 42,
+      "props": 24,
+      "matches": 10,
+      "clear_refs": 30,
+      "clear_matches": 9,
+      "bench_refs": 18,
+      "bench_matches": 5,
+      "drag_display_matched": true,
+      "missed": 32,
+      "unmatched": 14,
+      "p50_ms": 30.7,
+      "p95_ms": 39.9,
+      "warm_calls": 9
+    },
+    "full16": {
+      "frames": 3,
+      "refs": 42,
+      "props": 48,
+      "matches": 11,
+      "clear_refs": 30,
+      "clear_matches": 9,
+      "bench_refs": 18,
+      "bench_matches": 3,
+      "drag_display_matched": false,
+      "missed": 31,
+      "unmatched": 37,
+      "p50_ms": 36.5,
+      "p95_ms": 74.0,
+      "warm_calls": 9
+    },
+    "display16": {
+      "frames": 3,
+      "refs": 42,
+      "props": 48,
+      "matches": 14,
+      "clear_refs": 30,
+      "clear_matches": 13,
+      "bench_refs": 18,
+      "bench_matches": 7,
+      "drag_display_matched": true,
+      "missed": 28,
+      "unmatched": 34,
+      "p50_ms": 31.8,
+      "p95_ms": 46.8,
+      "warm_calls": 9
+    }
+  }
+}

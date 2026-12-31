@@ -1,0 +1,49 @@
+{
+  "fixture_frames": 30,
+  "fixture_dimensions": [
+    1280,
+    720
+  ],
+  "real_source_frames": 0,
+  "actual_inference_model_runs": 0,
+  "results": {
+    "default_exact_only": {
+      "decisions": {
+        "run_inference": 10,
+        "skip_exact_repeat": 20
+      },
+      "reasons": {
+        "initial_frame": 1,
+        "exact_source_bytes_repeat": 20,
+        "periodic_refresh_due": 1,
+        "nonidentical_raster": 4,
+        "cut_or_continuity_unverified": 1,
+        "adjacent_time_gap": 1,
+        "scene_context_unknown": 2
+      },
+      "scheduler_step_p50_ms": 0.40962350000000003,
+      "scheduler_step_p95_ms": 24.575647299999964
+    },
+    "opt_in_similarity": {
+      "decisions": {
+        "run_inference": 8,
+        "skip_exact_repeat": 20,
+        "defer_similar_frame": 2
+      },
+      "reasons": {
+        "initial_frame": 1,
+        "exact_source_bytes_repeat": 20,
+        "periodic_refresh_due": 1,
+        "bounded_native_change_since_confirmed_inference": 2,
+        "critical_roi_changed": 1,
+        "cut_or_continuity_unverified": 1,
+        "adjacent_time_gap": 1,
+        "scene_context_unknown": 2,
+        "native_visual_change": 1
+      },
+      "scheduler_step_p50_ms": 0.393329,
+      "scheduler_step_p95_ms": 65.9940804
+    }
+  },
+  "scope": "Original procedural fixture, explicit synthetic PTS/timestamps and reviewed context assertions. Confirmed stub artifacts prove scheduling controls, NOT executed vision inference. Exact duplicates, near similarity, critical ROI change, cut, gap, unknown context, and periodic refresh exercised. Warm scheduler step includes exact local raster file hashing, RGB decode and comparison; excludes fixture write and stub artifact confirmation. No gameplay accuracy, throughput, detection recall, actual compute savings or identity association implied."
+}

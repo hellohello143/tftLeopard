@@ -1,0 +1,75 @@
+{
+  "scope": "Original dim V1/V2 source, generated tests, docs and aggregate-only old/artificial + genuine forward results; same-scene Keysie explicitly non-independent. No private media/source rows/weights.",
+  "files": [
+    {
+      "path": "LOWRES-DIM-EXPOSURE-RESEARCH.md",
+      "bytes": 4937,
+      "sha256": "264542231eeeafe7166f81fb425b7ba50912f5872633e51addde9d4b5648efd8"
+    },
+    {
+      "path": "lowres_dim_exposure_candidate.py",
+      "bytes": 5747,
+      "sha256": "e64731f06c26ee153c1052cab25e41e19ba49371be380e2f412b8c83b597c66e"
+    },
+    {
+      "path": "lowres_dim_exposure_v2.py",
+      "bytes": 4732,
+      "sha256": "8a16ad731fda09b5bc1a8e4d5958a263d1f0c34cbbd8d02e71051c8091870fc0"
+    },
+    {
+      "path": "eval_lowres_dim_exposure_dev.py",
+      "bytes": 3354,
+      "sha256": "122963f700997a290ad2e3aeb041c19877c87fd81ba546772993bdd5e6ab8e54"
+    },
+    {
+      "path": "eval_lowres_dim_exposure_v2_dev.py",
+      "bytes": 3654,
+      "sha256": "98d3d683209464f753de52d92cc7a399dfc2e84f33ff1e42f621a9d1335a120e"
+    },
+    {
+      "path": "eval_lowres_dim_exposure_v2_extra_negatives.py",
+      "bytes": 1835,
+      "sha256": "6aeed052fa95506aa69eef80a76cb5cda0b5df7fd17659160753ec36fd0a17f8"
+    },
+    {
+      "path": "test_lowres_dim_exposure_v2.py",
+      "bytes": 1731,
+      "sha256": "016893e981ad0169b0a0d04af5fe9192e9c59447681fc27651cc8c97cec3ae40"
+    },
+    {
+      "path": "lowres-dim-exposure-dev-aggregate.json",
+      "bytes": 13161,
+      "sha256": "4d4b0dfe40a5bc32ef35bb9b0185d59c99a6b1610448bedfe1ee125b2b94174a"
+    },
+    {
+      "path": "lowres-dim-exposure-v2-dev-aggregate.json",
+      "bytes": 13802,
+      "sha256": "b03594db1105b10323b0ac4982b4c022b0b9e76c4b910d20725b4868eb0ebe57"
+    },
+    {
+      "path": "lowres-dim-exposure-v2-extra-negative-aggregate.json",
+      "bytes": 1013,
+      "sha256": "da87d42478d87add4abf9ecdf3e8903b41f763c59f2d809a1cda806268e3081c"
+    },
+    {
+      "path": "replay_lowres_dim_exposure_forward.py",
+      "bytes": 6122,
+      "sha256": "643a8bad5f0007bb5e6a31f0981963ded8de8dd32c42de7c0a5ab16816d7a952"
+    },
+    {
+      "path": "lowres-dim-exposure-forward5-aggregate.json",
+      "bytes": 5459,
+      "sha256": "28087b88df6a7f7a6d4e564fccc94558674abdac25c7b02bf906d238f69f000c"
+    },
+    {
+      "path": "replay_keysie_same_scene1280.py",
+      "bytes": 2802,
+      "sha256": "f32a52c1b4799728d580acf48bfbfe2690e2690402953f6a2e92a8c761ee7540"
+    },
+    {
+      "path": "keysie-same-scene1280-hud-aggregate.json",
+      "bytes": 1754,
+      "sha256": "c25f304b7e406ee85b6ad41a931751a79bfbe92372837f90073addee72f56e12"
+    }
+  ]
+}

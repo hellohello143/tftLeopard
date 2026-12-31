@@ -1,0 +1,33 @@
+{
+  "scope": "Prior 14 readable-stage native-size old dev/staged sources transformed to dim 640 JPEG after stage erased and unrelated text/fake progress bar, 28 correlated generated hidden-stage controls; not actual hidden planner prevalence. No prospective source touched.",
+  "code_sha256": "8a16ad731fda09b5bc1a8e4d5958a263d1f0c34cbbd8d02e71051c8091870fc0",
+  "counts": {
+    "live_dev/dim_unrelated_text/base": {
+      "withheld": 8
+    },
+    "live_dev/dim_unrelated_text/exposure_v2": {
+      "withheld": 8
+    },
+    "live_dev/dim_fake_progress_bar/base": {
+      "withheld": 8
+    },
+    "live_dev/dim_fake_progress_bar/exposure_v2": {
+      "withheld": 8
+    },
+    "staged/dim_unrelated_text/base": {
+      "withheld": 6
+    },
+    "staged/dim_unrelated_text/exposure_v2": {
+      "withheld": 6
+    },
+    "staged/dim_fake_progress_bar/base": {
+      "withheld": 6
+    },
+    "staged/dim_fake_progress_bar/exposure_v2": {
+      "withheld": 6
+    }
+  },
+  "audit": {
+    "no_incremental_false": 28
+  }
+}

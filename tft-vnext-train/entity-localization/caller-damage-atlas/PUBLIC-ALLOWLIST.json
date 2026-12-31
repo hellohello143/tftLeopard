@@ -1,0 +1,30 @@
+{
+  "scope": "Original code, generated tests, aggregate prior development smoke only; no real source bytes, per-source rows or labels, raw candidate text.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "8a27246c077fec279219a89d53e127b4e63d09f04f0c9134f501345a94b884fe",
+      "bytes": 951
+    },
+    {
+      "path": "adapter.py",
+      "sha256": "12344b3f31c03367c02c30b73e6a67ecea96a818b051882a03805cf52435eeb4",
+      "bytes": 5662
+    },
+    {
+      "path": "test_adapter.py",
+      "sha256": "cb9da55193a013e518d0d95033481d7b0b63e9977ee12d8f1c430c4acaccec27",
+      "bytes": 2725
+    },
+    {
+      "path": "bench.py",
+      "sha256": "b95141482e54d63bf6b639f24c9d77bb1cad45624d70dc19dccacb3bcfe98f1c",
+      "bytes": 2252
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "367a5e1980100756bf57e80e292423ad61acd89b6ea7d13b8016dcf9040d3700",
+      "bytes": 709
+    }
+  ]
+}

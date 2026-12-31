@@ -1,0 +1,103 @@
+{
+  "scope": "One newly released actual 1280x720 static preview, an early shifted stage with own bottom HUD absent; same creator appeared in prior distinct 640 VOD, not independent creator. Two source-only manual-agent reviewers agree one readable stage and two hidden own economy fields. No avatar badge substitution, no guessed crop. Frozen exact V3.8 vs stage-track, economy outputs unchanged and established stage values never overwritten. Twenty warm decoded full-frame calls on one source/policy, twenty each; no file decode. No earlier scored sources re-read or tuning; no native capture/patch/time claims, no representative gate.",
+  "consensus_sha256": "3b64fba561df4764f420989b1e0aaa4f95ea6929a37ac5af695ef78f490d35d3",
+  "code_pins": {
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "stage_crosscheck_predictor.py": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "5e96d0198d0eaccb9d75e94c394d02caf4ea6d92234918705a2b2812d8436c07",
+  "source_count": 1,
+  "creator_count": 1,
+  "creator_sizes": {
+    "creator_1": 1
+  },
+  "reference_visibility": {
+    "visible": 1,
+    "hidden": 2
+  },
+  "audit": {
+    "economy_field_exact": 2,
+    "base_stage_withheld": 1,
+    "track_candidate_present": 1
+  },
+  "models": {
+    "v38": {
+      "counts": {
+        "abstain": 1,
+        "hidden_withheld": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "hidden_withheld": 1
+        }
+      },
+      "by_creator": {
+        "creator_1": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "by_visibility_scene": {
+        "early_hidden_own_economy": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "panel_eligibility": {
+        "early_hidden_own_economy/ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 20,
+        "p50": 21.308,
+        "p95_nearest_rank": 36.912
+      }
+    },
+    "stage_track": {
+      "counts": {
+        "correct": 1,
+        "hidden_withheld": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "hidden_withheld": 1
+        }
+      },
+      "by_creator": {
+        "creator_1": {
+          "correct": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "by_visibility_scene": {
+        "early_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "panel_eligibility": {
+        "early_hidden_own_economy/ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 20,
+        "p50": 49.691,
+        "p95_nearest_rank": 80.376
+      }
+    }
+  },
+  "accuracy_gate": false
+}

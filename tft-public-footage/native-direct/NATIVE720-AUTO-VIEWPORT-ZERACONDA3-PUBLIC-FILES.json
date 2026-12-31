@@ -1,0 +1,20 @@
+{
+  "scope": "Original prospective frozen-policy evaluator/docs/aggregate only; no private source pixels, reviewer rows or weights.",
+  "files": [
+    {
+      "path": "NATIVE720-AUTO-VIEWPORT-ZERACONDA3.md",
+      "bytes": 1652,
+      "sha256": "ea67c01fc62844c1dd69254b5c854d9b2f8aba519eec472c06a098d8e0926305"
+    },
+    {
+      "path": "replay_native720_auto_viewport_zeraconda3.py",
+      "bytes": 4204,
+      "sha256": "63d944699e66b9b65e344dd40d087c37fdfb36aea57a5a08c1078cce2a27ea31"
+    },
+    {
+      "path": "native720-auto-viewport-zeraconda3-aggregate.json",
+      "bytes": 2939,
+      "sha256": "a71868f2fd2e65fd3b7f642872077fc1c58fe92e5c34a0a8fa426df1bb4aaa60"
+    }
+  ]
+}

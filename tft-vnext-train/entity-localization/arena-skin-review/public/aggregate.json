@@ -1,0 +1,37 @@
+{
+  "scope": "Five actual current 640 source VOD preview stills with diverse arena skins, three previously unseen creator groups and two known creators different VODs. Unchanged fixed cap8/16; partial selected plausible visible actor boxes, not exhaustive inventory. Clear and local bench subset scores rematched independently, not disjoint. No calibrated cells, occupancy, deployment, identity or capture timestamp. Three warmed repeats each source/cap; full file\u2192hash\u2192decode\u2192geometry\u2192JSON. Unmatched may include unreviewed actors; not measured false positives.",
+  "aggregate": {
+    "8": {
+      "frames": 5,
+      "refs": 58,
+      "matches": 10,
+      "props": 40,
+      "clear_refs": 35,
+      "clear_matches": 7,
+      "bench_refs": 8,
+      "bench_matches": 1,
+      "missed": 48,
+      "unmatched": 30,
+      "frames_with_match": 4,
+      "p50_ms": 20.4,
+      "p95_ms": 22.9,
+      "warm_calls": 15
+    },
+    "16": {
+      "frames": 5,
+      "refs": 58,
+      "matches": 13,
+      "props": 80,
+      "clear_refs": 35,
+      "clear_matches": 9,
+      "bench_refs": 8,
+      "bench_matches": 1,
+      "missed": 45,
+      "unmatched": 67,
+      "frames_with_match": 4,
+      "p50_ms": 20.9,
+      "p95_ms": 25.1,
+      "warm_calls": 15
+    }
+  }
+}

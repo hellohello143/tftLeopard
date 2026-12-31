@@ -1,0 +1,30 @@
+{
+  "scope": "Original source, generated tests and aggregate source-preview geometry only. No source pixels, labels, original crop rows or predictions. Verified viewport guard remains unchanged.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "582da2ddc6e9edb6853d06b43b18a7c97453a93394041a99bf058d670732550f",
+      "bytes": 1982
+    },
+    {
+      "path": "approximate.py",
+      "sha256": "2a89be72d4df5df0e8f000d788d5a5700a575fcb262c96175774d9f16dc60797",
+      "bytes": 1425
+    },
+    {
+      "path": "evaluate.py",
+      "sha256": "46665fd28436acfdd81f4dfecd96df8f9e0c0607e8149c6a5c0c0477bcaeacae",
+      "bytes": 3659
+    },
+    {
+      "path": "test_approx.py",
+      "sha256": "53d8c47fadc0fd310ffd732a419548974b46c7e2e453c6de36b983dbdea298dc",
+      "bytes": 722
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "c64c22045e846387a817e5b98ac028da4fbd8308f19bd2484e5b56e372525fe6",
+      "bytes": 2114
+    }
+  ]
+}

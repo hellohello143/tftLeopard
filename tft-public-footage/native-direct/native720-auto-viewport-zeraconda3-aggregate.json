@@ -1,0 +1,82 @@
+{
+  "scope": "Three prospectively released actual 1280x720 published static previews, one same-creator group/three distinct VOD source previews, independently reviewed nine visible own-HUD fields. All have an external frame and visible reduced game rectangle, exact original game viewport/raster unverified; no approximate crop accepted as declared calibration. Automatic route only, no declared/guessed inner crop, even if the route rejects. Identical frozen stage-track backend. Ten warmed paired calls per source/arm, 30 each; no file decode. No hidden opportunities, no prior source rerun or tuning, no representative gate.",
+  "consensus_sha256": "84845fa3af05596b9ae7b2c0c564f7e14e51a241024325e971d050486b0d7a76",
+  "code_pins": {
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "1805d5f2af460371dc90d0acbf426864e4f4ff4b8da383de4a0eaf9d80947c53",
+  "source_count": 3,
+  "creator_count": 1,
+  "visible_fields": 9,
+  "hidden_fields": 0,
+  "audit": {
+    "route_exact": 3,
+    "whole_source_output_exact": 3,
+    "field_dict_exact": 9
+  },
+  "models": {
+    "viewport_v2": {
+      "counts": {
+        "abstain": 9
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 3
+        },
+        "lobby.level": {
+          "abstain": 3
+        },
+        "economy.gold": {
+          "abstain": 3
+        }
+      },
+      "by_source_context": {
+        "embedded_reduced_game_rectangle_exact_inner_unverified": {
+          "abstain": 9
+        }
+      },
+      "automatic_route_status": {
+        "embedded_reduced_game_rectangle_exact_inner_unverified/complete_source_raster_aspect": 3
+      },
+      "warm_full_frame_ms": {
+        "n": 30,
+        "p50": 36.012,
+        "p95_nearest_rank": 85.182
+      }
+    },
+    "viewport_exact": {
+      "counts": {
+        "abstain": 9
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "abstain": 3
+        },
+        "lobby.level": {
+          "abstain": 3
+        },
+        "economy.gold": {
+          "abstain": 3
+        }
+      },
+      "by_source_context": {
+        "embedded_reduced_game_rectangle_exact_inner_unverified": {
+          "abstain": 9
+        }
+      },
+      "automatic_route_status": {
+        "embedded_reduced_game_rectangle_exact_inner_unverified/complete_source_raster_aspect": 3
+      },
+      "warm_full_frame_ms": {
+        "n": 30,
+        "p50": 20.842,
+        "p95_nearest_rank": 69.688
+      }
+    }
+  },
+  "accuracy_gate": false
+}

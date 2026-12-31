@@ -1,0 +1,177 @@
+{
+  "scope": "One actual Russian damage scene, source preview 640 and exact same-scene 1280 upgrade. Nine shared visible values independently reviewed at 1280; low-res geometry is only 0.5 projection (not independent labels). Frozen prior/repeat/cache paths, caller verifies damage-pane before row search. English gate unchanged: Russian aliases not frozen, no exact accent-ambiguous title adjudication or forced fallback. Rows are machine geometry/numeric candidates, no known state or champion identity. Six warm calls per arm full file/hash/decode/geometry+JSON, excludes numeric OCR; title gate includes title OCR. Same scene only, not two independent sources.",
+  "by_width": {
+    "640": {
+      "reference_basis": "higher raster reviews geometrically projected by 0.5; not independent low-res geometry/number labels",
+      "methods": {
+        "prior": {
+          "proposals": 4,
+          "reviewers": {
+            "root": {
+              "refs": 9,
+              "matches": 0,
+              "number_exact": 0,
+              "number_wrong": 0,
+              "number_withheld": 0
+            },
+            "luna": {
+              "refs": 9,
+              "matches": 0,
+              "number_exact": 0,
+              "number_wrong": 0,
+              "number_withheld": 0
+            }
+          },
+          "full_geometry_p50_p95_ms": [
+            4.2,
+            5.2
+          ]
+        },
+        "repeat": {
+          "proposals": 9,
+          "reviewers": {
+            "root": {
+              "refs": 9,
+              "matches": 7,
+              "number_exact": 4,
+              "number_wrong": 0,
+              "number_withheld": 3
+            },
+            "luna": {
+              "refs": 9,
+              "matches": 7,
+              "number_exact": 4,
+              "number_wrong": 0,
+              "number_withheld": 3
+            }
+          },
+          "full_geometry_p50_p95_ms": [
+            77.9,
+            102.0
+          ]
+        },
+        "cached_repeat": {
+          "proposals": 9,
+          "reviewers": {
+            "root": {
+              "refs": 9,
+              "matches": 7,
+              "number_exact": 4,
+              "number_wrong": 0,
+              "number_withheld": 3
+            },
+            "luna": {
+              "refs": 9,
+              "matches": 7,
+              "number_exact": 4,
+              "number_wrong": 0,
+              "number_withheld": 3
+            }
+          },
+          "full_geometry_p50_p95_ms": [
+            50.4,
+            56.6
+          ]
+        }
+      },
+      "cached_original_exact_parity": true,
+      "auto_title_gate": {
+        "locale_supported": false,
+        "checked_lines": 2,
+        "auto_candidate": false,
+        "title_candidate_present": false,
+        "rows": 0,
+        "p50_p95_ms": [
+          68.0,
+          83.7
+        ]
+      }
+    },
+    "1280": {
+      "reference_basis": "independently reviewed higher raster",
+      "methods": {
+        "prior": {
+          "proposals": 0,
+          "reviewers": {
+            "root": {
+              "refs": 9,
+              "matches": 0,
+              "number_exact": 0,
+              "number_wrong": 0,
+              "number_withheld": 0
+            },
+            "luna": {
+              "refs": 9,
+              "matches": 0,
+              "number_exact": 0,
+              "number_wrong": 0,
+              "number_withheld": 0
+            }
+          },
+          "full_geometry_p50_p95_ms": [
+            22.1,
+            51.4
+          ]
+        },
+        "repeat": {
+          "proposals": 9,
+          "reviewers": {
+            "root": {
+              "refs": 9,
+              "matches": 6,
+              "number_exact": 6,
+              "number_wrong": 0,
+              "number_withheld": 0
+            },
+            "luna": {
+              "refs": 9,
+              "matches": 6,
+              "number_exact": 6,
+              "number_wrong": 0,
+              "number_withheld": 0
+            }
+          },
+          "full_geometry_p50_p95_ms": [
+            208.3,
+            411.7
+          ]
+        },
+        "cached_repeat": {
+          "proposals": 9,
+          "reviewers": {
+            "root": {
+              "refs": 9,
+              "matches": 6,
+              "number_exact": 6,
+              "number_wrong": 0,
+              "number_withheld": 0
+            },
+            "luna": {
+              "refs": 9,
+              "matches": 6,
+              "number_exact": 6,
+              "number_wrong": 0,
+              "number_withheld": 0
+            }
+          },
+          "full_geometry_p50_p95_ms": [
+            142.8,
+            162.0
+          ]
+        }
+      },
+      "cached_original_exact_parity": true,
+      "auto_title_gate": {
+        "locale_supported": false,
+        "checked_lines": 2,
+        "auto_candidate": false,
+        "title_candidate_present": false,
+        "rows": 0,
+        "p50_p95_ms": [
+          37.4,
+          38.7
+        ]
+      }
+    }
+  }
+}

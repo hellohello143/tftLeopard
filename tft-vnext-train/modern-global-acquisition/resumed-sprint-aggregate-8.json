@@ -1,0 +1,21 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 90,
+  "additional_new_distinct_scenes": 14,
+  "distinct_scenes_total": 104,
+  "saved_file_variants_total": 112,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 46,
+    "640x360": 57,
+    "2560x1440": 1
+  },
+  "same_scene_resolution_upgrades": 8,
+  "total_bytes_all_saved_variants": 15576850,
+  "additional_scene_evidence": [
+    "early shifted 1280 stage and own HUD hidden, prior creator distinct VOD",
+    "five 640 diverse arena skins plus one exact same-scene 1280 damage pane upgrade",
+    "six 640 Japanese and Taiwan source scenes including postgame hard negative, embedded region and Double Up scout",
+    "two 1280 same-creator distinct VODs early damage and carousel scene, pending second review"
+  ],
+  "note": "104 distinct source scenes includes postgame hard negative; eight exact same-scene resolution upgrades not independent. No native capture or PTS claim."
+}

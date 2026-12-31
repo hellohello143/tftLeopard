@@ -1,0 +1,13 @@
+{
+  "generated_fixture_http_smoke": "passed",
+  "javascript_syntax_check": "passed",
+  "source_pixel_display_sha_verified": true,
+  "invalid_origin_or_missing_token_rejected": true,
+  "invalid_review_rejected": true,
+  "valid_local_review_saved_and_revalidated": true,
+  "duplicate_review_overwrite_rejected": true,
+  "actual_browser_visual_interaction_test": "not_executed_missing_local_chromium_binary",
+  "actual_gameplay_sources": 0,
+  "canonical_identity_assignments": 0,
+  "scope": "Generated raster and localhost HTTP service only. Static UI JS syntax verified, native browser interaction test optional and not completed on machine. No external network, no model or annotation accuracy use."
+}

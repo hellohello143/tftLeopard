@@ -1,0 +1,15 @@
+{
+  "scope": "Four old already-used damage panes, explicit independently caller-confirmed scene argument. Real cached geometry + two-view literal OCR + source hashes + Atlas validation + JSON; 3 warm calls per source, deterministic. Unknown scene check uses old positive source as a missing context input; no truth/correctness assessment. All observed state/identity remains unknown. Candidate literal exact agreement only, no normalized semantic number.",
+  "frames": 4,
+  "unknown_machine_claims": 24,
+  "nonempty_literal_candidates": 15,
+  "known_facts": 0,
+  "unknown_scene_claims": 0,
+  "deterministic": true,
+  "startup_ms": 38.9,
+  "full_p50_p95_ms": [
+    216.0,
+    314.6
+  ],
+  "warmed_calls": 12
+}

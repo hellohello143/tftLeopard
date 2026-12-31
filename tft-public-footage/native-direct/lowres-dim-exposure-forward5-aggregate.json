@@ -1,0 +1,206 @@
+{
+  "scope": "Prospectively authorized original source640 static previews, dual independent source-only consensus hashes pinned, no earlier scored cohort rerun or retuning. Three frozen arms exact base/stage-track/dim exposure. Dim exposure typically invoked only when original logic withholds and original source provides photometric/geometry support; dim source-edge safety can withhold, never overwrite. Explicit hidden vs unscored references preserved. Ten paired warm decoded full-frame calls per source/policy, no disk decode. No reliable capture patch/time or representative promotion gate.",
+  "consensus_sha256": [
+    "07c7f4a89c2f6e4372fbfb5ef28f9707648d7578cfd038385f5725c6c97a54cd"
+  ],
+  "code_pins": {
+    "lowres_stage_track_candidate.py": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "lowres_dim_exposure_candidate.py": "e64731f06c26ee153c1052cab25e41e19ba49371be380e2f412b8c83b597c66e",
+    "lowres_dim_exposure_v2.py": "8a16ad731fda09b5bc1a8e4d5958a263d1f0c34cbbd8d02e71051c8091870fc0"
+  },
+  "prediction_sha256": "6d1bcd58e734757d75af6be7b7775c483b43b8e4bc42d9528e1ba647715f634d",
+  "source_count": 5,
+  "creator_count": 5,
+  "creator_sizes": {
+    "creator_2": 1,
+    "creator_5": 1,
+    "creator_4": 1,
+    "creator_1": 1,
+    "creator_3": 1
+  },
+  "reference_visibility": {
+    "readable": 14,
+    "hidden": 1
+  },
+  "audit": {
+    "base_stage_economy_field_exact": 10,
+    "base_admitted_stage_exact": 3,
+    "dim_preserved_existing": 12,
+    "dim_frames_exposure_invoked": 0,
+    "dim_normalization_model_calls": 0
+  },
+  "models": {
+    "v32_exact": {
+      "counts": {
+        "correct": 10,
+        "hidden_withheld": 1,
+        "abstain": 4
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 3,
+          "abstain": 2
+        },
+        "lobby.level": {
+          "hidden_withheld": 1,
+          "correct": 4
+        },
+        "economy.gold": {
+          "correct": 3,
+          "abstain": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "creator_5": {
+          "correct": 3
+        },
+        "creator_4": {
+          "abstain": 1,
+          "correct": 2
+        },
+        "creator_1": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_3": {
+          "abstain": 2,
+          "correct": 1
+        }
+      },
+      "by_source_scene": {
+        "facecam_hidden_own_level": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "own_numeric_visible": {
+          "correct": 8,
+          "abstain": 4
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 81.125,
+        "p95_nearest_rank": 146.88
+      }
+    },
+    "stage_track_v3": {
+      "counts": {
+        "correct": 12,
+        "hidden_withheld": 1,
+        "abstain": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 5
+        },
+        "lobby.level": {
+          "hidden_withheld": 1,
+          "correct": 4
+        },
+        "economy.gold": {
+          "correct": 3,
+          "abstain": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "creator_5": {
+          "correct": 3
+        },
+        "creator_4": {
+          "correct": 3
+        },
+        "creator_1": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_3": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "by_source_scene": {
+        "facecam_hidden_own_level": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "own_numeric_visible": {
+          "correct": 10,
+          "abstain": 2
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 120.725,
+        "p95_nearest_rank": 313.153
+      }
+    },
+    "dim_v2": {
+      "counts": {
+        "correct": 12,
+        "hidden_withheld": 1,
+        "abstain": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 5
+        },
+        "lobby.level": {
+          "hidden_withheld": 1,
+          "correct": 4
+        },
+        "economy.gold": {
+          "correct": 3,
+          "abstain": 2
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "creator_5": {
+          "correct": 3
+        },
+        "creator_4": {
+          "correct": 3
+        },
+        "creator_1": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "creator_3": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "by_source_scene": {
+        "facecam_hidden_own_level": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "own_numeric_visible": {
+          "correct": 10,
+          "abstain": 2
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 50,
+        "p50": 128.666,
+        "p95_nearest_rank": 282.972
+      }
+    }
+  },
+  "accuracy_gate": false
+}
