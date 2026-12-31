@@ -1,0 +1,45 @@
+{
+  "scope": "Original detector/training interface, generated-only software smoke/contract tests, official dependency pins and aggregate. No real media, exact private split labels, model states, dependencies, raw predictions or rights records.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7d0aa05056a243e144be284b1c6d8e58db85c72b0e644c747750496ef3e1741b",
+      "bytes": 5625
+    },
+    {
+      "path": "requirements-core.txt",
+      "sha256": "57f36f83bf393b0328242df7ee78908bafd32999d7d0d22018311971c2a34425",
+      "bytes": 129
+    },
+    {
+      "path": "prepare.py",
+      "sha256": "3c51a9fa294780d27dd97168b659f58c348e1708bcd56431cecaa9382024d2fa",
+      "bytes": 3161
+    },
+    {
+      "path": "metrics.py",
+      "sha256": "396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c",
+      "bytes": 2884
+    },
+    {
+      "path": "detector.py",
+      "sha256": "fc68887e912c5dbec875671bd87182b2846fd27ce028e9d49bed298cbbc5fd2d",
+      "bytes": 14966
+    },
+    {
+      "path": "smoke.py",
+      "sha256": "a12f9580164147950ef8135a4e04a33ed58c2b66c968a33ecae2f13bb9d894d1",
+      "bytes": 4497
+    },
+    {
+      "path": "test_pipeline.py",
+      "sha256": "4862046a4697fa80367e02332c5fb49b74e8d3e6e4d5cf6780fa0732c701e127",
+      "bytes": 3543
+    },
+    {
+      "path": "public/generated-smoke-aggregate.json",
+      "sha256": "7e8a0e035cb9d03a65f38c551feafa121ab44455c589772d51d9fec1879615e3",
+      "bytes": 957
+    }
+  ]
+}

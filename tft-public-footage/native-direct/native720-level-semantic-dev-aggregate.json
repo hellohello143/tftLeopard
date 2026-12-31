@@ -1,0 +1,318 @@
+{
+  "scope": "Original native-size previous nine real live development and sixteen staged samples, plus fabricated same-slot labels on the two old true live level plates. Exact 1280 source, no normalization, no prospective source re-open. Negative controls are synthetic, not observed real hidden failures; no promotion.",
+  "code_sha256": "e9a6439d6193d7e34d067f75f8bc50f0a28df686cb8ad2ce64cea09429139fcc",
+  "counts": {
+    "live_dev/real_old/base": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/real_old/semantic_native": {
+      "hidden_withheld": 7,
+      "abstain": 2
+    },
+    "live_dev/generated_en/base": {
+      "correct": 6
+    },
+    "live_dev/generated_en/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_es/base": {
+      "correct": 5,
+      "abstain": 1
+    },
+    "live_dev/generated_es/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_pt/base": {
+      "abstain": 2,
+      "correct": 4
+    },
+    "live_dev/generated_pt/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_fr/base": {
+      "correct": 6
+    },
+    "live_dev/generated_fr/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_de/base": {
+      "abstain": 2,
+      "correct": 4
+    },
+    "live_dev/generated_de/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_cn/base": {
+      "correct": 4,
+      "abstain": 2
+    },
+    "live_dev/generated_cn/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_tw/base": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "live_dev/generated_tw/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_jp/base": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "live_dev/generated_jp/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_kr/base": {
+      "correct": 6
+    },
+    "live_dev/generated_kr/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_ru/base": {
+      "abstain": 6
+    },
+    "live_dev/generated_ru/semantic_native": {
+      "abstain": 6
+    },
+    "live_dev/generated_negative_xp/base": {
+      "hidden_false": 4,
+      "hidden_withheld": 2
+    },
+    "live_dev/generated_negative_xp/semantic_native": {
+      "hidden_withheld": 6
+    },
+    "live_dev/generated_negative_rank/base": {
+      "hidden_withheld": 2,
+      "hidden_false": 4
+    },
+    "live_dev/generated_negative_rank/semantic_native": {
+      "hidden_withheld": 6
+    },
+    "live_dev/generated_negative_timer/base": {
+      "hidden_false": 5,
+      "hidden_withheld": 1
+    },
+    "live_dev/generated_negative_timer/semantic_native": {
+      "hidden_withheld": 6
+    },
+    "live_dev/generated_negative_gold/base": {
+      "hidden_false": 5,
+      "hidden_withheld": 1
+    },
+    "live_dev/generated_negative_gold/semantic_native": {
+      "hidden_withheld": 6
+    },
+    "live_dev/generated_negative_shop/base": {
+      "hidden_withheld": 3,
+      "hidden_false": 3
+    },
+    "live_dev/generated_negative_shop/semantic_native": {
+      "hidden_withheld": 6
+    },
+    "live_dev/generated_malformed/base": {
+      "hidden_false": 7,
+      "hidden_withheld": 21
+    },
+    "live_dev/generated_malformed/semantic_native": {
+      "hidden_withheld": 28
+    },
+    "staged/real_old/base": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/real_old/semantic_native": {
+      "hidden_withheld": 10,
+      "abstain": 3,
+      "correct": 3
+    }
+  },
+  "audit": {
+    "other_field_exact": 286,
+    "existing_withheld": 70,
+    "existing_preserved": 3
+  },
+  "full_call_ms": {
+    "live_dev/real_old/base": {
+      "n": 9,
+      "p50": 41.161,
+      "p95_nearest_rank": 118.677
+    },
+    "live_dev/real_old/semantic_native": {
+      "n": 9,
+      "p50": 37.532,
+      "p95_nearest_rank": 97.685
+    },
+    "live_dev/generated_en/base": {
+      "n": 6,
+      "p50": 67.894,
+      "p95_nearest_rank": 170.019
+    },
+    "live_dev/generated_en/semantic_native": {
+      "n": 6,
+      "p50": 68.592,
+      "p95_nearest_rank": 96.86
+    },
+    "live_dev/generated_es/base": {
+      "n": 6,
+      "p50": 63.662,
+      "p95_nearest_rank": 85.299
+    },
+    "live_dev/generated_es/semantic_native": {
+      "n": 6,
+      "p50": 58.705,
+      "p95_nearest_rank": 100.518
+    },
+    "live_dev/generated_pt/base": {
+      "n": 6,
+      "p50": 63.008,
+      "p95_nearest_rank": 70.967
+    },
+    "live_dev/generated_pt/semantic_native": {
+      "n": 6,
+      "p50": 62.503,
+      "p95_nearest_rank": 83.62
+    },
+    "live_dev/generated_fr/base": {
+      "n": 6,
+      "p50": 85.895,
+      "p95_nearest_rank": 93.987
+    },
+    "live_dev/generated_fr/semantic_native": {
+      "n": 6,
+      "p50": 73.686,
+      "p95_nearest_rank": 108.41
+    },
+    "live_dev/generated_de/base": {
+      "n": 6,
+      "p50": 65.294,
+      "p95_nearest_rank": 86.645
+    },
+    "live_dev/generated_de/semantic_native": {
+      "n": 6,
+      "p50": 63.727,
+      "p95_nearest_rank": 93.713
+    },
+    "live_dev/generated_cn/base": {
+      "n": 6,
+      "p50": 81.034,
+      "p95_nearest_rank": 127.832
+    },
+    "live_dev/generated_cn/semantic_native": {
+      "n": 6,
+      "p50": 69.801,
+      "p95_nearest_rank": 83.137
+    },
+    "live_dev/generated_tw/base": {
+      "n": 6,
+      "p50": 67.112,
+      "p95_nearest_rank": 90.598
+    },
+    "live_dev/generated_tw/semantic_native": {
+      "n": 6,
+      "p50": 67.437,
+      "p95_nearest_rank": 90.888
+    },
+    "live_dev/generated_jp/base": {
+      "n": 6,
+      "p50": 63.184,
+      "p95_nearest_rank": 154.762
+    },
+    "live_dev/generated_jp/semantic_native": {
+      "n": 6,
+      "p50": 55.288,
+      "p95_nearest_rank": 79.778
+    },
+    "live_dev/generated_kr/base": {
+      "n": 6,
+      "p50": 63.805,
+      "p95_nearest_rank": 91.373
+    },
+    "live_dev/generated_kr/semantic_native": {
+      "n": 6,
+      "p50": 79.387,
+      "p95_nearest_rank": 171.52
+    },
+    "live_dev/generated_ru/base": {
+      "n": 6,
+      "p50": 64.574,
+      "p95_nearest_rank": 93.25
+    },
+    "live_dev/generated_ru/semantic_native": {
+      "n": 6,
+      "p50": 70.722,
+      "p95_nearest_rank": 236.016
+    },
+    "live_dev/generated_negative_xp/base": {
+      "n": 6,
+      "p50": 92.804,
+      "p95_nearest_rank": 116.245
+    },
+    "live_dev/generated_negative_xp/semantic_native": {
+      "n": 6,
+      "p50": 87.939,
+      "p95_nearest_rank": 98.921
+    },
+    "live_dev/generated_negative_rank/base": {
+      "n": 6,
+      "p50": 79.72,
+      "p95_nearest_rank": 130.229
+    },
+    "live_dev/generated_negative_rank/semantic_native": {
+      "n": 6,
+      "p50": 79.473,
+      "p95_nearest_rank": 86.34
+    },
+    "live_dev/generated_negative_timer/base": {
+      "n": 6,
+      "p50": 55.634,
+      "p95_nearest_rank": 61.456
+    },
+    "live_dev/generated_negative_timer/semantic_native": {
+      "n": 6,
+      "p50": 56.314,
+      "p95_nearest_rank": 78.906
+    },
+    "live_dev/generated_negative_gold/base": {
+      "n": 6,
+      "p50": 70.489,
+      "p95_nearest_rank": 117.843
+    },
+    "live_dev/generated_negative_gold/semantic_native": {
+      "n": 6,
+      "p50": 85.321,
+      "p95_nearest_rank": 201.702
+    },
+    "live_dev/generated_negative_shop/base": {
+      "n": 6,
+      "p50": 72.746,
+      "p95_nearest_rank": 109.211
+    },
+    "live_dev/generated_negative_shop/semantic_native": {
+      "n": 6,
+      "p50": 67.244,
+      "p95_nearest_rank": 99.315
+    },
+    "live_dev/generated_malformed/base": {
+      "n": 28,
+      "p50": 72.527,
+      "p95_nearest_rank": 166.569
+    },
+    "live_dev/generated_malformed/semantic_native": {
+      "n": 28,
+      "p50": 76.085,
+      "p95_nearest_rank": 104.173
+    },
+    "staged/real_old/base": {
+      "n": 16,
+      "p50": 54.234,
+      "p95_nearest_rank": 140.947
+    },
+    "staged/real_old/semantic_native": {
+      "n": 16,
+      "p50": 39.323,
+      "p95_nearest_rank": 247.071
+    }
+  }
+}

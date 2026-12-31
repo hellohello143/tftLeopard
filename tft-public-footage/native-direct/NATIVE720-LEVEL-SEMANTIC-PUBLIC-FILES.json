@@ -1,0 +1,40 @@
+{
+  "scope": "Native optional level-semantic V1 negative and V2 guarded old-only research. No actual-source labels/media/predictions/weights. Prior native/lowres manifest dependencies.",
+  "files": [
+    {
+      "path": "NATIVE720-LEVEL-SEMANTIC-RESEARCH.md",
+      "bytes": 1981,
+      "sha256": "c76d0e399985fd0099561434bc4367777fd07a759cae785962174ae25d11a8f7"
+    },
+    {
+      "path": "native720_level_semantic_guard.py",
+      "bytes": 3529,
+      "sha256": "e9a6439d6193d7e34d067f75f8bc50f0a28df686cb8ad2ce64cea09429139fcc"
+    },
+    {
+      "path": "eval_native720_level_semantic_dev.py",
+      "bytes": 2788,
+      "sha256": "37a8453ee81303a563683abeca3e88375d866a7708ce311c026ecba11d2099be"
+    },
+    {
+      "path": "native720-level-semantic-dev-aggregate.json",
+      "bytes": 7900,
+      "sha256": "a9dfbb289f2601ef905652d21e3f9bd1db9259b3a21feff007dc253a38efdb0f"
+    },
+    {
+      "path": "native720_level_semantic_guard_v2.py",
+      "bytes": 4724,
+      "sha256": "ac78c19dbc329a3af22b0b6154af566a3a46832dc09d760de28bb25f7a97ab61"
+    },
+    {
+      "path": "eval_native720_level_semantic_v2_dev.py",
+      "bytes": 2854,
+      "sha256": "da2936261e0588e1d125d3c904a54e6ccdbe86056b11187434616a45c70e1040"
+    },
+    {
+      "path": "native720-level-semantic-v2-dev-aggregate.json",
+      "bytes": 8056,
+      "sha256": "755341e3f6394e660400c0e5e70504bfdf2452744d65144b2b5ac26cb3deb4c1"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Optional conservative aggregate gate extension, depends on previously frozen V2; generated schema tests only.",
+  "files": [
+    {
+      "path": "HUD-GATE-V2.1.md",
+      "bytes": 1118,
+      "sha256": "bf581621749745fe78d67498ad61eb0af06ed8bd9061d8edc142e5a8db2590ce"
+    },
+    {
+      "path": "evaluate_gate_v21.py",
+      "bytes": 3093,
+      "sha256": "471c6122b0e4ae409776af86bdb7295ad9ad1139d5cddc91ff96382539a8edc7"
+    },
+    {
+      "path": "test_evaluate_gate_v21.py",
+      "bytes": 1685,
+      "sha256": "44f7461debbd42ad36cebb84e8225a543052f6c3cc5129392c9d089163909f10"
+    }
+  ]
+}

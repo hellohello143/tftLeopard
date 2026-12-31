@@ -1,0 +1,30 @@
+{
+  "scope": "Aggregate checker and public source-free aggregate diagnostics only. No raw source, truth rows, predictions, captures or source identity data.",
+  "files": [
+    {
+      "path": "HUD-GATE-V2.md",
+      "bytes": 2429,
+      "sha256": "a3822ded801c385b8f132a502d02c9375f9d80cdc5a1aa24d555db7726a17b7b"
+    },
+    {
+      "path": "evaluate_gate_v2.py",
+      "bytes": 8530,
+      "sha256": "686d5f03c7f7c90b7ce197365bba9e5f91080df1b5a2c619a5ae6042a6c49b47"
+    },
+    {
+      "path": "test_evaluate_gate_v2.py",
+      "bytes": 5101,
+      "sha256": "a0fbde9e59842bcc540cede204841d397138b933a0628210c2353234ff1185f6"
+    },
+    {
+      "path": "audit_public_hud_gate_v2.py",
+      "bytes": 3753,
+      "sha256": "50b4ce4556f97fed86b10299f74c2948d8b50bad484fb7760c1a5f7e462e0c6a"
+    },
+    {
+      "path": "HUD-GATE-V2-PUBLIC-AGGREGATE-AUDIT.json",
+      "bytes": 82657,
+      "sha256": "8b440d7dc658340e871d6e0366fff14a7d3188c3692831489484423e4739fa26"
+    }
+  ]
+}

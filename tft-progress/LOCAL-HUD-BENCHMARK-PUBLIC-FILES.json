@@ -1,0 +1,26 @@
+{
+  "scope": "Local-only two-phase HUD benchmark runner, documentation and generated unit fixtures only. Depends existing audit_contract.py and previously frozen V2/V2.1; no real media/model weights/labels/identities/row outputs.",
+  "dependency_pins": [
+    {
+      "path": "../tft-vnext-train/modern-hud-qa/code/audit_contract.py",
+      "sha256": "4c48d85e960bf005c36b705795bc1d802092406182986a2a78cb7d14076ac7fb"
+    }
+  ],
+  "files": [
+    {
+      "path": "LOCAL-HUD-BENCHMARK.md",
+      "bytes": 8812,
+      "sha256": "16605c386e9157e364d1e50f04533a2ee98a897af0d3eaec5abdd076cc52a44b"
+    },
+    {
+      "path": "local_hud_benchmark.py",
+      "bytes": 23260,
+      "sha256": "d9770d625d50f856387c83cc25b492e70045a7c6cf09ed4431c61c2b826a0b84"
+    },
+    {
+      "path": "test_local_hud_benchmark.py",
+      "bytes": 10578,
+      "sha256": "2f516b7d976c5e3a7a190cd89e40c839b30d720cd3e82bb194cc586361df8cf2"
+    }
+  ]
+}
