@@ -1,8 +1,8 @@
 """Local-only SQLite/JSONL interface for the source-bound Atlas still sidecar."""
 from __future__ import annotations
-import argparse,hashlib,json,os,sqlite3,tempfile
+import argparse,hashlib,json,os,sqlite3,tempfile,math
 from pathlib import Path
-from collections import Counter
+from collections import Counter,defaultdict
 from still_contract import TABLES,REF,VERSION,canon,validate,ddl,require
 
 def hashed(x):return hashlib.sha256(canon(x).encode()).hexdigest()
@@ -12,6 +12,7 @@ def encode(x,s):
     typ=s.get("anyOf",[s])[0].get("type")
     if x is None:return None
     if typ=="boolean":return int(x)
+    if typ=="number":return float(x)
     if typ in ("string","integer","number"):return x
     return canon(x)
 def decode(x,s):
@@ -31,6 +32,12 @@ def build(release,out,private=False):
             conn.executescript(ddl())
             conn.execute("BEGIN");conn.execute("PRAGMA defer_foreign_keys=ON")
             meta={"schema_version":VERSION,"release_id":release["release_id"],"description":release["description"],"scope":release["scope"],"release_sha256":hashed(release)}
+            # SQLite REAL affinity loses the distinction between 1 and 1.0
+            # and the sign of -0.0. Preserve these JSON representations.
+            special={r["id"]:r["raw_score"] for r in release["candidates"]
+                     if type(r["raw_score"]) is int or
+                     (type(r["raw_score"]) is float and r["raw_score"]==0 and math.copysign(1,r["raw_score"])<0)}
+            if special:meta["raw_score_representations"]=canon(special)
             conn.executemany("INSERT INTO release_meta VALUES(?,?)",meta.items())
             for t,cols in TABLES.items():
                 rows=[tuple(encode(r[k],s) for k,s in cols.items()) for r in release[t]]
@@ -60,6 +67,21 @@ def read_db(path,private=False):
         scope_guard(d,private)
         for t,cols in TABLES.items():
             d[t]=[{k:decode(r[k],s) for k,s in cols.items()} for r in conn.execute(f'SELECT * FROM "{t}" ORDER BY rowid')]
+        if "raw_score_representations" in meta:
+            special=json.loads(meta["raw_score_representations"])
+            if not isinstance(special,dict):raise ValueError("invalid raw score metadata")
+            by_id={r["id"]:r for r in d["candidates"]}
+            for key,value in special.items():
+                if key not in by_id or type(value) not in (int,float) or by_id[key]["raw_score"]!=float(value):
+                    raise ValueError("invalid raw score metadata")
+                by_id[key]["raw_score"]=value
+        elif hashed(d)!=meta["release_sha256"]:
+            # Older databases have no representation metadata. Recover releases
+            # whose integral scores were all supplied as integers, only if the
+            # original digest confirms the reconstruction.
+            for r in d["candidates"]:
+                x=r["raw_score"]
+                if type(x) is float and x.is_integer():r["raw_score"]=int(x)
         if hashed(d)!=meta["release_sha256"]:raise ValueError("release digest mismatch")
     validate(d);return d
 def counters(d):
@@ -76,33 +98,47 @@ def counters(d):
             "source_stills":len(d["stills"]),"distinct_image_sha256":len({idx["sources"][s["source_id"]]["sha256"] for s in d["stills"]}),
             "source_family_groups":len(groups),"verified_capture_dates":sum(s["capture_status"]=="verified_exact_date" for s in d["stills"]),
             "verified_capture_patches":sum(s["patch_status"]=="verified_exact_capture" for s in d["stills"]),
-            "reviewed_known_labels":len(known),"known_machine_facts":0,"unpromoted_machine_candidates":sum(len([v for v in d["candidates"] if v["claim_id"]==r["id"]]) for r in d["claims"] if r["origin"]=="machine_prediction"),
+            "reviewed_known_labels":len(known),"known_machine_facts":0,"unpromoted_machine_candidates":sum(idx["claims"][v["claim_id"]]["origin"]=="machine_prediction" for v in d["candidates"]),
             "machine_claims_with_candidate_on_manual_hidden":len(exposed),"candidate_records":len(d["candidates"]),
             "claim_counts":rows,"prediction_run_counts":[{"run_id":r,"count":n} for r,n in sorted(by_run.items())],
             "catalog_entries":len(d["catalog_entries"]),"scope_note":"Counts are still-local assertions, not independent match counts, timelines or accuracy. Context and predictions are not manual gold."}
-def evidence(d,claim_id):
-    ix=validate(d);c=ix["claims"].get(claim_id)
+def evidence_index(d):
+    ix=validate(d)
+    links=defaultdict(list);candidates=defaultdict(list);relations=defaultdict(list)
+    for r in d["claim_evidence"]:links[r["claim_id"]].append(ix["evidence"][r["evidence_id"]])
+    for r in d["candidates"]:candidates[r["claim_id"]].append(r)
+    for rows in candidates.values():rows.sort(key=lambda r:r["rank"])
+    for r in d["claim_relations"]:
+        relations[r["left_claim_id"]].append(r)
+        relations[r["right_claim_id"]].append(r)
+    return (ix,links,candidates,relations,
+            {r["source_id"]:r for r in d["source_policy"]},
+            {r["group_id"]:r for r in d["group_context"]})
+def indexed_evidence(index,claim_id):
+    ix,links,candidates,relations,policies,groups=index
+    c=ix["claims"].get(claim_id)
     if c is None:raise ValueError("unknown claim")
     s=ix["stills"][c["still_id"]];sub=ix["subjects"][c["subject_id"]];source=ix["sources"][s["source_id"]]
-    ev=[ix["evidence"][l["evidence_id"]] for l in d["claim_evidence"] if l["claim_id"]==claim_id]
-    ca=[x for x in d["candidates"] if x["claim_id"]==claim_id];ca.sort(key=lambda x:x["rank"])
-    roster={}
+    ca=candidates[claim_id];roster={}
     for k in [c["catalog_entry_id"]]+[x["catalog_entry_id"] for x in ca]:
         if k is not None:
             r=ix["catalog_entries"][k];cat=ix["catalogs"][r["catalog_id"]]
             roster[k]={"entry":r,"catalog":cat,"reference_source":ix["sources"][cat["source_id"]],"patch_reference":ix["patches"][cat["patch_id"]]}
-    return {"claim":c,"subject":sub,"still":s,"source":source,"source_policy":next(x for x in d["source_policy"] if x["source_id"]==source["id"]),
-            "source_group":{"split_group":ix["split_groups"][s["group_id"]],"context":next(x for x in d["group_context"] if x["group_id"]==s["group_id"])},
-            "evidence":ev,"candidates":ca,"roster_refs":roster,"run":ix["runs"].get(c["run_id"]),
-            "related":[x for x in d["claim_relations"] if claim_id in (x["left_claim_id"],x["right_claim_id"])]}
+    return {"claim":c,"subject":sub,"still":s,"source":source,"source_policy":policies[source["id"]],
+            "source_group":{"split_group":ix["split_groups"][s["group_id"]],"context":groups[s["group_id"]]},
+            "evidence":links[claim_id],"candidates":ca,"roster_refs":roster,"run":ix["runs"].get(c["run_id"]),
+            "related":relations[claim_id]}
+def evidence(d,claim_id):
+    return indexed_evidence(evidence_index(d),claim_id)
 def export(d,out,private=False,table=None):
     scope_guard(d,private);out=Path(out)
     if table is not None and table not in TABLES:raise ValueError("unknown table")
+    index=evidence_index(d) if table is None else None
     with out.open("x",encoding="utf-8") as f:
         if table:
             for row in d[table]:f.write(canon(row)+"\n")
         else:
-            for c in d["claims"]:f.write(canon(evidence(d,c["id"]))+"\n")
+            for c in d["claims"]:f.write(canon(indexed_evidence(index,c["id"]))+"\n")
     if private:os.chmod(out,0o600)
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--private-local",action="store_true");a=p.add_subparsers(dest="action",required=True)

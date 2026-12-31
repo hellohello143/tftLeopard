@@ -4,6 +4,8 @@ import json
 import sqlite3
 import tempfile
 import unittest
+from unittest.mock import patch
+import still_store
 from pathlib import Path
 
 from still_contract import validate, schema, ddl
@@ -44,6 +46,44 @@ class StillEvidenceTests(unittest.TestCase):
             result = Path(directory) / "claims.jsonl"
             export(self.data, result, table="claims")
             self.assertEqual([json.loads(line) for line in result.read_text().splitlines()], self.data["claims"])
+
+    def test_numeric_score_representations_roundtrip(self):
+        candidates = self.data["candidates"]
+        self.assertGreaterEqual(len(candidates), 3)
+        for row, score in zip(candidates, (1, 1.0, -0.0)):
+            row.update(score_kind="raw_score", raw_score=score)
+        with tempfile.TemporaryDirectory() as directory:
+            db = Path(directory) / "scores.sqlite"
+            build(self.data, db)
+            result = read_db(db)
+            self.assertEqual(still_store.canon(result), still_store.canon(self.data))
+
+    def test_large_integral_score_preserves_exact_json(self):
+        self.data["candidates"][0].update(score_kind="raw_score", raw_score=2**65 + 1)
+        with tempfile.TemporaryDirectory() as directory:
+            db = Path(directory) / "large.sqlite"
+            build(self.data, db)
+            self.assertEqual(read_db(db), self.data)
+
+    def test_legacy_integer_scores_recovered_only_with_matching_digest(self):
+        row = self.data["candidates"][0]
+        row.update(score_kind="raw_score", raw_score=1)
+        with tempfile.TemporaryDirectory() as directory:
+            db = Path(directory) / "legacy.sqlite"
+            build(self.data, db)
+            with sqlite3.connect(db) as conn:
+                conn.execute("DROP TRIGGER sealed_release_meta_delete")
+                conn.execute("DELETE FROM release_meta WHERE key='raw_score_representations'")
+            self.assertEqual(still_store.canon(read_db(db)), still_store.canon(self.data))
+
+    def test_default_export_validates_once(self):
+        with tempfile.TemporaryDirectory() as directory:
+            result = Path(directory) / "evidence.jsonl"
+            expected = [evidence(self.data, c["id"]) for c in self.data["claims"]]
+            with patch.object(still_store, "validate", wraps=validate) as check:
+                export(self.data, result)
+            self.assertEqual(check.call_count, 1)
+            self.assertEqual([json.loads(line) for line in result.read_text().splitlines()], expected)
 
     def test_private_data_requires_opt_in(self):
         private = {"scope": "private_diagnostic_only"}
