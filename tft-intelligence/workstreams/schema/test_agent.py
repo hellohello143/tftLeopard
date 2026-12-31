@@ -1,11 +1,19 @@
-import unittest,json
+import tempfile
+import unittest
 from pathlib import Path
 from checks import Invalid,parse
-from tftdb import open_db
+from tftdb import build, open_db
 from agent_query import dispatch,registry
 D=Path(__file__).resolve().parent
 class AgentQueries(unittest.TestCase):
-    def setUp(self):self.db=open_db(D/"example/synthetic.sqlite");self.addCleanup(self.db.close)
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        path = Path(folder.name) / "synthetic.sqlite"
+        build(parse(D / "example/release.json"), path)
+        self.db = open_db(path)
+        self.addCleanup(self.db.close)
+
     def call(self,name,args):return dispatch(self.db,{"name":name,"arguments":args},"decision","game-A","pA",200)
     def test_registry(self):self.assertEqual(parse(D/"agent-tools.json"),registry())
     def test_backtest(self):self.assertTrue(self.call("state_at",{"at_ms":100})["fields"]);self.assertEqual(len(self.call("events_to",{"at_ms":200})),1)

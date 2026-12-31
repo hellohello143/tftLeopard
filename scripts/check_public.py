@@ -10,16 +10,37 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 IDENTITY = ROOT / "tft-vnext-train/current-set19-identity"
 CORE = (
+    "tft-intelligence/workstreams/ontology/test_ontology.py",
+    "tft-intelligence/workstreams/quality/test_quality.py",
+    "tft-intelligence/workstreams/schema/test_agent.py",
+    "tft-intelligence/workstreams/schema/test_tftdb.py",
     "tft-progress/test_evaluate_gate.py",
+    "tft-progress/test_evaluate_gate_v2.py",
+    "tft-progress/test_evaluate_gate_v21.py",
+    "tft-progress/test_evaluate_gate_v22.py",
+    "tft-vnext-train/still-evidence-atlas/test_still_evidence.py",
     "tft-vision-next/data-program/test_plan.py",
     "tft-vnext-train/current-set19-identity/test_evidence_boundaries.py",
     "tft-vnext-train/modern-hud-qa/code/test_audit_contract.py",
 )
 VISION = (
+    "tft-progress/test_hud_benchmark_contract_v1.py",
+    "tft-progress/test_local_hud_benchmark.py",
+    "tft-progress/test_local_hud_benchmark_v2.py",
+    "tft-progress/test_local_hud_benchmark_v22.py",
+    "tft-vnext-train/entity-localization/native-body-v3/code/test_replay.py",
+    "tft-vnext-train/first-video-diagnostic/test_video_hud_bench.py",
+    "tft-vnext-train/temporal-roi-v6/test_roi_artifacts.py",
     "tft-vnext-train/runtime-demo/test_runtime.py",
     "tft-public-footage/integration-qa/code/test_contracts.py",
     "tft-vnext-train/entity-localization/modern-qa/code/test_benchmark_modern.py",
     "tft-vnext-train/temporal-roi-v6/test_roi.py",
+)
+VIDEO = (
+    "tft-intelligence/workstreams/vision/test_vision.py",
+    "tft-intelligence/workstreams/vision/test_integration.py",
+    "tft-intelligence/workstreams/vision/test_grant_pipeline.py",
+    "tft-vnext-train/temporal-filter/integration/test_adapter.py",
 )
 
 
@@ -66,7 +87,9 @@ def check_demo():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--core", action="store_true", help="only standard-library checks")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--video", action="store_true", help="also run FFmpeg and Tesseract replay tests")
+    mode.add_argument("--core", action="store_true", help="only standard-library checks")
     args = parser.parse_args()
     try:
         for path in CORE:
@@ -76,6 +99,9 @@ def main():
             for path in VISION:
                 run(path)
             check_demo()
+        if args.video:
+            for path in VIDEO:
+                run(path)
     except (OSError, ValueError, subprocess.CalledProcessError) as exc:
         sys.exit(f"Public checks failed: {exc}")
     print("\nPublic checks passed.")

@@ -70,6 +70,25 @@ These are example outputs with the pinned dependencies. **Zero is a value.** A m
 
 [OCR demo guide](docs/START-HERE.md) · [Checkpoint inventory](CHECKPOINTS.json) · [Authorized local inputs](tft-vnext-train/runtime-demo/README.md)
 
+### Follow a replay from pixels to evidence
+
+Watch what happens when a counter disappears. This [offline demo](tft-intelligence/workstreams/vision/README.md) generates a silent clip with uneven frame timing, reads the visible text and shapes, and saves the evidence behind each reading. Use the Python environment above on Ubuntu or Debian.
+
+```sh
+sudo apt-get install -y ffmpeg tesseract-ocr tesseract-ocr-eng fonts-dejavu-core
+python tft-intelligence/workstreams/vision/replay_demo.py --out demo-run
+python tft-intelligence/workstreams/schema/tftdb.py verify demo-run/results/release.sqlite
+```
+
+| Elapsed time | Counter | Shape |
+| --- | --- | --- |
+| 0 and 120 ms | 42 | Triangle |
+| 400 and 600 ms | Unknown view | Unknown view |
+| 760 ms | Covered | Square |
+| 1,160 and 1,360 ms | 57 | Square |
+
+At **760 ms** the shape is visible, but the counter stays unknown. You can inspect all seven samples in `demo-run/results/observations.jsonl`. Omit `--out demo-run` to print the timeline without keeping files.
+
 ## Results
 
 Reading a shop card is easier than recognizing the same unit on a crowded board. The chart counts a result only when the system returned the correct answer. Each row comes from a different small diagnostic sample.
@@ -132,9 +151,12 @@ python scripts/check_public.py --core
 
 # With requirements-public.txt installed
 python scripts/check_public.py
+
+# With the replay tools installed
+python scripts/check_public.py --video
 ```
 
-The core checks cover identity evidence, data planning and HUD scoring. They also replay **1,057 synthetic cases** against the published aggregate in a temporary directory. The full command adds OCR, integrated inference, body matching and temporal sampling tests, then runs the four-crop demo.
+Core checks cover the schema, SQLite round-trips, label quality and benchmark rules. They replay **1,057 synthetic identity cases** against the published aggregate in a temporary directory. The default command adds OCR, body matching, temporal sampling and the four-crop demo. CI uses `--video` to also test extraction, grant revocation and the handoff to the temporal filter.
 
 To contribute a fix, include a small reproducible case. For model changes, report correct, incorrect and withheld counts alongside the test split and timing scope. Keep private screenshots and per-source labels out of pull requests.
 
