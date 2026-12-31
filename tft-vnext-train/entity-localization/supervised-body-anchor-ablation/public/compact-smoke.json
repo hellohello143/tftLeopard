@@ -1,0 +1,84 @@
+{
+  "anchor_profile": {
+    "name": "compact_level_half_octave",
+    "sizes": [
+      [
+        16,
+        23,
+        32
+      ],
+      [
+        32,
+        45,
+        64
+      ],
+      [
+        64,
+        91,
+        128
+      ]
+    ],
+    "ratios": [
+      [
+        0.5,
+        1.0,
+        2.0
+      ],
+      [
+        0.5,
+        1.0,
+        2.0
+      ],
+      [
+        0.5,
+        1.0,
+        2.0
+      ]
+    ],
+    "anchors_per_location": 9,
+    "feature_channels": 256,
+    "anchor_head_shape": {
+      "rpn.head.cls_logits.weight": [
+        9,
+        256,
+        1,
+        1
+      ],
+      "rpn.head.cls_logits.bias": [
+        9
+      ],
+      "rpn.head.bbox_pred.weight": [
+        36,
+        256,
+        1,
+        1
+      ],
+      "rpn.head.bbox_pred.bias": [
+        36
+      ]
+    }
+  },
+  "anchor_profile_sha256": "1b8f1ce54dbf57cbae56b1240dc9f688ccfbd880a3cd25ff3314715c15335bf5",
+  "cross_profile_head_rejected": true,
+  "metadata_tamper_rejected": true,
+  "scope": "Actual CPU optimizer/backprop, checkpoint reload, source-sealed calibration, locked evaluation and candidate inference ran on six original generated tiny fixtures only. One training step, not representative detector training or accuracy. No third-party source data, assets or labels. Metric implementation exercised but generated score deliberately not reported as model performance.",
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "generated_frames": 6,
+  "train_frames": 2,
+  "optimizer_steps": 1,
+  "finite_loss": true,
+  "checkpoint_sha256": "28241610a73e3cc840217fe21527b8da60d166673f376576197ce42ba0d645b3",
+  "checkpoint_reloaded": true,
+  "calibration_frames": 2,
+  "locked_frames": 2,
+  "calibration_receipt_verified": true,
+  "locked_threshold_frozen": true,
+  "metadata_calibration_digests_pinned": true,
+  "real_zero_calibration_gate_implemented": true,
+  "hardware_timing_recorded": true,
+  "source_geometry_inference_verified": true,
+  "raw_detector_candidate_path_exercised": true,
+  "unknown_scene_no_candidates": true,
+  "known_machine_facts": 0
+}

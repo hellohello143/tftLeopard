@@ -1,0 +1,147 @@
+{
+  "scope": "Same 188 generated oracle label crops; four balanced CPU reader arms; no real footage, fitting, model promotion, or full-frame timing.",
+  "model_revision": "ed152b8b495f84de93cda5709d768548a9127622",
+  "assets": {
+    "inference.onnx": [
+      16534782,
+      "da72dc72ca4dc220df0dfde68c1dedc31c58d3e76a25871122e5056227d50092"
+    ],
+    "inference.yml": [
+      148345,
+      "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+    ]
+  },
+  "vocab": {
+    "v6tiny_compact": {
+      "symbols": 6906,
+      "complete_wordform": {
+        "en": true,
+        "tw": true,
+        "jp": false
+      }
+    },
+    "v6medium_compact": {
+      "symbols": 18710,
+      "complete_wordform": {
+        "en": true,
+        "tw": true,
+        "jp": true
+      }
+    },
+    "v5mobile_compact": {
+      "symbols": 18385,
+      "complete_wordform": {
+        "en": true,
+        "tw": true,
+        "jp": true
+      }
+    },
+    "v5mobile_pad320": {
+      "symbols": 18385,
+      "complete_wordform": {
+        "en": true,
+        "tw": true,
+        "jp": true
+      }
+    }
+  },
+  "counts": {
+    "en": {
+      "v6tiny_compact_withheld": 7,
+      "v6tiny_compact_grammar_and_same_digit": 29,
+      "v6medium_compact_correct": 36,
+      "v6medium_compact_grammar_and_same_digit": 36,
+      "v5mobile_compact_withheld": 10,
+      "v5mobile_compact_grammar_and_same_digit": 26,
+      "v5mobile_pad320_withheld": 10,
+      "v5mobile_pad320_grammar_and_same_digit": 26,
+      "v6tiny_compact_correct": 28,
+      "v5mobile_compact_correct": 26,
+      "v5mobile_pad320_correct": 26,
+      "v6tiny_compact_other_prefix_same_digit": 1
+    },
+    "tw": {
+      "v6tiny_compact_withheld": 24,
+      "v6tiny_compact_grammar_and_same_digit": 12,
+      "v6medium_compact_other_prefix_same_digit": 24,
+      "v6medium_compact_grammar_and_same_digit": 25,
+      "v5mobile_compact_withheld": 25,
+      "v5mobile_compact_grammar_and_same_digit": 11,
+      "v5mobile_pad320_other_prefix_same_digit": 14,
+      "v5mobile_pad320_grammar_and_same_digit": 14,
+      "v5mobile_pad320_withheld": 22,
+      "v6medium_compact_withheld": 11,
+      "v5mobile_compact_other_prefix_same_digit": 11,
+      "v6tiny_compact_correct": 12,
+      "v6medium_compact_correct": 1
+    },
+    "jp": {
+      "v6tiny_compact_withheld": 36,
+      "v6tiny_compact_grammar_and_same_digit": 0,
+      "v6medium_compact_correct": 36,
+      "v6medium_compact_grammar_and_same_digit": 36,
+      "v5mobile_compact_withheld": 16,
+      "v5mobile_compact_grammar_and_same_digit": 20,
+      "v5mobile_pad320_withheld": 16,
+      "v5mobile_pad320_grammar_and_same_digit": 20,
+      "v5mobile_compact_correct": 20,
+      "v5mobile_pad320_correct": 20
+    },
+    "negative": {
+      "v6tiny_compact_withheld": 80,
+      "v6medium_compact_withheld": 80,
+      "v5mobile_compact_withheld": 80,
+      "v5mobile_pad320_withheld": 80
+    }
+  },
+  "v5_compact_pad320_decision_agreement": {
+    "en_v5_padding_decision_same": 36,
+    "tw_v5_padding_decision_same": 33,
+    "jp_v5_padding_decision_same": 36,
+    "negative_v5_padding_decision_same": 80
+  },
+  "one_crop_read_ms": {
+    "v6tiny_compact": {
+      "n": 564,
+      "p50": 3.366,
+      "p95_nearest_rank": 4.279
+    },
+    "v6medium_compact": {
+      "n": 564,
+      "p50": 69.51,
+      "p95_nearest_rank": 90.54
+    },
+    "v5mobile_compact": {
+      "n": 564,
+      "p50": 13.13,
+      "p95_nearest_rank": 17.441
+    },
+    "v5mobile_pad320": {
+      "n": 564,
+      "p50": 21.124,
+      "p95_nearest_rank": 23.633
+    }
+  },
+  "three_view_oracle_ms": {
+    "v6tiny_compact": {
+      "n": 188,
+      "p50": 10.296,
+      "p95_nearest_rank": 13.128
+    },
+    "v6medium_compact": {
+      "n": 188,
+      "p50": 209.81,
+      "p95_nearest_rank": 272.272
+    },
+    "v5mobile_compact": {
+      "n": 188,
+      "p50": 39.798,
+      "p95_nearest_rank": 53.308
+    },
+    "v5mobile_pad320": {
+      "n": 188,
+      "p50": 63.846,
+      "p95_nearest_rank": 72.154
+    }
+  }
+}

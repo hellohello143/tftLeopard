@@ -1,0 +1,52 @@
+{
+  "scope": "Official Apache-2.0 checkpoint generated-only comparative oracle diagnostics. No private images, downloaded ONNX, downloaded YAML, raw predictions, or model promotion.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 1146,
+      "sha256": "c876f794f455b4b8e77b12e5a5c149105b5514b7df48e7e8e24a6e39d9ed2a09"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4138,
+      "sha256": "848dde718b53067c499e3138849d80b2bc2f7f072bcd827260a1688d4d4d1ece"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 2238,
+      "sha256": "9c10abe246eab8ac86e81efcf1b15140539bf7fcac5dc1f37f6af7632bc13bf9"
+    },
+    {
+      "path": "v5_reader.py",
+      "bytes": 2868,
+      "sha256": "3a40f840cc41b9fbae0e2e6950ad48498a4c5b136316f4cda913528068389b4e"
+    },
+    {
+      "path": "compare.py",
+      "bytes": 3328,
+      "sha256": "e3593b81a0a298ed4e5fbb297e03ed57f50426a164d78a661f7e71cc97a2058e"
+    },
+    {
+      "path": "test_reader.py",
+      "bytes": 1244,
+      "sha256": "15f7edfe3caaa9af25f1706db960431ee0e6146caf724b7e4b6f67773fca0f68"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 3985,
+      "sha256": "a91cfd5504cdaa90c90cdea2cb203cd55c44fc2ba3d3a8727d036159fec74e91"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 3983,
+      "sha256": "9038eae2694e5b1fbdc6ef956bb5d691c7231dc6ee379ae4dd949e921cdde6e6"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/level-lexical-oracle-audit/evaluate.py": "97573f78499c3efadbe7eb2df15039da00d993ea75251293eff6b6e0f2da41f8",
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-vnext-train/pretrained-ocr/medium_probe.py": "31e21429400327c0b34036b45fde57a429fef4f13d06b40e1c9e5bc6762dcda1",
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5",
+    "tft-vnext-train/pretrained-ocr/model-manifest.json": "8a721e1aaec52a1c1e52e4b6c0ba8f31932f954f475212c417abc52a7d55815f"
+  }
+}

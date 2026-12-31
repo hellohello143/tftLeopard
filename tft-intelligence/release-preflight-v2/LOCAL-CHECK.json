@@ -1,0 +1,13 @@
+{
+  "manifest_count": 5,
+  "public_payload_files": 34,
+  "public_dependency_pins": 18,
+  "local_hashes_match": true,
+  "unresolved_upstream_dependency_pins": 10,
+  "protocol_locks_individually_format_reviewed": 4,
+  "protected_ledger_pins_not_checked": 8,
+  "external_font_pins_not_checked": 2,
+  "trusted_complete_tree_supplied": false,
+  "full_source_verification_passed": false,
+  "runtime_prerequisites_verified": false
+}

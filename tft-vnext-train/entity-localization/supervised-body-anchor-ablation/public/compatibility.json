@@ -1,0 +1,7 @@
+{
+  "scope": "Both generated-only software smoke artifacts. No gameplay.",
+  "cross_profile_calibration_rejected": true,
+  "foreign_checkpoint_correctly_hashed_but_wrong_head_rejected": true,
+  "original_profile_sha256": "f048a97edfcef756fc06b50e2e8aa95c78e4853e6190b052360e01e7b2bba7ef",
+  "compact_profile_sha256": "1b8f1ce54dbf57cbae56b1240dc9f688ccfbd880a3cd25ff3314715c15335bf5"
+}

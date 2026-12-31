@@ -1,0 +1,20 @@
+{
+  "scope": "Original source, documentation and generated tests only. No private raster, predictions, review or aggregate artifact.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9170,
+      "sha256": "c60dcfe77f7c4fa71b17dae48b7d6d8282abd0344a3dcb8625ba9fa24c6e6d18"
+    },
+    {
+      "path": "region_audit.py",
+      "bytes": 11613,
+      "sha256": "50a5afbf02761c3cc4b0a81af33e3c1aa941a53ca283cd52c7a51ce8889ecdc6"
+    },
+    {
+      "path": "test_region_audit.py",
+      "bytes": 9535,
+      "sha256": "4efffbf03dd08118c954045d5969d7664604eb4efbb9c625e0b17099bc1b74f2"
+    }
+  ]
+}

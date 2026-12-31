@@ -1,0 +1,55 @@
+{
+  "scope": "Additive original source, fixture generator, tests, dependency hashes and generated-only smoke summaries; no checkpoints, private fixtures, real sources, predictions or rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "671b9d70db4964419d8a0e2125b1adfe0e81f00a8c942040fedf8a621501ab72",
+      "bytes": 4681
+    },
+    {
+      "path": "DEPENDENCIES.lock",
+      "sha256": "d822dddba39f275c59136825f179a18f2c30d265956bc95ae0d6373d0983b7a2",
+      "bytes": 658
+    },
+    {
+      "path": "anchor_profile.py",
+      "sha256": "4c6b68234f6f94adcfad0cbcb2a591a1dfd660f19d6d6f7b230935842d660d61",
+      "bytes": 1954
+    },
+    {
+      "path": "detector.py",
+      "sha256": "0cb1817f490b16d65efbaeb6503cf0411f37c07e5e37b70194b95a0e6b910c07",
+      "bytes": 19094
+    },
+    {
+      "path": "smoke.py",
+      "sha256": "c80b28f7da07a9a01349c6af88d0ce2d61a3ed5aa76e07f73671f1cc5c6bf2e1",
+      "bytes": 5844
+    },
+    {
+      "path": "test_profiles.py",
+      "sha256": "d3d73109027eeffe31229ef4da4481f572ba595941b822cbd03fbed8ad0aec12",
+      "bytes": 3123
+    },
+    {
+      "path": "verify_smoke.py",
+      "sha256": "6ed665613b7c2b34e5cd8dcdc40817f5d8b4e33a4e92f6fc22d53308c6e6c514",
+      "bytes": 1805
+    },
+    {
+      "path": "public/compact-smoke.json",
+      "sha256": "079cb06df826f31671b6dd55bc48e310020ef9ae76260e25672e5bc2b2b154d4",
+      "bytes": 2079
+    },
+    {
+      "path": "public/original-smoke.json",
+      "sha256": "acea2b5bb5af50aea9f2e04d63eefa5130ef2005179fda3854bddbbe1eb56dc3",
+      "bytes": 2145
+    },
+    {
+      "path": "public/compatibility.json",
+      "sha256": "21c13f90bda53433a2c8e603ed4d2f0e91f3794d1a735c8d5319def3693325ba",
+      "bytes": 386
+    }
+  ]
+}

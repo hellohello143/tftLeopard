@@ -1,0 +1,6 @@
+f87e7b8d6aeee022b50668e102f8dd0e7dbc9bb31aabd7e99c5950c5d164ec42  ../supervised-body-detector-v2/detector.py
+488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e  ../supervised-body-detector-v2/prepare.py
+396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c  ../supervised-body-detector-v2/metrics.py
+57f36f83bf393b0328242df7ee78908bafd32999d7d0d22018311971c2a34425  ../supervised-body-detector-v2/requirements-core.txt
+7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f  ../body-training-contract-v2/contract.py
+dd06d3725552f89fb5ccbf15862d2a0aecedfd833899082879fd3454a8acb497  ../body-anchor-profile-audit/profiles.py

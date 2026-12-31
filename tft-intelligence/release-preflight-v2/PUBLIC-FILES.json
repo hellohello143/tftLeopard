@@ -1,0 +1,32 @@
+{
+  "scope": "first-party v2 source-only verifier extension, generated tests, docs and local metadata aggregate; no media or runtime data",
+  "existing_dependency_pins": [
+    {
+      "path": "../release-preflight/verify_packages.py",
+      "bytes": 13674,
+      "sha256": "fe762f3f827d8e1c19b83c06d7e441b8331835ed6036b4568be94dda12200d25"
+    }
+  ],
+  "files": [
+    {
+      "path": "verify_packages_v2.py",
+      "bytes": 11452,
+      "sha256": "72249c9ab79604e2dbbad5dbe196108f5608c63e1ef17e957c28f18f1a28b064"
+    },
+    {
+      "path": "test_v2.py",
+      "bytes": 4451,
+      "sha256": "4a06c7704f1fd3cfc046614478038b7a53809cdac4f5f2d44ec0c0f1f938ca27"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4566,
+      "sha256": "a387088752d6062cd1eb2525b2b1bae2a0119c2b9d8c1cde43a5a502fa442c6a"
+    },
+    {
+      "path": "LOCAL-CHECK.json",
+      "bytes": 426,
+      "sha256": "dea2e322f82d9676c97c287f8ea5b1441de0f11f344b54b332b0adef23f96002"
+    }
+  ]
+}
