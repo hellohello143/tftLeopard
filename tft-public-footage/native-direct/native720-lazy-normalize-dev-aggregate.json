@@ -1,0 +1,60 @@
+{
+  "scope": "Prior nine known 1280 live development and sixteen staged sources generated to 1920/2560/1600; not actual higher-raster gameplay. Random hard pixel band equality at explicitly supported 1920,2560,3840 and unexpected crop fallback. Same exact viewport route and frozen stage-track backend. Output parity includes all source fields/attempts and normalized model output except timing/normalization audit. Full paired warmed CPU excludes file decode; no previously scored genuine2560 or other holdouts used.",
+  "pins": {
+    "native720_lazy_normalize_router.py": "17188a0668a7387ac9b4e1e42984fa82d84e1e049adca001f74140d3c788c27e",
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c"
+  },
+  "audit": {
+    "random_bands_pixel_exact": 6,
+    "random_panel_resize_exact": 3,
+    "unexpected_middle_fallback_exact": 3,
+    "whole_source_output_exact": 75,
+    "exact_source_lanczos_bands": 48,
+    "lazy_frames_without_full_materialization": 48,
+    "full_unproven_scale": 24,
+    "not_routed": 3
+  },
+  "full_frame_ms": {
+    "live_dev/generated1920/full_normalization": {
+      "n": 36,
+      "p50": 113.142,
+      "p95_nearest_rank": 279.218
+    },
+    "live_dev/generated1920/lazy_exact": {
+      "n": 36,
+      "p50": 76.023,
+      "p95_nearest_rank": 144.917
+    },
+    "live_dev/generated2560/lazy_exact": {
+      "n": 36,
+      "p50": 87.709,
+      "p95_nearest_rank": 190.111
+    },
+    "live_dev/generated2560/full_normalization": {
+      "n": 36,
+      "p50": 131.145,
+      "p95_nearest_rank": 277.891
+    },
+    "staged/generated1920/full_normalization": {
+      "n": 64,
+      "p50": 110.329,
+      "p95_nearest_rank": 300.159
+    },
+    "staged/generated1920/lazy_exact": {
+      "n": 64,
+      "p50": 70.764,
+      "p95_nearest_rank": 196.384
+    },
+    "staged/generated2560/lazy_exact": {
+      "n": 64,
+      "p50": 82.708,
+      "p95_nearest_rank": 241.163
+    },
+    "staged/generated2560/full_normalization": {
+      "n": 64,
+      "p50": 121.118,
+      "p95_nearest_rank": 299.949
+    }
+  }
+}

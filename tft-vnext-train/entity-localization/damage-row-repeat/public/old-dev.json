@@ -1,0 +1,67 @@
+{
+  "scope": "Four old previously seen dev actual sidebar frames, two1280 and two640, broad row refs reviewed; old source numeric truth only one actual1280 source. New repeated-row model developed on these old scenes; not prospective accuracy. Matching one-to-one IoU>=.5. Ten prior old non-damage controls forced scene incorrectly to quantify ambiguity; normal unknown gate withholds all. No later genuine2560 test accessed or rescored. Geometry timing decode+candidate list, no OCR. No portrait identity or canonical damage stats.",
+  "results": {
+    "old_1280": {
+      "prior": {
+        "frames": 2,
+        "refs": 11,
+        "props": 5,
+        "matches": 5,
+        "number_exact": 5,
+        "number_wrong": 0,
+        "number_withheld": 0,
+        "p50_ms": 20.4,
+        "p95_ms": 25.1,
+        "unmatched": 0,
+        "missed": 6
+      },
+      "repeat": {
+        "frames": 2,
+        "refs": 11,
+        "props": 11,
+        "matches": 11,
+        "number_exact": 5,
+        "number_wrong": 0,
+        "number_withheld": 0,
+        "p50_ms": 100.9,
+        "p95_ms": 133.6,
+        "unmatched": 0,
+        "missed": 0
+      }
+    },
+    "old_640": {
+      "prior": {
+        "frames": 2,
+        "refs": 10,
+        "props": 3,
+        "matches": 3,
+        "number_exact": 0,
+        "number_wrong": 0,
+        "number_withheld": 0,
+        "p50_ms": 5.2,
+        "p95_ms": 10.2,
+        "unmatched": 0,
+        "missed": 7
+      },
+      "repeat": {
+        "frames": 2,
+        "refs": 10,
+        "props": 13,
+        "matches": 10,
+        "number_exact": 0,
+        "number_wrong": 0,
+        "number_withheld": 0,
+        "p50_ms": 89.7,
+        "p95_ms": 113.5,
+        "unmatched": 3,
+        "missed": 0
+      }
+    }
+  },
+  "forced_wrong_scene_controls": {
+    "frames": 10,
+    "frames_with_spurious_proposals": 10,
+    "total_spurious_proposals": 94,
+    "correct_unknown_gate_count": 0
+  }
+}

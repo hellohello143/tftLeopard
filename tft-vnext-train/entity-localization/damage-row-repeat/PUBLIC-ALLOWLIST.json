@@ -1,0 +1,30 @@
+{
+  "scope": "Original source, original generated tests and aggregate old-dev/negative-control results only. No fresh source accuracy claim, external media or private raw annotation data.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "db2a1875efaac04e70d16f43b2211a5b38219e556b2f4fd45bf234065d5cfe4e",
+      "bytes": 1617
+    },
+    {
+      "path": "repeat_rows.py",
+      "sha256": "181b11644c7f94f453e69cac6cb34e3e00b4dbb3fc3622784ea2c87354a247fe",
+      "bytes": 4069
+    },
+    {
+      "path": "test_repeat.py",
+      "sha256": "e2146d025e93ac95520be53e99de6608b9271ddcc5bda7f67fb565249da01429",
+      "bytes": 1138
+    },
+    {
+      "path": "audit_dev.py",
+      "sha256": "ac3ff14a207e82cc9be3443c0776dc71170c54468af846cfb1cbd858d0db4302",
+      "bytes": 3783
+    },
+    {
+      "path": "public/old-dev.json",
+      "sha256": "9e3b71fd966003888ecaba87793f5a715e621c1ef04ebb8be7688cf970bd9f38",
+      "bytes": 1922
+    }
+  ]
+}

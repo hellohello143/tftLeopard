@@ -1,0 +1,6 @@
+# Independent fresh 640 drag-preview body geometry
+One new currently sourced 640×360 direct static preview, actual visible drag grid. Source-only visual review independently froze 12 plausible visible body bounds (eight clear; six local bench; one cyan-highlighted dragged-display marked separately). No names, panel semantic labels or consensus geometry read before primary benchmark.
+
+Unchanged frozen ridge cap8: 5/12 bodies at IoU≥.50 from eight candidates, three matched bench, seven misses, three unmatched, decode/source SHA/JSON p95 21.6ms. Cap16: 8/12 from16, five bench, four misses, eight unmatched, p95 19.5ms; tiny one-source timing, not stable FPS. Highlighted dragged display missed in both cap arms. Secondary geometry-only check after freeze against two independent reviewed dragged-display bounds and consensus box yields max IoU .267/.450/.340 (same at both caps). Never infer selected world body association, deployed cell, identity, ownership or inventory. Partial labels do not establish true precision; one image not representative.
+
+Run python -m unittest -v test_matching for generated one-to-one matching checks. Existing approved private manifest and image/source hashes needed by evaluator and secondary geometric comparison; source rows, identity labels, screenshots and prediction boxes excluded here.

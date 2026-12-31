@@ -1,0 +1,35 @@
+{
+  "scope": "Original source, generated matching tests and aggregate results only. No source media, labeled coordinates, source-specific identities, or prediction rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3371baded970b1d5a1e9382c8fda17beabbedc0ff16e8db826e6d61a3c321d6b",
+      "bytes": 1335
+    },
+    {
+      "path": "evaluate_vakio.py",
+      "sha256": "9012b50928d9e6a1d123e8b11d4b8b9a265b81c565c7f62883303c7ab85f54d2",
+      "bytes": 3034
+    },
+    {
+      "path": "selected_display.py",
+      "sha256": "d5b5867caaa71579110d4396256e494e9d4a6410a6357a6b2ed9f359232a1516",
+      "bytes": 1549
+    },
+    {
+      "path": "test_matching.py",
+      "sha256": "daf8bcb54b1e46c5908251c97abe87f0699eb23d1045dcb8b400c4308a623195",
+      "bytes": 276
+    },
+    {
+      "path": "public/aggregate.json",
+      "sha256": "50df0d3285d353fe97aba6b550d5d8cffa982a122cabfbe9c6af6b3eafeaa35f",
+      "bytes": 1032
+    },
+    {
+      "path": "public/selected-display.json",
+      "sha256": "f29db7feeceabb46f8b23a8bd1412bef96bf1fd0dab10459d78b5066c3b9f72c",
+      "bytes": 836
+    }
+  ]
+}

@@ -16,3 +16,9 @@ One distinct original 640×360 source with independently reviewed printed visibl
 - No trusted canonical identity, item identity, ownership or time.
 
 This independent negative star outcome and the old literal OCR failures favor manual typed display evidence rather than hallucinated automatic state. The guarded wrapper explicitly separates visible panel equipment display from selected world body, actual ownership and unit tier. No media, raw per-source labels, competitor geometry rows or private models distributed.
+
+## Two additional prospective clipped native640 equipped-panel sources
+
+Two distinct creator source 640×360 panels, independently agreed printed literal names, three visible occupied icon squares each, one with three gold pips and one with two white pips. Portrait art clipped and no reliable body link; partial competitor groups do not establish completeness or body assignment. Unchanged guard: 0 literal OCR attempts, 2/2 clipped portraits withheld, **0/2 positive pip candidates correct, 2/2 withheld, 0 wrong**. Both manually reviewed visible equipment icon counts preserved as display observations only, zero complete groups/competitor sets and zero spatial shortlists. Warm compute p95 1.42ms. Source-local only, no item/owner/body/tier facts.
+
+Across three genuine prospective clipped source stills (Xyronic plus these two), all literal attempts guarded, all portraits withheld; pip 0/3 correct (one wrong, two withheld), all three reviewed visible item count observations preserved, no group/selection promotion. These are distinct source observations with incomplete competitor sets, not complete equipped-item or star-tier accuracy. See PUBLIC-PANEL640-GUARDED-FRESH-EQUIPPED2-AGGREGATE.json.

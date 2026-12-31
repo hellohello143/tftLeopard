@@ -1,0 +1,35 @@
+{
+  "scope": "One newly acquired 640 source, 12 selected plausible visible body refs before predictor or semantic review. Cyan highlighted dragged display distinctly tagged; not deployed cell/rank/identity. Geometry-only 640 ridge source-bound CLI, one-to-one IoU\u2265.50, incomplete partial refs. No known occupancy or body ID.",
+  "results": {
+    "8": {
+      "refs": 12,
+      "proposals": 8,
+      "matches": 5,
+      "missed": 7,
+      "unmatched": 3,
+      "independent_drag_display_matched": false,
+      "clear_refs": 8,
+      "clear_matches": 5,
+      "local_bench_refs": 6,
+      "bench_matches": 3,
+      "p50_ms": 20.6,
+      "p95_ms": 21.6,
+      "timed_calls": 7
+    },
+    "16": {
+      "refs": 12,
+      "proposals": 16,
+      "matches": 8,
+      "missed": 4,
+      "unmatched": 8,
+      "independent_drag_display_matched": false,
+      "clear_refs": 8,
+      "clear_matches": 7,
+      "local_bench_refs": 6,
+      "bench_matches": 5,
+      "p50_ms": 17.8,
+      "p95_ms": 19.5,
+      "timed_calls": 7
+    }
+  }
+}

@@ -9,3 +9,4 @@ panel640_guarded_transfer.py
 test_panel640_guarded_transfer.py
 evaluate_panel640_guarded.py
 PUBLIC-PANEL640-GUARDED-FRESH-XYRONIC-AGGREGATE.json
+PUBLIC-PANEL640-GUARDED-FRESH-EQUIPPED2-AGGREGATE.json

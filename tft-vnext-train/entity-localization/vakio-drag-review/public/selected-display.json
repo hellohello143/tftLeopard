@@ -1,0 +1,27 @@
+{
+  "scope": "Secondary geometry check on same previously scored source, using only two independently reviewed dragged-display regions and consensus display box. Primary body refs already frozen. No selected identity, item link, possession or cell assignment. Same predictions, no tuning.",
+  "results": {
+    "8": {
+      "max_iou_by_independent_reviewers_and_consensus": [
+        0.267,
+        0.45,
+        0.34
+      ],
+      "matched_by_both_reviewers": false,
+      "matched_consensus_display": false,
+      "deployed_cell": null,
+      "unit_id": null
+    },
+    "16": {
+      "max_iou_by_independent_reviewers_and_consensus": [
+        0.267,
+        0.45,
+        0.34
+      ],
+      "matched_by_both_reviewers": false,
+      "matched_consensus_display": false,
+      "deployed_cell": null,
+      "unit_id": null
+    }
+  }
+}

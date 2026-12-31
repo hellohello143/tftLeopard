@@ -1,0 +1,30 @@
+{
+  "scope": "Original exact lazy normalization source, prior-development-only aggregate, generated tests and docs; no private source rows/media or model weights.",
+  "files": [
+    {
+      "path": "NATIVE720-LAZY-NORMALIZE.md",
+      "bytes": 3754,
+      "sha256": "d87eb4be28abc772f5247817655ec39df3401bd0fe0f05fabec31b337d29f776"
+    },
+    {
+      "path": "native720_lazy_normalize_router.py",
+      "bytes": 4833,
+      "sha256": "17188a0668a7387ac9b4e1e42984fa82d84e1e049adca001f74140d3c788c27e"
+    },
+    {
+      "path": "eval_native720_lazy_normalize_dev.py",
+      "bytes": 3589,
+      "sha256": "674bac06eb809e85c72822b49b0a7c50ebc43f0db82ab9985a3e0a49c01ff131"
+    },
+    {
+      "path": "test_native720_lazy_normalize.py",
+      "bytes": 2612,
+      "sha256": "90a4398de02d0e694d2938b32514eb79aeb0216546e4c024556154be2a85fc62"
+    },
+    {
+      "path": "native720-lazy-normalize-dev-aggregate.json",
+      "bytes": 2182,
+      "sha256": "118d7deb47399224c8e6a90292e404b12bed8fdab8fae5911a269e37c66dd741"
+    }
+  ]
+}

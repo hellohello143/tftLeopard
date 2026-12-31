@@ -1,0 +1,38 @@
+{
+  "source_stills": 3,
+  "source_groups": 2,
+  "independent_new_scenes": 0,
+  "fixed_top_k": 4,
+  "results": {
+    "strict": {
+      "frames": 3,
+      "body_proposals": 27,
+      "dino_cascade_crops": 12,
+      "target_retained": 3,
+      "full_dino_top3_retained": 7,
+      "full_dino_top3_opportunities": 9,
+      "target_full_top1": 1,
+      "target_full_top3": 3,
+      "target_cascade_top1": 2,
+      "target_cascade_top3": 3,
+      "full_frame_p95_ms": 1405.2820964,
+      "cascade_frame_p95_ms": 482.22204039999997
+    },
+    "broad": {
+      "frames": 3,
+      "body_proposals": 35,
+      "dino_cascade_crops": 12,
+      "target_retained": 3,
+      "full_dino_top3_retained": 5,
+      "full_dino_top3_opportunities": 9,
+      "target_full_top1": 1,
+      "target_full_top3": 3,
+      "target_cascade_top1": 1,
+      "target_cascade_top3": 3,
+      "full_frame_p95_ms": 1779.2146925,
+      "cascade_frame_p95_ms": 523.1361557
+    }
+  },
+  "trusted_identity_assignments": 0,
+  "scope": "Old Janelle/Shaunz competitor sources only; fixed frozen generated-reference MobileNet query shortlist then original frozen DINO rerank, no real fit or tuning. Same source strict/broad sensitivity. Full and cascade warm CPU include crop preparation/backbones/classifier/ranking, exclude loading/initialization. n=3 per policy, no full-game speed/accuracy claim. Candidate ranking only. Keep full original prospective diagnostic."
+}

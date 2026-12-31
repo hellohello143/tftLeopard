@@ -1,0 +1,30 @@
+{
+  "scope": "Original source, tests and aggregate old development/derivative data only; no genuine new2560 semantic test, source pixels or raw annotations.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5a2bd03a00b3de74076aabc848203ffa22d25c28b6d73dd0d70bc640408d1b4b",
+      "bytes": 1794
+    },
+    {
+      "path": "viewport_damage.py",
+      "sha256": "dd799907bb35475c1eb27721e4e5e2993505c06ab3f0b59ccde8bc2ee713a421",
+      "bytes": 3470
+    },
+    {
+      "path": "test_damage_viewport.py",
+      "sha256": "9ccc96c6016f93db3663e5cc7f436c63ec47ee3dda2b3face9e6da1bca3bd53f",
+      "bytes": 1634
+    },
+    {
+      "path": "audit.py",
+      "sha256": "b76addc1c78fa65c5a3f990fd9d3c8f5bc4474d669b982c8cfbf751f65176e2f",
+      "bytes": 4565
+    },
+    {
+      "path": "public/old-dev.json",
+      "sha256": "eb261d86e0b2f29ed91d816ab0e874c241dec8253994f9e6f09a3b9831212916",
+      "bytes": 4505
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "scope": "Four previously seen old actual source damage panels (two1280,two640), source hashes/crop labels verified, plus generated bilinear PNG resizes to 640/1280/1920/2560 from same original. No new 2560 semantic test. Every direct full-frame frozen damage rectangle equals exact wrapper projection across all sizes. No layout threshold altered. Broad row IoU>=.5, original exact numeric truth only for one prior seen source. Text candidate read from original resized raster not confirmed game damage. Direct timing decode+geometry vs wrapper read bytes/hash/decode/geometry+JSON and crop hash; different overhead. No identity/owner/occupancy.",
+  "complete_geometry_parity_cases": 16,
+  "total_cases": 16,
+  "results": {
+    "derived_1280_to_640": {
+      "frames": 2,
+      "reference_rows": 11,
+      "direct_proposals": 5,
+      "wrapper_proposals": 5,
+      "direct_matches": 5,
+      "wrapper_matches": 5,
+      "complete_box_parity_frames": 2,
+      "number_exact": 2,
+      "number_withheld": 3,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        17.1,
+        23.4
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        13.6,
+        30.8
+      ]
+    },
+    "actual_1280": {
+      "frames": 2,
+      "reference_rows": 11,
+      "direct_proposals": 5,
+      "wrapper_proposals": 5,
+      "direct_matches": 5,
+      "wrapper_matches": 5,
+      "complete_box_parity_frames": 2,
+      "number_exact": 5,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        18.4,
+        31.2
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        17.6,
+        37.7
+      ]
+    },
+    "derived_1280_to_1920": {
+      "frames": 2,
+      "reference_rows": 11,
+      "direct_proposals": 5,
+      "wrapper_proposals": 5,
+      "direct_matches": 5,
+      "wrapper_matches": 5,
+      "complete_box_parity_frames": 2,
+      "number_exact": 5,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        83.6,
+        342.4
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        105.3,
+        121.5
+      ]
+    },
+    "derived_1280_to_2560": {
+      "frames": 2,
+      "reference_rows": 11,
+      "direct_proposals": 5,
+      "wrapper_proposals": 5,
+      "direct_matches": 5,
+      "wrapper_matches": 5,
+      "complete_box_parity_frames": 2,
+      "number_exact": 5,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        146.6,
+        168.0
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        179.3,
+        203.5
+      ]
+    },
+    "actual_640": {
+      "frames": 2,
+      "reference_rows": 10,
+      "direct_proposals": 3,
+      "wrapper_proposals": 3,
+      "direct_matches": 3,
+      "wrapper_matches": 3,
+      "complete_box_parity_frames": 2,
+      "number_exact": 0,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        6.1,
+        6.9
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        6.6,
+        7.1
+      ]
+    },
+    "derived_640_to_1280": {
+      "frames": 2,
+      "reference_rows": 10,
+      "direct_proposals": 0,
+      "wrapper_proposals": 0,
+      "direct_matches": 0,
+      "wrapper_matches": 0,
+      "complete_box_parity_frames": 2,
+      "number_exact": 0,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        47.5,
+        57.5
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        50.0,
+        51.2
+      ]
+    },
+    "derived_640_to_1920": {
+      "frames": 2,
+      "reference_rows": 10,
+      "direct_proposals": 3,
+      "wrapper_proposals": 3,
+      "direct_matches": 3,
+      "wrapper_matches": 3,
+      "complete_box_parity_frames": 2,
+      "number_exact": 0,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        93.1,
+        178.6
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        114.9,
+        194.6
+      ]
+    },
+    "derived_640_to_2560": {
+      "frames": 2,
+      "reference_rows": 10,
+      "direct_proposals": 3,
+      "wrapper_proposals": 3,
+      "direct_matches": 3,
+      "wrapper_matches": 3,
+      "complete_box_parity_frames": 2,
+      "number_exact": 0,
+      "number_withheld": 0,
+      "number_wrong_candidate": 0,
+      "direct_geometry_ms_p50_p95": [
+        131.9,
+        226.1
+      ],
+      "wrapper_geometry_ms_p50_p95": [
+        167.0,
+        208.6
+      ]
+    }
+  }
+}

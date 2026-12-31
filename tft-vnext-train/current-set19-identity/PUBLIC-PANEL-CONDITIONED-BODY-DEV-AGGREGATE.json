@@ -1,0 +1,52 @@
+{
+  "source_stills": 3,
+  "source_groups": 2,
+  "unique_queries": 3,
+  "independent_new_scenes": 0,
+  "results_by_mode_tier": {
+    "strict_contextual_post_disclosure": {
+      "frames": 2,
+      "body_proposals": 23,
+      "target_local_top1": 0,
+      "target_local_top3": 2,
+      "target_global_top1": 0,
+      "target_global_top3": 1,
+      "strict_unique_shape_leaders": 0,
+      "strict_unique_shape_leader_agreements": 0
+    },
+    "strict_reviewed_direct_selection": {
+      "frames": 1,
+      "body_proposals": 4,
+      "target_local_top1": 1,
+      "target_local_top3": 1,
+      "target_global_top1": 1,
+      "target_global_top3": 1,
+      "strict_unique_shape_leaders": 0,
+      "strict_unique_shape_leader_agreements": 0
+    },
+    "broad_contextual_post_disclosure": {
+      "frames": 2,
+      "body_proposals": 27,
+      "target_local_top1": 0,
+      "target_local_top3": 2,
+      "target_global_top1": 0,
+      "target_global_top3": 1,
+      "strict_unique_shape_leaders": 0,
+      "strict_unique_shape_leader_agreements": 0
+    },
+    "broad_reviewed_direct_selection": {
+      "frames": 1,
+      "body_proposals": 8,
+      "target_local_top1": 1,
+      "target_local_top3": 1,
+      "target_global_top1": 1,
+      "target_global_top3": 1,
+      "strict_unique_shape_leaders": 0,
+      "strict_unique_shape_leader_agreements": 0
+    }
+  },
+  "warm_all_competitor_frame_p95_ms": 1631.9634948,
+  "trusted_identity_assignments": 0,
+  "multicue_spatial_shortlists": 0,
+  "scope": "Old already-used Janelle and Shaunz competitor crops only; target-conditioned new method developmental diagnostic, no independent source increase. Literal unique panel reference alias is query, not body proof. Two contextual post-disclosure and one direct reviewed outline; unique prior box overlap before scoring. Strict/broad same source, competitor sets incomplete, no item-group evidence, therefore no spatial association or canonical assignment. Original frozen DINO, no tuning. No source rows exported."
+}

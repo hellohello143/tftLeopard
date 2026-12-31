@@ -1,0 +1,89 @@
+{
+  "source_manifest_sha256": "cf257625ee91af8fdb1db259bacdc4b1f758b669038755bdfe5a3faeae6ac562",
+  "source_stills": 1,
+  "source_groups": 1,
+  "unique_reference_queries": 1,
+  "warm_frame_all_proposals_p95_ms": 1414.703079,
+  "results_by_mode_tier": {
+    "strict_verified_direct_selection": {
+      "frames": 1,
+      "body_proposals": 6,
+      "target_overlap_mapped": 1,
+      "target_local_top1": 1,
+      "target_local_top3": 1,
+      "target_global_top1": 0,
+      "target_global_top3": 0,
+      "unique_shape_leaders": 0,
+      "unique_shape_leader_agreements": 0,
+      "multicue_shortlists": 0,
+      "multicue_agreements": 0
+    },
+    "strict_contextual_selection": {
+      "frames": 0,
+      "body_proposals": 0,
+      "target_overlap_mapped": 0,
+      "target_local_top1": 0,
+      "target_local_top3": 0,
+      "target_global_top1": 0,
+      "target_global_top3": 0,
+      "unique_shape_leaders": 0,
+      "unique_shape_leader_agreements": 0,
+      "multicue_shortlists": 0,
+      "multicue_agreements": 0
+    },
+    "strict_unknown_linkage": {
+      "frames": 0,
+      "body_proposals": 0,
+      "target_overlap_mapped": 0,
+      "target_local_top1": 0,
+      "target_local_top3": 0,
+      "target_global_top1": 0,
+      "target_global_top3": 0,
+      "unique_shape_leaders": 0,
+      "unique_shape_leader_agreements": 0,
+      "multicue_shortlists": 0,
+      "multicue_agreements": 0
+    },
+    "broad_verified_direct_selection": {
+      "frames": 1,
+      "body_proposals": 12,
+      "target_overlap_mapped": 1,
+      "target_local_top1": 1,
+      "target_local_top3": 1,
+      "target_global_top1": 0,
+      "target_global_top3": 0,
+      "unique_shape_leaders": 0,
+      "unique_shape_leader_agreements": 0,
+      "multicue_shortlists": 0,
+      "multicue_agreements": 0
+    },
+    "broad_contextual_selection": {
+      "frames": 0,
+      "body_proposals": 0,
+      "target_overlap_mapped": 0,
+      "target_local_top1": 0,
+      "target_local_top3": 0,
+      "target_global_top1": 0,
+      "target_global_top3": 0,
+      "unique_shape_leaders": 0,
+      "unique_shape_leader_agreements": 0,
+      "multicue_shortlists": 0,
+      "multicue_agreements": 0
+    },
+    "broad_unknown_linkage": {
+      "frames": 0,
+      "body_proposals": 0,
+      "target_overlap_mapped": 0,
+      "target_local_top1": 0,
+      "target_local_top3": 0,
+      "target_global_top1": 0,
+      "target_global_top3": 0,
+      "unique_shape_leaders": 0,
+      "unique_shape_leader_agreements": 0,
+      "multicue_shortlists": 0,
+      "multicue_agreements": 0
+    }
+  },
+  "trusted_identity_assignments": 0,
+  "scope": "Fresh source-local retrieval from separately reviewed panel literal query and independently frozen body proposals. Exact class reference may not be capture patch. Target overlap before inference, no box shifts. Strict vs broad same source sensitivity, verified direct vs contextual vs unknown separate. Item cue requires reviewed complete groups, no identity assignment; any fused result is review-only. No private body/score rows exported, no tuning."
+}
