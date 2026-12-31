@@ -1,0 +1,279 @@
+{
+  "scope": "Prospective genuine two 640 Spanish VOD stills, same creator/2 source clips. Both damage panels scene externally supplied, single and double-pane layouts separated. No evidence of exact game viewport mapping needed for this full source UI region comparison. Frozen original, repeat, structural gate untouched. Two independent row geometry raters; one-to-one IoU>=.5 across both columns (no double counting), exact numeric only where both raters agreed (17/18 double,9/9 single). Printed damage candidate never canonical stat, portrait identity not inferred incl final sword-like icon. Full read+decode+candidate geometry p95 separate from number OCR; gate optional exact Spanish title corroboration measured outside timing. No 1280/2560 claims, no score on held earlier 2560. No raw source rows.",
+  "results": {
+    "double_pane": {
+      "prior": {
+        "total_proposals": 3,
+        "geometry_ms_p50_p95": [
+          5.6,
+          8.3
+        ],
+        "by_reviewer": {
+          "root": {
+            "left_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 8,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            },
+            "right_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 1,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 1,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            }
+          },
+          "luna": {
+            "left_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 8,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            },
+            "right_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            }
+          }
+        },
+        "unmatched_proposals_vs_root": 2
+      },
+      "repeat": {
+        "total_proposals": 9,
+        "geometry_ms_p50_p95": [
+          116.4,
+          170.6
+        ],
+        "by_reviewer": {
+          "root": {
+            "left_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 8,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            },
+            "right_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 6,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 6,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 4
+            }
+          },
+          "luna": {
+            "left_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 8,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            },
+            "right_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 7,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 7,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 5
+            }
+          }
+        },
+        "unmatched_proposals_vs_root": 3
+      },
+      "structural_gate": {
+        "total_proposals": 9,
+        "geometry_ms_p50_p95": [
+          124.7,
+          186.9
+        ],
+        "by_reviewer": {
+          "root": {
+            "left_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 8,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            },
+            "right_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 6,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 6,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 4
+            }
+          },
+          "luna": {
+            "left_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 8,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            },
+            "right_rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 7,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 7,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 5
+            }
+          }
+        },
+        "visual_candidate": true,
+        "title_literal_corroborated": false,
+        "withheld_rows": 0,
+        "unmatched_proposals_vs_root": 3
+      }
+    },
+    "single_pane": {
+      "prior": {
+        "total_proposals": 3,
+        "geometry_ms_p50_p95": [
+          6.0,
+          16.0
+        ],
+        "by_reviewer": {
+          "root": {
+            "rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 3,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 3,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 1
+            }
+          },
+          "luna": {
+            "rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 1,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 1,
+              "printed_exact": 1,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            }
+          }
+        },
+        "unmatched_proposals_vs_root": 0
+      },
+      "repeat": {
+        "total_proposals": 12,
+        "geometry_ms_p50_p95": [
+          131.8,
+          363.0
+        ],
+        "by_reviewer": {
+          "root": {
+            "rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 9,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 9,
+              "printed_exact": 5,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 3
+            }
+          },
+          "luna": {
+            "rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 9,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 9,
+              "printed_exact": 5,
+              "printed_wrong_candidate": 1,
+              "printed_withheld": 3
+            }
+          }
+        },
+        "unmatched_proposals_vs_root": 3
+      },
+      "structural_gate": {
+        "total_proposals": 0,
+        "geometry_ms_p50_p95": [
+          129.1,
+          156.9
+        ],
+        "by_reviewer": {
+          "root": {
+            "rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            }
+          },
+          "luna": {
+            "rows": {
+              "geometry_refs": 9,
+              "numeric_consensus_refs": 9,
+              "matches": 0,
+              "portrait_contains80": 0,
+              "matched_numeric_opportunities": 0,
+              "printed_exact": 0,
+              "printed_wrong_candidate": 0,
+              "printed_withheld": 0
+            }
+          }
+        },
+        "visual_candidate": false,
+        "title_literal_corroborated": false,
+        "withheld_rows": 12,
+        "unmatched_proposals_vs_root": 0
+      }
+    }
+  }
+}

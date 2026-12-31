@@ -1,0 +1,96 @@
+{
+  "scope": "Three prospectively released actual 1280x720 published static previews, two creators/three source VOD groups, independently reviewed nine visible own-HUD fields. Two thin purple frame source rasters do not establish exact underlying game viewport; third avatar/inset overlay elsewhere (level digit readable). Automatic route only, no declared/guessed inner crop, even if the route rejects. Identical frozen stage-track backend. Ten warmed paired calls per source/arm, 30 each; no file decode. No hidden opportunities, no prior source rerun or tuning, no representative gate.",
+  "consensus_sha256": "10490335af23b184301268924792f30a6a2afebc0e9a99c03b370e9c28d11170",
+  "code_pins": {
+    "native720_viewport_exact.py": "82048529bd00088d89ff357888af6f6b03ce31d8f495ccec53ce28bee7368c9e",
+    "native720_viewport_router.py": "b311f2d5b75c03c24862f45cca034322231c60e0621b3ba5963d7f24a7ccfe05",
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "ff4c7bcc40de4acec39344d0f4607cd951bb9539e431102dfadc11058c41e67a",
+  "source_count": 3,
+  "creator_count": 2,
+  "visible_fields": 9,
+  "hidden_fields": 0,
+  "audit": {
+    "route_exact": 3,
+    "whole_source_output_exact": 3,
+    "field_dict_exact": 9
+  },
+  "models": {
+    "viewport_v2": {
+      "counts": {
+        "correct": 8,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 3
+        },
+        "lobby.level": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 3
+        }
+      },
+      "by_source_context": {
+        "thin_purple_frame_exact_inner_unverified": {
+          "correct": 6
+        },
+        "avatar_inset_overlay": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "automatic_route_status": {
+        "thin_purple_frame_exact_inner_unverified/complete_source_raster_aspect": 2,
+        "avatar_inset_overlay/complete_source_raster_aspect": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 30,
+        "p50": 99.231,
+        "p95_nearest_rank": 207.319
+      }
+    },
+    "viewport_exact": {
+      "counts": {
+        "correct": 8,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 3
+        },
+        "lobby.level": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "economy.gold": {
+          "correct": 3
+        }
+      },
+      "by_source_context": {
+        "thin_purple_frame_exact_inner_unverified": {
+          "correct": 6
+        },
+        "avatar_inset_overlay": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "automatic_route_status": {
+        "thin_purple_frame_exact_inner_unverified/complete_source_raster_aspect": 2,
+        "avatar_inset_overlay/complete_source_raster_aspect": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 30,
+        "p50": 80.016,
+        "p95_nearest_rank": 172.283
+      }
+    }
+  },
+  "accuracy_gate": false
+}

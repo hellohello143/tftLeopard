@@ -1,0 +1,20 @@
+{
+  "scope": "Original frozen prospective evaluator/docs/aggregate only; prior source dependencies, no private media/label rows/weights.",
+  "files": [
+    {
+      "path": "NATIVE720-AUTO-VIEWPORT-FORWARD3.md",
+      "bytes": 1572,
+      "sha256": "56f8c602ada11d768189fe1deea5434232be648babb63f53335779a217013cf5"
+    },
+    {
+      "path": "replay_native720_auto_viewport_forward3.py",
+      "bytes": 4222,
+      "sha256": "d3f16127111200dfab1b20dad56387c980b4f5821a3c64c75b1b7286d8a75470"
+    },
+    {
+      "path": "native720-auto-viewport-forward3-aggregate.json",
+      "bytes": 3252,
+      "sha256": "172a2ae62c13e36cd43d8c14e8e410cae5c6195fd4f4abe03b3f919372b764be"
+    }
+  ]
+}

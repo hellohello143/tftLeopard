@@ -1,0 +1,20 @@
+{
+  "scope": "Development-only negative domain-template source/doc/aggregate. No real-derived bank, source pixels or private rows.",
+  "files": [
+    {
+      "path": "LOWRAS-STAGE-DOMAIN-NEGATIVE.md",
+      "bytes": 1821,
+      "sha256": "6bf871af3d386ee327b703be95107cce11959c49db1113f3fedd074d88484462"
+    },
+    {
+      "path": "lowras_stage_domain_templates.py",
+      "bytes": 6224,
+      "sha256": "459d0043c603e7c42b824ef73cd7b4763e30c0ba4fdd03265454f82d7a9e505e"
+    },
+    {
+      "path": "lowras-stage-domain-dev-aggregate.json",
+      "bytes": 1993,
+      "sha256": "a984e5133075f65b5d4714130d9dd29c68745cb666071741df7d9085837c3369"
+    }
+  ]
+}

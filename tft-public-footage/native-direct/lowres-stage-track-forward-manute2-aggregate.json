@@ -1,0 +1,75 @@
+{
+  "scope": "Two new actual 640x360 static clip preview rasters, two distinct clips same creator. Dual independent source-only manual-agent agreement six visible own numeric fields, no hidden-reference opportunities; true damage pane not avatar HP. All code frozen before source review released. Same economic evidence and previous admitted stages conserved. Fifteen paired warm decoded-frame calls per source/arm, thirty each; no file decode. No earlier scored sources rerun or tuning, not creator-independent or representative gate.",
+  "consensus_sha256": "ece41e154f280277390feb51df50f30f020e44a1dde4c5478ab158376dddd1e0",
+  "code_pins": {
+    "lowres_stage_track_candidate.py": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "5a1a02fb88f7dc26fbe92a6cec9fc522216a368269c7cc1384dafa2e8a687273",
+  "source_count": 2,
+  "creator_count": 1,
+  "visible_fields": 6,
+  "hidden_fields": 0,
+  "audit": {
+    "economy_field_exact": 4,
+    "existing_stage_preserved_exact": 2
+  },
+  "models": {
+    "v32_exact": {
+      "counts": {
+        "correct": 6
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 2
+        },
+        "lobby.level": {
+          "correct": 2
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "attempted_regions_first_pass": {
+        "phase.round_raw_region_attempts": 5,
+        "lobby.level_region_attempts": 3,
+        "economy.gold_region_attempts": 2
+      },
+      "warm_full_frame_ms": {
+        "n": 30,
+        "p50": 70.777,
+        "p95_nearest_rank": 156.324
+      }
+    },
+    "stage_track_v3": {
+      "counts": {
+        "correct": 6
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 2
+        },
+        "lobby.level": {
+          "correct": 2
+        },
+        "economy.gold": {
+          "correct": 2
+        }
+      },
+      "attempted_regions_first_pass": {
+        "phase.round_raw_region_attempts": 5,
+        "lobby.level_region_attempts": 3,
+        "economy.gold_region_attempts": 2
+      },
+      "warm_full_frame_ms": {
+        "n": 30,
+        "p50": 69.664,
+        "p95_nearest_rank": 128.669
+      }
+    }
+  },
+  "accuracy_gate": false
+}

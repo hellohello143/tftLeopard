@@ -1,0 +1,14 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Source-bound offline selected-panel frame replay",
+ "type":"object","additionalProperties":false,
+ "required":["schema_version","asset","locale","frames"],
+ "properties":{
+  "schema_version":{"const":"tftleopard-offline-panel-replay/1.0"},
+  "asset":{"type":"object","additionalProperties":false,"required":["file","sha256","kind"],"properties":{"file":{"type":"string","minLength":1},"sha256":{"$ref":"#/$defs/hash"},"kind":{"enum":["user_provided_video","user_provided_frame_sequence","generated_fixture_sequence"]}}},
+  "locale":{"type":"string","minLength":1},
+  "timestamp_index":{"$ref":"#/$defs/file_ref"},
+  "frames":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["raster","native_size","review","geometry"],"properties":{"raster":{"$ref":"#/$defs/file_ref"},"native_size":{"type":"array","prefixItems":[{"type":"integer","minimum":1},{"type":"integer","minimum":1}],"minItems":2,"maxItems":2},"review":{"$ref":"#/$defs/file_ref"},"geometry":{"$ref":"#/$defs/file_ref"}}}}
+ },
+ "$defs":{"hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"file_ref":{"type":"object","additionalProperties":false,"required":["file","sha256"],"properties":{"file":{"type":"string","minLength":1},"sha256":{"$ref":"#/$defs/hash"}}}}
+}

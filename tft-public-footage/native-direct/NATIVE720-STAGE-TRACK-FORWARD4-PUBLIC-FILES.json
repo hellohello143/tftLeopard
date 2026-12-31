@@ -1,0 +1,20 @@
+{
+  "scope": "Original frozen prospective evaluator/docs/aggregate only; prior source dependencies, no private media/label rows/weights.",
+  "files": [
+    {
+      "path": "NATIVE720-STAGE-TRACK-FORWARD4.md",
+      "bytes": 1649,
+      "sha256": "f4687eac60c5bad61e447056c7baafa23ff83549a207a138dce8ca5c736f097b"
+    },
+    {
+      "path": "replay_native720_stage_track_forward4.py",
+      "bytes": 4920,
+      "sha256": "9688de627733d10754f90575a0ea3ec14264d0eea6307ed715e18c36194879bf"
+    },
+    {
+      "path": "native720-stage-track-forward4-aggregate.json",
+      "bytes": 4116,
+      "sha256": "d811726ee99db16a094c91e2ca487fb116e1219be0eb8a40a10c6c9d13b4a4d9"
+    }
+  ]
+}

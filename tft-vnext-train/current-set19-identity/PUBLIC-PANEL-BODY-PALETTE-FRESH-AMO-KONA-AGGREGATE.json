@@ -1,0 +1,79 @@
+{
+  "source_manifest_sha256": "7f48b9681dd20b4a6efe520c91cbc7e48d88a4b33438cbda465648b65590640e",
+  "source_stills": 2,
+  "creator_groups": 2,
+  "gallery_sha256": "33ce8c8f6c239dcd9caa005c699405fda9549e947d6276c41e55b2fd71c05d18",
+  "reference_descriptors": 1042,
+  "reference_classes": 94,
+  "unique_queries": 2,
+  "by_mode_tier": {
+    "strict_verified_direct_selection": {
+      "frames": 0,
+      "proposals": 0,
+      "target_overlap_mapped": 0,
+      "query_resolved": 0,
+      "target_local_top1": 0,
+      "target_local_top3": 0,
+      "target_local_top4": 0,
+      "target_global_top3": 0,
+      "warm_frame_p95_ms": null
+    },
+    "strict_contextual_selection": {
+      "frames": 2,
+      "proposals": 14,
+      "target_overlap_mapped": 2,
+      "query_resolved": 2,
+      "target_local_top1": 2,
+      "target_local_top3": 2,
+      "target_local_top4": 2,
+      "target_global_top3": 0,
+      "warm_frame_p95_ms": 12.55700315
+    },
+    "strict_unknown_linkage": {
+      "frames": 0,
+      "proposals": 0,
+      "target_overlap_mapped": 0,
+      "query_resolved": 0,
+      "target_local_top1": null,
+      "target_local_top3": null,
+      "target_local_top4": null,
+      "target_global_top3": null,
+      "warm_frame_p95_ms": null
+    },
+    "broad_verified_direct_selection": {
+      "frames": 0,
+      "proposals": 0,
+      "target_overlap_mapped": 0,
+      "query_resolved": 0,
+      "target_local_top1": 0,
+      "target_local_top3": 0,
+      "target_local_top4": 0,
+      "target_global_top3": 0,
+      "warm_frame_p95_ms": null
+    },
+    "broad_contextual_selection": {
+      "frames": 2,
+      "proposals": 21,
+      "target_overlap_mapped": 2,
+      "query_resolved": 2,
+      "target_local_top1": 1,
+      "target_local_top3": 2,
+      "target_local_top4": 2,
+      "target_global_top3": 0,
+      "warm_frame_p95_ms": 17.682004449999997
+    },
+    "broad_unknown_linkage": {
+      "frames": 0,
+      "proposals": 0,
+      "target_overlap_mapped": 0,
+      "query_resolved": 0,
+      "target_local_top1": null,
+      "target_local_top3": null,
+      "target_local_top4": null,
+      "target_global_top3": null,
+      "warm_frame_p95_ms": null
+    }
+  },
+  "trusted_identity_assignments": 0,
+  "scope": "Prospective distinct source native crops, independently reviewed competitors and reviewed panel literal query; direct/contextual/unknown link separate. Original reference-only foreground-weighted palette/occupancy nearest templates; no learned inference or real fit. Strict/broad same sources, no complete/exhaustive guarantee, no spatial or canonical promotion. Warm CPU includes native crop/feature/NN/rank, excludes load/init. No source rows exported; unknown linkage not negative identity."
+}

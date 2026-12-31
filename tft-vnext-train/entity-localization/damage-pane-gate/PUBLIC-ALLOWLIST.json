@@ -1,0 +1,35 @@
+{
+  "scope": "Original source, generated tests and aggregate old-dev/control results only. No prospective source test, no actual pixels/text names or private labels. Requires sibling frozen damage-row-repeat.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "229bb95bbb6170cf2b6d45415146b30615ca322ac0e9069b9eb0e8c68d0dc728",
+      "bytes": 1935
+    },
+    {
+      "path": "features.py",
+      "sha256": "24ff31ecb1ff81654a2cbeb1f504956e9c6bec9b0a943b103fcb12a9f559f830",
+      "bytes": 2265
+    },
+    {
+      "path": "gate.py",
+      "sha256": "73da856800a4f65f1b2ecf5175350b7668f56a1461fb5b7ea3c92bb6ba55ba32",
+      "bytes": 2490
+    },
+    {
+      "path": "test_gate.py",
+      "sha256": "3427b2e2be8c1036877774a356999b88e0943da91cef92b60817e2ae19d0bc90",
+      "bytes": 663
+    },
+    {
+      "path": "audit.py",
+      "sha256": "7e2160c45e6fce0a97b2063fd6d9ddeeb7425906e516fb33e3b9a3df1273d918",
+      "bytes": 2204
+    },
+    {
+      "path": "public/old-gate.json",
+      "sha256": "24479245f49d05fa8f81782bbd423894707c3a1dbebb92825c92518dd8516de5",
+      "bytes": 1265
+    }
+  ]
+}

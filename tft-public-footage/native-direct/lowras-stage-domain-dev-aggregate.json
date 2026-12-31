@@ -1,0 +1,86 @@
+{
+  "scope": "Private real-derived template glyphs from prior designated source development/staged stage crops. Held-out per-image exclusion, not independent creator/match and not unseen prospective sources. Local manually provided crop; no automatic full-frame claim. Augments correlated, missing digit labels not guessed.",
+  "bank": {
+    "source_stage_count": 12,
+    "base_glyph_count": {
+      "2": 6,
+      "6": 4,
+      "3": 5,
+      "4": 3,
+      "5": 4,
+      "1": 2
+    },
+    "augmented_variants": 2304,
+    "weight_sha256": "78387594aad5e36d1e38c934eaddd3297a7ffe57d60cfd13d96b75e85742c32f"
+  },
+  "leave_one_old_image_out": {
+    "live_dev/plain/0.9/0.008": {
+      "correct": 6,
+      "wrong": 1,
+      "abstain": 1
+    },
+    "live_dev/plain/0.92/0.012": {
+      "correct": 5,
+      "abstain": 2,
+      "wrong": 1
+    },
+    "live_dev/plain/0.94/0.016": {
+      "correct": 5,
+      "abstain": 3
+    },
+    "live_dev/plain/0.96/0.02": {
+      "correct": 2,
+      "abstain": 6
+    },
+    "live_dev/jpeg73/0.9/0.008": {
+      "correct": 5,
+      "abstain": 2,
+      "wrong": 1
+    },
+    "live_dev/jpeg73/0.92/0.012": {
+      "correct": 4,
+      "abstain": 3,
+      "wrong": 1
+    },
+    "live_dev/jpeg73/0.94/0.016": {
+      "correct": 3,
+      "abstain": 4,
+      "wrong": 1
+    },
+    "live_dev/jpeg73/0.96/0.02": {
+      "correct": 1,
+      "abstain": 6,
+      "wrong": 1
+    },
+    "staged/plain/0.9/0.008": {
+      "abstain": 3,
+      "correct": 3
+    },
+    "staged/plain/0.92/0.012": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "staged/plain/0.94/0.016": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "staged/plain/0.96/0.02": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "staged/jpeg73/0.9/0.008": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "staged/jpeg73/0.92/0.012": {
+      "correct": 3,
+      "abstain": 3
+    },
+    "staged/jpeg73/0.94/0.016": {
+      "abstain": 6
+    },
+    "staged/jpeg73/0.96/0.02": {
+      "abstain": 6
+    }
+  }
+}

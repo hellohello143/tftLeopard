@@ -1,0 +1,30 @@
+{
+  "scope": "Original exact-runtime optimization, generated tests and aggregate parity/timing only. No pixels, reference rows, model artifacts or fresh-source accuracy.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4c29346268b7299369b669dcd4fbbf148d2a4d3010a5b40bd71fb0cf44bb0ede",
+      "bytes": 1256
+    },
+    {
+      "path": "fast_repeat.py",
+      "sha256": "b305610a7787daf56d8bcbf3aae0e77321e889af044cb34f42cd61544e5bc0a3",
+      "bytes": 4329
+    },
+    {
+      "path": "parity.py",
+      "sha256": "46813d06ab088cb70abd1bd95c572f7b81949478a15b4003806c2a4f777b2e89",
+      "bytes": 1944
+    },
+    {
+      "path": "test_parity.py",
+      "sha256": "4503f1634e47d3da0f311f15eb2e9f3dadd9512dbf1f720b21443c71e332354d",
+      "bytes": 1146
+    },
+    {
+      "path": "public/parity-speed.json",
+      "sha256": "bca8235f2db5bdd3514b78f436c2a554ab90643bf45675642ce754bee00767b5",
+      "bytes": 629
+    }
+  ]
+}

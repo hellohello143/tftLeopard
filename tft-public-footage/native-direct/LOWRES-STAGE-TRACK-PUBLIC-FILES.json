@@ -1,0 +1,60 @@
+{
+  "scope": "Original physical source640 stage fallback and prior developmental source revisions, generated tests/prose, aggregate-only old/forward results. No private data/weights.",
+  "files": [
+    {
+      "path": "LOWRES-STAGE-TRACK-RESEARCH.md",
+      "bytes": 4120,
+      "sha256": "12b9e1398ae5b26a38358d926a05e0073e0f8b627c05fb045c118e10626f53e1"
+    },
+    {
+      "path": "lowres_stage_track_candidate.py",
+      "bytes": 10891,
+      "sha256": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448"
+    },
+    {
+      "path": "lowres_stage_track_v1_dev.py",
+      "bytes": 9067,
+      "sha256": "78adee96ff41546bd4afe39a3606314292be6e54445c252c7d40b65cca9e6655"
+    },
+    {
+      "path": "lowres_stage_track_v2_dev.py",
+      "bytes": 9959,
+      "sha256": "d0b08e0d5863a019bc09bafa4b29bf2c64c80a3c73201a5a771e5daf2a9cce1a"
+    },
+    {
+      "path": "eval_lowres_stage_track_dev.py",
+      "bytes": 2820,
+      "sha256": "69c336dc726a547df437efe42b71920bfe50b8a129ad615832b88c8ce9f28fd0"
+    },
+    {
+      "path": "test_lowres_stage_track.py",
+      "bytes": 2479,
+      "sha256": "0eee2ec457d721e8427a6398e2c5332c26bc825eaa135cdbf1d9dc3722c3594d"
+    },
+    {
+      "path": "lowres-stage-track-dev-aggregate.json",
+      "bytes": 7665,
+      "sha256": "b3e1089012e96a7d8d90f21f1eb4a11973ef18ac769ed4928c5b2949b85b1e8e"
+    },
+    {
+      "path": "lowres-stage-track-v2-dev-aggregate.json",
+      "bytes": 7656,
+      "sha256": "0a287f4e565d1c802637bef819392e89557985291c4be84133cd59783c3885dc"
+    },
+    {
+      "path": "lowres-stage-track-v3-dev-aggregate.json",
+      "bytes": 7678,
+      "sha256": "e4f73ba40c41d4f30861085e3e340c54a963961a4d2b500574abf2b25c810c0b"
+    },
+    {
+      "path": "replay_lowres_stage_track_forward_manute2.py",
+      "bytes": 4392,
+      "sha256": "acd4a67748cd3a6a10f8ced50f1f1adb05fa21e0374e778088036abab3343022"
+    },
+    {
+      "path": "lowres-stage-track-forward-manute2-aggregate.json",
+      "bytes": 2620,
+      "sha256": "b89a2e4fe7112c97070617a236935efe24f6eac44dad4346e8abbf478bd6c82a"
+    }
+  ]
+}

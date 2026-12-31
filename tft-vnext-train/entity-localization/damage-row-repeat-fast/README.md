@@ -1,0 +1,6 @@
+# Exact cached repeated-damage-row search
+Same frozen detector, scene/viewport requirements, thresholds, row sequence, coordinate projection and unknown semantics. Cache clipped 7-row maxima with leftmost tie-breaking, replace equivalent index summation by slices and avoid redundant full viewport copy. No changed thresholds or model fitting.
+
+Verified complete emitted Python candidate dictionary equality on 68 old previously reviewed actual positives and negatives (four damage and 64 non-damage sidebars forced scene to exercise code). **562 exact candidate records**, 136 warm paired interleaved decode+geometry calls per arm. Original p50 109.75ms/p95 220.43 vs cached p50 78.97/p95 200.45. Modest tail reduction; no candidate/accuracy improvement and not qualified latency. Three generated tests check positive no-bar layout, noise, offset and unknown scene. No new held2560 or prospective semantic pixels read, no raw media/labels included. Caller scene must be independently verified; see separately frozen structural pane gate before interpreting any candidate queue.
+
+Run python -m unittest -v test_parity. parity.py requires previous old private reviewed source manifests and frozen sibling repeat-row code. No binary or source-image release.

@@ -1,0 +1,326 @@
+{
+  "scope": "Prior known nine live dev and sixteen staged 1280 sources downsampled to original640 pixels (plain/JPEG73), generated translated top HUD and erased/fake bar/unrelated text controls before downsampling. Never source-stage trained on or reread new scored 640 groups. Same economic fields and existing stage policy preserved. Timing first full call, tiny correlated cohort, not representative.",
+  "code_sha256": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448",
+  "audit": {
+    "economy_dict_exact": 296,
+    "existing_stage_exact": 23
+  },
+  "counts": {
+    "live_dev/plain/v32": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/plain/source_track": {
+      "correct": 6,
+      "abstain": 2,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/v32": {
+      "correct": 5,
+      "abstain": 3,
+      "excluded": 1
+    },
+    "live_dev/jpeg73/source_track": {
+      "correct": 6,
+      "abstain": 2,
+      "excluded": 1
+    },
+    "live_dev/left_shift/v32": {
+      "abstain": 7,
+      "correct": 1
+    },
+    "live_dev/left_shift/source_track": {
+      "abstain": 5,
+      "correct": 3
+    },
+    "live_dev/right_shift/v32": {
+      "abstain": 7,
+      "correct": 1
+    },
+    "live_dev/right_shift/source_track": {
+      "abstain": 7,
+      "correct": 1
+    },
+    "live_dev/lower_shift/v32": {
+      "abstain": 7,
+      "correct": 1
+    },
+    "live_dev/lower_shift/source_track": {
+      "correct": 5,
+      "abstain": 3
+    },
+    "live_dev/stage_erased/v32": {
+      "hidden_withheld": 8
+    },
+    "live_dev/stage_erased/source_track": {
+      "hidden_withheld": 8
+    },
+    "live_dev/shifted_erased/v32": {
+      "hidden_withheld": 8
+    },
+    "live_dev/shifted_erased/source_track": {
+      "hidden_withheld": 8
+    },
+    "live_dev/unrelated_text/v32": {
+      "hidden_withheld": 8
+    },
+    "live_dev/unrelated_text/source_track": {
+      "hidden_withheld": 8
+    },
+    "live_dev/fake_progress_bar/v32": {
+      "hidden_withheld": 8
+    },
+    "live_dev/fake_progress_bar/source_track": {
+      "hidden_withheld": 8
+    },
+    "staged/plain/v32": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/plain/source_track": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/v32": {
+      "hidden_withheld": 10,
+      "correct": 4,
+      "abstain": 2
+    },
+    "staged/jpeg73/source_track": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/left_shift/v32": {
+      "abstain": 6
+    },
+    "staged/left_shift/source_track": {
+      "abstain": 4,
+      "correct": 2
+    },
+    "staged/right_shift/v32": {
+      "abstain": 6
+    },
+    "staged/right_shift/source_track": {
+      "correct": 2,
+      "abstain": 4
+    },
+    "staged/lower_shift/v32": {
+      "abstain": 5,
+      "correct": 1
+    },
+    "staged/lower_shift/source_track": {
+      "correct": 4,
+      "abstain": 2
+    },
+    "staged/stage_erased/v32": {
+      "hidden_withheld": 6
+    },
+    "staged/stage_erased/source_track": {
+      "hidden_withheld": 6
+    },
+    "staged/shifted_erased/v32": {
+      "hidden_withheld": 6
+    },
+    "staged/shifted_erased/source_track": {
+      "hidden_withheld": 6
+    },
+    "staged/unrelated_text/v32": {
+      "hidden_withheld": 6
+    },
+    "staged/unrelated_text/source_track": {
+      "hidden_withheld": 6
+    },
+    "staged/fake_progress_bar/v32": {
+      "hidden_withheld": 6
+    },
+    "staged/fake_progress_bar/source_track": {
+      "hidden_withheld": 6
+    }
+  },
+  "full_call_ms": {
+    "live_dev/plain/v32": {
+      "n": 9,
+      "p50": 71.734,
+      "p95_nearest_rank": 169.306
+    },
+    "live_dev/plain/source_track": {
+      "n": 9,
+      "p50": 74.114,
+      "p95_nearest_rank": 247.436
+    },
+    "live_dev/jpeg73/v32": {
+      "n": 9,
+      "p50": 51.036,
+      "p95_nearest_rank": 93.822
+    },
+    "live_dev/jpeg73/source_track": {
+      "n": 9,
+      "p50": 68.683,
+      "p95_nearest_rank": 170.803
+    },
+    "live_dev/left_shift/v32": {
+      "n": 8,
+      "p50": 50.18,
+      "p95_nearest_rank": 112.363
+    },
+    "live_dev/left_shift/source_track": {
+      "n": 8,
+      "p50": 78.139,
+      "p95_nearest_rank": 185.612
+    },
+    "live_dev/right_shift/v32": {
+      "n": 8,
+      "p50": 40.125,
+      "p95_nearest_rank": 113.93
+    },
+    "live_dev/right_shift/source_track": {
+      "n": 8,
+      "p50": 128.493,
+      "p95_nearest_rank": 155.436
+    },
+    "live_dev/lower_shift/v32": {
+      "n": 8,
+      "p50": 52.647,
+      "p95_nearest_rank": 114.206
+    },
+    "live_dev/lower_shift/source_track": {
+      "n": 8,
+      "p50": 99.326,
+      "p95_nearest_rank": 176.287
+    },
+    "live_dev/stage_erased/v32": {
+      "n": 8,
+      "p50": 40.276,
+      "p95_nearest_rank": 163.999
+    },
+    "live_dev/stage_erased/source_track": {
+      "n": 8,
+      "p50": 73.232,
+      "p95_nearest_rank": 107.478
+    },
+    "live_dev/shifted_erased/v32": {
+      "n": 8,
+      "p50": 32.604,
+      "p95_nearest_rank": 80.642
+    },
+    "live_dev/shifted_erased/source_track": {
+      "n": 8,
+      "p50": 65.447,
+      "p95_nearest_rank": 126.298
+    },
+    "live_dev/unrelated_text/v32": {
+      "n": 8,
+      "p50": 32.7,
+      "p95_nearest_rank": 124.257
+    },
+    "live_dev/unrelated_text/source_track": {
+      "n": 8,
+      "p50": 70.971,
+      "p95_nearest_rank": 160.447
+    },
+    "live_dev/fake_progress_bar/v32": {
+      "n": 8,
+      "p50": 46.584,
+      "p95_nearest_rank": 143.19
+    },
+    "live_dev/fake_progress_bar/source_track": {
+      "n": 8,
+      "p50": 81.128,
+      "p95_nearest_rank": 180.88
+    },
+    "staged/plain/v32": {
+      "n": 16,
+      "p50": 54.281,
+      "p95_nearest_rank": 113.327
+    },
+    "staged/plain/source_track": {
+      "n": 16,
+      "p50": 80.239,
+      "p95_nearest_rank": 204.333
+    },
+    "staged/jpeg73/v32": {
+      "n": 16,
+      "p50": 49.37,
+      "p95_nearest_rank": 105.688
+    },
+    "staged/jpeg73/source_track": {
+      "n": 16,
+      "p50": 66.443,
+      "p95_nearest_rank": 200.654
+    },
+    "staged/left_shift/v32": {
+      "n": 6,
+      "p50": 52.569,
+      "p95_nearest_rank": 73.047
+    },
+    "staged/left_shift/source_track": {
+      "n": 6,
+      "p50": 149.491,
+      "p95_nearest_rank": 361.12
+    },
+    "staged/right_shift/v32": {
+      "n": 6,
+      "p50": 55.688,
+      "p95_nearest_rank": 111.733
+    },
+    "staged/right_shift/source_track": {
+      "n": 6,
+      "p50": 134.281,
+      "p95_nearest_rank": 287.275
+    },
+    "staged/lower_shift/v32": {
+      "n": 6,
+      "p50": 60.903,
+      "p95_nearest_rank": 103.553
+    },
+    "staged/lower_shift/source_track": {
+      "n": 6,
+      "p50": 169.498,
+      "p95_nearest_rank": 328.732
+    },
+    "staged/stage_erased/v32": {
+      "n": 6,
+      "p50": 55.413,
+      "p95_nearest_rank": 107.438
+    },
+    "staged/stage_erased/source_track": {
+      "n": 6,
+      "p50": 101.203,
+      "p95_nearest_rank": 168.515
+    },
+    "staged/shifted_erased/v32": {
+      "n": 6,
+      "p50": 66.379,
+      "p95_nearest_rank": 94.582
+    },
+    "staged/shifted_erased/source_track": {
+      "n": 6,
+      "p50": 106.208,
+      "p95_nearest_rank": 128.91
+    },
+    "staged/unrelated_text/v32": {
+      "n": 6,
+      "p50": 83.748,
+      "p95_nearest_rank": 156.472
+    },
+    "staged/unrelated_text/source_track": {
+      "n": 6,
+      "p50": 89.815,
+      "p95_nearest_rank": 274.648
+    },
+    "staged/fake_progress_bar/v32": {
+      "n": 6,
+      "p50": 58.787,
+      "p95_nearest_rank": 95.623
+    },
+    "staged/fake_progress_bar/source_track": {
+      "n": 6,
+      "p50": 79.94,
+      "p95_nearest_rank": 259.295
+    }
+  }
+}

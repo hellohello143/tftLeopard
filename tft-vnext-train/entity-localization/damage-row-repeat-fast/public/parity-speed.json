@@ -1,0 +1,17 @@
+{
+  "scope": "Exact complete candidate output dictionary parity for both frozen row algorithms on 68 old positive/negative sources, forced visible scene for both to exercise computation. No new semantic truth or actual 2560 holdout used. Interleaved paired decode+row geometry 2 postwarm calls per arm/frame. This is runtime-only, not new semantic accuracy.",
+  "frames": 68,
+  "complete_candidate_records_equal": 562,
+  "arms": {
+    "original": {
+      "timed_calls": 136,
+      "p50_ms": 109.75,
+      "p95_ms": 220.43
+    },
+    "cached": {
+      "timed_calls": 136,
+      "p50_ms": 78.97,
+      "p95_ms": 200.45
+    }
+  }
+}

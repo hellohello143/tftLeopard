@@ -1,0 +1,42 @@
+{
+  "scope": "Four newly acquired 1280 previews from two creators (three videos same creator); one genuine chooser and three nonchoice scenes with possibly correlated appearance. Frozen V2 geometry and same optional unadmitted OCR rules untouched since prior Deisik test; no semantic choice or reward inferred. Outer IoU>=.5, independent title/icon containment \u226580%, exact printed text unadmitted candidate; both raters same source. Timings geometry decode separately from single-name OCR, no whole-state claim. No labels/media published.",
+  "frames": 4,
+  "choice": {
+    "card_refs": 3,
+    "candidates": 3,
+    "metrics_by_reviewer": {
+      "root": {
+        "matches": 3,
+        "mean_iou": 0.94,
+        "icon_contains80": 3,
+        "title_contains80": 3,
+        "ocr_exact": 1,
+        "ocr_abstained": 2,
+        "ocr_wrong_candidate": 0
+      },
+      "luna": {
+        "matches": 3,
+        "mean_iou": 0.956,
+        "icon_contains80": 3,
+        "title_contains80": 3,
+        "ocr_exact": 1,
+        "ocr_abstained": 2,
+        "ocr_wrong_candidate": 0
+      }
+    }
+  },
+  "negative_scene_count": 3,
+  "negative_choice_proposals": [
+    0,
+    0,
+    0
+  ],
+  "geometry_ms_p50_p95": [
+    37.7,
+    44.6
+  ],
+  "single_title_ms_p50_p95": [
+    14.8,
+    21.4
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 69,
+  "additional_new_distinct_scenes": 18,
+  "distinct_scenes_total": 87,
+  "saved_file_variants_total": 94,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 40,
+    "640x360": 46,
+    "2560x1440": 1
+  },
+  "same_scene_resolution_upgrades": 7,
+  "total_bytes_all_saved_variants": 13457564,
+  "additional_scene_evidence": [
+    "fresh 720p chooser/prismatic, scout, own-shop and selected-panel positive",
+    "two 720p purple-border and one occluded avatar source with uncertain actual viewport",
+    "two 640 Spanish damage scenes, double and single separate",
+    "four 720p damage scenes (sparse, full, occluded) plus one non-damage selected panel",
+    "four 640 source-separated HUD visibility and shift diagnostics, review pending"
+  ],
+  "note": "Exact saved source groups reviewed for provenance; latest source-only labels in progress. No raw still media, individual label rows, native capture or actual PTS claim."
+}

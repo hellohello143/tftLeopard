@@ -1,0 +1,7 @@
+# Automatic viewport, three new actual 1280 source previews
+
+Three prospectively released actual static preview rasters, three VOD groups and two creators; two Amo thin purple source frame borders (underlying exact game viewport independently unverified), one Kona avatar/inset overlay elsewhere and own level digit legible though partially obstructed. Two independent source-only manual-agent reviewers agreed all nine own HUD fields visible. Frozen automatic viewport routing only, no inferred or declared inner rectangle; same frozen stage-track backend. Exact 1280 source raster dimensions/route acceptance do not establish exact underlying capture viewport. No previous source cohort reused, no tuning on these three.
+
+Both prior V2 and exact lazy-edge viewport routers chose complete source raster aspect without a guessed crop. 3/3 exact route dicts, 3/3 full source outputs and 9/9 field dictionaries including attempts exact. Both 8/9 visible correct, one Kona level withheld, zero wrong. Stage3/3, level2/3, gold3/3. Amo framed source rasters6/6, Kona overlay2/3. No hidden reference opportunities. This is source-route parity/speed, not confirmation that the framed underlying game viewport is precisely 1280.
+
+Ten paired warm decoded full-frame calls per source/arm (thirty each): p50/p95 99.231/207.319→80.016/172.283ms; no file/video decode. Speed-only evidence with no recognition change, 95% +100ms requirement unmet, no promotion/thousand-frame trigger. Original evaluator/docs/aggregate only; no acquired media, private rows, labels or weights public.

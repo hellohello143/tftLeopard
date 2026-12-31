@@ -1,0 +1,32 @@
+{
+  "scope": "Gate development four old real damage positives and ten previously seen non-damage control images; 54 additional images from old pre-reviewed sidebar sheet excluded development controls and known positives (creator/source groups may overlap), all retained. Text optional exact caller-supplied English title used only as corroboration; never authorizes state. Unknown viewport abstains; structural visual gate still only suggests review. Complete bytes/SHA/decode/repeat+pane geometry no OCR timing. No new 2560 heldout/source touched.",
+  "results": {
+    "old_development_positive": {
+      "frames": 4,
+      "visual_candidate_frames": 3,
+      "title_corroborated_frames": 2,
+      "allowed_rows": 15,
+      "withheld_rows": 9,
+      "p50_ms": 117.4,
+      "p95_ms": 128.6
+    },
+    "old_development_negative": {
+      "frames": 10,
+      "visual_candidate_frames": 0,
+      "title_corroborated_frames": 0,
+      "allowed_rows": 0,
+      "withheld_rows": 94,
+      "p50_ms": 96.4,
+      "p95_ms": 107.9
+    },
+    "additional_old_negative": {
+      "frames": 54,
+      "visual_candidate_frames": 0,
+      "title_corroborated_frames": 0,
+      "allowed_rows": 0,
+      "withheld_rows": 444,
+      "p50_ms": 104.1,
+      "p95_ms": 129.2
+    }
+  }
+}

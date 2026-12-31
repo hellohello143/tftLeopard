@@ -1,0 +1,36 @@
+{
+  "scope": "Three new 1280 source previews, two creators; actual viewport independently uncertain (shift/decorations/avatar/inset). Three valid viewport strict abstentions, then OPTIONAL full preview-raster geometry-only diagnostic, no calibrated native mapping or game cell. Body refs and crop hashes frozen before prediction, partial/clear/bench subgroups. Full read\u2192SHA\u2192decode\u2192halfscale geometry\u2192JSON timing, no OCR/state. Not position/occupancy/identity accuracy.",
+  "verified_viewport_abstentions": 3,
+  "preview_only_diagnostic": {
+    "8": {
+      "frames": 3,
+      "refs": 34,
+      "props": 24,
+      "matches": 14,
+      "clear_refs": 27,
+      "clear_matches": 10,
+      "bench_refs": 10,
+      "bench_matches": 5,
+      "missed": 20,
+      "unmatched": 10,
+      "p50_ms": 36.1,
+      "p95_ms": 108.4,
+      "warm_calls": 9
+    },
+    "16": {
+      "frames": 3,
+      "refs": 34,
+      "props": 48,
+      "matches": 19,
+      "clear_refs": 27,
+      "clear_matches": 14,
+      "bench_refs": 10,
+      "bench_matches": 7,
+      "missed": 15,
+      "unmatched": 29,
+      "p50_ms": 36.4,
+      "p95_ms": 77.2,
+      "warm_calls": 9
+    }
+  }
+}

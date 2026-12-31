@@ -1,0 +1,6 @@
+# Three new shifted/occluded 1280 body previews
+Two creators / three source VODs, visually different source viewport obscured by border, avatar/inset or overlay. Exact underlying viewport not independently established. Frozen validated viewport route correctly abstains on all three. No approximate calibration claimed.
+
+Separate optional full-preview-raster approximate body proposal diagnostic: 34 source-only manually reviewed plausible visible body regions (27 clear, 10 near bench), frozen before predictions and independent semantic panel labels not used. Unchanged halfscale geometry cap8 14/34 matched at one-to-one IoU≥.5 from24 hypotheses; clear10/27 and bench5/10. Cap16 19/34 from48; clear14/27 and bench7/10. Full file-read+SHA+decode+geometry+JSON p95 108.4/77.2ms (9 warm calls each, shared CPU; no stable latency comparison). Actual viewport and occupied cells still unknown, no calibrated native-world map, body ID, item or inventory.
+
+Two generated matching interface tests, run python -m unittest -v test_score. Private replay requires independently approved source/partial body refs and frozen sibling viewport/native-scaled-ridges modules. No source images, names, manual boxes or predictions included.

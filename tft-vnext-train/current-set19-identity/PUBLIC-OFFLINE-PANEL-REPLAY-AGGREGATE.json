@@ -1,0 +1,9 @@
+{
+  "generated_replay_query_contract_tests_passed":9,
+  "prior_generated_track_contract_tests_passed":13,
+  "combined_tests_passed":22,
+  "actual_time_addressable_real_frame_pairs":0,
+  "real_temporal_accuracy":null,
+  "trusted_propagated_canonical_assignments":0,
+  "scope":"Generated old fixture contract reuse only. Exact asset/frame/index/geometry/review/crop hashes and explicit supplied PTS, no independently verified actual video timestamp. Offline replay/query, no interpolation or fabricated timeline. Unknown and reset behavior verified, no real trajectory accuracy or automatic association claim."
+}

@@ -1,0 +1,29 @@
+{
+  "source_stills": 3,
+  "conservative_creator_groups": 2,
+  "gallery_reference_descriptors": 1042,
+  "reference_classes": 94,
+  "gallery_sha256": "33ce8c8f6c239dcd9caa005c699405fda9549e947d6276c41e55b2fd71c05d18",
+  "results": {
+    "strict": {
+      "frames": 3,
+      "proposals": 27,
+      "target_local_top1": 2,
+      "target_local_top3": 3,
+      "target_top4_retained": 3,
+      "target_global_top3": 0,
+      "frame_p95_ms": 20.651951399999998
+    },
+    "broad": {
+      "frames": 3,
+      "proposals": 35,
+      "target_local_top1": 1,
+      "target_local_top3": 3,
+      "target_top4_retained": 3,
+      "target_global_top3": 0,
+      "frame_p95_ms": 35.7636678
+    }
+  },
+  "trusted_identity_assignments": 0,
+  "scope": "Old previously-used Janelle/Shaunz development-only nearest-reference foreground-weighted palette/occupancy descriptor, no DINO/MobileNet inference, no segmentation oracle or real training. Target-conditioned rank; same-source strict/broad sensitivity. Warm frame includes crop preparation, descriptors and nearest-neighbor ranks, excludes loading. No automatic association or fresh accuracy. No source rows/derived gallery shared."
+}
