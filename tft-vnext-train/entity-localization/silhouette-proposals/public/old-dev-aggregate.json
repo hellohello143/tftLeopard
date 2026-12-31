@@ -1,0 +1,264 @@
+{
+  "scope": "Retrospective 30 old actual 640 boards previously reviewed across ten observed creators. Two old cohorts (150 refs) inspected in initial design, no screenshot model fitting; other old sources still not fresh benchmark. Generated abstract markerless fixtures and derived 640 old known non-game/result controls separate. Same budget comparisons preserve duplicates, no false-positive estimate from partial labels. Unknown caller scene emits nothing. Geometry only; no identities or game state.",
+  "old_boards": 30,
+  "old_actual": {
+    "ridge8": {
+      "refs": 247,
+      "proposals": 240,
+      "matches": 79,
+      "weak_refs": 9,
+      "weak_matches": 0,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 168,
+      "unmatched": 161,
+      "p50_ms": 21.4,
+      "p95_ms": 40.3,
+      "warm_calls": 60
+    },
+    "ridge16": {
+      "refs": 247,
+      "proposals": 479,
+      "matches": 106,
+      "weak_refs": 9,
+      "weak_matches": 0,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 141,
+      "unmatched": 373,
+      "p50_ms": 21.8,
+      "p95_ms": 37.6,
+      "warm_calls": 60
+    },
+    "ridge24": {
+      "refs": 247,
+      "proposals": 708,
+      "matches": 111,
+      "weak_refs": 9,
+      "weak_matches": 0,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 136,
+      "unmatched": 597,
+      "p50_ms": 22.7,
+      "p95_ms": 47.2,
+      "warm_calls": 60
+    },
+    "silhouette8": {
+      "refs": 247,
+      "proposals": 240,
+      "matches": 33,
+      "weak_refs": 9,
+      "weak_matches": 1,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 214,
+      "unmatched": 207,
+      "p50_ms": 66.5,
+      "p95_ms": 118.5,
+      "warm_calls": 60
+    },
+    "silhouette16": {
+      "refs": 247,
+      "proposals": 480,
+      "matches": 50,
+      "weak_refs": 9,
+      "weak_matches": 2,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 197,
+      "unmatched": 430,
+      "p50_ms": 66.4,
+      "p95_ms": 130.1,
+      "warm_calls": 60
+    },
+    "silhouette24": {
+      "refs": 247,
+      "proposals": 720,
+      "matches": 72,
+      "weak_refs": 9,
+      "weak_matches": 2,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 175,
+      "unmatched": 648,
+      "p50_ms": 67.6,
+      "p95_ms": 135.4,
+      "warm_calls": 60
+    },
+    "mixed16": {
+      "refs": 247,
+      "proposals": 480,
+      "matches": 103,
+      "weak_refs": 9,
+      "weak_matches": 1,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 144,
+      "unmatched": 377,
+      "p50_ms": 90.8,
+      "p95_ms": 225.4,
+      "warm_calls": 60
+    },
+    "mixed24": {
+      "refs": 247,
+      "proposals": 719,
+      "matches": 129,
+      "weak_refs": 9,
+      "weak_matches": 1,
+      "marker_absent_refs": 2,
+      "marker_absent_matches": 0,
+      "missed": 118,
+      "unmatched": 590,
+      "p50_ms": 91.4,
+      "p95_ms": 183.0,
+      "warm_calls": 60
+    }
+  },
+  "prior_wrong_scene_derived_controls": {
+    "frames": 16,
+    "arms": {
+      "ridge24": {
+        "forced_candidates": 306,
+        "frames_with_candidate": 16,
+        "correct_unknown_gate": 16
+      },
+      "silhouette24": {
+        "forced_candidates": 384,
+        "frames_with_candidate": 16,
+        "correct_unknown_gate": 16
+      },
+      "mixed24": {
+        "forced_candidates": 346,
+        "frames_with_candidate": 16,
+        "correct_unknown_gate": 16
+      }
+    }
+  },
+  "generated_markerless_only": {
+    "frames": 6,
+    "shapes_per_frame": 5,
+    "arms": {
+      "ridge8": {
+        "refs": 30,
+        "proposals": 43,
+        "matches": 1,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 1,
+        "missed": 29,
+        "unmatched": 42,
+        "p50_ms": 29.8,
+        "p95_ms": 55.9,
+        "warm_calls": 6
+      },
+      "ridge16": {
+        "refs": 30,
+        "proposals": 45,
+        "matches": 1,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 1,
+        "missed": 29,
+        "unmatched": 44,
+        "p50_ms": 28.2,
+        "p95_ms": 46.5,
+        "warm_calls": 6
+      },
+      "ridge24": {
+        "refs": 30,
+        "proposals": 45,
+        "matches": 1,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 1,
+        "missed": 29,
+        "unmatched": 44,
+        "p50_ms": 33.5,
+        "p95_ms": 54.1,
+        "warm_calls": 6
+      },
+      "silhouette8": {
+        "refs": 30,
+        "proposals": 48,
+        "matches": 30,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 30,
+        "missed": 0,
+        "unmatched": 18,
+        "p50_ms": 77.2,
+        "p95_ms": 174.4,
+        "warm_calls": 6
+      },
+      "silhouette16": {
+        "refs": 30,
+        "proposals": 96,
+        "matches": 30,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 30,
+        "missed": 0,
+        "unmatched": 66,
+        "p50_ms": 71.8,
+        "p95_ms": 100.7,
+        "warm_calls": 6
+      },
+      "silhouette24": {
+        "refs": 30,
+        "proposals": 144,
+        "matches": 30,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 30,
+        "missed": 0,
+        "unmatched": 114,
+        "p50_ms": 70.0,
+        "p95_ms": 103.9,
+        "warm_calls": 6
+      },
+      "mixed16": {
+        "refs": 30,
+        "proposals": 91,
+        "matches": 30,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 30,
+        "missed": 0,
+        "unmatched": 61,
+        "p50_ms": 91.2,
+        "p95_ms": 232.6,
+        "warm_calls": 6
+      },
+      "mixed24": {
+        "refs": 30,
+        "proposals": 93,
+        "matches": 30,
+        "weak_refs": 0,
+        "weak_matches": 0,
+        "marker_absent_refs": 30,
+        "marker_absent_matches": 30,
+        "missed": 0,
+        "unmatched": 63,
+        "p50_ms": 89.7,
+        "p95_ms": 247.2,
+        "warm_calls": 6
+      }
+    },
+    "empty_original_pattern_controls": {
+      "frames": 6,
+      "forced_candidates": {
+        "ridge24": 0,
+        "silhouette24": 144,
+        "mixed24": 48
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "scope": "Earlier nine live-development and sixteen staged old sources 640 derived via plain/JPEG73/dim70; generated complete varied stage-independent gold values and erased/neighbor-UI negatives from two known readable real dev gold crops. No prospectively scored source reopens; source-relative hue/shape and two-threshold complete token plus exact original-source spatial PP. Existing fields untouched. First-call timing descriptive only.",
+  "code_sha256": "85bfe777222d6643e266d95be43a6cf1fd66eff87ce7e32ae23c3c6b6cf89e44",
+  "counts": {
+    "live_dev/plain/base": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/plain/adaptive_coin": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/jpeg73/base": {
+      "hidden_withheld": 7,
+      "abstain": 1,
+      "correct": 1
+    },
+    "live_dev/jpeg73/adaptive_coin": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/dim70/base": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/dim70/adaptive_coin": {
+      "hidden_withheld": 7,
+      "correct": 2
+    },
+    "live_dev/synthetic_complete_values/base": {
+      "abstain": 12,
+      "correct": 6
+    },
+    "live_dev/synthetic_complete_values/adaptive_coin": {
+      "abstain": 5,
+      "correct": 13
+    },
+    "live_dev/erased_gold/base": {
+      "hidden_withheld": 2
+    },
+    "live_dev/erased_gold/adaptive_coin": {
+      "hidden_withheld": 2
+    },
+    "live_dev/neighbor_ui_substitution/base": {
+      "hidden_withheld": 2
+    },
+    "live_dev/neighbor_ui_substitution/adaptive_coin": {
+      "hidden_withheld": 2
+    },
+    "staged/plain/base": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/plain/adaptive_coin": {
+      "hidden_withheld": 10,
+      "correct": 6
+    },
+    "staged/jpeg73/base": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/jpeg73/adaptive_coin": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/dim70/base": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    },
+    "staged/dim70/adaptive_coin": {
+      "hidden_withheld": 10,
+      "correct": 5,
+      "abstain": 1
+    }
+  },
+  "audit": {
+    "other_field_exact": 194,
+    "established_gold_exact": 27
+  },
+  "full_call_ms": {
+    "live_dev/plain/base": {
+      "n": 9,
+      "p50": 70.991,
+      "p95_nearest_rank": 274.992
+    },
+    "live_dev/plain/adaptive_coin": {
+      "n": 9,
+      "p50": 62.267,
+      "p95_nearest_rank": 391.747
+    },
+    "live_dev/jpeg73/base": {
+      "n": 9,
+      "p50": 69.392,
+      "p95_nearest_rank": 197.843
+    },
+    "live_dev/jpeg73/adaptive_coin": {
+      "n": 9,
+      "p50": 49.824,
+      "p95_nearest_rank": 238.011
+    },
+    "live_dev/dim70/base": {
+      "n": 9,
+      "p50": 73.118,
+      "p95_nearest_rank": 213.822
+    },
+    "live_dev/dim70/adaptive_coin": {
+      "n": 9,
+      "p50": 75.064,
+      "p95_nearest_rank": 229.407
+    },
+    "live_dev/synthetic_complete_values/base": {
+      "n": 18,
+      "p50": 135.683,
+      "p95_nearest_rank": 222.066
+    },
+    "live_dev/synthetic_complete_values/adaptive_coin": {
+      "n": 18,
+      "p50": 141.378,
+      "p95_nearest_rank": 259.543
+    },
+    "live_dev/erased_gold/base": {
+      "n": 2,
+      "p50": 137.773,
+      "p95_nearest_rank": 140.768
+    },
+    "live_dev/erased_gold/adaptive_coin": {
+      "n": 2,
+      "p50": 156.973,
+      "p95_nearest_rank": 178.799
+    },
+    "live_dev/neighbor_ui_substitution/base": {
+      "n": 2,
+      "p50": 207.828,
+      "p95_nearest_rank": 293.081
+    },
+    "live_dev/neighbor_ui_substitution/adaptive_coin": {
+      "n": 2,
+      "p50": 197.214,
+      "p95_nearest_rank": 237.624
+    },
+    "staged/plain/base": {
+      "n": 16,
+      "p50": 67.843,
+      "p95_nearest_rank": 159.299
+    },
+    "staged/plain/adaptive_coin": {
+      "n": 16,
+      "p50": 68.214,
+      "p95_nearest_rank": 169.385
+    },
+    "staged/jpeg73/base": {
+      "n": 16,
+      "p50": 62.574,
+      "p95_nearest_rank": 169.698
+    },
+    "staged/jpeg73/adaptive_coin": {
+      "n": 16,
+      "p50": 58.826,
+      "p95_nearest_rank": 184.616
+    },
+    "staged/dim70/base": {
+      "n": 16,
+      "p50": 60.458,
+      "p95_nearest_rank": 170.366
+    },
+    "staged/dim70/adaptive_coin": {
+      "n": 16,
+      "p50": 59.233,
+      "p95_nearest_rank": 260.286
+    }
+  }
+}

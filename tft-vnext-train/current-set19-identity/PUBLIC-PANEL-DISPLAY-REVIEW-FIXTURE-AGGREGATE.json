@@ -1,0 +1,14 @@
+{
+  "fixture_source_stills": 1,
+  "real_gameplay_sources": 0,
+  "manual_review_records": 2,
+  "display_review_records": 2,
+  "candidate_manifest_rows": 1,
+  "record_compare_compile_cli_roundtrip": "passed",
+  "source_and_review_document_sha_revalidated": true,
+  "stricter_panel_contract_accepts_agreed_slots": true,
+  "atlas_literal_header_display_graph_valid": true,
+  "canonical_identity_assignments": 0,
+  "actual_vision_model_runs": 0,
+  "scope": "Original generated panel image and manually injected fixture labels, fake engine only for adapter shape. CLI review records, consensus and agent manifest compatibility; no source acquisition, model accuracy, item identity or runtime claim."
+}

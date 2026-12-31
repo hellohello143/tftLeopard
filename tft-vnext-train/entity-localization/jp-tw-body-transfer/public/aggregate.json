@@ -1,0 +1,121 @@
+{
+  "scope": "Five new JP/TW actual 640 gameplay previews from three creators, including Double Up scout (no owner/queue inference), early PvE neutral geometry separate, a shifted embedded display, plus one distinct known postgame result. Selected partial visible body geometry; not exhaustive truth or precision. Four full scene source-raster diagnostic, embedded strict abstains, separate uncalibrated full preview/approx display-crop arms. Forced wrong-scene result diagnostic only. Three warm read/hash/decode/geometry/JSON calls per cap/source. No unit identity, rank, deployment, grid or occupancy.",
+  "results": {
+    "gameplay_full_preview": {
+      "8": {
+        "frames": 4,
+        "refs": 42,
+        "props": 32,
+        "matches": 12,
+        "clear_refs": 37,
+        "clear_matches": 8,
+        "bench_refs": 18,
+        "bench_matches": 3,
+        "neutral_refs": 3,
+        "neutral_matches": 0,
+        "missed": 30,
+        "unmatched_vs_non_neutral_partial": 20,
+        "p50_ms": 23.8,
+        "p95_ms": 32.6,
+        "warm_calls": 12
+      },
+      "16": {
+        "frames": 4,
+        "refs": 42,
+        "props": 64,
+        "matches": 15,
+        "clear_refs": 37,
+        "clear_matches": 11,
+        "bench_refs": 18,
+        "bench_matches": 4,
+        "neutral_refs": 3,
+        "neutral_matches": 0,
+        "missed": 27,
+        "unmatched_vs_non_neutral_partial": 49,
+        "p50_ms": 23.5,
+        "p95_ms": 39.2,
+        "warm_calls": 12
+      }
+    },
+    "embedded_full_preview_diagnostic": {
+      "8": {
+        "frames": 1,
+        "refs": 10,
+        "props": 8,
+        "matches": 5,
+        "clear_refs": 8,
+        "clear_matches": 4,
+        "bench_refs": 0,
+        "bench_matches": 0,
+        "neutral_refs": 0,
+        "neutral_matches": 0,
+        "missed": 5,
+        "unmatched_vs_non_neutral_partial": 3,
+        "p50_ms": 18.3,
+        "p95_ms": 21.1,
+        "warm_calls": 3
+      },
+      "16": {
+        "frames": 1,
+        "refs": 10,
+        "props": 16,
+        "matches": 6,
+        "clear_refs": 8,
+        "clear_matches": 5,
+        "bench_refs": 0,
+        "bench_matches": 0,
+        "neutral_refs": 0,
+        "neutral_matches": 0,
+        "missed": 4,
+        "unmatched_vs_non_neutral_partial": 10,
+        "p50_ms": 21.7,
+        "p95_ms": 22.7,
+        "warm_calls": 3
+      }
+    },
+    "embedded_display_crop_diagnostic": {
+      "8": {
+        "frames": 1,
+        "refs": 10,
+        "props": 8,
+        "matches": 3,
+        "clear_refs": 8,
+        "clear_matches": 3,
+        "bench_refs": 0,
+        "bench_matches": 0,
+        "neutral_refs": 0,
+        "neutral_matches": 0,
+        "missed": 7,
+        "unmatched_vs_non_neutral_partial": 5,
+        "p50_ms": 23.4,
+        "p95_ms": 29.3,
+        "warm_calls": 3
+      },
+      "16": {
+        "frames": 1,
+        "refs": 10,
+        "props": 16,
+        "matches": 4,
+        "clear_refs": 8,
+        "clear_matches": 4,
+        "bench_refs": 0,
+        "bench_matches": 0,
+        "neutral_refs": 0,
+        "neutral_matches": 0,
+        "missed": 6,
+        "unmatched_vs_non_neutral_partial": 12,
+        "p50_ms": 21.6,
+        "p95_ms": 24.9,
+        "warm_calls": 3
+      }
+    }
+  },
+  "controls": {
+    "postgame_unknown_correct_abstention": true,
+    "forced_wrong_scene_unreviewed_candidates": {
+      "8": 8,
+      "16": 16
+    },
+    "embedded_exact_viewport_abstention": true
+  }
+}

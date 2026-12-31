@@ -1,0 +1,24 @@
+{
+  "scope": "Cumulative next acquisition audit. Exact original public VOD preview JPEGs only, no verified native capture raster/patch/PTS, source rights inference, audio/video, raw media or per-source rows published. No gated 1000 screenshot benchmark.",
+  "prior_distinct_scenes": 104,
+  "additional_new_distinct_scenes": 3,
+  "distinct_scenes_total": 107,
+  "saved_file_variants_total": 115,
+  "unique_scene_original_resolution_counts": {
+    "1280x720": 49,
+    "640x360": 57,
+    "2560x1440": 1
+  },
+  "same_scene_resolution_upgrades": 8,
+  "total_bytes_all_saved_variants": 16136817,
+  "explicit_out_of_domain_distinct_scenes": {
+    "mobile_android_planner": 1,
+    "postgame_result": 1
+  },
+  "additional_scene_evidence": [
+    "two 1280 PC planning/ability tooltip sources from same creator, individual VOD groups",
+    "one explicitly Android-device mobile planner outside PC domain; not a PC benchmark example"
+  ],
+  "rights_policy": "Private diagnostics from exact public stills only. No rights grant inferred, no redistribution, no claim of licensed current dataset. Automated/mass VOD-preview acquisition paused; seek player-owned or creator-permitted source recordings and documented scope. See https://twitchvods.app/fr/legal/terms .",
+  "note": "107 distinct source scenes includes explicit hard negatives; eight same-scene resolution variants not independent. No capture-native, PTS, or precise patch claim."
+}

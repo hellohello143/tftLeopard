@@ -1,0 +1,9 @@
+# Marker-independent compact foreground region diagnostic (do not promote)
+
+A distinct unsupervised vertical-boundary, local RGB high-pass contrast and compact multi-band texture mechanism. No horizontal nameplate detector, image template, screenshot fitting or identity model. Same-budget complement combines fixed ridge8/16 plus8 shape hypotheses; duplicate regions stay separate.
+
+Old 30 reviewed 640 previews: ridge24 111/247 and mixed24 129/247 (708 vs719 hypotheses), +18 matches with a major timing penalty (full path p95 47.2→183.0ms). At budget16 the mixture underperforms ridge16, 103 vs106. Weak-marker subgroup (9) and no-marker subgroup (2) remain poorly recovered. Generated original markerless abstract shapes give silhouette8 30/30 vs ridge1/30; this is **not gameplay**. Six empty textured generated boards force 144 silhouette24 proposals. Sixteen old rejected/non-game/result previews reduced to640 also force spurious hypotheses in all16; correct unknown scene gate abstains.
+
+Fresh two genuine 1280 PC creators, exact fixed halfscale only. 19 independently selected body geometry refs (9 bench,4 no visible marker). No independently clear PvE enemy neutral in the supplied actual image, so no fabricated neutral denominator. At same cap24 ridge10/19, mixed11/19, both48 proposals. Bench5/9 and markerless1/4 both. At cap16 mixed9/19 vs ridge10/19. Silhouette alone poorer. Mixed24 fresh p95 228.9ms vs ridge66.7ms (tiny6 warmed calls, contention); no replacement. This is a diagnostic with weak evidence for complementary geometry, not production improvement or occupancy/identity.
+
+Six generated regression tests. Public package only original code, aggregates and generated procedural fixture implementation; real source media, reference rows, scores and predictions excluded. Source-compatible local replay requires authorized private reference material.

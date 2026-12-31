@@ -1,0 +1,81 @@
+{
+  "scope": "Six fabricated hidden-gold replacements each on eight prior readable source plates (two real live dev and six staged), downsampled/JPEG73, no prospective source. No true gold coin remains. Neighbor text, XP, streak, neutral badge and warm XP controls.",
+  "code_sha256": "85bfe777222d6643e266d95be43a6cf1fd66eff87ce7e32ae23c3c6b6cf89e44",
+  "counts": {
+    "live_dev/neighbor_xp/base": {
+      "withheld": 2
+    },
+    "live_dev/neighbor_xp/adaptive": {
+      "withheld": 2
+    },
+    "live_dev/neighbor_streak/base": {
+      "withheld": 2
+    },
+    "live_dev/neighbor_streak/adaptive": {
+      "withheld": 2
+    },
+    "live_dev/neighbor_text/base": {
+      "withheld": 2
+    },
+    "live_dev/neighbor_text/adaptive": {
+      "withheld": 2
+    },
+    "live_dev/neutral_badge/base": {
+      "withheld": 2
+    },
+    "live_dev/neutral_badge/adaptive": {
+      "withheld": 2
+    },
+    "live_dev/warm_xp_text/base": {
+      "withheld": 2
+    },
+    "live_dev/warm_xp_text/adaptive": {
+      "withheld": 2
+    },
+    "live_dev/warm_badge_xp_fraction/base": {
+      "withheld": 2
+    },
+    "live_dev/warm_badge_xp_fraction/adaptive": {
+      "withheld": 2
+    },
+    "staged/neighbor_xp/base": {
+      "withheld": 6
+    },
+    "staged/neighbor_xp/adaptive": {
+      "withheld": 6
+    },
+    "staged/neighbor_streak/base": {
+      "withheld": 6
+    },
+    "staged/neighbor_streak/adaptive": {
+      "withheld": 6
+    },
+    "staged/neighbor_text/base": {
+      "withheld": 6
+    },
+    "staged/neighbor_text/adaptive": {
+      "withheld": 6
+    },
+    "staged/neutral_badge/base": {
+      "withheld": 6
+    },
+    "staged/neutral_badge/adaptive": {
+      "withheld": 6
+    },
+    "staged/warm_xp_text/base": {
+      "withheld": 6
+    },
+    "staged/warm_xp_text/adaptive": {
+      "withheld": 6
+    },
+    "staged/warm_badge_xp_fraction/base": {
+      "withheld": 6
+    },
+    "staged/warm_badge_xp_fraction/adaptive": {
+      "withheld": 6
+    }
+  },
+  "audit": {
+    "no_incremental_false": 48
+  }
+}

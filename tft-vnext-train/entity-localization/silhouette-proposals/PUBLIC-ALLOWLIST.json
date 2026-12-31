@@ -1,0 +1,50 @@
+{
+  "scope": "Original source, aggregate diagnostics, generated fixtures and tests only. No source real RGB, per-source labels or predictions, trained weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3595a2e00900359ebabc04351a765d84dfd07b4091ba83ffd9dfc34f14eaf47b",
+      "bytes": 1880
+    },
+    {
+      "path": "silhouette.py",
+      "sha256": "b1c1fe6ee2eddf3e7a5ccc56aba85252ca62d2bcc449142a2b512dc30570c100",
+      "bytes": 3811
+    },
+    {
+      "path": "combine.py",
+      "sha256": "02289922f24151a4fa4901223582a3b44332802720221795c953ed0fdb4b0d72",
+      "bytes": 1330
+    },
+    {
+      "path": "highres_transfer.py",
+      "sha256": "45385e4ca54bedef1019fef8d2228bd81c09d59e4b98f6dffe7fa526a30af3a0",
+      "bytes": 769
+    },
+    {
+      "path": "audit_dev.py",
+      "sha256": "700a2c24641b342f45b8f29f988218c708da702ea2fcb008f73e50571d9d4d5a",
+      "bytes": 5964
+    },
+    {
+      "path": "forward.py",
+      "sha256": "a767ed73ed88e2c624a95e9e2136d83504e6ff038fad9f7a1a18e75c0f4f82f9",
+      "bytes": 2962
+    },
+    {
+      "path": "test_silhouette.py",
+      "sha256": "1db74baf346877215e76c4c60041e9d5a8ce1cc83bbb9c5e127faf67a302c79a",
+      "bytes": 1823
+    },
+    {
+      "path": "public/old-dev-aggregate.json",
+      "sha256": "f63ccb5080af2d7ab24b9e215f1bbbbc2469dd6881298316a0b3fade0f274ebe",
+      "bytes": 6543
+    },
+    {
+      "path": "public/prospective-1280-aggregate.json",
+      "sha256": "cced7e50d13c1584407227ba8aaa44cc2d2ca640cfe02f041a50d4199a114552",
+      "bytes": 3865
+    }
+  ]
+}

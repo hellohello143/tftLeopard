@@ -1,0 +1,35 @@
+{
+  "scope": "Experimental old-only adaptive coin source, generated tests, aggregate-only. Dependencies in prior source640 stage-track manifests. No private inputs, row labels, predictions or weights.",
+  "files": [
+    {
+      "path": "LOWRES-GOLD-ADAPTIVE-RESEARCH.md",
+      "bytes": 1337,
+      "sha256": "1620dbe268bc20f2bacd1fb0007f120f5540862531f906bdf3b7bc45e658578a"
+    },
+    {
+      "path": "lowres_gold_adaptive_candidate.py",
+      "bytes": 5166,
+      "sha256": "85bfe777222d6643e266d95be43a6cf1fd66eff87ce7e32ae23c3c6b6cf89e44"
+    },
+    {
+      "path": "eval_lowres_gold_adaptive_dev.py",
+      "bytes": 3621,
+      "sha256": "cab43c2ed850b70196fc19212487e9cf616ef3317744566477fa46236c57252a"
+    },
+    {
+      "path": "lowres-gold-adaptive-dev-aggregate.json",
+      "bytes": 4393,
+      "sha256": "a79a32f1b599d6c8e155e709d8f19a0cdd99c82a978c4f56b5cb5973bce9c0e9"
+    },
+    {
+      "path": "eval_lowres_gold_adaptive_negatives.py",
+      "bytes": 2989,
+      "sha256": "32f7cf73c3aaea2925bc5093f76d6f2d177299d1b8bd7c18a99fcf51d236ac6e"
+    },
+    {
+      "path": "lowres-gold-adaptive-negative-aggregate.json",
+      "bytes": 2013,
+      "sha256": "c1227276997b75352f62cb6516b5bd227695c6c283ecf121e73a33383691fd87"
+    }
+  ]
+}

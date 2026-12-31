@@ -1,0 +1,241 @@
+{
+  "scope": "Prospectively authorized original source640 static previews, dual independent source-only consensus hashes pinned, no earlier scored cohort rerun or retuning. Three frozen arms exact base/stage-track/dim exposure. Dim exposure typically invoked only when original logic withholds and original source provides photometric/geometry support; dim source-edge safety can withhold, never overwrite. Explicit hidden vs unscored references preserved. Ten paired warm decoded full-frame calls per source/policy, no disk decode. No reliable capture patch/time or representative promotion gate.",
+  "consensus_sha256": [
+    "822d7fbe4ed9a0b6bc47f8320994d0bc4a12607c1a0622c85a7fe03631247af8"
+  ],
+  "code_pins": {
+    "lowres_stage_track_candidate.py": "d69593ddb8fcb8abb64112a5148c703cbef02e3060e978a8ecec0000ca30b448",
+    "lowres_source_v32_exact.py": "703dc49347a68af371b7ceb1235b9189fd6bd549e4324d519725337fdd58d645",
+    "lowres_source_v31.py": "7a12bff724deded1c3662b5a3d5c828ae77839d55af3187d9c4aea789c6c5234",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "lowres_dim_exposure_candidate.py": "e64731f06c26ee153c1052cab25e41e19ba49371be380e2f412b8c83b597c66e",
+    "lowres_dim_exposure_v2.py": "8a16ad731fda09b5bc1a8e4d5958a263d1f0c34cbbd8d02e71051c8091870fc0"
+  },
+  "prediction_sha256": "d0baf2e5323ee0686f8cc2b2accc502deccaaa88334f06fdb95515ed20209133",
+  "source_count": 6,
+  "creator_count": 3,
+  "creator_sizes": {
+    "creator_1": 3,
+    "creator_2": 2,
+    "creator_3": 1
+  },
+  "reference_visibility": {
+    "readable": 12,
+    "hidden": 6
+  },
+  "audit": {
+    "base_stage_economy_field_exact": 12,
+    "base_admitted_stage_exact": 3,
+    "dim_preserved_existing": 7,
+    "dim_frames_exposure_invoked": 1,
+    "dim_normalization_model_calls": 1
+  },
+  "models": {
+    "v32_exact": {
+      "counts": {
+        "correct": 6,
+        "hidden_withheld": 6,
+        "abstain": 6
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 3,
+          "hidden_withheld": 1,
+          "abstain": 2
+        },
+        "lobby.level": {
+          "hidden_withheld": 3,
+          "abstain": 3
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_1": {
+          "correct": 4,
+          "hidden_withheld": 4,
+          "abstain": 1
+        },
+        "creator_2": {
+          "correct": 1,
+          "hidden_withheld": 2,
+          "abstain": 3
+        },
+        "creator_3": {
+          "abstain": 2,
+          "correct": 1
+        }
+      },
+      "by_source_scene": {
+        "planning/combat-like cluster with highlighted cells, no detail/damage": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "postgame results; rows unit/item icons, not live shop or board occupancy; no canonical player placement inferred beyond screenshot": {
+          "hidden_withheld": 3
+        },
+        "early PvE neutral bodies and own board; overlay right and top": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "floating sky arena combat scout": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "embedded shifted game region in external black matte with voice/chat face overlay": {
+          "abstain": 3
+        },
+        "pale pink-blue arena and full shop, no detail/damage": {
+          "abstain": 2,
+          "correct": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 60,
+        "p50": 53.097,
+        "p95_nearest_rank": 117.202
+      }
+    },
+    "stage_track_v3": {
+      "counts": {
+        "correct": 7,
+        "hidden_withheld": 6,
+        "abstain": 5
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 4,
+          "hidden_withheld": 1,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 3,
+          "abstain": 3
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_1": {
+          "correct": 4,
+          "hidden_withheld": 4,
+          "abstain": 1
+        },
+        "creator_2": {
+          "correct": 1,
+          "hidden_withheld": 2,
+          "abstain": 3
+        },
+        "creator_3": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "by_source_scene": {
+        "planning/combat-like cluster with highlighted cells, no detail/damage": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "postgame results; rows unit/item icons, not live shop or board occupancy; no canonical player placement inferred beyond screenshot": {
+          "hidden_withheld": 3
+        },
+        "early PvE neutral bodies and own board; overlay right and top": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "floating sky arena combat scout": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "embedded shifted game region in external black matte with voice/chat face overlay": {
+          "abstain": 3
+        },
+        "pale pink-blue arena and full shop, no detail/damage": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 60,
+        "p50": 56.026,
+        "p95_nearest_rank": 166.878
+      }
+    },
+    "dim_v2": {
+      "counts": {
+        "correct": 7,
+        "hidden_withheld": 6,
+        "abstain": 5
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 4,
+          "hidden_withheld": 1,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "hidden_withheld": 3,
+          "abstain": 3
+        },
+        "economy.gold": {
+          "correct": 3,
+          "hidden_withheld": 2,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_1": {
+          "correct": 4,
+          "hidden_withheld": 4,
+          "abstain": 1
+        },
+        "creator_2": {
+          "correct": 1,
+          "hidden_withheld": 2,
+          "abstain": 3
+        },
+        "creator_3": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "by_source_scene": {
+        "planning/combat-like cluster with highlighted cells, no detail/damage": {
+          "correct": 2,
+          "hidden_withheld": 1
+        },
+        "postgame results; rows unit/item icons, not live shop or board occupancy; no canonical player placement inferred beyond screenshot": {
+          "hidden_withheld": 3
+        },
+        "early PvE neutral bodies and own board; overlay right and top": {
+          "correct": 2,
+          "abstain": 1
+        },
+        "floating sky arena combat scout": {
+          "correct": 1,
+          "hidden_withheld": 2
+        },
+        "embedded shifted game region in external black matte with voice/chat face overlay": {
+          "abstain": 3
+        },
+        "pale pink-blue arena and full shop, no detail/damage": {
+          "correct": 2,
+          "abstain": 1
+        }
+      },
+      "warm_full_frame_ms": {
+        "n": 60,
+        "p50": 87.532,
+        "p95_nearest_rank": 182.462
+      }
+    }
+  },
+  "accuracy_gate": false
+}

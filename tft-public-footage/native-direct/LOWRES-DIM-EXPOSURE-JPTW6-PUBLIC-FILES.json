@@ -1,0 +1,20 @@
+{
+  "scope": "Aggregate-only frozen localized six-source supplement, no original pixels/reference rows/predictions/weights. Dependencies in previously released exact and dim manifests.",
+  "files": [
+    {
+      "path": "LOWRES-DIM-EXPOSURE-JPTW6.md",
+      "bytes": 931,
+      "sha256": "4b6a59f35202eef8c0befe3e2d228e7d64f411df4fd8efa997cc5100e45cf35c"
+    },
+    {
+      "path": "lowres-dim-exposure-jptw6-aggregate.json",
+      "bytes": 7365,
+      "sha256": "8aa1c55ef81639ecf09ed1bb02c32f46a1d72923982718cc9c551e519093d527"
+    },
+    {
+      "path": "replay_lowres_dim_exposure_jptw6.py",
+      "bytes": 6235,
+      "sha256": "a12e31d688fe8db664959db52d55ad15c35d8e74456ca2e72b416d33ae12a5c4"
+    }
+  ]
+}

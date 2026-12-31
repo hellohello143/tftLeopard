@@ -1,0 +1,136 @@
+{
+  "scope": "Four newly released genuine PC 1280x720 static previews from four distinct VOD pages, two creator groups (two each). Independent source-only manual-agent agreement on 10 readable +2 hidden own-HUD fields; carousel own economy absent, no avatar badge substitution. Separate Android/mobile source explicitly excluded before model inference and scoring. Frozen exact V3.8 vs stage-track, economy outputs unchanged and established stage values never overwritten. Ten warm full decoded-frame calls per source/policy, forty each; no file decode. No earlier scored sources re-read or tuning; no native capture/patch/time claims, no representative gate.",
+  "consensus_sha256": [
+    "6fba483d8f3c9e189fcfe266be402bcb2e43ebe6e9090e2242d8708583f183a2",
+    "3a2fb2a13336369a45d337b775ea4ffa640826139f1e55d8619e84af4affb6ea"
+  ],
+  "code_pins": {
+    "native720_stage_track_fallback.py": "09779cf1f2018b0ec8c2fd01988f7bfd5c4d941344ead069f1b2501a185ee71c",
+    "native720_exact_speed.py": "9b4c708bf49593e17ca3abad2c24fa3d2efdebbb9ff124dfeecbc3b60e53f20d",
+    "lowres_exact_geometry.py": "96c17daaa82a3aa885097449ac2e2c33e7fe36c3a5a4be79c476ad7048e0f4f0",
+    "stage_crosscheck_predictor.py": "e9ea3e4236ffbb1870a32843a1f5a4aeab123390167c6b232f70926a80065dd2",
+    "compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca"
+  },
+  "prediction_sha256": "5eebab9e89ebc56befed1198a43270353a88d0b2813e788998fe20b5a121ecb4",
+  "source_count": 4,
+  "creator_count": 2,
+  "creator_sizes": {
+    "creator_2": 2,
+    "creator_1": 2
+  },
+  "reference_visibility": {
+    "visible": 10,
+    "hidden": 2
+  },
+  "audit": {
+    "economy_field_exact": 8,
+    "existing_stage_preserved_exact": 3,
+    "base_stage_withheld": 1,
+    "track_candidate_present": 1
+  },
+  "models": {
+    "v38": {
+      "counts": {
+        "correct": 8,
+        "abstain": 2,
+        "hidden_withheld": 2
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 3,
+          "abstain": 1
+        },
+        "lobby.level": {
+          "correct": 3,
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "correct": 2,
+          "hidden_withheld": 1,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 3,
+          "abstain": 1,
+          "hidden_withheld": 2
+        },
+        "creator_1": {
+          "correct": 5,
+          "abstain": 1
+        }
+      },
+      "by_visibility_scene": {
+        "own_numeric_visible": {
+          "correct": 8,
+          "abstain": 1
+        },
+        "carousel_hidden_own_economy": {
+          "abstain": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "panel_eligibility": {
+        "own_numeric_visible/eligible": 3,
+        "carousel_hidden_own_economy/ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 40,
+        "p50": 58.387,
+        "p95_nearest_rank": 131.511
+      }
+    },
+    "stage_track": {
+      "counts": {
+        "correct": 9,
+        "hidden_withheld": 2,
+        "abstain": 1
+      },
+      "by_field": {
+        "phase.round_raw": {
+          "correct": 4
+        },
+        "lobby.level": {
+          "correct": 3,
+          "hidden_withheld": 1
+        },
+        "economy.gold": {
+          "correct": 2,
+          "hidden_withheld": 1,
+          "abstain": 1
+        }
+      },
+      "by_creator": {
+        "creator_2": {
+          "correct": 4,
+          "hidden_withheld": 2
+        },
+        "creator_1": {
+          "correct": 5,
+          "abstain": 1
+        }
+      },
+      "by_visibility_scene": {
+        "own_numeric_visible": {
+          "correct": 8,
+          "abstain": 1
+        },
+        "carousel_hidden_own_economy": {
+          "correct": 1,
+          "hidden_withheld": 2
+        }
+      },
+      "panel_eligibility": {
+        "own_numeric_visible/eligible": 3,
+        "carousel_hidden_own_economy/ineligible": 1
+      },
+      "warm_full_frame_ms": {
+        "n": 40,
+        "p50": 69.173,
+        "p95_nearest_rank": 163.383
+      }
+    }
+  },
+  "accuracy_gate": false
+}

@@ -1,0 +1,3 @@
+# Frozen native PC HUD forward check
+
+Four newly acquired PC 1280×720 static previews across two creator groups. Two independent reviewers agreed 10 visible own-HUD fields, two hidden carousel own economy fields. Distinct Android/mobile preview excluded before any PC inference. V3.8 8/10 correct, stage track 9/10, zero wrong, all two hidden withheld. Stage 3→4/4; level 3/3; gold 2/3. The carousel stage was recovered while hidden own level/gold remained withheld. Warm decoded full-frame CPU p95 131.511→163.383 ms (40 calls each); not a representative accuracy/speed gate. No tuning, no earlier cohort re-read. Only source/replay and aggregate released, private pixels and outputs stay local.
