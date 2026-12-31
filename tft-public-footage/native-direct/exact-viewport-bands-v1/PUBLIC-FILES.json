@@ -1,0 +1,40 @@
+{
+  "scope": "First-party source, docs, generated tests and aggregate timings only. No private media, source rows, weights, source identities or predictions.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4185,
+      "sha256": "f9328756aa2b4d9d85314cb9cce0bdf71c6f6fbc1a2ab1079fa5eb14c372f651"
+    },
+    {
+      "path": "viewport_bands.py",
+      "bytes": 4570,
+      "sha256": "4901109cdcdff8085ca61a2e14097af2087a9a2201e446db91b16c4d98f7030c"
+    },
+    {
+      "path": "test_bands.py",
+      "bytes": 2806,
+      "sha256": "a1ee17ddd20bf7abf9eb337976656b18a372ed730389b3899dc871fbe2c46930"
+    },
+    {
+      "path": "generated_integration.py",
+      "bytes": 1135,
+      "sha256": "ccf885b0a731218a271883bdf0709a015a1f1076cde89c7abd927613b46191ea"
+    },
+    {
+      "path": "bench.py",
+      "bytes": 2539,
+      "sha256": "dca5247a8a212059944beca9952224084a4baffeac40f95897146b8adefca0e7"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 708,
+      "sha256": "2b4f99b5391865690baa7036609ba146247908d9990a2f04cc601f13354bde01"
+    },
+    {
+      "path": "replication.json",
+      "bytes": 709,
+      "sha256": "ec2d6b69dfd137cff0dca3c7c0fe47d60df5fb7aed087d8f360c602c66265745"
+    }
+  ]
+}

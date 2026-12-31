@@ -1,0 +1,20 @@
+{
+  "scope": "Source-only, documentation and generated tests. No source media or labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6206,
+      "sha256": "24f5e4aa71881f1f8b9d6fb50e4b30b8090963fe68469915a3da3602b7232c8c"
+    },
+    {
+      "path": "native_frame_bridge.py",
+      "bytes": 11713,
+      "sha256": "3a30c1bd9b80ed06b43f23b8d43828d8796a2e68ebd48fd0320768fe8ce595a8"
+    },
+    {
+      "path": "test_native_frame_bridge.py",
+      "bytes": 7462,
+      "sha256": "71ee5fd00e5f3807e294d4cc7db36fa35e632349d2ca432cbcf2aa2af3170ef8"
+    }
+  ]
+}

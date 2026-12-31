@@ -27,6 +27,8 @@ The opt-in [exact-geometry HUD experiment](../tft-public-footage/native-direct/e
 
 The [single-pass body-split intake](../tft-vnext-train/entity-localization/body-intake-fast-v21/README.md) reduced generated-fixture preparation time from 1.528 to 0.462 seconds on 600 images, with byte-identical splits and receipts. It reduces data-preparation overhead, not inference latency. The [offline temporal review planner](../tft-vnext-train/temporal-review-brackets/README.md) uses actual frame timestamps to narrow contrasting reviewed readings without asserting exact event times. Its generated tests verify software behavior, not annotation savings on gameplay.
 
+For the same opt-in backend on one retained 2560×1440 diagnostic, [regional viewport normalization](../tft-public-footage/native-direct/exact-viewport-bands-v1/README.md) reduces median latency from roughly 112 to 71–73 ms while preserving the same normalized 1280×720 pixels and all non-timing outputs. The independent reviewer measured median 111.2→75.0 ms and p95 149.6→114.2 ms. This single-image scope does not qualify the accuracy/latency gate. The [body-only review receipt contract](../tft-vnext-train/entity-localization/body-review-receipts/README.md) and [native video-to-review frame bridge](../tft-vnext-train/temporal-native-frame-bridge/README.md) close annotation and exact-timestamp extraction gaps; tests use generated fixtures, not real reviewer or gameplay performance.
+
 For reproduction of the historical V1/V2 generated runner tests without replacing current QA source, use [historical HUD fixture replay](../tft-progress/historical-hud-replay/README.md). V2.2 remains the qualification protocol.
 
 ## Historical diagnostic and synthetic experiments

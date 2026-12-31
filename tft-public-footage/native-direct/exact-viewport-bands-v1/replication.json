@@ -1,0 +1,31 @@
+{
+  "scope": "single previously-retained 2x diagnostic; engineering parity only, no new source or accuracy test",
+  "native_size": [
+    2560,
+    1440
+  ],
+  "normalized_model_size": [
+    1280,
+    720
+  ],
+  "source_count": 1,
+  "exact_full_nested_nontiming_output": true,
+  "declared_and_automatic_route_parity": true,
+  "order": "interleaved alternating",
+  "warm_full_frame_cpu_excluding_decode": true,
+  "baseline": {
+    "n": 24,
+    "p50_ms": 112.161,
+    "p95_nearest_rank_ms": 173.093
+  },
+  "candidate": {
+    "n": 24,
+    "p50_ms": 71.301,
+    "p95_nearest_rank_ms": 100.203
+  },
+  "pillow": "13.0.0",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "architecture": "x86_64",
+  "qualified": false
+}

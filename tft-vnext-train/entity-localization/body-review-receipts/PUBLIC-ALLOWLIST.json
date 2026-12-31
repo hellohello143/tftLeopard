@@ -1,0 +1,32 @@
+{
+  "scope": "Original private body-review receipt CLI, generated tests and instructions only; no screenshots, human labels, private receipts or authorization assertions.",
+  "existing_dependency_pins": [
+    {
+      "path": "../body-training-contract-v2/contract.py",
+      "bytes": 9962,
+      "sha256": "7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f"
+    },
+    {
+      "path": "../body-training-contract-v2/intake.py",
+      "bytes": 2404,
+      "sha256": "0086ed8ffeb5c6d35df6422a75ee44f1e33b6e0c61ecc06ed2a3018716afb45a"
+    }
+  ],
+  "files": [
+    {
+      "path": "review_receipts.py",
+      "bytes": 9631,
+      "sha256": "7b180ffff0a632f69aa571d107661670455cacdf1bc6811f721b4222b3c53865"
+    },
+    {
+      "path": "test_review_receipts.py",
+      "bytes": 9335,
+      "sha256": "f19725c0ec69611abf6ddac77e2574c86cde9f766f62c66f2b7648f98b1f75d5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6642,
+      "sha256": "e49568535512eefd948a996defa3b1b02d108006cd8cd07fb9f7d92415d72bb2"
+    }
+  ]
+}
