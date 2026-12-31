@@ -86,7 +86,7 @@ def main(argv=None):
         p=ss.add_parser(c);p.add_argument("database");p.add_argument("--game",required=True);p.add_argument("--pov",required=True);p.add_argument("--at",required=True,type=int)
     p=ss.add_parser("evidence");p.add_argument("database");p.add_argument("type",choices=["fact","event"]);p.add_argument("id")
     p=ss.add_parser("export");p.add_argument("database");p.add_argument("table",choices=list(TABLES))
-    p=ss.add_parser("import-match");p.add_argument("inputs",nargs="+");p.add_argument("--out",required=True);p.add_argument("--rights",choices=["own","permission","licensed"],required=True);p.add_argument("--rights-note",required=True);p.add_argument("--synthetic",action="store_true")
+    p=ss.add_parser("import-match");p.add_argument("inputs",nargs="+");p.add_argument("--out",required=True);p.add_argument("--rights",choices=["own","permission","licensed"],required=True);p.add_argument("--rights-note",required=True);p.add_argument("--synthetic",action="store_true");p.add_argument("--receipt",action="append",default=[],help="Exact local sealed caller-attested receipt per payload (repeatable)");p.add_argument("--require-receipts",action="store_true");p.add_argument("--terminal-metadata",action="store_true")
     p=ss.add_parser("assign-splits");p.add_argument("release");p.add_argument("--out",required=True);p.add_argument("--salt",required=True);p.add_argument("--holdout-patch",action="append",default=[])
     p=ss.add_parser("verify-sources");p.add_argument("release");p.add_argument("--root",required=True,help="Only checks local files relative to this explicit root; never fetches URLs")
     o=a.parse_args(argv)
@@ -94,7 +94,7 @@ def main(argv=None):
     elif o.cmd=="validate":out={"valid":True,"counts":validate(parse(o.release))}
     elif o.cmd=="import-match":
         from match_import import convert
-        d=convert(o.inputs,o.rights,o.rights_note,o.synthetic)
+        d=convert(o.inputs,o.rights,o.rights_note,o.synthetic,receipts=o.receipt,terminal_metadata=o.terminal_metadata,require_receipts=o.require_receipts)
         with open(o.out,"x",encoding="utf8") as f:f.write(js(d)+"\n")
         out={"release":o.out,"counts":validate(d)}
     elif o.cmd=="assign-splits":

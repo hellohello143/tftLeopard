@@ -1,0 +1,25 @@
+{
+  "scope": "Original v2 source and generated contract tests. No real permission assertions, media, labels, or model weights.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0f8d79b78cd1953d9e54ff174b516bca9c49f62048de63aa942dd9d5ab7263f2",
+      "bytes": 3093
+    },
+    {
+      "path": "contract.py",
+      "sha256": "7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f",
+      "bytes": 9962
+    },
+    {
+      "path": "intake.py",
+      "sha256": "0086ed8ffeb5c6d35df6422a75ee44f1e33b6e0c61ecc06ed2a3018716afb45a",
+      "bytes": 2404
+    },
+    {
+      "path": "test_contract.py",
+      "sha256": "e22c80cb52907264b2895cc203399909f0d90ac898c33013c60ff5f88499feb8",
+      "bytes": 5029
+    }
+  ]
+}

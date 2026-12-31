@@ -1,0 +1,45 @@
+{
+  "scope": "Original v2 hardened training code, owner operator guide, generated-only tests/smoke and aggregate. No actual source media, annotations, checkpoints, dependency binaries, raw candidates or rights assertions.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "1855e6265ac56a922fe7b9990a3a4cdcc595b7d5439daacd405ba1334851b3b3",
+      "bytes": 5741
+    },
+    {
+      "path": "requirements-core.txt",
+      "sha256": "57f36f83bf393b0328242df7ee78908bafd32999d7d0d22018311971c2a34425",
+      "bytes": 129
+    },
+    {
+      "path": "prepare.py",
+      "sha256": "488e4dde2c4b7ccffa9389d68502dd20f8588a2086b11cc996cb5fde9c1c5b5e",
+      "bytes": 4851
+    },
+    {
+      "path": "metrics.py",
+      "sha256": "396e7161260371ecd0cb47b5912eb51c1a212134288d7c600a045c7298fbbb1c",
+      "bytes": 2884
+    },
+    {
+      "path": "detector.py",
+      "sha256": "f87e7b8d6aeee022b50668e102f8dd0e7dbc9bb31aabd7e99c5950c5d164ec42",
+      "bytes": 18071
+    },
+    {
+      "path": "smoke.py",
+      "sha256": "3d39519cfeba0a9f8143a2d3de394aaf682f1208529724429e7774601cd056b8",
+      "bytes": 4698
+    },
+    {
+      "path": "test_pipeline.py",
+      "sha256": "c3593ccc7d18cb4a45ac1a829d1ab0b1e7b9421a4607b6e637a79cbe63035793",
+      "bytes": 7095
+    },
+    {
+      "path": "public/generated-smoke-aggregate.json",
+      "sha256": "e10d567e5e585795ffa8a7fdf37260fe25c3c04280a48758f5d8e6ee3d88327f",
+      "bytes": 1090
+    }
+  ]
+}

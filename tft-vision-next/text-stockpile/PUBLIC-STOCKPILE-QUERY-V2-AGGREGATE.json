@@ -1,0 +1,10 @@
+{
+  "generated_contract_tests_passed": 8,
+  "generated_standalone_export_schemas_tested": 4,
+  "local_metadata_only_catalog_exports_observed": 4,
+  "local_metadata_only_catalog_exports_completed": 4,
+  "actual_terminal_payload_rows_queried_for_validation": 0,
+  "database_writes_to_existing_exports": 0,
+  "network_calls": 0,
+  "scope": "Generated contract tests and existing local catalog metadata-only sanity. Exact corpus/capability filtering, complete-only deterministic variant query, bounded presence sample, digest provenance; no live gameplay, cross-corpus identity, actual payload export or accuracy claim."
+}

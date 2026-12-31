@@ -1,0 +1,13 @@
+{
+  "new_generated_contract_tests_passed": 10,
+  "existing_atlas_schema_agent_regression_tests_passed": 47,
+  "generated_cli_receipt_import_sqlite_roundtrip": "passed",
+  "actual_match_payloads_imported": 0,
+  "network_calls": 0,
+  "provider_authentication_verified": false,
+  "timed_game_or_frame_facts_inferred": 0,
+  "scope": "Generated contract and local CLI verification only. Exact payload-bound caller receipt and retrospective terminal metadata. No actual source or training permission, provider authentication, gameplay timeline, or model accuracy claim.",
+  "unknown_numeric_schema_quarantined": true,
+  "placeholder_game_version_patch_isolation": true,
+  "bounded_single_byte_parse": true
+}

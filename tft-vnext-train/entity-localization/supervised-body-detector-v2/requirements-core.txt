@@ -1,0 +1,4 @@
+# Install CPU torch/torchvision separately from official PyTorch wheel index (README).
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0
