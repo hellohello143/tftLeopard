@@ -1,0 +1,54 @@
+{
+  "scope": "Metadata inventory in named project trees and installed Tesseract tessdata only; no universal machine scan or new weights, no inference. Existing authorized local vocabulary capability from prior audit. Unknown/unpinned files never activated.",
+  "workspace_matching_asset_files": 9,
+  "file_classes": {
+    "previously_hash_verified_PP_recognition": 3,
+    "extra_provenance_checked_English": 1,
+    "runtime_examples_not_OCR": 3,
+    "image_feature_encoder_not_OCR": 2
+  },
+  "installed_tesseract_languages": [
+    "eng",
+    "osd"
+  ],
+  "osd_is_orientation_script_detection_not_text_recognition": true,
+  "extra_best_english_model_sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+  "extra_best_lexical_component_sha256": "98e7565ac7ebfbedb5580aeac336625837be112eb77944aa193879a59db3cf11",
+  "extra_best_lexical_dictionary_exact_equal_installed": true,
+  "existing_numeric_heads_checked_source_only": {
+    "sequence_ocr_numeric": "db9937d1d0f9dbb9875dc26b1b0bf55dc66121300ed8e663211f2e23fecf05e3",
+    "numeric_ctc_generated": "2d73108d72614131d40705118819488ac10bc9089b66f5691a3e92bcdc16343f"
+  },
+  "dictionary_script_inventory": {
+    "ppocrv6_tiny": {
+      "tokens_with_hangul": 0,
+      "tokens_with_thai": 0,
+      "tokens_with_latin": 299,
+      "all_ascii_digits": true,
+      "ascii_stage_hyphen": true
+    },
+    "ppocrv6_medium": {
+      "tokens_with_hangul": 0,
+      "tokens_with_thai": 0,
+      "tokens_with_latin": 613,
+      "all_ascii_digits": true,
+      "ascii_stage_hyphen": true
+    },
+    "ppocrv5_mobile": {
+      "tokens_with_hangul": 2,
+      "tokens_with_thai": 0,
+      "tokens_with_latin": 294,
+      "all_ascii_digits": true,
+      "ascii_stage_hyphen": true
+    },
+    "tesseract_eng_lexical_only": {
+      "tokens_with_hangul": 0,
+      "tokens_with_thai": 0,
+      "tokens_with_latin": 53,
+      "all_ascii_digits": true,
+      "ascii_stage_hyphen": true
+    }
+  },
+  "suitable_known_korean_or_thai_route": false,
+  "negative_inventory_limit": "No matching authorized capable recognizer in checked project assets; filenames and known custom numeric source contracts are not universal discovery of hidden machine models."
+}

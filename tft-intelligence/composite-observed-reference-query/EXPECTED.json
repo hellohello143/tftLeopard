@@ -1,0 +1,26 @@
+{
+ "scope": "Predeclared typed composite outcomes based on frozen reviewed slot counts and prior public static reference aggregate, no raw literals or identities.",
+ "questions": {
+  "offer_a1":{"status":"reviewed_still_only","occupancy":true,"name_known":true,"price_known":true,"canonical_known":false,"claim_refs":6},
+  "compare_a1":{"status":"reviewed_still_only","occupancy":true,"name_known":true,"price_known":true,"canonical_known":false,"join_status":"unknown_no_verified_observation_reference_bridge","ref_status":"exact_reference_definitions","ref_matches":16,"ref_unresolved":0,"claim_refs":6},
+  "completeness_a":{"status":"reviewed_still_only","indexed":5,"unindexed":0,"unreviewed":0,"occupied":4,"empty":1,"unknown":0,"claim_refs":30},
+  "empty_b3":{"status":"reviewed_still_only","occupancy":false,"name_known":false,"price_known":false,"canonical_known":false,"claim_refs":6},
+  "completeness_b":{"status":"reviewed_still_only","indexed":5,"unindexed":0,"unreviewed":0,"occupied":3,"empty":2,"unknown":0,"claim_refs":30},
+  "cropped_index":{"status":"unknown_index_unreviewed","claim_refs":0},
+  "completeness_c":{"status":"reviewed_still_only","indexed":0,"unindexed":3,"unreviewed":5,"occupied":2,"empty":0,"unknown":1,"claim_refs":18},
+  "absent_version":{"status":"reference_only","ref_status":"exact_snapshot_unavailable","ref_matches":null,"ref_unresolved":null,"claim_refs":0},
+  "same_reference":{"status":"reference_only","ref_status":"exact_reference_definitions","ref_matches":16,"ref_unresolved":0,"claim_refs":0},
+  "as_of_live":{"status":"refused_current_or_temporal_scope","claim_refs":0},
+  "absent_source":{"status":"unknown_source_sha","claim_refs":0},
+  "older_reference":{"status":"reference_only","ref_status":"exact_reference_definitions","ref_matches":0,"ref_unresolved":159,"claim_refs":0},
+  "compare_empty":{"status":"reviewed_still_only","occupancy":false,"name_known":false,"price_known":false,"canonical_known":false,"join_status":"unknown_no_verified_observation_reference_bridge","ref_status":"exact_reference_definitions","ref_matches":16,"ref_unresolved":0,"claim_refs":6},
+  "unsupported_locale":{"status":"reference_only","ref_status":"unsupported_exact_reference_locale","ref_matches":null,"ref_unresolved":null,"claim_refs":0}
+ },
+ "expected_unique_claim_reads":78,
+ "expected_claim_reference_uses":102,
+ "expected_reused_claim_reads":24,
+ "expected_static_reference_calls":3,
+ "expected_static_reference_uses":6,
+ "expected_reused_reference_uses":2,
+ "expected_unsupported_reference_not_run":1
+}

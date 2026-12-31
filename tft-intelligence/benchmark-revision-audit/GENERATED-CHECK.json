@@ -1,0 +1,738 @@
+{
+  "scope": "generated scalar contract fixtures only; no real data or model inference",
+  "label_membership_revision": {
+    "schema": "scalar_benchmark_revision_audit_v1",
+    "scope": "generated_contract_fixture",
+    "old_revision_sha256": "e35f1bde68208bcd98a8265b6933c6a8b68bb1d0539cd347ecd0d4562781c7a9",
+    "new_revision_sha256": "87e5d22807922fa1d68ae5e2aa825aff0958130d104d77dd7ce9e70a6b7ccb4e",
+    "change_kind": "label_or_membership_revision",
+    "evaluator_sha256": "85711e4656b61888c3b51c0c001c779f656a57becac0c9334e3bd24dce2ea48e",
+    "immutable_raw_predictions_reused": true,
+    "same_artifact_digests": {
+      "membership": false,
+      "labels": false,
+      "prediction_universe": true,
+      "predictions": true
+    },
+    "old_artifact_sha256": {
+      "membership": "ba0943dddf9a038bf028c656e094611aa448d26d192f0be630e7b08d5c9a624b",
+      "labels": "d33323dc2df8a1930e8c5899df146897f013ac4b70fb9f1e7b4677f0e34b0ac2",
+      "prediction_universe": "ba0943dddf9a038bf028c656e094611aa448d26d192f0be630e7b08d5c9a624b",
+      "predictions": "f3b79e1cce658c4f0add5e91a48ffcf4feac03b1264366b6f80ec2602ba2ec2b"
+    },
+    "new_artifact_sha256": {
+      "membership": "1d31701d2c09f0297caffcf53ff949bad48cd5e98d6b230e33fd89aa55fc8400",
+      "labels": "ecc628dd13c02005ef34d314516f448c86f591ed13f959e1a2277467565d1718",
+      "prediction_universe": "ba0943dddf9a038bf028c656e094611aa448d26d192f0be630e7b08d5c9a624b",
+      "predictions": "f3b79e1cce658c4f0add5e91a48ffcf4feac03b1264366b6f80ec2602ba2ec2b"
+    },
+    "membership": {
+      "old": 6,
+      "new": 6,
+      "common": 5,
+      "added": 1,
+      "removed": 1,
+      "added_readable": 1,
+      "removed_readable": 1,
+      "both_readable_common": 3
+    },
+    "label_changes": {
+      "status_transitions": [
+        {
+          "old": "readable",
+          "new": "occluded",
+          "count": 1
+        },
+        {
+          "old": "readable",
+          "new": "readable",
+          "count": 3
+        },
+        {
+          "old": "unreadable",
+          "new": "readable",
+          "count": 1
+        }
+      ],
+      "both_readable_typed_literal_changes": 1,
+      "common_evidence_digest_changes": 3
+    },
+    "full_own_revision": {
+      "old": {
+        "opportunities": 6,
+        "readable_total": 5,
+        "readable_in_run_scope": 5,
+        "readable_out_of_run_scope": 0,
+        "correct": 1,
+        "wrong": 1,
+        "readable_abstain": 1,
+        "readable_unavailable": 1,
+        "readable_missing_prediction": 1,
+        "exact_accuracy_full_readable": 0.2,
+        "exact_accuracy_readable_in_run_scope": 0.2,
+        "outcomes": {
+          "correct": 1,
+          "readable_abstain": 1,
+          "readable_missing_prediction": 1,
+          "readable_unavailable": 1,
+          "unreadable__candidate": 1,
+          "wrong": 1
+        }
+      },
+      "new": {
+        "opportunities": 6,
+        "readable_total": 5,
+        "readable_in_run_scope": 4,
+        "readable_out_of_run_scope": 1,
+        "correct": 1,
+        "wrong": 1,
+        "readable_abstain": 0,
+        "readable_unavailable": 1,
+        "readable_missing_prediction": 1,
+        "exact_accuracy_full_readable": null,
+        "exact_accuracy_readable_in_run_scope": 0.25,
+        "outcomes": {
+          "correct": 1,
+          "occluded__abstain": 1,
+          "readable_missing_prediction": 1,
+          "readable_out_of_run_scope": 1,
+          "readable_unavailable": 1,
+          "wrong": 1
+        }
+      }
+    },
+    "paired_scoring_matrix": {
+      "common_membership": {
+        "old_labels__old_predictions": {
+          "opportunities": 5,
+          "readable_total": 4,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 0,
+          "correct": 1,
+          "wrong": 0,
+          "readable_abstain": 1,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.25,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "readable_abstain": 1,
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1,
+            "unreadable__candidate": 1
+          }
+        },
+        "old_labels__new_predictions": {
+          "opportunities": 5,
+          "readable_total": 4,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 0,
+          "correct": 1,
+          "wrong": 0,
+          "readable_abstain": 1,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.25,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "readable_abstain": 1,
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1,
+            "unreadable__candidate": 1
+          }
+        },
+        "new_labels__old_predictions": {
+          "opportunities": 5,
+          "readable_total": 4,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 0,
+          "correct": 1,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.25,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "occluded__abstain": 1,
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        },
+        "new_labels__new_predictions": {
+          "opportunities": 5,
+          "readable_total": 4,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 0,
+          "correct": 1,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.25,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "occluded__abstain": 1,
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "both_readable_common": {
+        "old_labels__old_predictions": {
+          "opportunities": 3,
+          "readable_total": 3,
+          "readable_in_run_scope": 3,
+          "readable_out_of_run_scope": 0,
+          "correct": 1,
+          "wrong": 0,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.3333333333333333,
+          "exact_accuracy_readable_in_run_scope": 0.3333333333333333,
+          "outcomes": {
+            "correct": 1,
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1
+          }
+        },
+        "old_labels__new_predictions": {
+          "opportunities": 3,
+          "readable_total": 3,
+          "readable_in_run_scope": 3,
+          "readable_out_of_run_scope": 0,
+          "correct": 1,
+          "wrong": 0,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.3333333333333333,
+          "exact_accuracy_readable_in_run_scope": 0.3333333333333333,
+          "outcomes": {
+            "correct": 1,
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1
+          }
+        },
+        "new_labels__old_predictions": {
+          "opportunities": 3,
+          "readable_total": 3,
+          "readable_in_run_scope": 3,
+          "readable_out_of_run_scope": 0,
+          "correct": 0,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.0,
+          "exact_accuracy_readable_in_run_scope": 0.0,
+          "outcomes": {
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        },
+        "new_labels__new_predictions": {
+          "opportunities": 3,
+          "readable_total": 3,
+          "readable_in_run_scope": 3,
+          "readable_out_of_run_scope": 0,
+          "correct": 0,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": 0.0,
+          "exact_accuracy_readable_in_run_scope": 0.0,
+          "outcomes": {
+            "readable_missing_prediction": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        }
+      }
+    },
+    "paired_outcome_transitions": {
+      "label_change_fixed_old_predictions": [
+        {
+          "old": "correct",
+          "new": "wrong",
+          "count": 1
+        },
+        {
+          "old": "readable_abstain",
+          "new": "occluded__abstain",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "readable_missing_prediction",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "readable_unavailable",
+          "count": 1
+        },
+        {
+          "old": "unreadable__candidate",
+          "new": "correct",
+          "count": 1
+        }
+      ],
+      "label_change_fixed_new_predictions": [
+        {
+          "old": "correct",
+          "new": "wrong",
+          "count": 1
+        },
+        {
+          "old": "readable_abstain",
+          "new": "occluded__abstain",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "readable_missing_prediction",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "readable_unavailable",
+          "count": 1
+        },
+        {
+          "old": "unreadable__candidate",
+          "new": "correct",
+          "count": 1
+        }
+      ],
+      "prediction_change_fixed_old_labels": [
+        {
+          "old": "correct",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "readable_abstain",
+          "new": "readable_abstain",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "readable_missing_prediction",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "readable_unavailable",
+          "count": 1
+        },
+        {
+          "old": "unreadable__candidate",
+          "new": "unreadable__candidate",
+          "count": 1
+        }
+      ],
+      "prediction_change_fixed_new_labels": [
+        {
+          "old": "correct",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "occluded__abstain",
+          "new": "occluded__abstain",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "readable_missing_prediction",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "readable_unavailable",
+          "count": 1
+        },
+        {
+          "old": "wrong",
+          "new": "wrong",
+          "count": 1
+        }
+      ]
+    },
+    "no_raw_predictions_or_label_values_in_report": true,
+    "raw_evidence_file_bytes_rechecked": false,
+    "qualification": false,
+    "scope_warning": "Nonreadable candidates are not known wrong; missing predictions within run scope remain misses; out-of-run-scope readable forces full-accuracy null. No model improvement from label changes alone."
+  },
+  "prediction_only_revision": {
+    "schema": "scalar_benchmark_revision_audit_v1",
+    "scope": "generated_contract_fixture",
+    "old_revision_sha256": "87e5d22807922fa1d68ae5e2aa825aff0958130d104d77dd7ce9e70a6b7ccb4e",
+    "new_revision_sha256": "13ae6dd68b2636c22427e53686a0e0fd4bffe0ac8184ae271507489deea8ed6d",
+    "change_kind": "prediction_run_revision",
+    "evaluator_sha256": "85711e4656b61888c3b51c0c001c779f656a57becac0c9334e3bd24dce2ea48e",
+    "immutable_raw_predictions_reused": false,
+    "same_artifact_digests": {
+      "membership": true,
+      "labels": true,
+      "prediction_universe": false,
+      "predictions": false
+    },
+    "old_artifact_sha256": {
+      "membership": "1d31701d2c09f0297caffcf53ff949bad48cd5e98d6b230e33fd89aa55fc8400",
+      "labels": "ecc628dd13c02005ef34d314516f448c86f591ed13f959e1a2277467565d1718",
+      "prediction_universe": "ba0943dddf9a038bf028c656e094611aa448d26d192f0be630e7b08d5c9a624b",
+      "predictions": "f3b79e1cce658c4f0add5e91a48ffcf4feac03b1264366b6f80ec2602ba2ec2b"
+    },
+    "new_artifact_sha256": {
+      "membership": "1d31701d2c09f0297caffcf53ff949bad48cd5e98d6b230e33fd89aa55fc8400",
+      "labels": "ecc628dd13c02005ef34d314516f448c86f591ed13f959e1a2277467565d1718",
+      "prediction_universe": "1d31701d2c09f0297caffcf53ff949bad48cd5e98d6b230e33fd89aa55fc8400",
+      "predictions": "f6dfb5a2ea8442a5d106b261ba8520b6ee9e124fafeba82e8d67ec89a97f8f51"
+    },
+    "membership": {
+      "old": 6,
+      "new": 6,
+      "common": 6,
+      "added": 0,
+      "removed": 0,
+      "added_readable": 0,
+      "removed_readable": 0,
+      "both_readable_common": 5
+    },
+    "label_changes": {
+      "status_transitions": [
+        {
+          "old": "occluded",
+          "new": "occluded",
+          "count": 1
+        },
+        {
+          "old": "readable",
+          "new": "readable",
+          "count": 5
+        }
+      ],
+      "both_readable_typed_literal_changes": 0,
+      "common_evidence_digest_changes": 0
+    },
+    "full_own_revision": {
+      "old": {
+        "opportunities": 6,
+        "readable_total": 5,
+        "readable_in_run_scope": 4,
+        "readable_out_of_run_scope": 1,
+        "correct": 1,
+        "wrong": 1,
+        "readable_abstain": 0,
+        "readable_unavailable": 1,
+        "readable_missing_prediction": 1,
+        "exact_accuracy_full_readable": null,
+        "exact_accuracy_readable_in_run_scope": 0.25,
+        "outcomes": {
+          "correct": 1,
+          "occluded__abstain": 1,
+          "readable_missing_prediction": 1,
+          "readable_out_of_run_scope": 1,
+          "readable_unavailable": 1,
+          "wrong": 1
+        }
+      },
+      "new": {
+        "opportunities": 6,
+        "readable_total": 5,
+        "readable_in_run_scope": 5,
+        "readable_out_of_run_scope": 0,
+        "correct": 5,
+        "wrong": 0,
+        "readable_abstain": 0,
+        "readable_unavailable": 0,
+        "readable_missing_prediction": 0,
+        "exact_accuracy_full_readable": 1.0,
+        "exact_accuracy_readable_in_run_scope": 1.0,
+        "outcomes": {
+          "correct": 5,
+          "occluded__candidate": 1
+        }
+      }
+    },
+    "paired_scoring_matrix": {
+      "common_membership": {
+        "old_labels__old_predictions": {
+          "opportunities": 6,
+          "readable_total": 5,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 1,
+          "correct": 1,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": null,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "occluded__abstain": 1,
+            "readable_missing_prediction": 1,
+            "readable_out_of_run_scope": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        },
+        "old_labels__new_predictions": {
+          "opportunities": 6,
+          "readable_total": 5,
+          "readable_in_run_scope": 5,
+          "readable_out_of_run_scope": 0,
+          "correct": 5,
+          "wrong": 0,
+          "readable_abstain": 0,
+          "readable_unavailable": 0,
+          "readable_missing_prediction": 0,
+          "exact_accuracy_full_readable": 1.0,
+          "exact_accuracy_readable_in_run_scope": 1.0,
+          "outcomes": {
+            "correct": 5,
+            "occluded__candidate": 1
+          }
+        },
+        "new_labels__old_predictions": {
+          "opportunities": 6,
+          "readable_total": 5,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 1,
+          "correct": 1,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": null,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "occluded__abstain": 1,
+            "readable_missing_prediction": 1,
+            "readable_out_of_run_scope": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        },
+        "new_labels__new_predictions": {
+          "opportunities": 6,
+          "readable_total": 5,
+          "readable_in_run_scope": 5,
+          "readable_out_of_run_scope": 0,
+          "correct": 5,
+          "wrong": 0,
+          "readable_abstain": 0,
+          "readable_unavailable": 0,
+          "readable_missing_prediction": 0,
+          "exact_accuracy_full_readable": 1.0,
+          "exact_accuracy_readable_in_run_scope": 1.0,
+          "outcomes": {
+            "correct": 5,
+            "occluded__candidate": 1
+          }
+        }
+      },
+      "both_readable_common": {
+        "old_labels__old_predictions": {
+          "opportunities": 5,
+          "readable_total": 5,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 1,
+          "correct": 1,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": null,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "readable_missing_prediction": 1,
+            "readable_out_of_run_scope": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        },
+        "old_labels__new_predictions": {
+          "opportunities": 5,
+          "readable_total": 5,
+          "readable_in_run_scope": 5,
+          "readable_out_of_run_scope": 0,
+          "correct": 5,
+          "wrong": 0,
+          "readable_abstain": 0,
+          "readable_unavailable": 0,
+          "readable_missing_prediction": 0,
+          "exact_accuracy_full_readable": 1.0,
+          "exact_accuracy_readable_in_run_scope": 1.0,
+          "outcomes": {
+            "correct": 5
+          }
+        },
+        "new_labels__old_predictions": {
+          "opportunities": 5,
+          "readable_total": 5,
+          "readable_in_run_scope": 4,
+          "readable_out_of_run_scope": 1,
+          "correct": 1,
+          "wrong": 1,
+          "readable_abstain": 0,
+          "readable_unavailable": 1,
+          "readable_missing_prediction": 1,
+          "exact_accuracy_full_readable": null,
+          "exact_accuracy_readable_in_run_scope": 0.25,
+          "outcomes": {
+            "correct": 1,
+            "readable_missing_prediction": 1,
+            "readable_out_of_run_scope": 1,
+            "readable_unavailable": 1,
+            "wrong": 1
+          }
+        },
+        "new_labels__new_predictions": {
+          "opportunities": 5,
+          "readable_total": 5,
+          "readable_in_run_scope": 5,
+          "readable_out_of_run_scope": 0,
+          "correct": 5,
+          "wrong": 0,
+          "readable_abstain": 0,
+          "readable_unavailable": 0,
+          "readable_missing_prediction": 0,
+          "exact_accuracy_full_readable": 1.0,
+          "exact_accuracy_readable_in_run_scope": 1.0,
+          "outcomes": {
+            "correct": 5
+          }
+        }
+      }
+    },
+    "paired_outcome_transitions": {
+      "label_change_fixed_old_predictions": [
+        {
+          "old": "correct",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "occluded__abstain",
+          "new": "occluded__abstain",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "readable_missing_prediction",
+          "count": 1
+        },
+        {
+          "old": "readable_out_of_run_scope",
+          "new": "readable_out_of_run_scope",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "readable_unavailable",
+          "count": 1
+        },
+        {
+          "old": "wrong",
+          "new": "wrong",
+          "count": 1
+        }
+      ],
+      "label_change_fixed_new_predictions": [
+        {
+          "old": "correct",
+          "new": "correct",
+          "count": 5
+        },
+        {
+          "old": "occluded__candidate",
+          "new": "occluded__candidate",
+          "count": 1
+        }
+      ],
+      "prediction_change_fixed_old_labels": [
+        {
+          "old": "correct",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "occluded__abstain",
+          "new": "occluded__candidate",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "readable_out_of_run_scope",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "wrong",
+          "new": "correct",
+          "count": 1
+        }
+      ],
+      "prediction_change_fixed_new_labels": [
+        {
+          "old": "correct",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "occluded__abstain",
+          "new": "occluded__candidate",
+          "count": 1
+        },
+        {
+          "old": "readable_missing_prediction",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "readable_out_of_run_scope",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "readable_unavailable",
+          "new": "correct",
+          "count": 1
+        },
+        {
+          "old": "wrong",
+          "new": "correct",
+          "count": 1
+        }
+      ]
+    },
+    "no_raw_predictions_or_label_values_in_report": true,
+    "raw_evidence_file_bytes_rechecked": false,
+    "qualification": false,
+    "scope_warning": "Nonreadable candidates are not known wrong; missing predictions within run scope remain misses; out-of-run-scope readable forces full-accuracy null. No model improvement from label changes alone."
+  }
+}

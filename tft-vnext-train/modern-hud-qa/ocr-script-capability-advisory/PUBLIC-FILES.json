@@ -1,0 +1,35 @@
+{
+  "scope": "Local metadata-only OCR inventory and source-bound script-capability advisory source, tests, aggregate/docs. No real source literals, model weights, dictionaries or inference. No default activation.",
+  "files": [
+    {
+      "path": "router.py",
+      "bytes": 4604,
+      "sha256": "763b75cc73df8d9652d70c361e63186a276fe3889c52af95b95e60c2df74b638"
+    },
+    {
+      "path": "inventory.py",
+      "bytes": 3896,
+      "sha256": "d7fe73547c3dbd890b228c0193a861fdd484dccb8862d125d6aa223783b2e8f1"
+    },
+    {
+      "path": "test_router.py",
+      "bytes": 3236,
+      "sha256": "68951486d1c96d149451161e58053dec641d42c29f3761ddac028f8d59ea2f25"
+    },
+    {
+      "path": "aggregate-inventory.json",
+      "bytes": 2202,
+      "sha256": "3554a4112f7a2414e24781c16b05893b6efdfa4828d248ea47421383568b514f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3335,
+      "sha256": "be0fb4df1cf247b8d1d142a99040e78ef00f2e745c7e0bbd368e87e4420b91dd"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/modern-hud-qa/wave3-dictionary-capability/audit.py": "73e15162898440e73e7397fdeba7fe6e9e078422869617a5d1f0f4a8c68c4668",
+    "tft-vnext-train/sequence-ocr/train_ocr.py": "db9937d1d0f9dbb9875dc26b1b0bf55dc66121300ed8e663211f2e23fecf05e3",
+    "tft-progress/numeric-ctc-synthetic/generator.py": "2d73108d72614131d40705118819488ac10bc9089b66f5691a3e92bcdc16343f"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Actual Wave3 frozen-label dictionary capability audit, generated tests, aggregate/docs only; no raw labels, source media, model weights or dictionaries. No inference, promotion or qualification.",
+  "files": [
+    {
+      "path": "audit.py",
+      "bytes": 10211,
+      "sha256": "73e15162898440e73e7397fdeba7fe6e9e078422869617a5d1f0f4a8c68c4668"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 1453,
+      "sha256": "f491421071ed472289e73825d340bc1ac058e0240b02a709fe8506e9e74e7ed8"
+    },
+    {
+      "path": "aggregate.json",
+      "bytes": 6162,
+      "sha256": "694fbb5bfdd81a56feb5153fb933229c348a0570315e2678e685032500703173"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3600,
+      "sha256": "66d0b434b17c61371b6e466b45bafa91786a1a88a2eb1fe96f39417d6a373895"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-public-footage/native-direct/compact_pp_worker.py": "dd91fab803a930b80e2e0dff696b3be32731c5c12efa2b28923b9f09f917beca",
+    "tft-public-footage/native-highres/predictor.py": "bbfce09aa2d3e7a0a9345ec68fbf5ab98b22ac5b131df227682bc4371e8e4737",
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5",
+    "tft-vnext-train/pretrained-ocr/medium_probe.py": "31e21429400327c0b34036b45fde57a429fef4f13d06b40e1c9e5bc6762dcda1",
+    "tft-public-footage/native-direct/level-ppv5-mobile-audit/v5_reader.py": "3a40f840cc41b9fbae0e2e6950ad48498a4c5b136316f4cda913528068389b4e",
+    "tft-vnext-train/current-set19-identity/shop_evidence_cascade.py": "8438a1144b2310ba3ea1b6ac1237351eb264bf99202542cc14e66aa5c75de371"
+  }
+}

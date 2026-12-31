@@ -1,0 +1,178 @@
+{
+  "scope": "67 already disclosed development rasters; bit parity only, no new source or semantic accuracy; 45 additional rasters paired exact timing and A/A",
+  "frames": 67,
+  "counts": {
+    "rectangle_values": 99239328,
+    "score_planes": 402,
+    "stable_top_indices": 36984,
+    "directional_values": 37357056,
+    "sat_values": 56256885,
+    "payloads": 402,
+    "candidate_rows": 16147
+  },
+  "prep_timing": {
+    "stride": {
+      "calls": 90,
+      "cpu_p50_ms": 36.643,
+      "cpu_p95_ms": 63.657,
+      "cpu_total_s": 3.649,
+      "wall_p50_ms": 36.649,
+      "wall_p95_ms": 63.663
+    },
+    "channels": {
+      "calls": 90,
+      "cpu_p50_ms": 3.87,
+      "cpu_p95_ms": 9.708,
+      "cpu_total_s": 0.418,
+      "wall_p50_ms": 3.878,
+      "wall_p95_ms": 9.717
+    }
+  },
+  "full_timing": {
+    "stride": {
+      "calls": 45,
+      "cpu_p50_ms": 108.64,
+      "cpu_p95_ms": 172.003,
+      "cpu_total_s": 5.321,
+      "wall_p50_ms": 108.888,
+      "wall_p95_ms": 172.691
+    },
+    "channels": {
+      "calls": 45,
+      "cpu_p50_ms": 74.524,
+      "cpu_p95_ms": 143.758,
+      "cpu_total_s": 3.703,
+      "wall_p50_ms": 74.542,
+      "wall_p95_ms": 145.681
+    }
+  },
+  "full_paired": {
+    "pairs": 45,
+    "cpu_channels_faster": 41,
+    "wall_channels_faster": 41,
+    "median_cpu_delta_ms": 32.901,
+    "median_wall_delta_ms": 32.196
+  },
+  "prep_paired": {
+    "pairs": 90,
+    "cpu_channels_faster": 90,
+    "wall_channels_faster": 90,
+    "median_cpu_delta_ms": 30.979,
+    "median_wall_delta_ms": 31.489
+  },
+  "AA_noise": {
+    "pairs": 45,
+    "median_abs_cpu_ms": 19.164,
+    "median_abs_wall_ms": 19.831,
+    "p95_abs_wall_ms": 58.808
+  },
+  "five_source_blocks": [
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 5,
+      "wall_channels_faster": 5,
+      "median_cpu_delta_ms": 52.303,
+      "median_wall_delta_ms": 52.304
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 4,
+      "wall_channels_faster": 4,
+      "median_cpu_delta_ms": 31.31,
+      "median_wall_delta_ms": 32.196
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 5,
+      "wall_channels_faster": 5,
+      "median_cpu_delta_ms": 28.962,
+      "median_wall_delta_ms": 28.977
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 5,
+      "wall_channels_faster": 5,
+      "median_cpu_delta_ms": 16.241,
+      "median_wall_delta_ms": 16.24
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 4,
+      "wall_channels_faster": 4,
+      "median_cpu_delta_ms": 38.023,
+      "median_wall_delta_ms": 38.482
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 5,
+      "wall_channels_faster": 5,
+      "median_cpu_delta_ms": 40.926,
+      "median_wall_delta_ms": 40.909
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 4,
+      "wall_channels_faster": 4,
+      "median_cpu_delta_ms": 23.467,
+      "median_wall_delta_ms": 23.503
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 4,
+      "wall_channels_faster": 4,
+      "median_cpu_delta_ms": 43.78,
+      "median_wall_delta_ms": 43.796
+    },
+    {
+      "pairs": 5,
+      "cpu_channels_faster": 5,
+      "wall_channels_faster": 5,
+      "median_cpu_delta_ms": 31.086,
+      "median_wall_delta_ms": 31.103
+    }
+  ],
+  "profile": {
+    "stride": {
+      "total_ms": 327.809,
+      "selected": {
+        "diff": {
+          "calls": 6,
+          "own_ms": 8.52,
+          "cumulative_ms": 8.544
+        },
+        "<method 'reduce' of 'numpy.ufunc' objects>": {
+          "calls": 975,
+          "own_ms": 110.359,
+          "cumulative_ms": 110.359
+        },
+        "max": {
+          "calls": 6,
+          "own_ms": 0.053,
+          "cumulative_ms": 107.578
+        }
+      }
+    },
+    "channels": {
+      "total_ms": 241.629,
+      "selected": {
+        "directional_max": {
+          "calls": 6,
+          "own_ms": 2.486,
+          "cumulative_ms": 7.737
+        },
+        "diff": {
+          "calls": 9,
+          "own_ms": 1.235,
+          "cumulative_ms": 1.235
+        },
+        "<method 'reduce' of 'numpy.ufunc' objects>": {
+          "calls": 969,
+          "own_ms": 5.288,
+          "cumulative_ms": 5.288
+        }
+      }
+    }
+  },
+  "default_changed": false,
+  "qualified": false
+}

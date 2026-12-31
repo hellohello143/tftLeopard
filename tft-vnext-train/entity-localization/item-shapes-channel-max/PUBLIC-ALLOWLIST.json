@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "path": "item_shapes_channels.py",
+      "sha256": "0a768f9fa618d3de2a23fc90f8a4014f69f66022376a84f8f79518fcef40f755",
+      "bytes": 2530
+    },
+    {
+      "path": "test_channels.py",
+      "sha256": "bf6748ebdceb2afc3390d670b9326c41c0791651b81c5919cd1bf8f43de7e2ef",
+      "bytes": 1248
+    },
+    {
+      "path": "channel_dispatch.py",
+      "sha256": "6f51fc03a5dce500ac203d8548d14364d33c1139c1edf90a22efd4be0ae5e393",
+      "bytes": 681
+    },
+    {
+      "path": "test_channel_dispatch.py",
+      "sha256": "ad907d44898703c413b3eb3581fc7cd3c419e213e017a2d95be31e3716683184",
+      "bytes": 762
+    },
+    {
+      "path": "benchmark_channels.py",
+      "sha256": "118c65328a1dddb12fad395c9da7c1737525d3009902a49d408e88c93006c73d",
+      "bytes": 6737
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "7a2454a50a7188808c29ff48c5632c3a750fb5abf9e48efb11466f6cf8544eef",
+      "bytes": 1244
+    },
+    {
+      "path": "AGGREGATE.json",
+      "sha256": "723532afc01ffa4cffa03c0bbfd9ecdbe47d69beb4635de9962a3d853a93be36",
+      "bytes": 4210
+    },
+    {
+      "path": "README.md",
+      "sha256": "ef7efae465cc28c601971549d69789ef4d7b73ca9a31408e3ea3bfefdf56947f",
+      "bytes": 3339
+    }
+  ],
+  "scope": "Eight source-safe original code/test/protocol/aggregate files; no private source records, image pixels, frame predictions, or weights."
+}

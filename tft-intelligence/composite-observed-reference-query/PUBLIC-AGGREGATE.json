@@ -1,0 +1,25 @@
+{
+  "scope": "Fourteen predeclared exact composite questions, existing same Wave3 private reviewed metadata plus pinned static reference coverage. No media or model inference, no new identity or gameplay claim. Actual read dedup within one verified context; full direct parity verification separately counted, not timing.",
+  "questions": 14,
+  "exact_typed_answers": 14,
+  "direct_full_claim_payloads_exact": 78,
+  "direct_evidence_contributors_exact": 78,
+  "direct_full_source_snapshot_parity": 3,
+  "direct_reference_payloads_exact": 4,
+  "read_counts": {
+    "snapshot_reads": 4,
+    "claim_reference_uses": 102,
+    "claim_evidence_reads": 78,
+    "static_reference_uses": 6,
+    "static_reference_calls": 3,
+    "reused_reference_uses": 2,
+    "unsupported_reference_not_run": 1,
+    "reused_claim_reads": 24,
+    "complete_unique_evidence_contributors": 78
+  },
+  "unknown_or_refused_current_or_index_or_source": 3,
+  "observed_to_reference_joins_refused": 2,
+  "unsupported_exact_reference_locale_not_run": 1,
+  "verified_current_gameplay": false,
+  "machine_facts_promoted": false
+}

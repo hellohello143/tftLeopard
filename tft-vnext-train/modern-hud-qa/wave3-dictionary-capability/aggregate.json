@@ -1,0 +1,185 @@
+{
+  "scope": "Actual frozen Wave3 prior-development text representability only. Three static edited source groups, no runtime inference, calibration, accuracy or promotion. Existing shop English Tesseract audited via lexical unicharset, no recoder/blank inference; PP v6 tiny is active HUD, medium and v5 mobile research alternatives.",
+  "reference_sequences": 25,
+  "actual_printed_name_literals": 9,
+  "canonical_numeric_probes": 16,
+  "runtime_metadata": {
+    "onnxruntime_package_version": "1.23.2",
+    "package_metadata_sha256": "0681c4f873cc6fdd4f27591efa63e630b79d09f0a00f4a211a1463b7c4893f23",
+    "tesseract_shared_library_sha256": "66b27d857aa90bb7a31059c65bb624e918e96a7c276699bd5ac5dca4cf1ba322",
+    "observed_tesseract_version": "5.5.0",
+    "runtime_session_created": false
+  },
+  "nonvisible_unscored": {
+    "shop_visible_empty": 3,
+    "shop_occluded_partial": 1,
+    "hud_hidden_or_unreadable_stage": 1,
+    "hud_hidden_or_unreadable_level": 1
+  },
+  "Thai_literal_label_count": 0,
+  "models": {
+    "ppocrv6_tiny": {
+      "token_inventory_size_includes_blank_space_for_PP_CTC": 6906,
+      "blank_index": 0,
+      "space_index": 6905,
+      "script_inventory_not_language_coverage": {
+        "tokens_with_hangul": 0,
+        "tokens_with_thai": 0,
+        "tokens_with_latin": 299,
+        "all_ascii_digits": true,
+        "ascii_stage_hyphen": true
+      },
+      "coverage": {
+        "indexed_direct_name_korean": {
+          "unrepresentable": 4
+        },
+        "indexed_direct_price_numeric": {
+          "representable": 7
+        },
+        "indexed_direct_name_english_printed": {
+          "representable": 3
+        },
+        "cropped_unindexed_name_english_printed": {
+          "representable": 2
+        },
+        "cropped_unindexed_price_numeric": {
+          "representable": 2
+        },
+        "hud_stage_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_level_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_gold_canonical_numeric": {
+          "representable": 3
+        }
+      }
+    },
+    "ppocrv6_medium": {
+      "token_inventory_size_includes_blank_space_for_PP_CTC": 18710,
+      "blank_index": 0,
+      "space_index": 18709,
+      "script_inventory_not_language_coverage": {
+        "tokens_with_hangul": 0,
+        "tokens_with_thai": 0,
+        "tokens_with_latin": 613,
+        "all_ascii_digits": true,
+        "ascii_stage_hyphen": true
+      },
+      "coverage": {
+        "indexed_direct_name_korean": {
+          "unrepresentable": 4
+        },
+        "indexed_direct_price_numeric": {
+          "representable": 7
+        },
+        "indexed_direct_name_english_printed": {
+          "representable": 3
+        },
+        "cropped_unindexed_name_english_printed": {
+          "representable": 2
+        },
+        "cropped_unindexed_price_numeric": {
+          "representable": 2
+        },
+        "hud_stage_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_level_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_gold_canonical_numeric": {
+          "representable": 3
+        }
+      }
+    },
+    "ppocrv5_mobile": {
+      "token_inventory_size_includes_blank_space_for_PP_CTC": 18385,
+      "blank_index": 0,
+      "space_index": 18384,
+      "script_inventory_not_language_coverage": {
+        "tokens_with_hangul": 2,
+        "tokens_with_thai": 0,
+        "tokens_with_latin": 294,
+        "all_ascii_digits": true,
+        "ascii_stage_hyphen": true
+      },
+      "coverage": {
+        "indexed_direct_name_korean": {
+          "unrepresentable": 4
+        },
+        "indexed_direct_price_numeric": {
+          "representable": 7
+        },
+        "indexed_direct_name_english_printed": {
+          "representable": 3
+        },
+        "cropped_unindexed_name_english_printed": {
+          "representable": 2
+        },
+        "cropped_unindexed_price_numeric": {
+          "representable": 2
+        },
+        "hud_stage_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_level_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_gold_canonical_numeric": {
+          "representable": 3
+        }
+      }
+    },
+    "tesseract_eng_lexical_only": {
+      "token_inventory_size_includes_blank_space_for_PP_CTC": 109,
+      "blank_index": null,
+      "space_index": null,
+      "script_inventory_not_language_coverage": {
+        "tokens_with_hangul": 0,
+        "tokens_with_thai": 0,
+        "tokens_with_latin": 53,
+        "all_ascii_digits": true,
+        "ascii_stage_hyphen": true
+      },
+      "coverage": {
+        "indexed_direct_name_korean": {
+          "unrepresentable": 4
+        },
+        "indexed_direct_price_numeric": {
+          "representable": 7
+        },
+        "indexed_direct_name_english_printed": {
+          "representable": 3
+        },
+        "cropped_unindexed_name_english_printed": {
+          "representable": 2
+        },
+        "cropped_unindexed_price_numeric": {
+          "representable": 2
+        },
+        "hud_stage_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_level_canonical_numeric": {
+          "representable": 2
+        },
+        "hud_gold_canonical_numeric": {
+          "representable": 3
+        }
+      }
+    }
+  },
+  "pins": {
+    "SHOP": "37f5ace41a29a0e22d5f6f1dbdaf288b6c5c1ca92d3a3449295fa5bd043c83ce",
+    "HUD": "5ecdb53dbb9ab1d1cd5f3badd71ab375fd5380c07c14c8535b6a0974808628e7",
+    "TINY": "e16e242de5937ad92609223f19bc2aff3727ee40b095f996907c24749bad251b",
+    "MEDIUM": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+    "V5_GRAPH": "da72dc72ca4dc220df0dfde68c1dedc31c58d3e76a25871122e5056227d50092",
+    "V5_YAML": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e",
+    "ENG": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  },
+  "no_raw_literals_exported": true,
+  "route_caution": "No locale inference from shared digits or English printed names; no Thai literal truth. Dictionary support is necessary, not sufficient for actual OCR, grammar, ROI or scene support."
+}

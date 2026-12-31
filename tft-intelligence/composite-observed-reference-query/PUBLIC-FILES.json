@@ -1,0 +1,91 @@
+{
+  "scope": "Opt-in typed composite planner, predeclared count/status queries, actual aggregate parity and read dedup counts, generated tests. No raw/source rows/literals, static row output, DB, media, current qualification or default changes. Static reference data inputs are owner-local and pinned in planner.py, not publication dependencies or payloads.",
+  "files": [
+    {
+      "path": "PLAN.md",
+      "bytes": 1938,
+      "sha256": "b00438cef1e3d1657cfbc6d36d351da2afc770d669902725b60c7d8729cc0b11"
+    },
+    {
+      "path": "EXPECTED.json",
+      "bytes": 2552,
+      "sha256": "1aaae234b522bb2c73c2899467be246df0eaac2375ca27715b14f056f5094939"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4103,
+      "sha256": "c2772cbb6cb3868d6f78c8d090ed24a274aa0bd4c8ac19d6b06e960c7b2b201b"
+    },
+    {
+      "path": "planner.py",
+      "bytes": 8900,
+      "sha256": "0ef31718b5be80468264380418746d804051b0a1407ae6b851bc8a9ad3baa8d1"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 6791,
+      "sha256": "c473f3610a1ac0109ad9e1e07abe996079c3b351c07668cdfb797f74df3fa585"
+    },
+    {
+      "path": "test_planner.py",
+      "bytes": 2113,
+      "sha256": "71a640e565f49ad14c5812de7477e663bde4d5fbfd9121e45b40a800cc7e89fd"
+    },
+    {
+      "path": "PUBLIC-AGGREGATE.json",
+      "bytes": 1093,
+      "sha256": "f02316b10847c77202159fbda0d0aa7e4727c5ead26b7d6e08ceb9ee48c9eb2a"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-intelligence/benchmark-result-registry/PINNED-AGGREGATES.json": "2e555de0c2710628d7f1d59658b724aa5330bbfeb835b5a16660dbcd9e0e548b",
+    "tft-intelligence/benchmark-result-registry/PUBLIC-FILES.json": "e9a200472000cf0de277deefac18c61647cd0a5306434b5e4078afb663534476",
+    "tft-intelligence/benchmark-result-registry/REGISTRY.json": "3ca8ed4f3f861cfa9a122d15c1e5048dad677e476095d3935cb6d11f74189577",
+    "tft-intelligence/benchmark-result-registry/registry.py": "9db1fa9b4f05894f8faee2ebd07523393c3863c355114b554a480bd246b9c906",
+    "tft-intelligence/benchmark-result-registry-extension/PINNED-AGGREGATES.json": "23f0b359826dd3d1bf41ad8b8db1ef041f154b9177bcc79714b86b798404d1ef",
+    "tft-intelligence/benchmark-result-registry-extension/PUBLIC-FILES.json": "e1ab41170642dec6f43fae2cfb57b98f0dafa6c7f407da1e08d9aa6a4c103727",
+    "tft-intelligence/benchmark-result-registry-extension/extension.py": "b2c40c2eefd3041ba3d04ad6ee74b1d7755393e189ffdffa541f18f9721a92d1",
+    "tft-intelligence/static-semantic-query/LOCAL-AGGREGATE.json": "c29a601dd2fefe5494f70499e72cce16b94267831ed9b507ff4fd059b93903b6",
+    "tft-intelligence/static-semantic-query/PUBLIC-FILES.json": "ee187f31af6548bc820a0d5bcdf40b2b4021d06e2de3e06ac2245bedd62bad99",
+    "tft-intelligence/static-semantic-query/query.py": "5e74b00075cb86e0ad439d42eb96d17594430e2d1e87bfaa2e8d6729143103ed",
+    "tft-intelligence/workstreams/schema/checks.py": "7eb4ea5468a84ee86e1959f1462280ee118eaa2b114b2b725e66aa753d2816e7",
+    "tft-intelligence/workstreams/schema/contract.py": "03f35d844ce441014ee0be4a590326e754bffb2e045f9c367ceb90938c1b5b62",
+    "tft-public-footage/native-direct/v5-exact-width-batch-audit/PUBLIC-FILES.json": "62dc264b381d57ab427bf3ff53a1e9dbe38b5fd98fe2689df0cde83b1619fb27",
+    "tft-public-footage/native-direct/v5-exact-width-batch-audit/compare.json": "e15cd067cb66ace9e4357efa5c6e2758e89eea5da64599afea2f3a05e0d87d9f",
+    "tft-vnext-train/board-coordinate-map/editorial-contact-proxy/AGGREGATE.json": "f8620b56920ba468d14550507cd61cbe975ce9ff0aa8017929ec6d0fb381777f",
+    "tft-vnext-train/board-coordinate-map/editorial-contact-proxy/PUBLIC-ALLOWLIST.json": "733714775303bc6af62d759540e846f1c4f92d38b731dcfa6e438f74d1c18b69",
+    "tft-vnext-train/current-set19-identity/editorial-shop-transfer/PUBLIC-AGGREGATE.json": "857fe8279e3a8add38bf8411605d3bdb3677ce6a7487d4971bb61167ba4c7328",
+    "tft-vnext-train/current-set19-identity/editorial-shop-transfer/PUBLIC-FILES.json": "9e725bbbbb7ac2ebf8b59ef93d5e26301a473348aa8e298caab7e639b425013f",
+    "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-AGGREGATE.json": "62613444eac216b8b23e5700191c68b9eb87154836f339d89dc0a87f3911b4c3",
+    "tft-vnext-train/current-set19-identity/gradient-palette-pose-audit/PUBLIC-FILES.json": "6e8ba0a51cee40bbbee85114584557bbbf5d1cc926a6811201140a1c56021c95",
+    "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/PUBLIC-AGGREGATE.json": "f2e4ffb0e4d265dcef7813ddeefddee51284ea251ce32bfb3d7d49bfe76ab843",
+    "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/PUBLIC-FILES.json": "63faa4000a8cd8b159d17574729ad8a92d2b08bc610ad0b4270a2cf6ac2257ec",
+    "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/next-source-review/PUBLIC-AGGREGATE.json": "146565914befe70930416285ce90ef53f0642b41d663bb6c2578bc7ed4212d0c",
+    "tft-vnext-train/current-set19-identity/normalized-shop-rail-gate/next-source-review/PUBLIC-FILES.json": "ec7f8d1d8d90cedf98f363cd8d4c0a2d0b821a20bd0cec0055a95711f80ff235",
+    "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-AGGREGATE.json": "b0f4e8611fd0039ccc459ce579cb4b572ca43c5bcd6788595bbae533ca416f6c",
+    "tft-vnext-train/current-set19-identity/resolution-matched-reference-audit/PUBLIC-FILES.json": "6c779d3d88d3326d60059125b3c204387c3fcd6ca850c0d87733eac7cc3a1ee5",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/PUBLIC-FILES.json": "d736ad63aadda25d437cff1bccbb276d912975ec95efb180922524102ab2b3af",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/agent-query-benchmark/EXPECTED.json": "2bbabbab62896734c6f92d08238f33ae4c82e521c8da6a854aa362a8e1fed407",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/agent-query-benchmark/PUBLIC-FILES.json": "2e9ae1888e2ce9d8174e06ca9251bc31ea0d7759732859a4ef44a18c4419b60a",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/agent-query-benchmark/bench.py": "6ed8d1f24a98626d420663d58665d6d1a0e57061ef44e44f3ea3f997f2c15bff",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/agent-query-benchmark/evidence-batch-opt-in/PUBLIC-FILES.json": "5f126cbb522ba36ff2e3597c148e873b571253cba1bf4c243900214eccd48481",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/agent-query-benchmark/evidence-batch-opt-in/context.py": "9715f1b31b49d177d10f808d220a97405d8bd8acad5f3b89c7eb6cef283c43b8",
+    "tft-vnext-train/current-set19-identity/wave3-shop-diagnostic/atlas-snapshot-query/snapshot.py": "3dd1c5eb14925080b122e081137e1e6e7c9e0bde40e6c62ff2f347c17d0841b4",
+    "tft-vnext-train/entity-localization/center-multislot-generated-comparison/PUBLIC-ALLOWLIST.json": "ff62f2997d6e42734fb17997c2c054c0bc4f9f681e2d38c84236110f19abf2b8",
+    "tft-vnext-train/entity-localization/center-multislot-generated-comparison/public/generated-learning.json": "297b4d0c31e290fe8f90f2678d7421c96d496a7f15c012eea0cb5920d733e506",
+    "tft-vnext-train/entity-localization/center-multislot-generated-comparison/public/resource.json": "a27e3ada0cc1018f822478c917426299d54d9ac8157532d9bcb582a15ed12fab",
+    "tft-vnext-train/first-video-diagnostic/PUBLIC-FILES.json": "93573a4e9f228c894db0d0c5c5abff62ef018ee42eff54da801f726b1a7b429b",
+    "tft-vnext-train/first-video-diagnostic/PUBLIC-HISTORICAL-DENSE-THROUGHPUT.json": "7e278c671b9895543fc8875556ba8121d5eb515832b3a4bfc92f4c7ed3a02e17",
+    "tft-vnext-train/first-video-diagnostic/PUBLIC-HISTORICAL-SHORT-VIDEO-AGGREGATE.json": "bc2689b9a38ca77419ae5761cb8df8b09cdc7e6d738760e65637aaf24676a541",
+    "tft-vnext-train/modern-hud-qa/december-phase-hud-diagnostic/PUBLIC-FILES.json": "4d5269ebc161170c0bcafae175585ee2f3935009a65a6bdca5a2c1a56cfeb32a",
+    "tft-vnext-train/modern-hud-qa/december-phase-hud-diagnostic/aggregate.json": "1c2340ccc0a52f7a1009a7e8cabe9f91af82e5826e842f0c87fe9f17243046f5",
+    "tft-vnext-train/modern-hud-qa/editorial-miss-ctc/PUBLIC-FILES.json": "bcf2aba6182b2cc75d269a5e7c2a8eb1b1745462257716088059ba5e3c38af27",
+    "tft-vnext-train/modern-hud-qa/editorial-miss-ctc/aggregate.json": "2b33fa99991171343e624485190572288680b48df7f32006a3f0a8e338b30edc",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/PUBLIC-FILES.json": "7955f43fedc0ce8c71b72e46fe397fa2d42902317e3db19c66f9f7758ce82209",
+    "tft-vnext-train/modern-hud-qa/editorial-resize-diagnostic/aggregate.json": "9ac354b7323597ddcc7bdf06935e73b9368242372f5a33616c3354f83fa7b70b",
+    "tft-vnext-train/still-evidence-atlas/generated-fixture.json": "bcde2f08af7c648fb29115e1ee66e564648e7fa920866f7518d66c23eb02ca03",
+    "tft-vnext-train/still-evidence-atlas/still_builder.py": "9ff26bbb535bd3259cbca5ffb1a7dfdbfadcabe2e622d86ca9269e77c1f6770e",
+    "tft-vnext-train/still-evidence-atlas/still_contract.py": "55d80df3cc8dbc58a92c7e89eb80cc3e1ec0692c9ef18461f80351b18310870c",
+    "tft-vnext-train/still-evidence-atlas/still_store.py": "430ddb8e713feb17156224a232a4e165696a57d646ef37ee9322c5cb6e59555a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "First-party immutable scalar benchmark revision audit, evaluator, tests, docs, generated aggregate fixture reports only; no real labels, raw predictions, media or qualification.",
+  "files": [
+    {
+      "path": "audit.py",
+      "bytes": 12452,
+      "sha256": "ac3ad29fbdda531704e938a85e537a030d21fc58d168deeb83682ebfaa0e93d2"
+    },
+    {
+      "path": "evaluator.py",
+      "bytes": 2321,
+      "sha256": "85711e4656b61888c3b51c0c001c779f656a57becac0c9334e3bd24dce2ea48e"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 7406,
+      "sha256": "21d36e9d536d081d55b846bca284096d0af0555f4567d4d45bb9e010b7cbea61"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6039,
+      "sha256": "55972a76261a68679d4d067e75dd6bed8d31afa17c602e7f3ae6ccaf6bb052ce"
+    },
+    {
+      "path": "GENERATED-CHECK.json",
+      "bytes": 22763,
+      "sha256": "d188f416eae8cb487eb81b15ee26a420eef2ff0411aac85488e4317986d9e185"
+    }
+  ]
+}
