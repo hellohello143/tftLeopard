@@ -109,7 +109,11 @@ def ocr(crop,conf):
 STATIC_TEMPLATE_CACHE_LIMIT = 256
 
 def _template32(image):
-    return np.asarray(image.resize((32,32),Image.Resampling.BILINEAR),dtype=float)
+    # RGB channels are integers in [0,255]. Signed int16 subtraction
+    # and absolute value cannot overflow; mean still accumulates float64.
+    # Preserve the original float conversion for other Pillow modes.
+    dtype=np.int16 if image.mode=="RGB" else float
+    return np.asarray(image.resize((32,32),Image.Resampling.BILINEAR),dtype=dtype)
 def _template_score32(a,b):
     return 1.-float(np.mean(np.abs(a-b)))/255.
 def template_score(crop,template):

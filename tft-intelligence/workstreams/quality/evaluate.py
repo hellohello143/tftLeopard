@@ -9,6 +9,16 @@ STATUSES = ('observable','occluded','off_screen','ambiguous','not_applicable','u
 def ratio(a,b): return a/b if b else None
 def norm(s): return unicodedata.normalize("NFC",s).strip()
 def edit(a,b):
+    # Removing a shared prefix/suffix preserves unit-cost Levenshtein distance.
+    if a==b:return 0
+    if not a or not b:return max(len(a),len(b))
+    n=min(len(a),len(b));i=0
+    while i<n and a[i]==b[i]:i+=1
+    a,b=a[i:],b[i:]
+    n=min(len(a),len(b));i=0
+    while i<n and a[-1-i]==b[-1-i]:i+=1
+    if i:a,b=a[:-i],b[:-i]
+    if not a or not b:return max(len(a),len(b))
     prev=list(range(len(b)+1))
     for i,c in enumerate(a,1):
         row=[i]
