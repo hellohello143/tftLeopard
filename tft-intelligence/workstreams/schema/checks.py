@@ -74,7 +74,7 @@ def validate(d):
         if bb is not None:require(bb[0]<bb[2] and bb[1]<bb[3],"invalid bbox; use normalized xyxy")
         if e["segment_id"] is not None:
             s=tab["segments"][e["segment_id"]]
-            require(s["source_id"]==e["source_id"] and a is not None and s["src_start_ms"]<=a<=b<=s["src_end_ms"],"evidence outside source segment")
+            require(s["source_id"]==e["source_id"] and a is not None and s["src_start_ms"]<=a<=b<=s["src_end_ms"] and a<s["src_end_ms"],"evidence outside source segment")
         src=tab["sources"][e["source_id"]]
         if src["rights"] in {"unknown","metadata_only"}:require(src["kind"] in {"catalog","manual"} and bb is None and a is None,"unlicensed content as observation source")
     links=defaultdict(list)
