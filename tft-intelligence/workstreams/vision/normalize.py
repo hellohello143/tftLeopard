@@ -53,6 +53,11 @@ def build(rows,m,configdigest,inputdigest):
         t=r['elapsed_us'];require(last is None or t>last,'Nonmonotone frame time');last=t
         if not r['observations']:continue
         s=spans.get(r['segment_id']);require(s is not None,'Missing reviewed span for observed frame')
+        # A mapping can intentionally withhold the role, but must not
+        # contradict the explicit role of an observed calibration interval.
+        view = r.get("view")
+        if view in ("player", "broadcast", "postgame"):
+            require(s["view"] in (view, "unknown"), "Observed/calibration view conflicts with reviewed span")
         # Segment source clock = elapsed from first displayed PTS. Preserve exact container PTS in pointers.
         t_ms=Fraction(t,1000);require(s['src_start_ms']<=t_ms<s['src_end_ms'],'Frame outside reviewed span')
         # One bucket contains the observed instant, not a persistent state interval.

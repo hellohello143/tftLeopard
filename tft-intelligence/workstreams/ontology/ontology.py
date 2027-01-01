@@ -11,9 +11,32 @@ CATALOG = [*json.loads((HERE/'fields.json').read_text())]
 FIELDS = {x['field_id']: x for x in CATALOG}
 CONTRACT = json.loads((HERE/'contract.json').read_text())
 REQUIRED = {'id','field','subject','segment','pov','at_ms','evidence_until_ms','available_ms','method','status','value','evidence','synthetic'}
+def _unique_object(pairs):
+    obj={}
+    for key,value in pairs:
+        if key in obj: raise ValueError('duplicate JSON object key')
+        obj[key]=value
+    return obj
+
+def _nonfinite_constant(_):
+    raise ValueError('nonfinite JSON number')
+
+def _finite_float(token):
+    value=float(token)
+    if not math.isfinite(value): raise ValueError('nonfinite JSON number')
+    return value
+
 def load(path):
+    rows=[]
     with Path(path).open(encoding='utf8') as f:
-        return [json.loads(line) for line in f if line.strip()]
+        for line_no,line in enumerate(f,1):
+            if not line.strip(): continue
+            try:
+                rows.append(json.loads(line,object_pairs_hook=_unique_object,
+                                       parse_constant=_nonfinite_constant,parse_float=_finite_float))
+            except (ValueError,RecursionError) as exc:
+                raise ValueError(f'invalid observation JSONL on line {line_no}: {exc}') from exc
+    return rows
 def ok(s):
     return isinstance(s,str) and bool(s.strip())
 def integer(x):
