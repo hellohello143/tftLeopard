@@ -1,0 +1,30 @@
+{
+  "baseline_commit": "506fcf3b9b965cd1735689d186e4ef0faf152290",
+  "pins": {
+    "tft-intelligence/workstreams/schema/agent_query.py": {
+      "bytes": 3192,
+      "sha256": "2e1a6f8319b6e6f2cacc8cded3ba1cab13e234ca33e1dd608793a81ee3eaa46e",
+      "git_blob_sha1": "3179b927bd85a712c90aa26d901c617c6e79fc04"
+    },
+    "tft-intelligence/workstreams/schema/tftdb.py": {
+      "bytes": 11579,
+      "sha256": "1553dd3d766627a02f2faa35880aa0d39a50479ad59177b81e30e4c169dbf272",
+      "git_blob_sha1": "15eafebee03a075532142f35d7bd48833fa54469"
+    },
+    "tft-intelligence/workstreams/schema/contract.py": {
+      "bytes": 7427,
+      "sha256": "03f35d844ce441014ee0be4a590326e754bffb2e045f9c367ceb90938c1b5b62",
+      "git_blob_sha1": "028b1431b8eeaaea4a4c1e237cde1fb25e2ad2bc"
+    },
+    "tft-intelligence/workstreams/schema/checks.py": {
+      "bytes": 9667,
+      "sha256": "6ac24268c9702eb0602835bb7b4e0e6b9319481590107c3b9ec5580a48d65bf0",
+      "git_blob_sha1": "22b92fc31e2a3e6c4bf3324c821badcd5ce949b7"
+    },
+    "tft-intelligence/workstreams/schema/example/release.json": {
+      "bytes": 10091,
+      "sha256": "29ad635e6fa4cc55aacff60b2eb70287083f9b9edb70b473627b97595ae75a10",
+      "git_blob_sha1": "4564d8e14708cc51064e85d6fa4a6c1db6bfcc10"
+    }
+  }
+}

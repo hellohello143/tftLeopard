@@ -170,11 +170,29 @@ def prepare_field(field, directory, source_class, references, *, template32_cach
             field["_templates32"].append(template32_cache.get(ref))
 
 
+def _unique_profile_pairs(pairs):
+    value={}
+    for name,entry in pairs:
+        if name in value:
+            raise ValueError("Duplicate calibration JSON key")
+        value[name]=entry
+    return value
+
+def _profile_constant(_):
+    raise ValueError("Nonfinite calibration JSON value")
+
+def _profile_float(token):
+    value=float(token)
+    if not math.isfinite(value):
+        raise ValueError("Nonfinite calibration JSON value")
+    return value
+
 def read_profile(path, digest, *, cache_static_templates=False):
     if path is None:
         return {}
     data = path.read_bytes()
-    profile = json.loads(data)
+    profile = json.loads(data, object_pairs_hook=_unique_profile_pairs,
+                         parse_constant=_profile_constant, parse_float=_profile_float)
     profile["_cal_sha"] = hashlib.sha256(data).hexdigest()
     if profile.get("asset_sha256") != digest:
         raise ValueError("Calibration profile does not match source digest")

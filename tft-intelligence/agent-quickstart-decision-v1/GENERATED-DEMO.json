@@ -1,0 +1,10 @@
+{
+  "schema": "tft-generated-decision-quickstart/1",
+  "verified_dependencies": 5,
+  "conflicting_gold_claims_retained": 2,
+  "events_before_availability": 0,
+  "events_at_availability": 1,
+  "refused_requests": 4,
+  "generated_only": true,
+  "actual_gameplay_qualified": false
+}
