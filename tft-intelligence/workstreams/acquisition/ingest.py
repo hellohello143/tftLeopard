@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline completed-game media registry. Does not copy or download footage."""
-import argparse, datetime as dt, fractions, hashlib, json, math, os, re, sqlite3, subprocess, sys
+import argparse, datetime as dt, fractions, itertools, hashlib, json, math, os, re, sqlite3, subprocess, sys
 from pathlib import Path
 
 VERSION="1.0.0"
@@ -61,6 +61,10 @@ def connect(path):
 CREATE TABLE IF NOT EXISTS grantlog(id TEXT PRIMARY KEY,sha TEXT NOT NULL REFERENCES media(sha),record TEXT NOT NULL,registered TEXT NOT NULL,revoked TEXT);
 """)
     return c
+def asset_identity(g):
+    # Scope amendments can vary rights, expiry and grant ID, not the
+    # dataset partition or known source family attached to identical bytes.
+    return g["dataset_class"],g["family_key"]
 def register(c,media,grant,evidence):
     g=json.loads(Path(grant).read_text());verify(g)
     if g["scopes"]["train"] and held_out(g):raise ValueError("external benchmark overlap; training blocked")
@@ -75,6 +79,11 @@ def register(c,media,grant,evidence):
     canon=json.dumps(g,sort_keys=True,separators=(",",":"))
     with c:
         c.execute("INSERT OR IGNORE INTO media VALUES(?,?,?)",(sha,after.st_size,json.dumps(d,sort_keys=True)))
+        # The preceding write acquires the SQLite write lock before this
+        # historical-identity check. Revocation does not erase asset history.
+        if any(asset_identity(json.loads(row[0]))!=asset_identity(g)
+               for row in c.execute("SELECT record FROM grantlog WHERE sha=?",(sha,))):
+            raise ValueError("conflicting asset identity")
         prev=c.execute("SELECT record,revoked FROM grantlog WHERE id=?",(g["grant_id"],)).fetchone()
         if prev:
             if prev[0]!=canon or prev[1]:raise ValueError("conflicting or revoked grant ID")
@@ -83,12 +92,19 @@ def register(c,media,grant,evidence):
     return {"status":"registered","media_sha256":sha,"grant_id":g["grant_id"]}
 def allowed(c,scope,fixtures=False):
     if scope not in SCOPES:raise ValueError("unknown scope")
-    for sha,nbytes,p,g in c.execute("SELECT m.sha,m.nbytes,m.probe,g.record FROM media m JOIN grantlog g ON m.sha=g.sha WHERE g.revoked IS NULL ORDER BY m.sha,g.id"):
-        g=json.loads(g)
-        if g["expires_at"] is not None and parsed(g["expires_at"])<=parsed(utc()):continue
-        if not g["scopes"][scope] or (not fixtures and g["dataset_class"]=="synthetic_fixture"):continue
-        if scope=="train" and held_out(g):continue
-        yield {"schema_version":VERSION,"grant_id":g["grant_id"],"source_id":g["source_id"],"family_key":g["family_key"],"dataset_class":g["dataset_class"],"asset_id":"sha256:"+sha,"source_bytes":nbytes,"scopes":g["scopes"],"expires_at":g["expires_at"],"technical":json.loads(p)}
+    rows=c.execute("SELECT m.sha,m.nbytes,m.probe,g.record,g.revoked FROM media m JOIN grantlog g ON m.sha=g.sha ORDER BY m.sha,g.id")
+    for sha,group in itertools.groupby(rows,key=lambda row:row[0]):
+        grants=[(nbytes,p,json.loads(g),revoked) for _,nbytes,p,g,revoked in group]
+        # Older registries can already contain conflicting identities. Do not
+        # expose those asset bytes through any active alternative grant.
+        if len({asset_identity(g) for _,_,g,_ in grants})!=1:continue
+        for nbytes,p,g,revoked in grants:
+            if revoked is not None:continue
+            if g["expires_at"] is not None and parsed(g["expires_at"])<=parsed(utc()):continue
+            if not g["scopes"][scope] or (not fixtures and g["dataset_class"]=="synthetic_fixture"):continue
+            if scope=="train" and held_out(g):continue
+            yield {"schema_version":VERSION,"grant_id":g["grant_id"],"source_id":g["source_id"],"family_key":g["family_key"],"dataset_class":g["dataset_class"],"asset_id":"sha256:"+sha,"source_bytes":nbytes,"scopes":g["scopes"],"expires_at":g["expires_at"],"technical":json.loads(p)}
+
 def cli():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument("--db",required=True)
     s=a.add_subparsers(dest="action",required=True)

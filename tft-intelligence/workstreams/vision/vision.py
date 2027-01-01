@@ -341,8 +341,14 @@ def main():
             for r in decode(a.video,a.profile,a.interval):
                 f.write(jsonout(r)+'\n');count+=1
         if not count:raise ValueError('No decodable timestamped video frames')
-        if a.out.exists():raise ValueError('Output exists; choose new path')
-        tmp.rename(a.out)
+        # Same-directory hard-link publication is atomic and cannot overwrite
+        # an output that appears while extraction is running. If it fails,
+        # retain the clearly marked partial file for inspection.
+        try:
+            os.link(tmp,a.out)
+        except FileExistsError as exc:
+            raise ValueError('Output exists; choose new path') from exc
+        tmp.unlink()
         print(jsonout({'records':count,'output':a.out.name,'version':VERSION}))
     except Exception:
         # Retain partial result as a clearly marked failure, never as a release.
