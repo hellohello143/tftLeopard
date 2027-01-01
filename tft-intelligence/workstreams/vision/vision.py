@@ -313,11 +313,17 @@ def _sequential_segments(segments):
         return None
     return lookup
 
+def _source_stamp(path):
+    st=path.stat()
+    return st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns,st.st_ctime_ns
+
 def decode(path, profile_path, interval, *, cache_entries=128, cache_static_templates=False, sequential_segments=False):
     from ocr_cache import OcrCache
     ocr_cache = OcrCache(cache_entries) if cache_entries else None
+    source_stamp=_source_stamp(path)
     asset=sha(path); p=read_profile(profile_path,asset,cache_static_templates=cache_static_templates); prev=None; first=None; last=None
     lookup=_sequential_segments(p.get('segments',[])) if sequential_segments else None
+    if _source_stamp(path)!=source_stamp:raise ValueError('Source video changed before decoding')
     for ordinal,(pts,base,im) in enumerate(samples(path,interval)):
         t=round(pts*base*1000000); first=t if first is None else first; us=t-first
         if last is not None and t<=last:raise ValueError('Non-increasing presentation time; split the source span')
@@ -332,6 +338,7 @@ def decode(path, profile_path, interval, *, cache_entries=128, cache_static_temp
         row['viewport_xyxy_px']=viewport
         row["observations"] = [observe_field(im, viewport, masks, field, ocr_cache=ocr_cache) for field in seg.get("fields", [])]
         yield row
+    if _source_stamp(path)!=source_stamp:raise ValueError('Source video changed during decoding')
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('video',type=Path);ap.add_argument('--profile',type=Path);ap.add_argument('--interval',type=float,default=1.0);ap.add_argument('--out',type=Path,required=True);a=ap.parse_args()

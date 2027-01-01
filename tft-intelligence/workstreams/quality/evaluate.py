@@ -26,8 +26,18 @@ def edit(a,b):
         prev=row
     return prev[-1]
 def iou(a,b):
-    i=max(0,min(a[2],b[2])-max(a[0],b[0]))*max(0,min(a[3],b[3])-max(a[1],b[1]))
-    return i/((a[2]-a[0])*(a[3]-a[1])+(b[2]-b[0])*(b[3]-b[1])-i)
+    aw,ah=a[2]-a[0],a[3]-a[1]
+    bw,bh=b[2]-b[0],b[3]-b[1]
+    iw=max(0,min(a[2],b[2])-max(a[0],b[0]))
+    ih=max(0,min(a[3],b[3])-max(a[1],b[1]))
+    i=iw*ih
+    union=aw*ah+bw*bh-i
+    if union<sys.float_info.min:
+        # Rescale each axis independently before multiplying tiny widths/heights.
+        sx,sy=max(aw,bw),max(ah,bh)
+        i=(iw/sx)*(ih/sy)
+        union=(aw/sx)*(ah/sy)+(bw/sx)*(bh/sy)-i
+    return i/union
 def finite(x):return type(x) in (int,float) and math.isfinite(x)
 def need(cond,msg):
     if not cond: raise ValueError(msg)
