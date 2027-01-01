@@ -68,7 +68,9 @@ def audit(rows):
     for u in rows:
         for key in ('group','source_family','content_cluster'):
             v=u.get(key)
-            if v: by[key][v].add(u['split'])
+            if v is None and key!='group': continue
+            need(isinstance(v,str) and v and v==v.strip(),'invalid split audit identifier: '+key)
+            by[key][v].add(u['split'])
     conflicts={k:sorted(v for v,s in d.items() if len(s)>1) for k,d in by.items()}
     need(not any(conflicts.values()),'split leakage '+json.dumps(conflicts))
     return {k:len(v) for k,v in by.items()}
