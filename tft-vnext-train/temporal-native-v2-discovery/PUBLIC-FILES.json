@@ -1,0 +1,20 @@
+{
+  "scope": "Independent opt-in source discovery, no media or labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1047,
+      "sha256": "055ddf89d1ced8fdf3be84de10317b3897dca92a3aedeacab325043a65021be1"
+    },
+    {
+      "path": "catalog.json",
+      "bytes": 4415,
+      "sha256": "18462efec411e574ec3099a40790d539c4dacdb7ef492987a0f70f1827ece9a7"
+    },
+    {
+      "path": "discover.py",
+      "bytes": 1111,
+      "sha256": "0af923e56621235919e6a70b165e507ad463986548563791f1315ce2e30c26a8"
+    }
+  ]
+}

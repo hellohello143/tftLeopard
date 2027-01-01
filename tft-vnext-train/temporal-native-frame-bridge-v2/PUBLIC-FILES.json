@@ -1,0 +1,25 @@
+{
+  "scope": "Opt-in v2 source, documentation, original generated tests only; no media or labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 839,
+      "sha256": "8dc43ebab91828b5e8b9d4591d7a55749ff1ad7077305cb16b81da5ac1d9484b"
+    },
+    {
+      "path": "frozen_vision_v020.py",
+      "bytes": 11995,
+      "sha256": "4f3972bdc3c134ac351d01d3d85bb287d25a8e2a7104934f83e7847f292199ac"
+    },
+    {
+      "path": "native_frame_bridge_v2.py",
+      "bytes": 12085,
+      "sha256": "345060fc2ce1c2e3241bb37a0424c7bfdd796a10188d06ead33f64f528fdc278"
+    },
+    {
+      "path": "test_native_frame_bridge.py",
+      "bytes": 8649,
+      "sha256": "64f46bf26514366feed345d6d1433b23a583700ef7b565bc9946c0c3f18e2da6"
+    }
+  ]
+}

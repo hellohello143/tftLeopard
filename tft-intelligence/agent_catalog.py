@@ -3,6 +3,7 @@
 Build once, use locally with any coding/analysis agent. Catalog rows are not match labels.
 """
 import argparse,collections,hashlib,json,pathlib,re,sqlite3,tempfile,os
+from contextlib import closing
 ROOT=pathlib.Path(__file__).resolve().parent
 DEFAULT=ROOT/"catalog.sqlite"
 def _jsonl(path):
@@ -14,11 +15,16 @@ def _jsonl(path):
     if line.strip():
      yield json.loads(line)
 
-def records():
+class CatalogInputMissing(FileNotFoundError):
+ pass
+
+def records(source_root=ROOT):
  def jlines(path):
-  return _jsonl(ROOT/path)
+  try:yield from _jsonl(source_root/path)
+  except FileNotFoundError as exc:raise CatalogInputMissing(path) from exc
  def jarray(path,*keys):
-  x=json.loads((ROOT/path).read_text())
+  try:x=json.loads((source_root/path).read_text())
+  except FileNotFoundError as exc:raise CatalogInputMissing(path) from exc
   for k in keys:x=x[k]
   return x
  yield from (( "field",r["field_id"],"ontology_field", "workstreams/ontology/fields.json",r) for r in jarray("workstreams/ontology/fields.json"))
@@ -37,27 +43,31 @@ def records():
  for file,group,key in [("omni_tft_video_index.jsonl","external_video","external_video_id"),("omni_tft_evidence_locators.jsonl","external_question","question_ref")]:
   rel="workstreams/acquisition/reference/"+file
   for r in jlines(rel):yield group,r[key],"external_eval_locator_not_media",rel,r
-def build(path):
+def build(path,source_root=ROOT):
  fd,temp=tempfile.mkstemp(dir=path.parent,suffix=".sqlite");os.close(fd)
  try:
-  db=sqlite3.connect(temp)
-  db.executescript("""CREATE TABLE records(id INTEGER PRIMARY KEY, corpus TEXT NOT NULL, key TEXT NOT NULL, scope TEXT NOT NULL, path TEXT NOT NULL, payload TEXT NOT NULL, UNIQUE(corpus,key));CREATE INDEX record_corpus_idx ON records(corpus);CREATE VIRTUAL TABLE fulltext USING fts5(corpus,key,text,content='');""")
-  for corpus,key,scope,rel,r in records():
-   payload=json.dumps(r,ensure_ascii=False,separators=(",",":"))
-   rowid=db.execute("INSERT INTO records(corpus,key,scope,path,payload) VALUES(?,?,?,?,?)",(corpus,key,scope,rel,payload)).lastrowid
-   db.execute("INSERT INTO fulltext(rowid,corpus,key,text) VALUES(?,?,?,?)",(rowid,corpus,key,payload))
-  db.commit();assert db.execute("pragma integrity_check").fetchone()==("ok",)
-  counts=dict(db.execute("select corpus,count(*) from records group by corpus"))
-  db.close();os.replace(temp,path);return counts
+  with closing(sqlite3.connect(temp)) as db:
+   db.executescript("""CREATE TABLE records(id INTEGER PRIMARY KEY, corpus TEXT NOT NULL, key TEXT NOT NULL, scope TEXT NOT NULL, path TEXT NOT NULL, payload TEXT NOT NULL, UNIQUE(corpus,key));CREATE INDEX record_corpus_idx ON records(corpus);CREATE VIRTUAL TABLE fulltext USING fts5(corpus,key,text,content='');""")
+   for corpus,key,scope,rel,r in records(source_root):
+    payload=json.dumps(r,ensure_ascii=False,separators=(",",":"))
+    rowid=db.execute("INSERT INTO records(corpus,key,scope,path,payload) VALUES(?,?,?,?,?)",(corpus,key,scope,rel,payload)).lastrowid
+    db.execute("INSERT INTO fulltext(rowid,corpus,key,text) VALUES(?,?,?,?)",(rowid,corpus,key,payload))
+   db.commit()
+   if db.execute("pragma integrity_check").fetchone()!=("ok",):raise sqlite3.DatabaseError("catalog failed integrity check")
+   counts=dict(db.execute("select corpus,count(*) from records group by corpus"))
+  os.replace(temp,path);return counts
  finally:
   if os.path.exists(temp):os.unlink(temp)
 def main():
  p=argparse.ArgumentParser();p.add_argument("--db",type=pathlib.Path,default=DEFAULT);p.add_argument("--limit",type=int,default=20);s=p.add_subparsers(dest="cmd",required=True)
- s.add_parser("build");s.add_parser("stats")
+ build_parser=s.add_parser("build");build_parser.add_argument("--source-root",type=pathlib.Path,default=ROOT,help="complete authorized local reference source tree");s.add_parser("stats")
  q=s.add_parser("search");q.add_argument("query");q.add_argument("--corpus")
  g=s.add_parser("get");g.add_argument("corpus");g.add_argument("key")
  a=p.parse_args();limit=max(1,min(500,a.limit))
- if a.cmd=="build":print(json.dumps(build(a.db),indent=2));return
+ if a.cmd=="build":
+  try:counts=build(a.db,a.source_root)
+  except CatalogInputMissing as exc:build_parser.error(f"Missing catalog input {exc}. Public source checkout does not include all catalog inputs; pass --source-root pointing to a complete authorized local reference source tree.")
+  print(json.dumps(counts,indent=2));return
  if not a.db.is_file():p.error(f"Catalog database not found: {a.db}. The public source checkout does not ship this database. Use --db with an authorized complete local release.")
  c=sqlite3.connect(a.db.resolve().as_uri()+"?mode=ro",uri=True);c.row_factory=sqlite3.Row
  if a.cmd=="stats":

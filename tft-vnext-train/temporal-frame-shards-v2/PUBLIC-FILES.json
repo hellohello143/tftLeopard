@@ -1,0 +1,20 @@
+{
+  "scope": "Opt-in v2 source, documentation, original generated tests only; no media or labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 457,
+      "sha256": "be2b9aebe6ccd14f72bed497dd5e785eef57f0b461da724ce5622912ea321827"
+    },
+    {
+      "path": "frame_shards_v2.py",
+      "bytes": 11290,
+      "sha256": "5e5433d73d77f64d2988a62cb87d27048835f6dfb8b26968ca99a1c8ef8d805a"
+    },
+    {
+      "path": "test_frame_shards.py",
+      "bytes": 8709,
+      "sha256": "fd431919cd08df1607e131742a5cd93bf8a81505cb88a77fc8e98bb4e8966797"
+    }
+  ]
+}

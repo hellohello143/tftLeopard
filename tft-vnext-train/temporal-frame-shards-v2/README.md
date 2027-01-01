@@ -1,0 +1,2 @@
+# Native frame shards v2 (opt-in)
+The new shard command calls only the v2 bridge and pins its exact code hash. Run `python frame_shards_v2.py --help`. Draft shards require the local video and active analysis grant; batch export additionally requires the v2 manifest and reviewed index/queue pairs. No training rights, annotations, or media publication rights are granted by this operation. Existing v1 shard receipts remain unchanged and are not v2 inputs.

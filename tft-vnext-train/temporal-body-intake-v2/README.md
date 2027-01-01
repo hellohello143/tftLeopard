@@ -1,0 +1,2 @@
+# Native body intake v2 (opt-in)
+Losslessly links exact reviewed native PPM frames to body-editor PNGs with a separate v2 receipt; accepts only the v2 native or shard export receipt and matching local analysis grant. Run `python body_intake_bridge_v2.py --help`. Existing body training and review contract remains in force; fixtures remain diagnostic-only. No new labels, real footage, detector scores, or training permission are asserted.

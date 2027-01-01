@@ -1,0 +1,111 @@
+{
+  "base_commit": "3526442e4554132aeabec0d89054d8a617b61bf4",
+  "files": {
+    "tft-intelligence/workstreams/acquisition/ingest.py": {
+      "bytes": 8952,
+      "sha256": "745e8beae2091ec221cce7246b5c4ae2ed31c8f85c668a863d390ed93e9599ff"
+    },
+    "tft-vnext-train/entity-localization/body-label-editor/geometry.js": {
+      "bytes": 9572,
+      "sha256": "83c7dbb16a084329ba82d79d2fdc7596b128ae6d6008f38ad3ac8d9e6ee304eb"
+    },
+    "tft-vnext-train/entity-localization/body-review-receipts/review_receipts.py": {
+      "bytes": 9631,
+      "sha256": "7b180ffff0a632f69aa571d107661670455cacdf1bc6811f721b4222b3c53865"
+    },
+    "tft-vnext-train/entity-localization/body-training-contract-v2/contract.py": {
+      "bytes": 9962,
+      "sha256": "7441aabe6c7dbccaaee445850321588247e13e340f5315af07a520e33c579d8f"
+    },
+    "tft-vnext-train/entity-localization/body-training-contract-v2/intake.py": {
+      "bytes": 2404,
+      "sha256": "0086ed8ffeb5c6d35df6422a75ee44f1e33b6e0c61ecc06ed2a3018716afb45a"
+    },
+    "tft-vnext-train/temporal-body-intake-v2/PUBLIC-FILES.json": {
+      "bytes": 583,
+      "sha256": "3d5699b9d928136d73ac403b25127877d59e0153992eac24bf66ba40fc6699db"
+    },
+    "tft-vnext-train/temporal-body-intake-v2/README.md": {
+      "bytes": 440,
+      "sha256": "d5c70a9d2b9695da259ee9ee6e0258fe07cbcce1e5b8f5aea809b408a4218a4b"
+    },
+    "tft-vnext-train/temporal-body-intake-v2/body_intake_bridge_v2.py": {
+      "bytes": 11262,
+      "sha256": "8a0f7e4c33edd21eb35a096b94a24949536d28aac27a2f06f724fdc9385136d4"
+    },
+    "tft-vnext-train/temporal-body-intake-v2/test_body_intake_bridge.py": {
+      "bytes": 11726,
+      "sha256": "f75739c0dc00cb437cb5e24a732dc9002144857b7ea33b3df71b3b9e46ba8a3f"
+    },
+    "tft-vnext-train/temporal-frame-shards-v2/PUBLIC-FILES.json": {
+      "bytes": 570,
+      "sha256": "9e8f852ed1cf1c72e56f39b7225101f494df26717e06e33236b5e4dd52c5bb75"
+    },
+    "tft-vnext-train/temporal-frame-shards-v2/README.md": {
+      "bytes": 457,
+      "sha256": "be2b9aebe6ccd14f72bed497dd5e785eef57f0b461da724ce5622912ea321827"
+    },
+    "tft-vnext-train/temporal-frame-shards-v2/frame_shards_v2.py": {
+      "bytes": 11290,
+      "sha256": "5e5433d73d77f64d2988a62cb87d27048835f6dfb8b26968ca99a1c8ef8d805a"
+    },
+    "tft-vnext-train/temporal-frame-shards-v2/test_frame_shards.py": {
+      "bytes": 8709,
+      "sha256": "fd431919cd08df1607e131742a5cd93bf8a81505cb88a77fc8e98bb4e8966797"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge-v2/PUBLIC-FILES.json": {
+      "bytes": 741,
+      "sha256": "718fc16c2351bcebccf38ff16fbd755a4629076cf68b33110326c6728f2b1206"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge-v2/README.md": {
+      "bytes": 839,
+      "sha256": "8dc43ebab91828b5e8b9d4591d7a55749ff1ad7077305cb16b81da5ac1d9484b"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge-v2/frozen_vision_v020.py": {
+      "bytes": 11995,
+      "sha256": "4f3972bdc3c134ac351d01d3d85bb287d25a8e2a7104934f83e7847f292199ac"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge-v2/native_frame_bridge_v2.py": {
+      "bytes": 12085,
+      "sha256": "345060fc2ce1c2e3241bb37a0424c7bfdd796a10188d06ead33f64f528fdc278"
+    },
+    "tft-vnext-train/temporal-native-frame-bridge-v2/test_native_frame_bridge.py": {
+      "bytes": 8649,
+      "sha256": "64f46bf26514366feed345d6d1433b23a583700ef7b565bc9946c0c3f18e2da6"
+    },
+    "tft-vnext-train/temporal-review-brackets/review_brackets.py": {
+      "bytes": 9302,
+      "sha256": "ccf64c9627d19bd1029dee9cab389051d772be672235a1962dc7f55d23c52ea9"
+    }
+  },
+  "schema_version": "tftleopard-temporal-native-v2-discovery/1",
+  "status": "opt_in_generated_integration_verified",
+  "tools": [
+    {
+      "local_only": true,
+      "operations": [
+        "draft-index",
+        "export"
+      ],
+      "requires_active_analysis_grant": true,
+      "script": "tft-vnext-train/temporal-native-frame-bridge-v2/native_frame_bridge_v2.py"
+    },
+    {
+      "local_only": true,
+      "operations": [
+        "draft-shards",
+        "batch-export"
+      ],
+      "requires_active_analysis_grant": true,
+      "script": "tft-vnext-train/temporal-frame-shards-v2/frame_shards_v2.py"
+    },
+    {
+      "local_only": true,
+      "operations": [
+        "intake"
+      ],
+      "requires_active_analysis_grant": true,
+      "script": "tft-vnext-train/temporal-body-intake-v2/body_intake_bridge_v2.py"
+    }
+  ]
+}

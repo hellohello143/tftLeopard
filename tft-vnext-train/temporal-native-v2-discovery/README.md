@@ -1,0 +1,5 @@
+# Independent native-frame v2 discovery
+
+Run `python tft-vnext-train/temporal-native-v2-discovery/discover.py` from the repository root. This checks the exact pinned source/contract files and lists the three explicit v2 command entrypoints. It does not run them. Generated silent VFR, native PPM→PNG and body editor integration passed 23 tests with current vision v0.3.1 imported first; cross-version draft and receipt mutations were rejected even with rebound digests. No independent current-patch accuracy, training, source media, or labels.
+
+This opt-in lane is separate from the original v1/v2/v3 discovery and quickstart historical releases, whose hashes and artifacts remain unchanged. The older discovery paths still require their matching historical checkout. Do not relabel old receipts; generate and review new ones through the v2 commands. Requirements inherit the existing local Python/Pillow/NumPy, FFmpeg/FFprobe and Node test environment. The catalog is a source-integrity inventory, not a security signature or permission grant.

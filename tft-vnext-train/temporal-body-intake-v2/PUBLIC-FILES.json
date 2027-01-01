@@ -1,0 +1,20 @@
+{
+  "scope": "Opt-in v2 source, documentation, original generated tests only; no media or labels.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 440,
+      "sha256": "d5c70a9d2b9695da259ee9ee6e0258fe07cbcce1e5b8f5aea809b408a4218a4b"
+    },
+    {
+      "path": "body_intake_bridge_v2.py",
+      "bytes": 11262,
+      "sha256": "8a0f7e4c33edd21eb35a096b94a24949536d28aac27a2f06f724fdc9385136d4"
+    },
+    {
+      "path": "test_body_intake_bridge.py",
+      "bytes": 11726,
+      "sha256": "f75739c0dc00cb437cb5e24a732dc9002144857b7ea33b3df71b3b9e46ba8a3f"
+    }
+  ]
+}
