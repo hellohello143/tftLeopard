@@ -1,0 +1,309 @@
+{
+  "scope": "original generated only, no actual visual data",
+  "pin": {
+    "ocr-segmented-gold/segmented_gold.py": "925eb7997947e2e8a0113eccf3dd5c69b3525684bb9f961aa8e91b07f974ec1c",
+    "ocr-segmented-gold/segmented_predictor.py": "0f9a9ddd5efca8ac35f9103f85a354219496f81c150c8eaa1779024eb5e9f5b5",
+    "ocr-segmented-gold/segmented-gold-weights.npz": "f78fb1a8d518e61e388fc10d0a5e138b42a09803ccab4304a5b36d06128d2e0c",
+    "ocr-expanded-grammar/expanded_data.py": "58b97f82a007b9765f5115c75a5680cf212617f5f2184eb5afca2b7105cee0f8",
+    "ocr-level-closedset/train_level.py": "4082d613a9a0cec4779dc91ac321578f63ab7f8e1670bd0fe6ca49ef8320e18b",
+    "ocr-resolution-robust/train_resolution.py": "8174b26d987534591fbb53b72b708e06d88d80f3605cf66db8d34fcc5714a5fe",
+    "sequence-ocr/train_ocr.py": "db9937d1d0f9dbb9875dc26b1b0bf55dc66121300ed8e663211f2e23fecf05e3",
+    "sequence-ocr/tiny_variant.py": "d4352402dbcc277e9aca905ce1fce72617aa12b22004c9619c55261db0557f15",
+    "sequence-ocr/gold_specialist.py": "810881fdb7b16ad627fbabab841e48dcdd6c508491bde7bf13970097c0c69629"
+  },
+  "font_pin": {
+    "dejavu/DejaVuSans.ttf": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "dejavu/DejaVuSerif-Bold.ttf": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+    "liberation/LiberationSans-Regular.ttf": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+    "liberation/LiberationSerif-Bold.ttf": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd",
+    "noto/NotoSans-Regular.ttf": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+    "noto/NotoSerif-Bold.ttf": "0af0ff2be8f84910fb21ec5fe1b6b7395e3073250502a334baf6ca2f860c88fe",
+    "osifont/osifont.ttf": "1459a7c4143932cec1140ea15e765908be184d07ca34d271320958349c9bc9dd"
+  },
+  "train": {
+    "rows": 5000,
+    "class_counts": [
+      1431,
+      841,
+      894,
+      910,
+      432,
+      492
+    ],
+    "params": {
+      "n_estimators": 48,
+      "max_depth": 12,
+      "min_samples_leaf": 3,
+      "n_jobs": 2,
+      "random_state": 170026,
+      "class_weight": "balanced"
+    },
+    "feature_counts": [
+      12,
+      80
+    ]
+  },
+  "calibration": {
+    "raw_projection": {
+      "exact": 491,
+      "wrong_visible": 23,
+      "negative_false": 65,
+      "short_four": 3,
+      "visible": 853,
+      "negative": 347
+    },
+    "unstable": 319,
+    "frozen_default": {
+      "exact": 0,
+      "wrong_visible": 0,
+      "negative_false": 0,
+      "short_four": 0,
+      "visible": 853,
+      "negative": 347
+    },
+    "projection_p50_p95_ms": [
+      1.0090415,
+      3.3411203499999993
+    ],
+    "small": {
+      "count_exact": 805,
+      "raw_rescue_only": {
+        "exact": 63,
+        "wrong_visible": 4,
+        "negative_false": 2,
+        "short_four": 0,
+        "visible": 853,
+        "negative": 347
+      },
+      "raw_projection_plus_rescue": {
+        "exact": 554,
+        "wrong_visible": 27,
+        "negative_false": 67,
+        "short_four": 3,
+        "visible": 853,
+        "negative": 347
+      },
+      "calibrated_rescue_only": {
+        "exact": 0,
+        "wrong_visible": 0,
+        "negative_false": 0,
+        "short_four": 0,
+        "visible": 853,
+        "negative": 347
+      },
+      "chosen_count_threshold": 1.01,
+      "candidate_pipeline_p50_p95_ms": [
+        1.424857,
+        40.89050999999997
+      ]
+    },
+    "profile": {
+      "count_exact": 944,
+      "raw_rescue_only": {
+        "exact": 77,
+        "wrong_visible": 1,
+        "negative_false": 0,
+        "short_four": 0,
+        "visible": 853,
+        "negative": 347
+      },
+      "raw_projection_plus_rescue": {
+        "exact": 568,
+        "wrong_visible": 24,
+        "negative_false": 65,
+        "short_four": 3,
+        "visible": 853,
+        "negative": 347
+      },
+      "calibrated_rescue_only": {
+        "exact": 63,
+        "wrong_visible": 0,
+        "negative_false": 0,
+        "short_four": 0,
+        "visible": 853,
+        "negative": 347
+      },
+      "chosen_count_threshold": 0.6,
+      "candidate_pipeline_p50_p95_ms": [
+        1.424857,
+        39.09929924999999
+      ]
+    }
+  },
+  "holdout": {
+    "normal": {
+      "raw_projection": {
+        "exact": 586,
+        "wrong_visible": 1,
+        "negative_false": 58,
+        "short_four": 0,
+        "visible": 593,
+        "negative": 207
+      },
+      "unstable": 12,
+      "frozen_default": {
+        "exact": 0,
+        "wrong_visible": 0,
+        "negative_false": 0,
+        "short_four": 0,
+        "visible": 593,
+        "negative": 207
+      },
+      "projection_p50_p95_ms": [
+        1.3647315,
+        4.355082399999999
+      ],
+      "small": {
+        "count_exact": 629,
+        "raw_rescue_only": {
+          "exact": 0,
+          "wrong_visible": 0,
+          "negative_false": 0,
+          "short_four": 0,
+          "visible": 593,
+          "negative": 207
+        },
+        "raw_projection_plus_rescue": {
+          "exact": 586,
+          "wrong_visible": 1,
+          "negative_false": 58,
+          "short_four": 0,
+          "visible": 593,
+          "negative": 207
+        },
+        "calibrated_rescue_only": {
+          "exact": 0,
+          "wrong_visible": 0,
+          "negative_false": 0,
+          "short_four": 0,
+          "visible": 593,
+          "negative": 207
+        },
+        "chosen_count_threshold": 1.01,
+        "candidate_pipeline_p50_p95_ms": [
+          1.382278,
+          4.617491449999993
+        ]
+      },
+      "profile": {
+        "count_exact": 634,
+        "raw_rescue_only": {
+          "exact": 0,
+          "wrong_visible": 0,
+          "negative_false": 0,
+          "short_four": 0,
+          "visible": 593,
+          "negative": 207
+        },
+        "raw_projection_plus_rescue": {
+          "exact": 586,
+          "wrong_visible": 1,
+          "negative_false": 58,
+          "short_four": 0,
+          "visible": 593,
+          "negative": 207
+        },
+        "calibrated_rescue_only": {
+          "exact": 0,
+          "wrong_visible": 0,
+          "negative_false": 0,
+          "short_four": 0,
+          "visible": 593,
+          "negative": 207
+        },
+        "chosen_count_threshold": 0.6,
+        "candidate_pipeline_p50_p95_ms": [
+          1.382278,
+          4.617491449999993
+        ]
+      }
+    },
+    "compact": {
+      "raw_projection": {
+        "exact": 194,
+        "wrong_visible": 116,
+        "negative_false": 52,
+        "short_four": 26,
+        "visible": 582,
+        "negative": 218
+      },
+      "unstable": 188,
+      "frozen_default": {
+        "exact": 0,
+        "wrong_visible": 0,
+        "negative_false": 0,
+        "short_four": 0,
+        "visible": 582,
+        "negative": 218
+      },
+      "projection_p50_p95_ms": [
+        0.881545,
+        2.6722235499999982
+      ],
+      "small": {
+        "count_exact": 305,
+        "raw_rescue_only": {
+          "exact": 34,
+          "wrong_visible": 14,
+          "negative_false": 4,
+          "short_four": 5,
+          "visible": 582,
+          "negative": 218
+        },
+        "raw_projection_plus_rescue": {
+          "exact": 228,
+          "wrong_visible": 130,
+          "negative_false": 56,
+          "short_four": 31,
+          "visible": 582,
+          "negative": 218
+        },
+        "calibrated_rescue_only": {
+          "exact": 0,
+          "wrong_visible": 0,
+          "negative_false": 0,
+          "short_four": 0,
+          "visible": 582,
+          "negative": 218
+        },
+        "chosen_count_threshold": 1.01,
+        "candidate_pipeline_p50_p95_ms": [
+          1.0966135000000001,
+          28.8357494
+        ]
+      },
+      "profile": {
+        "count_exact": 372,
+        "raw_rescue_only": {
+          "exact": 39,
+          "wrong_visible": 7,
+          "negative_false": 4,
+          "short_four": 1,
+          "visible": 582,
+          "negative": 218
+        },
+        "raw_projection_plus_rescue": {
+          "exact": 233,
+          "wrong_visible": 123,
+          "negative_false": 56,
+          "short_four": 27,
+          "visible": 582,
+          "negative": 218
+        },
+        "calibrated_rescue_only": {
+          "exact": 14,
+          "wrong_visible": 0,
+          "negative_false": 1,
+          "short_four": 0,
+          "visible": 582,
+          "negative": 218
+        },
+        "chosen_count_threshold": 0.6,
+        "candidate_pipeline_p50_p95_ms": [
+          1.0966135000000001,
+          27.403202649999994
+        ]
+      }
+    }
+  }
+}
