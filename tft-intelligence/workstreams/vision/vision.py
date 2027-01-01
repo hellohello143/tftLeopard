@@ -8,7 +8,7 @@ from queue import Queue
 import numpy as np
 from PIL import Image, ImageOps
 
-VERSION = "tft-vision/0.3.0"
+VERSION = "tft-vision/0.3.1"
 def sha(path):
     h=hashlib.sha256()
     with open(path,'rb') as f:
@@ -101,8 +101,8 @@ def prepare_field(field, directory, source_class, references):
     if kind not in ("ocr", "template", "region"):
         raise ValueError("Unknown field extractor")
     validate_rect(field["rect"])
-    if "preprocess" in field and (kind != "ocr" or field["preprocess"] not in ("native", "hud")):
-        raise ValueError("Expected native or hud preprocessing for OCR only")
+    if "preprocess" in field and (kind != "ocr" or field["preprocess"] not in ("native", "hud", "hud_light")):
+        raise ValueError("Expected native, hud or hud_light preprocessing for OCR only")
     radius = field.get("search_radius_px", 0)
     if type(radius) is not int or not 0 <= radius <= 12 or (radius and kind != "template"):
         raise ValueError("Template search radius must be an integer from 0 to 12 pixels")
@@ -178,7 +178,17 @@ def read_profile(path, digest):
     return profile
 
 
-def observe_field(image, viewport, masks, field):
+def _read_text(crop, field):
+    if field.get("preprocess") == "hud_light":
+        from hud_ocr import read_light_hud
+        return read_light_hud(crop, field, ocr)
+    if field.get("preprocess") == "hud":
+        from hud_ocr import read_hud
+        return read_hud(crop, field, ocr)
+    return ocr(crop, field)
+
+
+def observe_field(image, viewport, masks, field, *, ocr_cache=None):
     """Return one source-bound observation. Mask checks precede every reader."""
     box = pix(field["rect"], viewport)
     crop, digest = evidence_box(image, box)
@@ -193,12 +203,12 @@ def observe_field(image, viewport, masks, field):
     elif kind == "region":
         obs["reason"] = "detector_not_installed"
     elif kind == "ocr":
-        if field.get("preprocess") == "hud":
-            from hud_ocr import read_hud
-            obs["method"] = "ocr_hud"
-            value, score, reason = read_hud(crop, field, ocr)
+        if field.get("preprocess") in ("hud", "hud_light"):
+            obs["method"] = "ocr_" + field["preprocess"]
+        if ocr_cache is None:
+            value, score, reason = _read_text(crop, field)
         else:
-            value, score, reason = ocr(crop, field)
+            value, score, reason = ocr_cache.read(crop, digest, field, _read_text)
         obs.update(value=value, raw_score=score, reason=reason)
     elif field.get("search_radius_px", 0):
         from icon_search import search_icon
@@ -235,7 +245,9 @@ def observe_field(image, viewport, masks, field):
     return obs
 
 
-def decode(path, profile_path, interval):
+def decode(path, profile_path, interval, *, cache_entries=128):
+    from ocr_cache import OcrCache
+    ocr_cache = OcrCache(cache_entries) if cache_entries else None
     asset=sha(path); p=read_profile(profile_path,asset); prev=None; first=None; last=None
     for ordinal,(pts,base,im) in enumerate(samples(path,interval)):
         t=round(pts*base*1000000); first=t if first is None else first; us=t-first
@@ -249,7 +261,7 @@ def decode(path, profile_path, interval):
         row.update(view=seg['view'],segment_id=seg['segment_id'],calibration_status='manually_reviewed_interval')
         viewport=pix(seg['viewport'],outer); masks=[pix(m,viewport) for m in seg.get('occlusions',[])]
         row['viewport_xyxy_px']=viewport
-        row["observations"] = [observe_field(im, viewport, masks, field) for field in seg.get("fields", [])]
+        row["observations"] = [observe_field(im, viewport, masks, field, ocr_cache=ocr_cache) for field in seg.get("fields", [])]
         yield row
 
 def main():

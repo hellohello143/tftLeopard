@@ -43,7 +43,7 @@ def build(rows,m,configdigest,inputdigest):
     for r in rows:
         if extractor_version is None:
             extractor_version = r["schema_version"]
-            require(extractor_version in ("tft-vision/0.2.0", "tft-vision/0.3.0"), "Unknown extractor version")
+            require(extractor_version in ("tft-vision/0.2.0", "tft-vision/0.3.0", "tft-vision/0.3.1"), "Unknown extractor version")
             d["runs"].append(dict(id=rid, tool="vision.py + normalize.py",
                                   version=extractor_version, config_sha256=configdigest))
         require(r["schema_version"] == extractor_version, "Mixed extractor versions")

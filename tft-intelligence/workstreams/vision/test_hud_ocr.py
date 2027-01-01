@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import Mock
 
 from PIL import Image, ImageDraw, ImageFont
-from hud_ocr import read_hud
+from hud_ocr import read_hud, read_light_hud
 
 
 def sample(text, bg, fg):
@@ -19,6 +19,25 @@ class HudTests(unittest.TestCase):
         self.assertEqual(read_hud(Image.new('RGB', (50, 20), 'black'), {}, reader),
                          (None, None, 'flat_hud'))
         reader.assert_not_called()
+
+    def test_light_reader_requires_pale_text_on_dark_panel(self):
+        reader = Mock()
+        for bg, fg in [((30, 30, 30), (46, 46, 46)), ((30, 30, 30), (232, 188, 78)),
+                       ((215, 215, 215), (255, 255, 255))]:
+            result = read_light_hud(sample("8", bg, fg), {}, reader)
+            self.assertEqual(result, (None, None, "light_text_not_supported"))
+        reader.assert_not_called()
+
+    def test_light_reader_suppresses_coloured_icon_and_preserves_zero(self):
+        crop = sample("0", (18, 24, 28), (250, 250, 250))
+        ImageDraw.Draw(crop).rectangle([0, 8, 5, 24], fill=(234, 183, 77))
+        reader = Mock(return_value=("0", .91, None))
+        conf = {"pattern": "[0-9]+"}
+        self.assertEqual(read_light_hud(crop, conf, reader), ("0", .91, None))
+        filtered, config = reader.call_args.args
+        self.assertIs(config, conf)
+        self.assertEqual(filtered.getpixel((2, 10)), 255)
+        self.assertEqual(filtered.getextrema(), (0, 255))
 
     def test_disagreement(self):
         reader = Mock(side_effect=[('0', .9, None), ('8', .8, None)])

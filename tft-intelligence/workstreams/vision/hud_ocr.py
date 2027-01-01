@@ -42,3 +42,20 @@ def read_hud(crop, conf, reader):
     if b is not None:
         return processed
     return None, sb if sb is not None else sa, rb or ra or 'no_legible_token'
+
+
+def read_light_hud(crop, conf, reader):
+    """Read pale digits on dark panels without turning coloured icons into strokes.
+
+    A neutral, bright text core must be present before increasing contrast.
+    Keep anti-aliased edges via the weakest RGB channel. Gold coin highlights
+    have a much weaker blue channel than the adjacent white digits.
+    """
+    rgb = np.asarray(crop.convert("RGB"), dtype=np.int16)
+    weakest = rgb.min(axis=2)
+    core = (weakest >= 155) & (rgb.max(axis=2) - weakest < 65)
+    if (core.sum() < 10 or core.mean() > .38
+            or np.median(np.asarray(crop.convert("L"))) > 100):
+        return None, None, "light_text_not_supported"
+    ink = np.clip((weakest.astype(float) - 100) * 1.85, 0, 255)
+    return reader(Image.fromarray(np.uint8(255 - ink)), conf)

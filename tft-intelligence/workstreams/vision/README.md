@@ -126,3 +126,34 @@ python -m unittest test_board_grid test_icon_search test_hud_ocr test_calibrated
 These tests generate fresh inputs, check source times and pixel coordinates, verify database lookups, and confirm that revocation blocks a second run. The expected observations include four clear counter readings, five shape readings, one covered counter and five board regions without an installed detector. Two unknown views have no observations.
 
 - [FFprobe primary documentation](https://ffmpeg.org/ffprobe.html): machine-readable stream/frame metadata. [FFmpeg select filter](https://ffmpeg.org/ffmpeg-filters.html#select_002c-aselect) and [showinfo](https://ffmpeg.org/ffmpeg-filters.html#showinfo): selection based on decoded presentation timestamps; log source PTS from the same chain rather than guessing FPS. [Tesseract CLI and TSV output](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html): OCR tokens, coordinates and engine scores. These references document software behavior, not accuracy on TFT.
+
+## Score a reviewed replay
+
+For pale digits on a dark panel, set the OCR field's `preprocess` to `hud_light`. The filter checks for bright, low-saturation text before suppressing colored highlights. A crop without enough evidence returns `light_text_not_supported`. Masks take precedence. The [two-recording comparison](../../../docs/PLAYBACK.md) shows why this setting is opt-in.
+
+Each call to `decode` can reuse up to 128 successful OCR readings. Reuse requires an exact RGB digest, crop size and field configuration match. The cache lives only for that decode. Pass `cache_entries=0` to disable it.
+
+From this directory, pair a decoder output with your own reviewed labels.
+
+```sh
+python hud_score.py run/results/observations.jsonl reviewed.json
+```
+
+Replace the example hash, timestamps and field names with the ones in your run. Include every sample in order, even if the view is unknown. Each sample must label every requested field.
+
+```json
+{
+  "asset_sha256": "REPLACE_WITH_64_LOWERCASE_HEX_DIGITS",
+  "fields": ["stage", "level", "gold"],
+  "samples": [
+    {"pts": 0, "time_base": "1/1000", "labels": {"stage": "2-1", "level": "3", "gold": "0"}},
+    {"pts": 500, "time_base": "1/1000", "labels": {"stage": "2-1", "level": null, "gold": {"unknown": true}}}
+  ]
+}
+```
+
+Use strings for visible text, `null` for hidden fields and `{"unknown": true}` for unreadable evidence. The scorer requires matching source hashes and exact `pts` and `time_base` pairs. A missing reading for visible text counts as withheld. A prediction on a hidden field counts as a false accept. Unreadable labels are counted separately. The JSON report includes per-field totals and SHA-256 digests for both inputs.
+
+```sh
+python -m unittest test_hud_score test_hud_ocr test_ocr_cache
+```

@@ -1,39 +1,44 @@
 <p align="center">
-  <img src="art/tft-leopard.webp" width="100%" alt="tftLeopard — a snow leopard studying an icy hex board under the aurora">
+  <img src="art/tft-leopard.webp" width="100%" alt="tftLeopard · A snow leopard studies a glowing hex board beneath the aurora">
+  <picture>
+    <source media="(max-width: 600px)" srcset="art/languages-mobile.svg">
+    <img src="art/languages.svg" width="100%" alt="Source by bytes · Python 98.0% · HTML 1.0% · JavaScript 0.6% · SQL, C and CSS 0.4%">
+  </picture>
 </p>
 
 <p align="center">
-  <strong>Replay analysis for Teamfight Tactics</strong><br>
-  Offline computer vision with a source frame behind every prediction.
+  <strong>Trace a Teamfight Tactics replay back to the frame.</strong><br>
+  Read the HUD, inspect champion candidates and query the evidence behind each observation.
 </p>
 
 <p align="center">
-  <a href="#try-it">Start</a> ·
-  <a href="#results">Results</a> ·
-  <a href="#inside-the-pipeline">Pipeline</a> ·
-  <a href="#run-the-checks">Tests</a> ·
+  <a href="https://github.com/hellohello143/tftLeopard/actions/workflows/public-checks.yml"><img alt="Public checks" src="https://github.com/hellohello143/tftLeopard/actions/workflows/public-checks.yml/badge.svg?branch=main"></a>
+  <a href="requirements-public.txt"><img alt="Python 3.12 demos" src="https://img.shields.io/badge/Python-3.12-29628b?style=flat-square&amp;logo=python&amp;logoColor=white"></a>
+  <a href="tft-intelligence/workstreams/vision/README.md"><img alt="FFmpeg and Tesseract" src="https://img.shields.io/badge/FFmpeg-Tesseract-17756c?style=flat-square&amp;logo=ffmpeg&amp;logoColor=white"></a>
+  <a href="tft-intelligence/workstreams/schema/README.md"><img alt="SQLite evidence store" src="https://img.shields.io/badge/SQLite-Evidence-226183?style=flat-square&amp;logo=sqlite&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#quickstart"><strong>Quickstart</strong></a> &nbsp;·&nbsp;
+  <a href="#gameplay-results">Gameplay results</a> &nbsp;·&nbsp;
+  <a href="#replay-lab">Replay lab</a> &nbsp;·&nbsp;
+  <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="docs/ROADMAP.md">Roadmap</a>
 </p>
 
-**tftLeopard** extracts structured observations from completed games. Its experimental readers locate units and read the HUD. Each prediction can carry the frame hash, crop coordinates and a reason for withholding an uncertain result.
+**tftLeopard** is an offline computer vision project for completed matches. Its readers can attach a timestamp, crop coordinates and a source hash to a prediction. When the evidence is ambiguous, the timeline preserves the gap. That distinction matters when a hidden gold counter could otherwise look like a purchase.
 
-The public demos use generated examples. Reliable unit identification across a full match is still an open problem.
+## Quickstart
 
-## Try it
-
-### One name, two forms
-
-This example needs only **Python 3.10+** and Git. It uses the bundled Set 19 catalog, so you can run it without a GPU, credentials or gameplay footage.
+**One name, two forms.** Run this Set 19 example with Git and Python 3.10 or later. The catalog ships with the repository, so you can start without a GPU, a recording or an API key.
 
 ```sh
 git clone https://github.com/hellohello143/tftLeopard.git
 cd tftLeopard
-cd tft-vnext-train/current-set19-identity
-python candidate_evidence.py example-akali.json
-cd ../..
+python tft-vnext-train/current-set19-identity/candidate_evidence.py tft-vnext-train/current-set19-identity/example-akali.json
 ```
 
-The [example panel](tft-vnext-train/current-set19-identity/example-akali.json) reads **Akali**. Both K/DA and True Damage match. Here are the key fields from the output.
+The [example panel](tft-vnext-train/current-set19-identity/example-akali.json) reads **Akali**. K/DA and True Damage both match. The reader keeps both candidates and leaves the final identity open.
 
 ```json
 {
@@ -44,11 +49,54 @@ The [example panel](tft-vnext-train/current-set19-identity/example-akali.json) r
 }
 ```
 
-In a copy of the example, change the printed name to `Ahri`. A unique match resolves to `DA_19_Ahri`. Set `patch_verified` to `false` and the identity returns to `null`. The [evidence rules](tft-vnext-train/current-set19-identity/EVIDENCE-REFERENCE-README.md) explain what the caller must verify.
+Try changing the printed name to `Ahri` in a copy of the input. The unique match resolves to `DA_19_Ahri`. Change `patch_verified` to `false` and the ID returns to `null`. [See the evidence rules →](tft-vnext-train/current-set19-identity/EVIDENCE-REFERENCE-README.md)
 
-### Read four generated HUD crops
+## Gameplay results
 
-From the repository root, create a **Python 3.12** environment. The reader checks the bundled model files against their hashes before inference.
+**Can the same reader follow two different creators?** We sampled 89 moments from two Set 19 recordings during YouTube playback. The experiment used fixed screen regions for stage, level and gold. Each bar counts exact matches among readable fields, including withheld readings in the denominator.
+
+[![Send TFT 131 of 145 correct. Shurkou 44 of 72 correct. All 24 stage readings on the second recording were withheld.](art/hud-playback.svg)](docs/PLAYBACK.md)
+
+The mixed profile improved the first recording from **125 to 131** correct fields. It slipped from **48 to 44** on the second. The stage reader withheld every stage on that recording, even though level and gold were usually legible. The new filter for pale digits remains opt-in.
+
+These are short, correlated samples. The first recording informed calibration. The second contained only two distinct visible combinations. Full-match recognition and performance on unseen layouts remain open problems.
+
+[Playback methods and timestamps](docs/PLAYBACK.md) · [Benchmark protocol](docs/BENCHMARKS.md) · [Experiment ledger](tft-progress/EXPERIMENT_LEDGER.md)
+
+<details>
+<summary><strong>Shop cards, stage OCR and board units</strong></summary>
+
+![Separate diagnostic sets with 21 of 26 shop cards, 2 of 9 stage readings and 0 of 7 board identities accepted correctly](art/set19-diagnostics.svg)
+
+| Task | Result | Test conditions |
+| --- | --- | --- |
+| [Shop names](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md) | 21/26 accepted correctly | All 26 ranked first on manually selected, legible crops. Five were withheld. |
+| [Automatic stage OCR](tft-vnext-train/modern-hud-qa/public/README.md) | 2/9 correct | Seven withheld at 720p. Zero false accepts on 18 hidden fields. Warm p95 was 158.8 ms. |
+| [Board identities](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md) | 0/7 accepted | The matcher withheld all seven previously seen staged gameplay crops despite ranking 266/309 rendered poses correctly. |
+| [Body localization](tft-vnext-train/entity-localization/modern-qa/public/README.md) | 8/46 boxes matched | Six partially labeled 720p stills with an overlap threshold of 0.5 IoU. |
+
+These studies use different recordings, readers and levels of manual assistance. Combining them into one accuracy figure would hide those differences.
+
+</details>
+
+<details>
+<summary><strong>What qualifies for the 1,000-screenshot benchmark?</strong></summary>
+
+The current results fall short. The target is at least **95% exact matches** on readable HUD fields, zero false accepts on hidden fields and a warm full-frame HUD p95 of **100 ms or less**. Evaluation requires frozen labels and models, representative layouts and patches, and a holdout separated from development by match, creator and related source media.
+
+```sh
+python tft-progress/evaluate_gate.py tft-progress/PRELIMINARY-GATE.json
+```
+
+Add `--require-qualified` to return a failing exit code when the report falls short. The checker evaluates supplied evidence. It cannot independently establish provenance.
+
+[Source audit](tft-vnext-train/modern-global-acquisition/source-provenance-audit-2026-12-30.json) · [Source groups](tft-vnext-train/modern-global-acquisition/cross-cohort-source-audit-2026-12-30.json) · [Consent and intake](tft-vnext-train/modern-global-acquisition/SOURCE-CONSENT-INTAKE.md)
+
+</details>
+
+## Replay lab
+
+The following experiments use generated inputs. Start at the repository root with **Python 3.12**. On Windows PowerShell, activate the environment with `./.venv/Scripts/Activate.ps1`.
 
 ```sh
 python -m venv .venv
@@ -57,22 +105,11 @@ python -m pip install -r requirements-public.txt
 python tft-vnext-train/runtime-demo/ocr_runtime.py demo
 ```
 
-On Windows PowerShell, use `.\.venv\Scripts\Activate.ps1` for the activation step.
+The demo checks the bundled [model hashes](CHECKPOINTS.json), then reads four generated crops. With the pinned environment it accepts stage `3-2` and gold `10`. It withholds level `7` and gold `0`. **A missing reading stays distinct from a visible zero.**
 
-| Generated text | Reader output | What happened |
-| --- | --- | --- |
-| Stage `3-2` | `"3-2"` | The stage reader accepted the sequence. |
-| Level `7` | `null` | The reader could not decode a valid sequence. |
-| Gold `10` | `10` | Both gold readers agreed. |
-| Gold `0` | `null` | The readers did not both accept the same value. |
+### Follow a counter through a scene change
 
-These are example outputs with the pinned dependencies. **Zero is a value.** A missing reading stays `null`, so it cannot create a false spending event in a timeline.
-
-[OCR demo guide](docs/START-HERE.md) · [Checkpoint inventory](CHECKPOINTS.json) · [Authorized local inputs](tft-vnext-train/runtime-demo/README.md)
-
-### Follow a replay from pixels to evidence
-
-Watch what happens when a counter disappears. This [offline demo](tft-intelligence/workstreams/vision/README.md) generates a silent clip with uneven frame timing, reads the visible text and shapes, and saves the evidence behind each reading. Use the Python environment above on Ubuntu or Debian.
+On Debian or Ubuntu, install the replay tools and run the silent clip through the complete extraction and database path.
 
 ```sh
 sudo apt-get install -y ffmpeg tesseract-ocr tesseract-ocr-eng fonts-dejavu-core
@@ -84,94 +121,50 @@ python tft-intelligence/workstreams/schema/tftdb.py verify demo-run/results/rele
 | --- | --- | --- |
 | 0 and 120 ms | 42 | Triangle |
 | 400 and 600 ms | Unknown view | Unknown view |
-| 760 ms | Covered | Square |
+| **760 ms** | **Covered** | **Square** |
 | 1,160 and 1,360 ms | 57 | Square |
 
-At **760 ms** the shape is visible, but the counter stays unknown. You can inspect all seven samples in `demo-run/results/observations.jsonl`. Omit `--out demo-run` to print the timeline without keeping files.
+At 760 ms the shape is still visible. The reader records the square while withholding the covered counter. Inspect all seven samples in `demo-run/results/observations.jsonl` and follow the evidence into the verified SQLite database.
 
-### What if the crop is four pixels off?
+<details>
+<summary><strong>Shift the crop by four pixels</strong></summary>
 
 ```sh
 python tft-intelligence/workstreams/vision/calibration_demo.py --out calibration-run
 ```
 
-The demo deliberately shifts the expected icon position four pixels left. A fixed crop with a 0.99 similarity threshold withholds all five visible shapes. Searching within five pixels finds the correct shape and exact box in **5 of 5** samples. The demo also projects 28 board cells and leaves their contents unknown.
+At a 0.99 similarity threshold the shifted, fixed crop misses all five visible icons. A five-pixel search recovers all five shapes and exact boxes. The same demo projects 28 board cells and leaves their contents unknown.
 
-This checks alignment on a generated clip. For completed recordings, [configure board corners, item templates and HUD contrast](tft-intelligence/workstreams/vision/README.md#calibrate-a-board-items-and-hud-text) in a source-specific profile.
-
-## Results
-
-Reading a shop card is easier than recognizing the same unit on a crowded board. The chart counts a result only when the system returned the correct answer. Each row comes from a different small diagnostic sample.
-
-![Shop cards 21 of 26 correct, 5 withheld. Stage OCR 2 of 9 correct, 7 withheld. Board units 0 of 7 accepted, all withheld.](art/set19-diagnostics.svg)
-
-- **[Shop cards](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md)** · On 26 manually reviewed, legible shop-name crops across three source groups (one patch-unknown, one official staged, one December guide), the correct champion ranked first 26 times; 21 were admitted and five withheld. This is a crop diagnostic, not automatic full-frame identification.
-- **[Stage OCR](tft-vnext-train/modern-hud-qa/public/README.md)** · The automatic 720p reader returned two correct stages and withheld seven. It made zero false accepts on 18 hidden fields. Warm p95 latency was **158.8 ms**.
-- **[Board units](tft-vnext-train/current-set19-identity/DENSE-RESEARCH-REPORT.md)** · The reference matcher ranked **266 of 309** rendered poses correctly on its first choice. On seven previously seen staged gameplay crops it withheld every identity.
-
-<details>
-<summary><strong>Why strong recognition on a crop can still fail on a frame</strong></summary>
-
-A reader given a manually selected text crop has an easier job. The full system must first find the HUD, establish the viewpoint, decide which fields are visible and choose the right pixels.
-
-| Experiment | Result | Scope |
-| --- | --- | --- |
-| [Reviewed text crops](tft-vnext-train/modern-hud-qa/public/README.md) | 18/18 exact | One staged source group, manual geometry |
-| [Automatic shop HUD](tft-vnext-train/modern-hud-qa/public/README.md) | 2/7 exact, 5 withheld | Targeted v2 sample, 130.6 ms warm p95 |
-| [Body localization](tft-vnext-train/entity-localization/modern-qa/public/README.md) | 8/46 boxes matched | Six 720p stills, incomplete labels, IoU ≥ 0.5 |
-| [Historical HUD adaptation](tft-public-footage/training/PUBLIC-SAFE-aggregate-report.md) | 20/21 exact, 1 withheld | Seven older stills, no hidden-field test |
-
-The samples differ in source, geometry and task. They cannot be pooled into a full-game accuracy percentage.
-
-[Benchmark methodology](docs/BENCHMARKS.md) · [Experiment ledger](tft-progress/EXPERIMENT_LEDGER.md)
+[Calibrate a recording](tft-intelligence/workstreams/vision/README.md#calibrate-a-board-items-and-hud-text) · [Score a reviewed replay](tft-intelligence/workstreams/vision/README.md#score-a-reviewed-replay)
 
 </details>
 
-### When does the 1,000-screenshot benchmark start?
+## Architecture
 
-**The current results do not qualify.** The target is at least **95%** correct readable HUD fields, counting abstentions as misses, with warm full-frame HUD p95 at or below **100 ms**. The evaluation also requires hidden-field tests with zero false accepts, a frozen model and labels, representative layouts and patches, and verified separation by match and creator. Entire connected uploader/player/game/VOD/clip-parent and resolution-variant groups with prior development or tuning exposure are excluded from the qualifying holdout; unresolved ancestry remains diagnostic.
-
-**Current acquisition audit:** 115 exact local preview JPEGs, 108 distinct visual scenes, seven true resolution upgrades, 105 normalized source asset IDs and 61 provisional creator groups. The collection includes one Android-only and one postgame result negative. It is not 108 independent matches: exact capture patch, timestamps, native game raster and rights for training or redistribution remain unverified. The most recent one-scene count correction is reclassification, not new acquisition. See the [provenance audit](tft-vnext-train/modern-global-acquisition/source-provenance-audit-2026-12-30.json), [source-group audit](tft-vnext-train/modern-global-acquisition/cross-cohort-source-audit-2026-12-30.json) and [consent-based source intake](tft-vnext-train/modern-global-acquisition/SOURCE-CONSENT-INTAKE.md).
-
-Run the checker on an [earlier diagnostic report](tft-progress/PRELIMINARY-GATE.json) to see why it falls short.
-
-```sh
-python tft-progress/evaluate_gate.py tft-progress/PRELIMINARY-GATE.json
-```
-
-Add `--require-qualified` to exit with status 1 when the report falls short. The checker evaluates supplied evidence. It cannot verify the source history or launch collection.
-
-## Inside the pipeline
-
-| Step | What it preserves | Start here |
+| Module | Question it answers | Entry point |
 | --- | --- | --- |
-| **1 · Decode** | Original timestamps, source hashes and reviewed image regions | [Video extraction](tft-intelligence/workstreams/vision/README.md) |
-| **2 · Read** | Stage, level and gold candidates with visibility checks | [Offline inference](tft-public-footage/integration-qa/code/README.md) |
-| **3 · Identify** | Body proposals, possible champion forms and conflicting names | [Set 19 catalog](tft-vnext-train/current-set19-identity/PUBLIC-README.md) |
-| **4 · Track** | Observations across frames, including gaps and viewpoint changes | [Temporal experiments](tft-vnext-train/temporal-roi-v6/README.md) |
-| **5 · Review** | Evidence behind each observation, item change and recorded state | [Items](tft-intelligence/workstreams/items/README.md) · [Query schema](tft-intelligence/workstreams/schema/README.md) |
+| **Decode** | Which frame and screen region produced this observation? | [Vision workbench](tft-intelligence/workstreams/vision/README.md) |
+| **Read** | Is the HUD visible, and do the readers agree? | [OCR runtime](tft-vnext-train/runtime-demo/README.md) · [Inference](tft-public-footage/integration-qa/code/README.md) |
+| **Identify** | Which champion forms are consistent with the evidence? | [Set 19 catalog](tft-vnext-train/current-set19-identity/PUBLIC-README.md) |
+| **Track** | Does a cut, missing reading or viewpoint change break the sequence? | [Temporal sampling](tft-vnext-train/temporal-roi-v6/README.md) |
+| **Review** | What supports an item change or a recorded state? | [Items](tft-intelligence/workstreams/items/README.md) · [Query schema](tft-intelligence/workstreams/schema/README.md) |
 
-These modules can be explored separately. The [Atlas guide](tft-intelligence/README.md) covers the data model, and the [dataset plan](tft-vision-next/data-program/README.md) describes how to build a reviewed match collection.
+[Atlas data model](tft-intelligence/README.md) · [Dataset plan](tft-vision-next/data-program/README.md) · [OCR guide](docs/START-HERE.md)
 
 ## Run the checks
 
 ```sh
-# Standard library only
-python scripts/check_public.py --core
-
-# With requirements-public.txt installed
-python scripts/check_public.py
-
-# With the replay tools installed
-python scripts/check_public.py --video
+python scripts/check_public.py --core    # Standard library only
+python scripts/check_public.py           # Add vision and OCR
+python scripts/check_public.py --video   # Include the replay tools used in CI
 ```
 
-Core checks cover the schema, SQLite round-trips, label quality and benchmark rules. They replay **1,057 synthetic identity cases** against the published aggregate in a temporary directory. The default command adds OCR, body matching, temporal sampling and the four-crop demo. CI uses `--video` to also test extraction, grant revocation and the handoff to the temporal filter.
+The core suite replays **1,057 synthetic identity cases** against the published results. Video checks also cover source permissions, extraction, masking and the handoff to the temporal filter.
 
-To contribute a fix, include a small reproducible case. For model changes, report correct, incorrect and withheld counts alongside the test split and timing scope. Keep private screenshots and per-source labels out of pull requests.
+For a fix, include a small reproducible case. For a model change, report correct, wrong and withheld counts, the split and the timing scope. Keep private screenshots and per-source labels out of pull requests. The [public release](PUBLIC_RELEASE.md) excludes private recordings, real-data weights and third-party OCR binaries.
 
 ---
 
-The [public release](PUBLIC_RELEASE.md) includes research code, synthetic checkpoints, catalogs and aggregate results. Private recordings, real-data weights and third-party OCR binaries are excluded. Use footage only within its authorized scope.
+<sub>Language breakdown by tracked source bytes across Python, HTML, JavaScript (including CJS), SQL, C and CSS. The final three are grouped as Other.</sub>
 
-*Independent research project. Teamfight Tactics and Riot Games are trademarks of Riot Games. Riot Games does not endorse tftLeopard.*
+<sub>Independent research project. Teamfight Tactics and Riot Games are trademarks of Riot Games. Riot Games does not endorse tftLeopard.</sub>

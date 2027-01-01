@@ -10,6 +10,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 IDENTITY = ROOT / "tft-vnext-train/current-set19-identity"
 CORE = (
+    "tft-intelligence/workstreams/vision/test_hud_score.py",
     "tft-intelligence/workstreams/ontology/test_ontology.py",
     "tft-intelligence/workstreams/quality/test_quality.py",
     "tft-intelligence/workstreams/schema/test_agent.py",
@@ -24,6 +25,7 @@ CORE = (
     "tft-vnext-train/modern-hud-qa/code/test_audit_contract.py",
 )
 VISION = (
+    "tft-intelligence/workstreams/vision/test_ocr_cache.py",
     "tft-intelligence/workstreams/vision/test_board_grid.py",
     "tft-intelligence/workstreams/vision/test_icon_search.py",
     "tft-intelligence/workstreams/vision/test_calibrated_fields.py",

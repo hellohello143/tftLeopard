@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 90" width="960" height="90" font-family="DejaVu Sans, Arial, sans-serif" fill="#f5fafc" role="img" aria-labelledby="title desc">
+<title id="title">Source languages by byte count</title><desc id="desc">Tracked source snapshot in bytes. py 5,351,297, html 52,967, sql 16,039, js 31,524, css 3,455, c 4,839. JS includes CJS. Other includes SQL, CSS and C where present.</desc>
+<defs><linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#122d4b"/><stop offset="1" stop-color="#091829"/></linearGradient></defs>
+<rect width="960" height="90" rx="18" fill="url(#bg)"/>
+<defs><clipPath id="bar"><rect x="26" y="19" width="908" height="11" rx="5.5"/></clipPath></defs><g clip-path="url(#bar)">
+<rect x="26.00" y="19" width="889.90" height="11" fill="#67b4f5"/>
+<rect x="915.90" y="19" width="8.81" height="11" fill="#ff8661"/>
+<rect x="924.71" y="19" width="5.24" height="11" fill="#f5d65d"/>
+<rect x="929.95" y="19" width="4.05" height="11" fill="#bf9bff"/>
+</g>
+<circle cx="35" cy="59" r="7" fill="#67b4f5"/>
+<text x="52" y="66" font-size="21" text-anchor="start" fill="#f5fafc" font-weight="700" >Python</text>
+<text x="146" y="66" font-size="21" text-anchor="start" fill="#a6bcd4" font-weight="400" >98.0%</text>
+<circle cx="270" cy="59" r="7" fill="#ff8661"/>
+<text x="287" y="66" font-size="21" text-anchor="start" fill="#f5fafc" font-weight="700" >HTML</text>
+<text x="364" y="66" font-size="21" text-anchor="start" fill="#a6bcd4" font-weight="400" >1.0%</text>
+<circle cx="476" cy="59" r="7" fill="#f5d65d"/>
+<text x="493" y="66" font-size="21" text-anchor="start" fill="#f5fafc" font-weight="700" >JavaScript</text>
+<text x="624" y="66" font-size="21" text-anchor="start" fill="#a6bcd4" font-weight="400" >0.6%</text>
+<circle cx="753" cy="59" r="7" fill="#bf9bff"/>
+<text x="770" y="66" font-size="21" text-anchor="start" fill="#f5fafc" font-weight="700" >Other</text>
+<text x="852" y="66" font-size="21" text-anchor="start" fill="#a6bcd4" font-weight="400" >0.4%</text>
+</svg>
