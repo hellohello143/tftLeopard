@@ -1,0 +1,26 @@
+{
+  "scope": "Opt-in content-bound emitted position and Atlas IDs; generated tests only",
+  "files": [
+    {
+      "path": "content_binding.py",
+      "bytes": 3242,
+      "sha256": "87e0f1eb1d279e68fa177cda24b9eaf0efab97dbf379be06c31577735292c517"
+    },
+    {
+      "path": "test_content_binding.py",
+      "bytes": 3037,
+      "sha256": "1ab0c0daf9d4099178cb7d6b3f67c2eb5febe1d10e2d378bf58463f849fefe18"
+    },
+    {
+      "path": "CONTENT-BINDING.md",
+      "bytes": 1250,
+      "sha256": "dd8c51efe65a5185517b5ca28ed31a6e297efe0510c17034c5bad65876b51356"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/board-coordinate-map/positions-export/export_positions.py": "95881986918660d3c9c3029a64a1b6fd7363a295b5c1859fb1e8ef53de89ed13",
+    "tft-vnext-train/board-coordinate-map/positions-export/test_export_positions.py": "8c7c0b829b7ff5f543684694edea7070f1c0f8288cb480cd9c4cef5944def7a7",
+    "tft-vnext-train/board-coordinate-map/arena-registration/test_arena_registration.py": "2c92ab1d2d8a7cb947b7642810ebef886b57948fd3110f860afebc3862231549",
+    "tft-vnext-train/still-evidence-atlas/still_contract.py": "55d80df3cc8dbc58a92c7e89eb80cc3e1ec0692c9ef18461f80351b18310870c"
+  }
+}

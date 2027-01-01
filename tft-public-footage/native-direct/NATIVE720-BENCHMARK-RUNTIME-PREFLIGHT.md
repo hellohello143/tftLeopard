@@ -1,0 +1,5 @@
+# Static runtime resolution preflight
+
+Run `python -B tft-public-footage/native-direct/native720_benchmark_runtime_preflight.py --base <clean-copy>` from a fresh process. The six-package top-level resolver checks that the expected package origins are outside the benchmark base. It mirrors the OCR probe's local ONNX search path, which can shadow an independently installed external runtime. On the development workspace the frozen V2.2 strict finder rejected repository-local ONNX at import; the static preflight accordingly reports ONNX inside the base while five other expected package origins are external. The generated tests check external-only success, missing dependencies, and shadowing without running their initializers.
+
+A pass only reports static origin resolution. It neither imports the packages nor tests their actual versions, extension loaders, transitive imports, rights, model weights or other frozen artifacts. No qualification or accuracy claim, no changes to the strict finder, thresholds, default entrypoint or model.

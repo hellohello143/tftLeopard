@@ -1,0 +1,24 @@
+{
+  "scope": "Read-only opt-in static preflight; no default or qualification change",
+  "files": [
+    {
+      "path": "native720_benchmark_runtime_preflight.py",
+      "bytes": 1957,
+      "sha256": "5ee139f4d07493c553aa9760489953972ff99d0e92b17a358652eb829d56e253"
+    },
+    {
+      "path": "test_native720_benchmark_runtime_preflight.py",
+      "bytes": 1505,
+      "sha256": "ce1e810887f8e2fcf2eb02b76f4884792262adfc7aee75937c9aada2c88885a7"
+    },
+    {
+      "path": "NATIVE720-BENCHMARK-RUNTIME-PREFLIGHT.md",
+      "bytes": 1042,
+      "sha256": "ef982ed573d68c70448e58d86351141e614ac1e3fb9698baa5192453aa98e513"
+    }
+  ],
+  "existing_workspace_dependencies": {
+    "tft-vnext-train/pretrained-ocr/probe.py": "4e64ebfa2af2a14ff241c8e958206ce8ee131859f1af0e7c23c2cf67b7e8dea5",
+    "tft-progress/local_hud_benchmark_v22.py": "f147c9f9b45391b3b2e644e5d223b90355f26e25b5f6b6667d27627abf0f15de"
+  }
+}
