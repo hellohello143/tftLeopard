@@ -26,6 +26,12 @@ Counts describe separate data grains and may overlap across versions; **do not a
 
 ## Public quickstart (no keys needed)
 
+For offline schema discovery, the [public definition catalog](public-definition-catalog-v1/README.md) searches 359 fields and 32 item-event definitions directly from this source checkout. It is a partial lexical dictionary, not match observations or the full reference catalog.
+
+```sh
+python -B tft-intelligence/public-definition-catalog-v1/search.py search reforge --corpus item_event
+```
+
 Run from this directory with Python 3.12 (tested). Build the included synthetic fixture into a new local SQLite file before querying it:
 
 ```sh

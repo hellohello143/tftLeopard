@@ -110,7 +110,7 @@ The fixture is opt-in and excluded from train/dev/test. The identity marked “g
 
 ## Inspect a track
 
-Each row in `results/tracklets.jsonl` contains the timestamps and crop hashes that support one chain. The counter is covered at 760 ms. The square remains visible. A changed screen region, missing reading, changed value, camera cut or view change closes the chain. To try a shorter gap limit, run the following in this directory.
+Each row in `results/tracklets.jsonl` contains the timestamps and crop hashes that support one chain. The counter is covered at 760 ms. The square remains visible. A changed screen region, missing reading, changed value, camera cut or view change closes the chain. Changes of declared source class or calibration SHA also close the chain; absent/null calibration is an unknown legacy context, not verified provenance. Timestamps must increase per asset even when assets are interleaved. Tracklet IDs are run-local evidence identifiers, not calibration or content hashes; separate streams may reuse IDs. To try a shorter gap limit, run the following in this directory.
 
 ```sh
 python tracklets.py demo-run/results/observations.jsonl --max-gap-us 150000 --out short-chains.jsonl

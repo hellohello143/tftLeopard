@@ -1,19 +1,30 @@
 #!/usr/bin/env python3
-"""Sparse evidence chains, NOT continuous labels or identity tracking. Time gap, view, segment and cut reset continuity."""
+"""Sparse candidate evidence chains, NOT continuous labels or identity tracking.
+
+Time gap, view, segment, cut and declared source/calibration scope reset continuity.
+An absent/null calibration is unknown, not a verified calibration.
+"""
 import argparse, json, hashlib
 from pathlib import Path
 
 def track(frames,max_gap_us=1500000):
     if type(max_gap_us) is not int or max_gap_us<=0:raise ValueError('max_gap_us must be positive integer')
-    open_={};last=None;last_key=None;folded=[]
+    open_={};last=None;last_key=None;last_scope=None;last_by_asset={};folded=[]
     def close(k,why):
         t=open_.pop(k); t['end_reason']=why
         t['sample_count']=len(t['evidence']);t['last_seen_us']=t['evidence'][-1]['elapsed_us']
         folded.append(t)
     for r in frames:
         t=r['elapsed_us'];key=(r['asset_sha256'],r['segment_id'],r['view'])
-        if last_key and key[0]==last_key[0] and t<=last:raise ValueError('Frame stream out of temporal order')
-        reason=('segment_or_view_change' if key!=last_key else 'visual_cut_candidate' if r['scene_cut_candidate'] else 'observation_gap' if last is not None and t-last>max_gap_us else None)
+        # A repeated or regressing timestamp can otherwise reproduce a chain
+        # ID after an intervening asset. Preserve existing IDs; require per-asset order.
+        if key[0] in last_by_asset and t<=last_by_asset[key[0]]:
+            raise ValueError('Frame stream out of temporal order')
+        scope=(r['source_class'],r.get('calibration_sha256'))
+        reason=('segment_or_view_change' if key!=last_key
+                else 'source_or_calibration_change' if scope!=last_scope
+                else 'visual_cut_candidate' if r['scene_cut_candidate']
+                else 'observation_gap' if last is not None and t-last>max_gap_us else None)
         if reason:
             for k in list(open_):close(k,reason)
         seen=set()
@@ -37,7 +48,7 @@ def track(frames,max_gap_us=1500000):
             open_[k]['evidence'].append({'elapsed_us':t,'pts':r['pts'],'time_base':r['time_base'],'bbox_xyxy_px':o['bbox_xyxy_px'],'roi_rgb_sha256':o['roi_rgb_sha256']})
         for k in list(open_):
             if k not in seen:close(k,'missing_field')
-        last=t;last_key=key
+        last=t;last_key=key;last_scope=scope;last_by_asset[key[0]]=t
     for k in list(open_):close(k,'end_of_input')
     return sorted(folded,key=lambda x:(x['first_seen_us'],x['field'],x['id']))
 def main():
