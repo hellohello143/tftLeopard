@@ -1,0 +1,3 @@
+# Strict convex bench polygon admission
+
+A self-intersecting five-vertex star formerly passed the consistent-local-turn check and could produce an occupancy claim. The profile validator now requires every non-edge vertex to lie strictly within each oriented supporting edge and retains the interior margin check. Valid clockwise and counterclockwise convex examples map identically; the star fails closed before occupancy. All 21 board regression tests passed on generated fixtures. This is reviewed geometry validation, not an increase in measured real-image recognition accuracy. No legacy source pins or receipts are rewritten.

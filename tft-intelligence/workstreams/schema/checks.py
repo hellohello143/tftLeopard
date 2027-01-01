@@ -2,6 +2,8 @@
 import json, math, re, hashlib
 from collections import defaultdict, deque
 from contract import TABLES, REF, VERSION, ID, TEXT
+SQLITE_INTEGER_MAX=(1<<63)-1
+SQLITE_INTEGER_MIN=-(1<<63)
 class Invalid(ValueError): pass
 def require(ok,msg):
     if not ok:raise Invalid(msg)
@@ -15,7 +17,9 @@ def scalar(x,s,p):
         if "enum" in s:require(x in s["enum"],p+": invalid enum")
         if "pattern" in s:require(re.fullmatch(s["pattern"],x) is not None,p+": invalid pattern")
     elif t in ("integer","number"):
-        require((type(x) is int if t=="integer" else type(x) in {int,float}) and math.isfinite(x),p+": invalid number")
+        require(type(x) is int if t=="integer" else type(x) in {int,float},p+": invalid number")
+        if t=="integer":require(SQLITE_INTEGER_MIN<=x<=SQLITE_INTEGER_MAX,p+": outside SQLite INTEGER range")
+        elif type(x) is float:require(math.isfinite(x),p+": invalid number")
         require(x>=s.get("minimum",-math.inf) and x<=s.get("maximum",math.inf),p+": range")
     elif t=="array":
         require(type(x) is list and s.get("minItems",0)<=len(x)<=s.get("maxItems",math.inf),p+": invalid array")
@@ -31,6 +35,9 @@ def validate(d):
         for i,r in enumerate(d[t]):
             p=f"{t}[{i}]";require(type(r) is dict and set(r)==set(fields),p+": missing or extra columns")
             for k,s in fields.items(): scalar(r[k],s,p+"."+k)
+            if t=="facts":
+                try:json.dumps(r["value"],allow_nan=False)
+                except (ValueError,TypeError,RecursionError) as exc:raise Invalid(p+".value: expected finite JSON") from exc
             require(r["id"] not in tab[t],p+": duplicate ID");tab[t][r["id"]]=r
     for t,refs in REF.items():
         for r in d[t]:

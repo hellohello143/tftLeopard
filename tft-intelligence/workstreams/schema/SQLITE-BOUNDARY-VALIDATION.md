@@ -1,0 +1,3 @@
+# SQLite release-boundary validation
+
+The runtime validator now rejects typed integer columns outside SQLite's signed 64-bit range before database creation and rejects nonfinite nested fact values (for example parsed exponent overflow). The JSON Schema and SQL contract files are unchanged. A generated participant seat at the maximum boundary builds successfully; the next integer is rejected, and nested nonfinite JSON is rejected by validation rather than at serialization. All 42 schema tests passed. The original generated release rebuilt byte-identically (SHA-256 b27cc59fa0a408a0e097d2ab1f5813c792d48f22c91031e98d0c756bde856502). Historical source-hash receipts are not rewritten.

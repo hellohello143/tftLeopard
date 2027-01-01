@@ -240,7 +240,16 @@ def benches(profile, viewport):
                 and all(shape_vector(p, 2) and in_view(p, viewport) for p in points),
                 "invalid visible bench polygon")
         poly = np.asarray(points, float)
-        require(polygon_margin(poly, poly.mean(axis=0)) >= 1., "unusable bench polygon")
+        geometry = _bench_margin_geometry(poly)
+        edges, _, sign = geometry
+        # A consistent local turn does not rule out a self-intersecting star.
+        # Every non-edge vertex must lie strictly inside every oriented edge.
+        for i, edge in enumerate(edges):
+            others = np.delete(poly, (i, (i + 1) % len(poly)), axis=0) - poly[i]
+            side = sign * (edge[0] * others[:, 1] - edge[1] * others[:, 0])
+            require(np.all(side > 0), "bench polygon must be simple strictly convex")
+        require(_margin_from_geometry(poly, poly.mean(axis=0), geometry) >= 1.,
+                "unusable bench polygon")
         samples.append((region, slot, poly))
         seen.add((region, slot))
     for region in ("near_bench", "far_bench"):
