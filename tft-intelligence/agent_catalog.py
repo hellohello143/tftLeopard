@@ -6,6 +6,14 @@ import argparse,collections,hashlib,json,pathlib,re,sqlite3,tempfile,os
 from contextlib import closing
 ROOT=pathlib.Path(__file__).resolve().parent
 DEFAULT=ROOT/"catalog.sqlite"
+def _unique_pairs(pairs):
+ result={}
+ for key,value in pairs:
+  if key in result:raise ValueError("duplicate JSON key")
+  result[key]=value
+ return result
+def _parse(raw):
+ return json.loads(raw,object_pairs_hook=_unique_pairs)
 def _jsonl(path):
  # Split physical lines incrementally, retaining the old splitlines semantics
  # for uncommon separator characters and filtering blank records.
@@ -13,7 +21,7 @@ def _jsonl(path):
   for physical in stream:
    for line in physical.splitlines():
     if line.strip():
-     yield json.loads(line)
+     yield _parse(line)
 
 class CatalogInputMissing(FileNotFoundError):
  pass
@@ -23,7 +31,7 @@ def records(source_root=ROOT):
   try:yield from _jsonl(source_root/path)
   except FileNotFoundError as exc:raise CatalogInputMissing(path) from exc
  def jarray(path,*keys):
-  try:x=json.loads((source_root/path).read_text())
+  try:x=_parse((source_root/path).read_text())
   except FileNotFoundError as exc:raise CatalogInputMissing(path) from exc
   for k in keys:x=x[k]
   return x
@@ -85,7 +93,7 @@ def main():
  with closing(c):
   try:
    # Validate the whole bounded response before emitting any rows.
-   rows=[json.dumps({"corpus":row["corpus"],"key":row["key"],"scope":row["scope"],"source_path":row["path"],"record":json.loads(row["payload"])},ensure_ascii=False,separators=(",",":"),allow_nan=False) for row in c.execute(sql,params)]
+   rows=[json.dumps({"corpus":row["corpus"],"key":row["key"],"scope":row["scope"],"source_path":row["path"],"record":_parse(row["payload"])},ensure_ascii=False,separators=(",",":"),allow_nan=False) for row in c.execute(sql,params)]
   except ValueError:p.error("Catalog contains invalid JSON; rebuild it from validated local inputs.")
   for row in rows:print(row)
 if __name__=="__main__":main()

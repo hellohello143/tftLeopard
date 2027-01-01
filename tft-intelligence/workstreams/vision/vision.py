@@ -21,7 +21,7 @@ def samples(path, step):
     if not path.is_file() or path.suffix.lower() not in {'.mp4','.mkv','.webm','.mov'}: raise ValueError('Expected existing local MP4/MOV/MKV/WebM file')
     if not math.isfinite(step) or step<=0 or step>60: raise ValueError('interval must be >0 and <=60 seconds')
     filt=f"select='isnan(prev_selected_t)+gte(t-prev_selected_t,{step:.9f}-0.0000001)',format=rgb24,showinfo"
-    args=['ffmpeg','-hide_banner','-nostdin','-v','info','-nostats','-copyts','-noautorotate','-protocol_whitelist','file,pipe','-format_whitelist','mov,matroska,webm','-i',str(path.resolve()),'-map','0:V:0','-an','-sn','-dn','-vf',filt,'-fps_mode','passthrough','-c:v','ppm','-threads','1','-f','image2pipe','pipe:1']
+    args=['ffmpeg','-hide_banner','-nostdin','-xerror','-v','info','-nostats','-copyts','-noautorotate','-protocol_whitelist','file,pipe','-format_whitelist','mov,matroska,webm','-i',str(path.resolve()),'-map','0:V:0','-an','-sn','-dn','-vf',filt,'-fps_mode','passthrough','-c:v','ppm','-threads','1','-f','image2pipe','pipe:1']
     proc=subprocess.Popen(args,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
     q=Queue(); err=deque(maxlen=8)
     def logs():
