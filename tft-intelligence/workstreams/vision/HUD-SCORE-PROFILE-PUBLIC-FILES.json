@@ -1,0 +1,24 @@
+{
+  "scope": "Opt-in diagnostic single-profile scoring; generated only, no default or qualification change",
+  "files": [
+    {
+      "path": "hud_score_profile.py",
+      "bytes": 1194,
+      "sha256": "99657da2e9b2660bb898f12c8c8accaeb3477ae55825b330fbe7e481dbe42f3f"
+    },
+    {
+      "path": "test_hud_score_profile.py",
+      "bytes": 1390,
+      "sha256": "51f4573eaa61996c6431df376f6f48719b75add006263f5da0c41dbb8c98d90f"
+    },
+    {
+      "path": "HUD-SCORE-PROFILE.md",
+      "bytes": 881,
+      "sha256": "996e89834c5ba79218c98f82a6b4f837c5ca5cf43ad8f48699c1635bf0203629"
+    }
+  ],
+  "existing_repository_dependencies": {
+    "tft-intelligence/workstreams/vision/hud_score.py": "1487de45a51a3afb85c182f1c97e3ab4a8aafafaa2337a39056f798480b76c43",
+    "tft-intelligence/workstreams/vision/vision.py": "a3a551695734bdde4b9176f0b95b5cc3f1dad4b04776e467f30b319b2693e24e"
+  }
+}

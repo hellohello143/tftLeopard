@@ -1,0 +1,27 @@
+{
+  "scope": "Opt-in linked payload verification; generated tests, no default change",
+  "files": [
+    {
+      "path": "content_verifier.py",
+      "bytes": 1423,
+      "sha256": "c1aac9aa6b0e2c8292f906ef0fed7646023863e693752de29b1298c9f9cae22b"
+    },
+    {
+      "path": "test_content_verifier.py",
+      "bytes": 2646,
+      "sha256": "b8eac8be8169dfb2f01536f45c2e4df5cc62a6e35a14359323e0d34e1cf03686"
+    },
+    {
+      "path": "CONTENT-VERIFICATION.md",
+      "bytes": 981,
+      "sha256": "8e56e7ad1514fe36f77326a91e82635fac840dd4cdc15fec6da589ac2cafc717"
+    }
+  ],
+  "existing_repository_dependencies": {
+    "tft-vnext-train/board-coordinate-map/positions-export/content_binding.py": "87e0f1eb1d279e68fa177cda24b9eaf0efab97dbf379be06c31577735292c517",
+    "tft-vnext-train/board-coordinate-map/positions-export/export_positions.py": "95881986918660d3c9c3029a64a1b6fd7363a295b5c1859fb1e8ef53de89ed13",
+    "tft-vnext-train/board-coordinate-map/positions-export/test_export_positions.py": "8c7c0b829b7ff5f543684694edea7070f1c0f8288cb480cd9c4cef5944def7a7",
+    "tft-vnext-train/still-evidence-atlas/still_store.py": "f380dc753cb9b898d8db496293ed93f6172923f4a185b0069a413c281f68d551",
+    "tft-vnext-train/still-evidence-atlas/still_contract.py": "55d80df3cc8dbc58a92c7e89eb80cc3e1ec0692c9ef18461f80351b18310870c"
+  }
+}
