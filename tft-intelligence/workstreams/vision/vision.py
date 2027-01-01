@@ -188,7 +188,8 @@ def read_profile(path, digest, *, cache_static_templates=False):
     template32_cache={} if cache_static_templates else None
     directory = path.parent.resolve()
     for seg in profile["segments"]:
-        if not (0 <= seg["start_us"] < seg["end_us"] and seg["start_us"] >= end):
+        if not (type(seg["start_us"]) is int and type(seg["end_us"]) is int
+                and 0 <= seg["start_us"] < seg["end_us"] and seg["start_us"] >= end):
             raise ValueError("Overlapping or invalid segment intervals")
         end = seg["end_us"]
         validate_rect(seg["viewport"])

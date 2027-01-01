@@ -19,7 +19,9 @@ def ok(s):
 def integer(x):
     return type(x) is int
 def number(x):
-    return type(x) in (int,float) and math.isfinite(x)
+    if type(x) not in (int,float): return False
+    try: return math.isfinite(x)
+    except OverflowError: return False
 def nonnegint(x):
     return integer(x) and x>=0
 def coords(x,n):
@@ -98,7 +100,7 @@ def validate(rows):
             if d not in byid: errors.append(f'{k}: missing parent {d}'); continue
             p=byid[d]
             if r.get('method')=='derived' and (p.get('segment')!=r['segment'] or p.get('pov')!=r['pov']): errors.append(f'{k}: cross-view dependency requires an explicitly aligned bridge outside this checker')
-            if number(p.get('available_ms')) and number(r.get('available_ms')) and p['available_ms']>r['available_ms']: errors.append(f'{k}: parent available later')
+            if nonnegint(p.get('available_ms')) and nonnegint(r.get('available_ms')) and p['available_ms']>r['available_ms']: errors.append(f'{k}: parent available later')
             if p.get('synthetic') is not r.get('synthetic'): errors.append(f'{k}: real and synthetic evidence mixed')
     # iterative topological traversal to avoid recursion limits on long streams
     from collections import defaultdict, deque
