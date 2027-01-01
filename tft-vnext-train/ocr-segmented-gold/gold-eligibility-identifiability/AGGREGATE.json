@@ -1,0 +1,384 @@
+{
+  "scope": "generated only, no actual TFT visibility/accuracy/identity",
+  "pin": {
+    "ocr-segmented-gold/segmented_gold.py": "925eb7997947e2e8a0113eccf3dd5c69b3525684bb9f961aa8e91b07f974ec1c",
+    "ocr-segmented-gold/segmented_predictor.py": "0f9a9ddd5efca8ac35f9103f85a354219496f81c150c8eaa1779024eb5e9f5b5",
+    "ocr-segmented-gold/segmented-gold-weights.npz": "f78fb1a8d518e61e388fc10d0a5e138b42a09803ccab4304a5b36d06128d2e0c",
+    "ocr-expanded-grammar/expanded_data.py": "58b97f82a007b9765f5115c75a5680cf212617f5f2184eb5afca2b7105cee0f8",
+    "ocr-level-closedset/train_level.py": "4082d613a9a0cec4779dc91ac321578f63ab7f8e1670bd0fe6ca49ef8320e18b",
+    "ocr-resolution-robust/train_resolution.py": "8174b26d987534591fbb53b72b708e06d88d80f3605cf66db8d34fcc5714a5fe",
+    "sequence-ocr/train_ocr.py": "db9937d1d0f9dbb9875dc26b1b0bf55dc66121300ed8e663211f2e23fecf05e3",
+    "sequence-ocr/tiny_variant.py": "d4352402dbcc277e9aca905ce1fce72617aa12b22004c9619c55261db0557f15",
+    "sequence-ocr/gold_specialist.py": "810881fdb7b16ad627fbabab841e48dcdd6c508491bde7bf13970097c0c69629"
+  },
+  "font_pin": {
+    "dejavu/DejaVuSans.ttf": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "dejavu/DejaVuSerif-Bold.ttf": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+    "liberation/LiberationSans-Regular.ttf": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+    "liberation/LiberationSerif-Bold.ttf": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd",
+    "noto/NotoSans-Regular.ttf": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+    "noto/NotoSerif-Bold.ttf": "0af0ff2be8f84910fb21ec5fe1b6b7395e3073250502a334baf6ca2f860c88fe",
+    "osifont/osifont.ttf": "1459a7c4143932cec1140ea15e765908be184d07ca34d271320958349c9bc9dd"
+  },
+  "train": {
+    "rows": 5000,
+    "kinds": {
+      "no_token": 493,
+      "complete": 2518,
+      "occlusion": 757,
+      "edge_clip": 1232
+    },
+    "tree_settings": {
+      "n_estimators": 48,
+      "max_depth": 12,
+      "min_samples_leaf": 3,
+      "n_jobs": 1,
+      "random_state": 181026,
+      "class_weight": "balanced"
+    },
+    "feature_counts": [
+      12,
+      60
+    ],
+    "fixed_cutoff": 0.9,
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "calibration_diagnostic_only": {
+    "cases": 600,
+    "eligibility": {
+      "edge_rule": {
+        "kinds": {
+          "complete": {
+            "accepted": 282,
+            "total": 282
+          },
+          "edge_clip": {
+            "accepted": 5,
+            "total": 158
+          },
+          "no_token": {
+            "accepted": 0,
+            "total": 58
+          },
+          "occlusion": {
+            "accepted": 99,
+            "total": 102
+          }
+        },
+        "complete_covered": 282,
+        "complete_total": 282,
+        "complete_abstained": 0,
+        "incomplete_false": 104,
+        "incomplete_total": 318,
+        "p50_p95_ms": [
+          0.6333679999999999,
+          0.9381188999999998
+        ]
+      },
+      "edge_head": {
+        "kinds": {
+          "complete": {
+            "accepted": 203,
+            "total": 282
+          },
+          "edge_clip": {
+            "accepted": 1,
+            "total": 158
+          },
+          "no_token": {
+            "accepted": 0,
+            "total": 58
+          },
+          "occlusion": {
+            "accepted": 0,
+            "total": 102
+          }
+        },
+        "complete_covered": 203,
+        "complete_total": 282,
+        "complete_abstained": 79,
+        "incomplete_false": 1,
+        "incomplete_total": 318,
+        "p50_p95_ms": [
+          3.664756,
+          4.950295949999999
+        ]
+      },
+      "profile_head": {
+        "kinds": {
+          "complete": {
+            "accepted": 229,
+            "total": 282
+          },
+          "edge_clip": {
+            "accepted": 2,
+            "total": 158
+          },
+          "no_token": {
+            "accepted": 0,
+            "total": 58
+          },
+          "occlusion": {
+            "accepted": 0,
+            "total": 102
+          }
+        },
+        "complete_covered": 229,
+        "complete_total": 282,
+        "complete_abstained": 53,
+        "incomplete_false": 2,
+        "incomplete_total": 318,
+        "p50_p95_ms": [
+          3.4713495,
+          4.335858699999998
+        ]
+      }
+    },
+    "frozen_raw_ocr_not_accepted": {
+      "exact_complete": 267,
+      "wrong_complete": 0,
+      "abstain_complete": 15,
+      "incomplete_false": 86
+    },
+    "actual_frozen_default_accepted": 0
+  },
+  "holdout": {
+    "normal": {
+      "cases": 800,
+      "eligibility": {
+        "edge_rule": {
+          "kinds": {
+            "edge_clip": {
+              "accepted": 0,
+              "total": 229
+            },
+            "complete": {
+              "accepted": 392,
+              "total": 392
+            },
+            "occlusion": {
+              "accepted": 102,
+              "total": 105
+            },
+            "no_token": {
+              "accepted": 0,
+              "total": 74
+            }
+          },
+          "complete_covered": 392,
+          "complete_total": 392,
+          "complete_abstained": 0,
+          "incomplete_false": 102,
+          "incomplete_total": 408,
+          "p50_p95_ms": [
+            0.6229575,
+            1.1415687999999997
+          ]
+        },
+        "edge_head": {
+          "kinds": {
+            "edge_clip": {
+              "accepted": 0,
+              "total": 229
+            },
+            "complete": {
+              "accepted": 62,
+              "total": 392
+            },
+            "occlusion": {
+              "accepted": 0,
+              "total": 105
+            },
+            "no_token": {
+              "accepted": 0,
+              "total": 74
+            }
+          },
+          "complete_covered": 62,
+          "complete_total": 392,
+          "complete_abstained": 330,
+          "incomplete_false": 0,
+          "incomplete_total": 408,
+          "p50_p95_ms": [
+            3.3949584999999995,
+            6.062956599999999
+          ]
+        },
+        "profile_head": {
+          "kinds": {
+            "edge_clip": {
+              "accepted": 0,
+              "total": 229
+            },
+            "complete": {
+              "accepted": 80,
+              "total": 392
+            },
+            "occlusion": {
+              "accepted": 0,
+              "total": 105
+            },
+            "no_token": {
+              "accepted": 0,
+              "total": 74
+            }
+          },
+          "complete_covered": 80,
+          "complete_total": 392,
+          "complete_abstained": 312,
+          "incomplete_false": 0,
+          "incomplete_total": 408,
+          "p50_p95_ms": [
+            3.205744,
+            5.49811225
+          ]
+        }
+      },
+      "frozen_raw_ocr_not_accepted": {
+        "exact_complete": 392,
+        "wrong_complete": 0,
+        "abstain_complete": 0,
+        "incomplete_false": 75
+      },
+      "actual_frozen_default_accepted": 0
+    },
+    "compact": {
+      "cases": 800,
+      "eligibility": {
+        "edge_rule": {
+          "kinds": {
+            "no_token": {
+              "accepted": 0,
+              "total": 67
+            },
+            "complete": {
+              "accepted": 406,
+              "total": 406
+            },
+            "edge_clip": {
+              "accepted": 0,
+              "total": 205
+            },
+            "occlusion": {
+              "accepted": 119,
+              "total": 122
+            }
+          },
+          "complete_covered": 406,
+          "complete_total": 406,
+          "complete_abstained": 0,
+          "incomplete_false": 119,
+          "incomplete_total": 394,
+          "p50_p95_ms": [
+            0.525215,
+            1.0303706499999998
+          ]
+        },
+        "edge_head": {
+          "kinds": {
+            "no_token": {
+              "accepted": 0,
+              "total": 67
+            },
+            "complete": {
+              "accepted": 23,
+              "total": 406
+            },
+            "edge_clip": {
+              "accepted": 0,
+              "total": 205
+            },
+            "occlusion": {
+              "accepted": 0,
+              "total": 122
+            }
+          },
+          "complete_covered": 23,
+          "complete_total": 406,
+          "complete_abstained": 383,
+          "incomplete_false": 0,
+          "incomplete_total": 394,
+          "p50_p95_ms": [
+            2.905357,
+            5.036635349999999
+          ]
+        },
+        "profile_head": {
+          "kinds": {
+            "no_token": {
+              "accepted": 0,
+              "total": 67
+            },
+            "complete": {
+              "accepted": 42,
+              "total": 406
+            },
+            "edge_clip": {
+              "accepted": 0,
+              "total": 205
+            },
+            "occlusion": {
+              "accepted": 0,
+              "total": 122
+            }
+          },
+          "complete_covered": 42,
+          "complete_total": 406,
+          "complete_abstained": 364,
+          "incomplete_false": 0,
+          "incomplete_total": 394,
+          "p50_p95_ms": [
+            2.6730869999999998,
+            4.3293396
+          ]
+        }
+      },
+      "frozen_raw_ocr_not_accepted": {
+        "exact_complete": 145,
+        "wrong_complete": 140,
+        "abstain_complete": 121,
+        "incomplete_false": 92
+      },
+      "actual_frozen_default_accepted": 0
+    }
+  },
+  "equivalence": {
+    "pairs": 240,
+    "sha_equal_pairs": 240,
+    "distinct_crop_hashes": 240,
+    "identical_aspect_and_unknown_source_extent": true,
+    "eligibility": {
+      "edge_rule": {
+        "complete_accept": 240,
+        "incomplete_false": 240,
+        "equal_decision": 240,
+        "equal_score": 240
+      },
+      "edge_head": {
+        "complete_accept": 20,
+        "incomplete_false": 20,
+        "equal_decision": 240,
+        "equal_score": 240
+      },
+      "profile_head": {
+        "complete_accept": 31,
+        "incomplete_false": 31,
+        "equal_decision": 240,
+        "equal_score": 240
+      }
+    },
+    "frozen_raw_ocr_not_accepted": {
+      "complete_exact": 240,
+      "complete_wrong": 0,
+      "incomplete_false": 240,
+      "equal_raw_literal": 240
+    },
+    "actual_frozen_default_accepted": 0,
+    "external_full_extent_unknown_policy": {
+      "complete_accept": 0,
+      "incomplete_false": 0,
+      "abstained": 480
+    }
+  }
+}
