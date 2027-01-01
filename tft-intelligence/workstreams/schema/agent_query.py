@@ -24,11 +24,17 @@ def dispatch(db,msg,mode,game=None,pov=None,cutoff=None):
     require(game is not None and pov is not None and type(cutoff) is int and cutoff>=0,"host must bind game, POV and cutoff")
     t=args["at_ms"];require(type(t) is int and 0<=t<=cutoff,"outside host-bound cutoff")
     return (state if name=="state_at" else timeline)(db,game,pov,t)
+def unique_pairs(pairs):
+    obj={}
+    for key,value in pairs:
+        require(key not in obj,"duplicate JSON tool request key")
+        obj[key]=value
+    return obj
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--list",action="store_true");p.add_argument("--db");p.add_argument("--mode",choices=["decision","research"],default="decision");p.add_argument("--game");p.add_argument("--pov");p.add_argument("--cutoff",type=int);o=p.parse_args()
     if o.list:print(js(registry()));return
     require(o.db,"host must bind database");db=open_db(o.db)
-    try:print(js({"result":dispatch(db,json.load(sys.stdin),o.mode,o.game,o.pov,o.cutoff)}))
+    try:print(js({"result":dispatch(db,json.load(sys.stdin,object_pairs_hook=unique_pairs),o.mode,o.game,o.pov,o.cutoff)}))
     finally:db.close()
 if __name__=="__main__":
     try:main()
