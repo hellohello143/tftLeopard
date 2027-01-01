@@ -1,0 +1,5 @@
+# Streaming catalog JSONL import
+
+The existing catalog builder streams physical JSONL lines, preserving original splitlines parsing and blank-line behavior, including uncommon line separators. The build/query CLI and output database remain unchanged. Memory scales with the largest physical line; small JSON array catalogs still load in full.
+
+Across the existing approved local structured catalog of 5,647 records, 2 warmups plus 20 timed alternating builds produced byte-identical SQLite output (SHA-256 514c88b6a26a85d62d5ad9a1eafaac86b8e500fa8db48a0fa8330a1dee69f9db). Selected median build latency increased from 181.30 to 193.80 ms; separate traced Python allocation peak fell from 2,825,282 to 462,102 bytes (84% lower). This excludes SQLite native allocations and process RSS, and is a memory tradeoff, not a speed improvement. On a generated 100,000-line input, peak memory before yielding the first record fell from 36,178,968 to 21,922 bytes. Two generated tests verify mixed line separators and deferred malformed-row refusal. No data or database binary published.

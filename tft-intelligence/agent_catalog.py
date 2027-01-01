@@ -5,9 +5,18 @@ Build once, use locally with any coding/analysis agent. Catalog rows are not mat
 import argparse,collections,hashlib,json,pathlib,re,sqlite3,tempfile,os
 ROOT=pathlib.Path(__file__).resolve().parent
 DEFAULT=ROOT/"catalog.sqlite"
+def _jsonl(path):
+ # Split physical lines incrementally, retaining the old splitlines semantics
+ # for uncommon separator characters and filtering blank records.
+ with path.open() as stream:
+  for physical in stream:
+   for line in physical.splitlines():
+    if line.strip():
+     yield json.loads(line)
+
 def records():
  def jlines(path):
-  return (json.loads(l) for l in (ROOT/path).read_text().splitlines() if l.strip())
+  return _jsonl(ROOT/path)
  def jarray(path,*keys):
   x=json.loads((ROOT/path).read_text())
   for k in keys:x=x[k]
