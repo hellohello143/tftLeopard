@@ -52,7 +52,9 @@ def validate(d):
     for r in d["rounds"]:require(r["start_ms"]<r["end_ms"],"invalid round interval")
     for s in d["segments"]:
         require(s["src_start_ms"]<s["src_end_ms"] and s["game_start_ms"]<s["game_end_ms"],"invalid timeline segment")
-        if s["view"]=="player":require(s["pov_id"] is not None,"player view without POV")
+        if s["view"]=="player":
+            require(s["pov_id"] is not None,"player view without POV")
+            require(tab["participants"][s["pov_id"]]["role"]=="player","player view requires player POV")
     for r in [*d["segments"],*d["evidence"]]:
         g=tab["games"][r["game_id"]];s=tab["sources"][r["source_id"]]
         require(g["dataset_class"]==s["dataset_class"],"synthetic/real source mixed")
@@ -112,6 +114,7 @@ def validate(d):
             if r["access"]=="pov":
                 av=r["available_ms"]
                 require(lo is not None and hi is not None and av is not None and r["pov_id"] is not None and av>=(lo if main=="facts" else hi) and r["mode"]!="api_reported","invalid POV/availability or postgame API leaked")
+                require(tab["participants"][r["pov_id"]]["role"]=="player","decision claim requires player POV")
                 for e in evidence:
                     s=tab["segments"].get(e["segment_id"])
                     require(s is not None and s["pov_id"]==r["pov_id"] and s["view"]=="player" and s["alignment"]=="confirmed","unconfirmed/non-POV source in decision feed")

@@ -51,7 +51,7 @@ def open_db(path):
 def query(db,sql,args=()):return [dict(r) for r in db.execute(sql,args)]
 def check_context(db,game,pov,at):
     require(type(at) is int and at>=0,"as-of must be nonnegative integer milliseconds")
-    require(db.execute("select 1 from participants where game_id=? and id=?",(game,pov)).fetchone() is not None,"unknown game or POV")
+    require(db.execute("select 1 from participants where game_id=? and id=? and role='player'",(game,pov)).fetchone() is not None,"unknown game or player POV")
 def state(db,game,pov,at):
     check_context(db,game,pov,at)
     rows=query(db,"""select id,subject_id,field,mode,status,value,confidence,start_ms,available_ms
