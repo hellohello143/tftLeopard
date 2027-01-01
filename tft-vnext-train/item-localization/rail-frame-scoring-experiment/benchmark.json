@@ -1,0 +1,359 @@
+{
+  "scope": "Original generated hinted groups only; no new recognition route, thresholds or model. Exact feature/probability bits and selected per-group rows. Full hinted-frame timing includes prior vectorized lattice, batched feature extraction, concatenation, model calls and per-group NMS; not full-frame detector acquisition or upstream localization. Stress repeats identical hint workloads solely for throughput/cap, no accuracy denominator.",
+  "row_cap": 256,
+  "families": {
+    "normal": [
+      1991000,
+      12
+    ],
+    "degraded": [
+      1992000,
+      12
+    ],
+    "shift": [
+      1993000,
+      12
+    ],
+    "controls": [
+      1994000,
+      24
+    ]
+  },
+  "stress_seeds": [
+    1995000,
+    1995001
+  ],
+  "warmup": 1,
+  "repeats": 3,
+  "training": {
+    "features": 68,
+    "counts": [
+      1911,
+      2658
+    ],
+    "by_family": {
+      "normal": [
+        1014,
+        1379
+      ],
+      "degraded": [
+        808,
+        593
+      ],
+      "flat": [
+        0,
+        102
+      ],
+      "clutter": [
+        0,
+        228
+      ],
+      "single": [
+        31,
+        174
+      ],
+      "incomplete": [
+        58,
+        182
+      ]
+    }
+  },
+  "results": {
+    "normal": {
+      "frames": 12,
+      "groups": 49,
+      "entries": 692,
+      "max_entries_per_frame": 84,
+      "empty_groups": 0,
+      "tp_fp_fn": [
+        153,
+        39,
+        7
+      ],
+      "model_calls": [
+        49,
+        12
+      ],
+      "max_calls_per_frame": [
+        6,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 109.0479275,
+          "p95": 158.7790327
+        },
+        "frame_batch": {
+          "p50": 103.309838,
+          "p95": 149.8449956
+        }
+      },
+      "ratios": {
+        "median": 0.8809784123762358,
+        "frame_batch_wins": 30,
+        "pairs": 36
+      },
+      "precision": 0.796875,
+      "recall": 0.95625,
+      "f1": 0.8693181818181818
+    },
+    "degraded": {
+      "frames": 12,
+      "groups": 57,
+      "entries": 520,
+      "max_entries_per_frame": 77,
+      "empty_groups": 7,
+      "tp_fp_fn": [
+        121,
+        18,
+        43
+      ],
+      "model_calls": [
+        57,
+        12
+      ],
+      "max_calls_per_frame": [
+        6,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 93.940496,
+          "p95": 159.23938504999998
+        },
+        "frame_batch": {
+          "p50": 83.00045800000001,
+          "p95": 127.85378994999999
+        }
+      },
+      "ratios": {
+        "median": 0.8742236195236666,
+        "frame_batch_wins": 31,
+        "pairs": 36
+      },
+      "precision": 0.8705035971223022,
+      "recall": 0.7378048780487805,
+      "f1": 0.7986798679867987
+    },
+    "shift": {
+      "frames": 12,
+      "groups": 53,
+      "entries": 388,
+      "max_entries_per_frame": 53,
+      "empty_groups": 6,
+      "tp_fp_fn": [
+        108,
+        29,
+        48
+      ],
+      "model_calls": [
+        53,
+        12
+      ],
+      "max_calls_per_frame": [
+        6,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 83.99871350000001,
+          "p95": 153.89448624999994
+        },
+        "frame_batch": {
+          "p50": 68.6173565,
+          "p95": 134.1175893
+        }
+      },
+      "ratios": {
+        "median": 0.8508476372031142,
+        "frame_batch_wins": 30,
+        "pairs": 36
+      },
+      "precision": 0.7883211678832117,
+      "recall": 0.6923076923076923,
+      "f1": 0.7372013651877133
+    },
+    "flat": {
+      "frames": 6,
+      "groups": 6,
+      "entries": 44,
+      "max_entries_per_frame": 9,
+      "empty_groups": 6,
+      "tp_fp_fn": [
+        0,
+        0,
+        0
+      ],
+      "model_calls": [
+        6,
+        6
+      ],
+      "max_calls_per_frame": [
+        1,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 19.804441500000003,
+          "p95": 24.83635075
+        },
+        "frame_batch": {
+          "p50": 19.401881500000002,
+          "p95": 23.65726325
+        }
+      },
+      "ratios": {
+        "median": 0.9945695818355675,
+        "frame_batch_wins": 9,
+        "pairs": 18
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "clutter": {
+      "frames": 6,
+      "groups": 6,
+      "entries": 96,
+      "max_entries_per_frame": 21,
+      "empty_groups": 6,
+      "tp_fp_fn": [
+        0,
+        0,
+        0
+      ],
+      "model_calls": [
+        6,
+        6
+      ],
+      "max_calls_per_frame": [
+        1,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 24.1238345,
+          "p95": 29.08471975
+        },
+        "frame_batch": {
+          "p50": 24.427331,
+          "p95": 31.297251
+        }
+      },
+      "ratios": {
+        "median": 1.0470891219160852,
+        "frame_batch_wins": 7,
+        "pairs": 18
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "single": {
+      "frames": 6,
+      "groups": 6,
+      "entries": 87,
+      "max_entries_per_frame": 23,
+      "empty_groups": 0,
+      "tp_fp_fn": [
+        6,
+        0,
+        0
+      ],
+      "model_calls": [
+        6,
+        6
+      ],
+      "max_calls_per_frame": [
+        1,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 22.832794,
+          "p95": 24.9797815
+        },
+        "frame_batch": {
+          "p50": 23.201358,
+          "p95": 26.03121475
+        }
+      },
+      "ratios": {
+        "median": 1.0342910011928184,
+        "frame_batch_wins": 6,
+        "pairs": 18
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "incomplete": {
+      "frames": 6,
+      "groups": 6,
+      "entries": 95,
+      "max_entries_per_frame": 19,
+      "empty_groups": 0,
+      "tp_fp_fn": [
+        12,
+        1,
+        0
+      ],
+      "model_calls": [
+        6,
+        6
+      ],
+      "max_calls_per_frame": [
+        1,
+        1
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 24.376123999999997,
+          "p95": 27.41764925
+        },
+        "frame_batch": {
+          "p50": 24.781378500000002,
+          "p95": 27.785363750000002
+        }
+      },
+      "ratios": {
+        "median": 0.9664379832330836,
+        "frame_batch_wins": 11,
+        "pairs": 18
+      },
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1": 0.96
+    },
+    "duplicated_hint_stress": {
+      "frames": 2,
+      "groups": 120,
+      "entries": 1120,
+      "max_entries_per_frame": 620,
+      "empty_groups": 0,
+      "model_calls": [
+        120,
+        5
+      ],
+      "max_calls_per_frame": [
+        60,
+        3
+      ],
+      "frame_ms": {
+        "groupwise": {
+          "p50": 1477.0644665,
+          "p95": 1769.4701325499998
+        },
+        "frame_batch": {
+          "p50": 1083.538757,
+          "p95": 1216.5545936
+        }
+      },
+      "ratios": {
+        "median": 0.7527432273843985,
+        "frame_batch_wins": 6,
+        "pairs": 6
+      }
+    }
+  }
+}
