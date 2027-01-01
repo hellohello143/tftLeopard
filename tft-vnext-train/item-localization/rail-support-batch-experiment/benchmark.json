@@ -1,0 +1,485 @@
+{
+  "scope": "Original generated heldout approximate container ROI and noisy size hints; new seeds, no external pixels. Exact same trained synthetic model/cutoff .55, same proposal generation and selection. Bitwise feature and probability equality, identical returned candidates checked on warm and all repeats. Per-group and hinted-frame times include extraction, model/NMS, exclude model fit/image synthesis and upstream ROI localization; not full-frame gameplay inference or real accuracy.",
+  "families": {
+    "normal": [
+      1961000,
+      12
+    ],
+    "degraded": [
+      1962000,
+      12
+    ],
+    "shift": [
+      1963000,
+      12
+    ],
+    "controls": [
+      1964000,
+      24
+    ]
+  },
+  "warmup": 1,
+  "repeats": 3,
+  "training": {
+    "features": 68,
+    "counts": [
+      1911,
+      2658
+    ],
+    "by_family": {
+      "normal": [
+        1014,
+        1379
+      ],
+      "degraded": [
+        808,
+        593
+      ],
+      "flat": [
+        0,
+        102
+      ],
+      "clutter": [
+        0,
+        228
+      ],
+      "single": [
+        31,
+        174
+      ],
+      "incomplete": [
+        58,
+        182
+      ]
+    }
+  },
+  "results": {
+    "normal": {
+      "groups": 51,
+      "frames": 12,
+      "entries": 719,
+      "max_entries": 20,
+      "tp_fp_fn": [
+        154,
+        34,
+        7
+      ],
+      "empty_groups": 0,
+      "frame_ms": {
+        "baseline": {
+          "p50": 204.574396,
+          "p95": 303.4347138
+        },
+        "batch": {
+          "p50": 124.4677875,
+          "p95": 180.00331244999998
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 48.593318,
+          "p95": 72.650351
+        },
+        "batch": {
+          "p50": 27.965583,
+          "p95": 48.2402405
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 43.626661,
+          "p95": 67.8556175
+        },
+        "batch": {
+          "p50": 22.624744,
+          "p95": 44.254604
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 4.911032,
+          "p95": 5.2428275
+        },
+        "batch": {
+          "p50": 4.963882,
+          "p95": 5.306271499999999
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.6145213350737531,
+        "batch_wins": 35,
+        "pairs": 36
+      },
+      "precision": 0.8191489361702128,
+      "recall": 0.9565217391304348,
+      "f1": 0.8825214899713467,
+      "max_context_bytes": 311040
+    },
+    "degraded": {
+      "groups": 55,
+      "frames": 12,
+      "entries": 457,
+      "max_entries": 20,
+      "tp_fp_fn": [
+        128,
+        30,
+        36
+      ],
+      "empty_groups": 4,
+      "frame_ms": {
+        "baseline": {
+          "p50": 142.90466500000002,
+          "p95": 240.79164859999995
+        },
+        "batch": {
+          "p50": 117.697214,
+          "p95": 163.3426307
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 28.879212,
+          "p95": 57.919739099999966
+        },
+        "batch": {
+          "p50": 21.044195,
+          "p95": 49.658353299999995
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 24.850235,
+          "p95": 52.80525559999997
+        },
+        "batch": {
+          "p50": 17.354778,
+          "p95": 44.606359299999994
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 3.529906,
+          "p95": 5.658881599999997
+        },
+        "batch": {
+          "p50": 4.571892,
+          "p95": 5.0411459
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.7889835539731826,
+        "batch_wins": 31,
+        "pairs": 36
+      },
+      "precision": 0.810126582278481,
+      "recall": 0.7804878048780488,
+      "f1": 0.7950310559006211,
+      "max_context_bytes": 311040
+    },
+    "shift": {
+      "groups": 56,
+      "frames": 12,
+      "entries": 441,
+      "max_entries": 21,
+      "tp_fp_fn": [
+        123,
+        27,
+        44
+      ],
+      "empty_groups": 3,
+      "frame_ms": {
+        "baseline": {
+          "p50": 224.0186645,
+          "p95": 356.2410739
+        },
+        "batch": {
+          "p50": 152.95045149999999,
+          "p95": 219.20398815000001
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 41.296237500000004,
+          "p95": 82.905619
+        },
+        "batch": {
+          "p50": 28.9321065,
+          "p95": 57.685649749999996
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 37.001735,
+          "p95": 74.04283099999999
+        },
+        "batch": {
+          "p50": 21.579719,
+          "p95": 49.597872
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 5.0962914999999995,
+          "p95": 8.593384749999998
+        },
+        "batch": {
+          "p50": 4.490556,
+          "p95": 9.062660000000001
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.6790715207817204,
+        "batch_wins": 36,
+        "pairs": 36
+      },
+      "precision": 0.82,
+      "recall": 0.7365269461077845,
+      "f1": 0.7760252365930599,
+      "max_context_bytes": 326592
+    },
+    "flat": {
+      "groups": 6,
+      "frames": 6,
+      "entries": 42,
+      "max_entries": 9,
+      "tp_fp_fn": [
+        0,
+        0,
+        0
+      ],
+      "empty_groups": 6,
+      "frame_ms": {
+        "baseline": {
+          "p50": 34.379961,
+          "p95": 44.812229
+        },
+        "batch": {
+          "p50": 27.02732,
+          "p95": 35.87082325
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 34.377953500000004,
+          "p95": 44.809845249999995
+        },
+        "batch": {
+          "p50": 27.0249815,
+          "p95": 35.86787875
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 30.589857000000002,
+          "p95": 41.22709425
+        },
+        "batch": {
+          "p50": 23.1187435,
+          "p95": 32.22487375
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 3.2889239999999997,
+          "p95": 4.0294472500000005
+        },
+        "batch": {
+          "p50": 3.222545,
+          "p95": 4.0786007500000006
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.806262535633548,
+        "batch_wins": 17,
+        "pairs": 18
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "max_context_bytes": 139968
+    },
+    "clutter": {
+      "groups": 6,
+      "frames": 6,
+      "entries": 91,
+      "max_entries": 22,
+      "tp_fp_fn": [
+        0,
+        0,
+        0
+      ],
+      "empty_groups": 6,
+      "frame_ms": {
+        "baseline": {
+          "p50": 46.4407145,
+          "p95": 61.7029385
+        },
+        "batch": {
+          "p50": 26.652814499999998,
+          "p95": 30.304208250000002
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 46.438075,
+          "p95": 61.700392
+        },
+        "batch": {
+          "p50": 26.650201,
+          "p95": 30.3017875
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 42.488625,
+          "p95": 56.6483925
+        },
+        "batch": {
+          "p50": 22.764282,
+          "p95": 26.82383875
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 3.303779,
+          "p95": 4.5263772499999995
+        },
+        "batch": {
+          "p50": 3.4623025,
+          "p95": 3.8934982500000004
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.6362674817085241,
+        "batch_wins": 18,
+        "pairs": 18
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "max_context_bytes": 342144
+    },
+    "single": {
+      "groups": 6,
+      "frames": 6,
+      "entries": 96,
+      "max_entries": 20,
+      "tp_fp_fn": [
+        6,
+        0,
+        0
+      ],
+      "empty_groups": 0,
+      "frame_ms": {
+        "baseline": {
+          "p50": 51.1555805,
+          "p95": 62.439869
+        },
+        "batch": {
+          "p50": 28.431199,
+          "p95": 33.9529185
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 51.1531915,
+          "p95": 62.437057
+        },
+        "batch": {
+          "p50": 28.4282,
+          "p95": 33.950136
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 47.5633375,
+          "p95": 58.148928
+        },
+        "batch": {
+          "p50": 23.918032,
+          "p95": 30.23453525
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 4.2996465,
+          "p95": 5.317027749999999
+        },
+        "batch": {
+          "p50": 3.8700055,
+          "p95": 4.641298
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.5795901765394202,
+        "batch_wins": 18,
+        "pairs": 18
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "max_context_bytes": 311040
+    },
+    "incomplete": {
+      "groups": 6,
+      "frames": 6,
+      "entries": 92,
+      "max_entries": 19,
+      "tp_fp_fn": [
+        11,
+        2,
+        1
+      ],
+      "empty_groups": 0,
+      "frame_ms": {
+        "baseline": {
+          "p50": 49.394404,
+          "p95": 55.6302355
+        },
+        "batch": {
+          "p50": 29.750964000000003,
+          "p95": 33.39090025
+        }
+      },
+      "group_ms": {
+        "baseline": {
+          "p50": 49.3916495,
+          "p95": 55.627761
+        },
+        "batch": {
+          "p50": 29.74849,
+          "p95": 33.388752249999996
+        }
+      },
+      "candidate_stage_ms": {
+        "baseline": {
+          "p50": 44.147645,
+          "p95": 51.40563125
+        },
+        "batch": {
+          "p50": 25.305278,
+          "p95": 28.386171
+        }
+      },
+      "model_nms_ms": {
+        "baseline": {
+          "p50": 3.7842425000000004,
+          "p95": 5.3677174999999995
+        },
+        "batch": {
+          "p50": 3.8545255000000003,
+          "p95": 4.79489625
+        }
+      },
+      "frame_pair_ratio": {
+        "median": 0.5314290397155486,
+        "batch_wins": 17,
+        "pairs": 18
+      },
+      "precision": 0.8461538461538461,
+      "recall": 0.9166666666666666,
+      "f1": 0.88,
+      "max_context_bytes": 295488
+    }
+  }
+}
