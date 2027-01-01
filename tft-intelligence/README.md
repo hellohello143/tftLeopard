@@ -4,7 +4,7 @@
 
 Goal: convert complete, authorized Teamfight Tactics recordings into an auditable event stream and point-in-time game-state dataset agents can interrogate, learn from and evaluate against. Champion recognition alone is not the goal: capture placement, positioning, shops, bench, resources, items/components/recipes, offers, augment choices, combat, swaps, transitions, uncertain or unavailable information and patch-specific systems.
 
-## What is actually here
+## Release inventory
 
 | Layer | Verified count | Meaning |
 |---|---:|---|
@@ -20,25 +20,35 @@ Goal: convert complete, authorized Teamfight Tactics recordings into an auditabl
 | Footage-to-SQL path | 7 source-PTS frames → 15 observation facts | Synthetic local clip only; 9 candidates, 1 not visible, 5 unknown detector states |
 | Real, independently reviewed timelines from this project | **0** | Need cleared full match footage and annotation |
 
+The counts below and throughout this document describe the full reference release. The public source checkout does not include the catalog/reference SQLite files or all source-derived JSONL inputs.
+
 Counts describe separate data grains and may overlap across versions; **do not add them up as games or labels**. No actual current game VOD bytes, pixel assets from external visual corpora, player names, account tokens or API keys ship. Code and generated tests use synthetic data. Underlying reference sets carry distinct source terms. For public distribution review Riot product approval, source rights, privacy and retention.
 
-## Start immediately (no keys needed)
+## Public quickstart (no keys needed)
 
-Python 3.12 used for testing. Core DB/query modules are standard library. FFmpeg / FFprobe and Tesseract plus the vision README's image dependencies are needed for extraction; optional Playwright/Chromium for UI tests, PyArrow only for external eval regeneration. No GPU needed for fixture. Run from this directory.
+Run from this directory with Python 3.12 (tested). Build the included synthetic fixture into a new local SQLite file before querying it:
 
 ```sh
-python agent_catalog.py stats
-python agent_catalog.py --limit 5 search "gold" --corpus field
-python agent_catalog.py --limit 5 search "Adaptive Helm" --corpus riot_item
-python agent_catalog.py --limit 5 search "Ahri" --corpus static_entity
-python agent_catalog.py --limit 2 search "Temporal Localization" --corpus external_question
-python reference/query_reference.py stats
-python reference/query_reference.py --limit 5 detections --class-name Akali --split test
-python reference/query_reference.py --limit 5 terminal-traits
-python workstreams/schema/tftdb.py state workstreams/schema/example/synthetic.sqlite --game game-A --pov pA --at 100
-python workstreams/schema/tftdb.py evidence workstreams/schema/example/synthetic.sqlite event evt-equip
-python verify_release.py
+python workstreams/schema/tftdb.py build workstreams/schema/example/release.json demo.sqlite
+python workstreams/schema/tftdb.py state demo.sqlite --game game-A --pov pA --at 100
+python workstreams/schema/tftdb.py evidence demo.sqlite event evt-equip
+python ../scripts/check_public.py --core
 ```
+
+Use a new output filename if `demo.sqlite` already exists. These are synthetic evidence and software checks, not footage analysis or accuracy tests. FFmpeg / FFprobe and Tesseract plus the vision README's image dependencies are needed for extraction; optional Playwright/Chromium for UI tests, PyArrow only for external eval regeneration.
+
+## Optional complete local reference release
+
+With separately available, authorized local databases from the complete reference release, use explicit paths:
+
+```sh
+python agent_catalog.py --db /path/to/catalog.sqlite --limit 5 search "gold" --corpus field
+python reference/query_reference.py --db /path/to/reference.sqlite stats
+python reference/query_reference.py --db /path/to/reference.sqlite --limit 5 detections --class-name Akali --split test
+python reference/query_reference.py --db /path/to/reference.sqlite --limit 5 terminal-traits
+```
+
+The public checkout cannot rebuild these full databases by itself. See [reference provenance and usage boundaries](reference/README.md) before regenerating source-derived inputs. The legacy `verify_release.py` expects the complete local release at its original paths; use the public checker above on a source-only checkout.
 
 Open `workstreams/quality/reviewer.html` in a local browser for the annotation desk. Open `workstreams/vision/checks/fixture-review.html` for a pre-generated fixture evidence review, where provided. Both work offline, no backend.
 

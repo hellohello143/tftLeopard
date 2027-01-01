@@ -7,15 +7,18 @@ This is the **time-aware evidence layer**, not the separate image/reference corp
 Requires Python **3.9+** with bundled SQLite and support for local hard links. No pip packages, API key, network, GPU or account needed. Run in this directory, or use an absolute path to the script. Commands return machine-readable JSON, except `export` which streams JSONL. Failures have a nonzero exit status. Never overwrite an existing release.
 
 ```sh
-python tftdb.py verify example/synthetic.sqlite
+python tftdb.py build example/release.json demo.sqlite
+python tftdb.py verify demo.sqlite
 python tftdb.py verify-sources example/release.json --root example
-python tftdb.py state example/synthetic.sqlite --game game-A --pov pA --at 100
-python tftdb.py state example/synthetic.sqlite --game game-A --pov pA --at 150
-python tftdb.py timeline example/synthetic.sqlite --game game-A --pov pA --at 200
-python tftdb.py evidence example/synthetic.sqlite event evt-equip
-python tftdb.py export example/synthetic.sqlite facts
+python tftdb.py state demo.sqlite --game game-A --pov pA --at 100
+python tftdb.py state demo.sqlite --game game-A --pov pA --at 150
+python tftdb.py timeline demo.sqlite --game game-A --pov pA --at 200
+python tftdb.py evidence demo.sqlite event evt-equip
+python tftdb.py export demo.sqlite facts
 python -m unittest -v test_tftdb.py
 ```
+
+Choose a new output filename if `demo.sqlite` already exists.
 
 At 100 ms the demo reports two **conflicting** gold readings, 1 and 10, with their separate claim IDs. At 150 ms shop data is **not visible**, not an empty shop. The inferred equip event appears at 200 ms and never earlier. The terminal placement label and the other player's private gold cannot be returned by the pA decision endpoint, even when querying after game end. `evidence` traces the item transition to 100 ms and 200 ms mock records. See `example/` for the source bytes.
 
@@ -88,8 +91,8 @@ The CLI validates a single release in memory and intentionally does not train or
 `agent_query.py` is an executable JSON-in/JSON-out adapter, **not** an MCP daemon. Use `python agent_query.py --list` or the static `agent-tools.json` to discover four operations. The two decision operations accept only `at_ms`; they cannot choose database, opponent, arbitrary SQL, source locator or a later cutoff. Supply trusted host flags outside any agent-generated request:
 
 ```sh
-printf '%s' '{"name":"state_at","arguments":{"at_ms":100}}' | python agent_query.py --db example/synthetic.sqlite --mode decision --game game-A --pov pA --cutoff 110
-printf '%s' '{"name":"trace_evidence","arguments":{"kind":"event","id":"evt-equip"}}' | python agent_query.py --db example/synthetic.sqlite --mode research
+printf '%s' '{"name":"state_at","arguments":{"at_ms":100}}' | python agent_query.py --db demo.sqlite --mode decision --game game-A --pov pA --cutoff 110
+printf '%s' '{"name":"trace_evidence","arguments":{"kind":"event","id":"evt-equip"}}' | python agent_query.py --db demo.sqlite --mode research
 python -m unittest -v test_tftdb.py test_agent.py
 ```
 

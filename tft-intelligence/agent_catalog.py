@@ -49,6 +49,7 @@ def main():
  g=s.add_parser("get");g.add_argument("corpus");g.add_argument("key")
  a=p.parse_args();limit=max(1,min(500,a.limit))
  if a.cmd=="build":print(json.dumps(build(a.db),indent=2));return
+ if not a.db.is_file():p.error(f"Catalog database not found: {a.db}. The public source checkout does not ship this database. Use --db with an authorized complete local release.")
  c=sqlite3.connect(a.db.resolve().as_uri()+"?mode=ro",uri=True);c.row_factory=sqlite3.Row
  if a.cmd=="stats":
   for r in c.execute("select corpus,scope,count(*) rows from records group by corpus,scope"):print(json.dumps(dict(r)))

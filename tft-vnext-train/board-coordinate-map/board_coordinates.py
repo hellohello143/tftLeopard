@@ -207,14 +207,23 @@ def polygon_edges(poly):
     return np.roll(poly, -1, axis=0) - poly
 
 
-def polygon_margin(poly, point):
+def _bench_margin_geometry(poly):
     edges = polygon_edges(poly)
     dirs = np.roll(edges, -1, axis=0)
     turns = edges[:, 0] * dirs[:, 1] - edges[:, 1] * dirs[:, 0]
     norms = np.linalg.norm(edges, axis=1)
     require(np.all(turns > 0) or np.all(turns < 0), "bench polygon must be strictly convex")
+    return edges, norms, np.sign(turns[0])
+
+
+def _margin_from_geometry(poly, point, geometry):
+    edges, norms, sign = geometry
     dif = point - poly
-    return float(np.min(np.sign(turns[0]) * (edges[:, 0] * dif[:, 1] - edges[:, 1] * dif[:, 0]) / norms))
+    return float(np.min(sign * (edges[:, 0] * dif[:, 1] - edges[:, 1] * dif[:, 0]) / norms))
+
+
+def polygon_margin(poly, point):
+    return _margin_from_geometry(poly, point, _bench_margin_geometry(poly))
 
 
 def benches(profile, viewport):
@@ -275,7 +284,7 @@ def rounded(points):
     return np.round(points, 6).tolist()
 
 
-def map_point(obj, point_info, grid, bench, viewport, phase, owner):
+def map_point(obj, point_info, grid, bench, viewport, phase, owner, *, bench_geometry=None):
     bbox, point, anchor_kind, uncertainty = point_info
     verified = anchor_kind in REVIEWED_POINTS
     raw = dict(observation_id=obj["observation_id"], bbox_xyxy_px=bbox, point_xy_px=point,
@@ -321,7 +330,9 @@ def map_point(obj, point_info, grid, bench, viewport, phase, owner):
         for kind, slot, poly in bench:
             if region not in ("unknown", kind):
                 continue
-            margin = polygon_margin(poly, np.asarray(point))
+            precomputed = bench_geometry.get((kind, slot)) if bench_geometry is not None else None
+            margin = (polygon_margin(poly, np.asarray(point)) if precomputed is None
+                      else _margin_from_geometry(poly, np.asarray(point), precomputed))
             radius = uncertainty + 1.
             if margin + radius >= 0:
                 best.append((margin, radius, dict(region=kind, screen_slot=slot,
@@ -389,7 +400,7 @@ def observations_from_detector_hints(document, source_sha256, frame_size):
     return out
 
 
-def map_frame(profile, source_sha256, frame_size, observations):
+def map_frame(profile, source_sha256, frame_size, observations, *, cache_bench_geometry=False):
     """Core entry point, used after caller verifies raster bytes and decoded size."""
     sha, dims, viewport = canvas_info(profile)
     require(sha == source_sha256 and dims == list(frame_size), "calibration does not match source bytes and raster")
@@ -411,6 +422,8 @@ def map_frame(profile, source_sha256, frame_size, observations):
     else:
         reason = "no_reviewed_board_anchors"
     bench = benches(profile, viewport)
+    bench_geometry = ({(r, c): _bench_margin_geometry(poly) for r, c, poly in bench}
+                      if cache_bench_geometry and len(observations) > 1 else None)
     ids, values = set(), []
     for x in observations:
         require(isinstance(x, dict), "malformed observation record")
@@ -419,7 +432,8 @@ def map_frame(profile, source_sha256, frame_size, observations):
         k = x.get("observation_id")
         require(type(k) is str and k and k not in ids, "observation_id must be unique")
         ids.add(k)
-        values.append(map_point(x, pixel_anchor(x, dims), grid, bench, viewport, phase, alignment))
+        values.append(map_point(x, pixel_anchor(x, dims), grid, bench, viewport, phase, alignment,
+                                bench_geometry=bench_geometry))
     # Multiple distinct observations cannot both establish occupancy of one precombat slot.
     groups = {}
     for row in values:

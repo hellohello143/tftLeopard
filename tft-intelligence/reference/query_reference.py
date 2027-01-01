@@ -8,6 +8,7 @@ def main():
  t=s.add_parser("terminal-traits");t.add_argument("--name")
  i=s.add_parser("image");i.add_argument("image_id")
  a=p.parse_args();limit=max(1,min(500,a.limit))
+ if not a.db.is_file():p.error(f"Historical reference database not found: {a.db}. The public source checkout does not ship this database. Use --db with an authorized complete local release.")
  c=sqlite3.connect(a.db.resolve().as_uri()+"?mode=ro",uri=True);c.row_factory=sqlite3.Row
  c.execute("pragma query_only=on")
  if a.cmd=="stats":
