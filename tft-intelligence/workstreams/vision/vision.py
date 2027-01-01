@@ -263,14 +263,27 @@ def observe_field(image, viewport, masks, field, *, ocr_cache=None):
     return obs
 
 
-def decode(path, profile_path, interval, *, cache_entries=128, cache_static_templates=False):
+def _sequential_segments(segments):
+    # Forward-only cursor for validated chronological intervals.
+    idx=0
+    def lookup(us):
+        nonlocal idx
+        while idx<len(segments) and segments[idx]['end_us']<=us:
+            idx+=1
+        if idx<len(segments) and segments[idx]['start_us']<=us<segments[idx]['end_us']:
+            return segments[idx]
+        return None
+    return lookup
+
+def decode(path, profile_path, interval, *, cache_entries=128, cache_static_templates=False, sequential_segments=False):
     from ocr_cache import OcrCache
     ocr_cache = OcrCache(cache_entries) if cache_entries else None
     asset=sha(path); p=read_profile(profile_path,asset,cache_static_templates=cache_static_templates); prev=None; first=None; last=None
+    lookup=_sequential_segments(p.get('segments',[])) if sequential_segments else None
     for ordinal,(pts,base,im) in enumerate(samples(path,interval)):
         t=round(pts*base*1000000); first=t if first is None else first; us=t-first
         if last is not None and t<=last:raise ValueError('Non-increasing presentation time; split the source span')
-        last=t;size=im.size; outer=[0,0,*size];seg=next((s for s in p.get('segments',[]) if s['start_us']<=us<s['end_us']),None)
+        last=t;size=im.size; outer=[0,0,*size];seg=lookup(us) if lookup is not None else next((s for s in p.get('segments',[]) if s['start_us']<=us<s['end_us']),None)
         thumb=np.array(im.convert('L').resize((32,18)),dtype=float)
         diff=float(abs(thumb-prev).mean()/255) if prev is not None else None;prev=thumb
         row={'schema_version':VERSION,'source_class':p.get('source_class','unreviewed_local'),'asset_sha256':asset,'calibration_sha256':None if not profile_path else p.get('_cal_sha'),'sample_index':ordinal,'pts':pts,'time_base':str(base),'source_time_us':t,'elapsed_us':us,'frame_size':size,'view':'unknown','calibration_status':'no_matching_reviewed_interval','segment_id':None,'scene_cut_candidate':bool(diff is not None and diff>=.28),'scene_change_score':None if diff is None else round(diff,6),'observations':[]}

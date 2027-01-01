@@ -22,13 +22,18 @@ CREATE INDEX detection_class_split_folded ON detection_reference(lower(class_nam
 CREATE INDEX legacy_trait_folded ON legacy_trait(lower(source_trait_name),source_trait_name,participant_id);
 """
 def load(db,table,file):
- with file.open() as f:
-  for n,line in enumerate(f,1):
-   rec=json.loads(line);keys=list(rec)
-   actual={r[1] for r in db.execute("pragma table_info("+table+")")}
-   if set(keys)!=actual: raise ValueError(f"{file}:{n}: column mismatch")
-   cols=",".join('"'+k+'"' for k in keys); q=",".join("?" for k in keys)
-   db.execute(f"INSERT INTO {table}({cols}) VALUES({q})",[rec[k] for k in keys])
+ # The builder holds a fixed schema during import; prepare one statement per table.
+ columns=tuple(r[1] for r in db.execute("pragma table_info("+table+")"))
+ actual=set(columns)
+ cols=",".join('"'+k+'"' for k in columns);q=",".join("?" for _ in columns)
+ def rows():
+  with file.open() as f:
+   for n,line in enumerate(f,1):
+    rec=json.loads(line)
+    if type(rec) is not dict or rec.keys()!=actual: raise ValueError(f"{file}:{n}: column mismatch")
+    yield tuple(rec[k] for k in columns)
+ # sqlite3 consumes this iterator in file order, without collecting the JSONL.
+ db.executemany(f"INSERT INTO {table}({cols}) VALUES({q})",rows())
 def main():
  ap=argparse.ArgumentParser();ap.add_argument("--out",type=pathlib.Path,default=ROOT/"reference.sqlite");ap.add_argument("--casefold-indexes",action="store_true",help="Opt in to extra case-folded query indexes on a new output database");a=ap.parse_args()
  if a.casefold_indexes and os.path.lexists(a.out):ap.error("choose a new output for --casefold-indexes")
