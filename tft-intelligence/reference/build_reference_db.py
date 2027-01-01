@@ -16,6 +16,11 @@ CREATE INDEX legacy_trait_name_idx ON legacy_trait(source_trait_name,source_trai
 CREATE TABLE corpus_metadata(corpus_name TEXT PRIMARY KEY,metadata_json TEXT NOT NULL CHECK(json_valid(metadata_json)));
 CREATE VIEW complete_terminal_trait_summary AS SELECT t.source_trait_name,COUNT(*) AS value_rows,COUNT(DISTINCT t.participant_id) AS observed_participants,AVG(p.placement) AS mean_placement_descriptive_only FROM legacy_trait AS t JOIN legacy_participant p USING(participant_id) JOIN legacy_match_group m ON m.match_group=p.match_group WHERE m.source_status='complete_8_distinct_valid_placements' GROUP BY t.source_trait_name;
 """
+CASEFOLD_INDEXES="""
+CREATE INDEX detection_class_folded ON detection_reference(lower(class_name),label_id);
+CREATE INDEX detection_class_split_folded ON detection_reference(lower(class_name),source_split,label_id);
+CREATE INDEX legacy_trait_folded ON legacy_trait(lower(source_trait_name),source_trait_name,participant_id);
+"""
 def load(db,table,file):
  with file.open() as f:
   for n,line in enumerate(f,1):
@@ -25,12 +30,13 @@ def load(db,table,file):
    cols=",".join('"'+k+'"' for k in keys); q=",".join("?" for k in keys)
    db.execute(f"INSERT INTO {table}({cols}) VALUES({q})",[rec[k] for k in keys])
 def main():
- ap=argparse.ArgumentParser();ap.add_argument("--out",type=pathlib.Path,default=ROOT/"reference.sqlite");a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument("--out",type=pathlib.Path,default=ROOT/"reference.sqlite");ap.add_argument("--casefold-indexes",action="store_true",help="Opt in to extra case-folded query indexes on a new output database");a=ap.parse_args()
+ if a.casefold_indexes and os.path.lexists(a.out):ap.error("choose a new output for --casefold-indexes")
  a.out.parent.mkdir(parents=True,exist_ok=True)
  fd,p=tempfile.mkstemp(suffix=".sqlite",dir=a.out.parent);os.close(fd)
  try:
   with sqlite3.connect(p) as db:
-   db.executescript(SCHEMA)
+   db.executescript(SCHEMA+(CASEFOLD_INDEXES if a.casefold_indexes else ""))
    sources={"image_reference":"rf100/images.jsonl","detection_reference":"rf100/boxes.jsonl","legacy_match_group":"legacy_matches/match_groups.jsonl","legacy_participant":"legacy_matches/participant_outcomes.jsonl","legacy_trait":"legacy_matches/trait_values.jsonl"}
    for table,f in sources.items():load(db,table,ROOT/f)
    for corpus in ("rf100","legacy_matches"):
@@ -42,7 +48,8 @@ def main():
    assert db.execute("select count(*) from legacy_trait t join legacy_participant p using(participant_id) where t.match_group!=p.match_group").fetchone()==(0,)
    assert db.execute("select count(*) from legacy_match_group m where m.observed_participants!=(select count(*) from legacy_participant p where p.match_group=m.match_group)").fetchone()==(0,)
    print(json.dumps({t:db.execute(f"select count(*) from {t}").fetchone()[0] for t in sources},indent=2))
-  os.replace(p,a.out)
+  if a.casefold_indexes:os.link(p,a.out)
+  else:os.replace(p,a.out)
  finally:
   if os.path.exists(p):os.unlink(p)
 if __name__=="__main__":main()

@@ -91,11 +91,15 @@ def ocr(crop,conf):
         if len(val)>64 or not re.fullmatch(conf.get('pattern',r'[0-9]+'),val): return None,score,'outside_field_grammar'
         return val,score,None
     except (OSError,subprocess.TimeoutExpired): return None,None,'ocr_engine_unavailable'
-def template_score(crop,template):
-    a=np.asarray(crop.resize((32,32),Image.Resampling.BILINEAR),dtype=float)
-    b=np.asarray(template.resize((32,32),Image.Resampling.BILINEAR),dtype=float)
+STATIC_TEMPLATE_CACHE_LIMIT = 256
+
+def _template32(image):
+    return np.asarray(image.resize((32,32),Image.Resampling.BILINEAR),dtype=float)
+def _template_score32(a,b):
     return 1.-float(np.mean(np.abs(a-b)))/255.
-def prepare_field(field, directory, source_class, references):
+def template_score(crop,template):
+    return _template_score32(_template32(crop),_template32(template))
+def prepare_field(field, directory, source_class, references, *, template32_cache=None):
     """Check the calibration once, sharing decoded reference assets across cells."""
     kind = field.get("kind")
     if kind not in ("ocr", "template", "region"):
@@ -115,6 +119,9 @@ def prepare_field(field, directory, source_class, references):
     templates = field.get("templates")
     if not isinstance(templates, dict) or not templates:
         raise ValueError("No reference templates")
+    field.pop("_templates32",None)
+    if template32_cache is not None and not radius:
+        field["_templates32"] = []
     field["_templates"] = []
     field["_template_hashes"] = {}
     for ident, name in templates.items():
@@ -138,9 +145,13 @@ def prepare_field(field, directory, source_class, references):
             raise ValueError("Reference template digest mismatch")
         field["_template_hashes"][ident] = digest
         field["_templates"].append((ident, target))
+        if "_templates32" in field:
+            if ref not in template32_cache and len(template32_cache)<STATIC_TEMPLATE_CACHE_LIMIT:
+                a=_template32(target);a.setflags(write=False);template32_cache[ref]=a
+            field["_templates32"].append(template32_cache.get(ref))
 
 
-def read_profile(path, digest):
+def read_profile(path, digest, *, cache_static_templates=False):
     if path is None:
         return {}
     data = path.read_bytes()
@@ -155,6 +166,7 @@ def read_profile(path, digest):
         raise ValueError("Missing encoded frame_size")
     end = -1
     references = {}
+    template32_cache={} if cache_static_templates else None
     directory = path.parent.resolve()
     for seg in profile["segments"]:
         if not (0 <= seg["start_us"] < seg["end_us"] and seg["start_us"] >= end):
@@ -174,7 +186,7 @@ def read_profile(path, digest):
             if name in names:
                 raise ValueError("Duplicate field in segment")
             names.add(name)
-            prepare_field(field, directory, profile["source_class"], references)
+            prepare_field(field, directory, profile["source_class"], references, template32_cache=template32_cache)
     return profile
 
 
@@ -228,8 +240,14 @@ def observe_field(image, viewport, masks, field, *, ocr_cache=None):
                        search_window_xyxy_px=window, search_rgb_sha256=evidence_box(image, window)[1],
                        bbox_xyxy_px=match, roi_rgb_sha256=evidence_box(image, match)[1])
     else:
-        scores = sorted(((template_score(crop, target), ident)
-                         for ident, target in field["_templates"]), reverse=True)
+        prepared=field.get("_templates32")
+        if prepared is None:
+            scores = sorted(((template_score(crop, target), ident)
+                             for ident, target in field["_templates"]), reverse=True)
+        else:
+            a=_template32(crop)
+            scores=sorted(((_template_score32(a,prepared[i] if prepared[i] is not None else _template32(target)),ident)
+                           for i,(ident,target) in enumerate(field["_templates"])),reverse=True)
         score, ident = scores[0]
         obs["raw_score"] = round(score, 6)
         if score < field.get("min_score", .94):
@@ -245,10 +263,10 @@ def observe_field(image, viewport, masks, field, *, ocr_cache=None):
     return obs
 
 
-def decode(path, profile_path, interval, *, cache_entries=128):
+def decode(path, profile_path, interval, *, cache_entries=128, cache_static_templates=False):
     from ocr_cache import OcrCache
     ocr_cache = OcrCache(cache_entries) if cache_entries else None
-    asset=sha(path); p=read_profile(profile_path,asset); prev=None; first=None; last=None
+    asset=sha(path); p=read_profile(profile_path,asset,cache_static_templates=cache_static_templates); prev=None; first=None; last=None
     for ordinal,(pts,base,im) in enumerate(samples(path,interval)):
         t=round(pts*base*1000000); first=t if first is None else first; us=t-first
         if last is not None and t<=last:raise ValueError('Non-increasing presentation time; split the source span')
