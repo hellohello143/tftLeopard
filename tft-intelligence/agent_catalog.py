@@ -49,7 +49,7 @@ def build(path,source_root=ROOT):
   with closing(sqlite3.connect(temp)) as db:
    db.executescript("""CREATE TABLE records(id INTEGER PRIMARY KEY, corpus TEXT NOT NULL, key TEXT NOT NULL, scope TEXT NOT NULL, path TEXT NOT NULL, payload TEXT NOT NULL, UNIQUE(corpus,key));CREATE INDEX record_corpus_idx ON records(corpus);CREATE VIRTUAL TABLE fulltext USING fts5(corpus,key,text,content='');""")
    for corpus,key,scope,rel,r in records(source_root):
-    payload=json.dumps(r,ensure_ascii=False,separators=(",",":"))
+    payload=json.dumps(r,ensure_ascii=False,separators=(",",":"),allow_nan=False)
     rowid=db.execute("INSERT INTO records(corpus,key,scope,path,payload) VALUES(?,?,?,?,?)",(corpus,key,scope,rel,payload)).lastrowid
     db.execute("INSERT INTO fulltext(rowid,corpus,key,text) VALUES(?,?,?,?)",(rowid,corpus,key,payload))
    db.commit()
@@ -67,6 +67,7 @@ def main():
  if a.cmd=="build":
   try:counts=build(a.db,a.source_root)
   except CatalogInputMissing as exc:build_parser.error(f"Missing catalog input {exc}. Public source checkout does not include all catalog inputs; pass --source-root pointing to a complete authorized local reference source tree.")
+  except ValueError as exc:build_parser.error(f"Invalid catalog input: {exc}")
   print(json.dumps(counts,indent=2));return
  if not a.db.is_file():p.error(f"Catalog database not found: {a.db}. The public source checkout does not ship this database. Use --db with an authorized complete local release.")
  c=sqlite3.connect(a.db.resolve().as_uri()+"?mode=ro",uri=True);c.row_factory=sqlite3.Row
@@ -81,6 +82,10 @@ def main():
   if a.corpus:sql+=" AND r.corpus=?";params.append(a.corpus)
   sql+=" ORDER BY bm25(fulltext),r.id LIMIT ?";params.append(limit)
  else:sql="SELECT * FROM records WHERE corpus=? AND key=?";params=[a.corpus,a.key]
- for row in c.execute(sql,params):
-  print(json.dumps({"corpus":row["corpus"],"key":row["key"],"scope":row["scope"],"source_path":row["path"],"record":json.loads(row["payload"])},ensure_ascii=False,separators=(",",":")))
+ with closing(c):
+  try:
+   # Validate the whole bounded response before emitting any rows.
+   rows=[json.dumps({"corpus":row["corpus"],"key":row["key"],"scope":row["scope"],"source_path":row["path"],"record":json.loads(row["payload"])},ensure_ascii=False,separators=(",",":"),allow_nan=False) for row in c.execute(sql,params)]
+  except ValueError:p.error("Catalog contains invalid JSON; rebuild it from validated local inputs.")
+  for row in rows:print(row)
 if __name__=="__main__":main()
