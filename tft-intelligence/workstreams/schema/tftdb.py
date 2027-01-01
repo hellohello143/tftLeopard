@@ -4,7 +4,7 @@ import argparse, hashlib, json, os, sqlite3, sys, tempfile
 from collections import defaultdict
 from pathlib import Path
 from contract import VERSION, TABLES, ddl
-from checks import Invalid, parse, require, validate
+from checks import Invalid, SQLITE_INTEGER_MAX, parse, require, validate
 HERE=Path(__file__).resolve().parent
 def numbers(x):
     if type(x) is float and x.is_integer():return int(x)
@@ -51,6 +51,7 @@ def open_db(path):
 def query(db,sql,args=()):return [dict(r) for r in db.execute(sql,args)]
 def check_context(db,game,pov,at):
     require(type(at) is int and at>=0,"as-of must be nonnegative integer milliseconds")
+    require(at<=SQLITE_INTEGER_MAX,"as-of exceeds SQLite INTEGER range")
     require(db.execute("select 1 from participants where game_id=? and id=? and role='player'",(game,pov)).fetchone() is not None,"unknown game or player POV")
 def state(db,game,pov,at):
     check_context(db,game,pov,at)

@@ -84,7 +84,22 @@ def ocr(crop,conf):
     try:
         p=subprocess.run(['tesseract','stdin','stdout','--psm','7','-l',conf.get('lang','eng'),'tsv'],input=bio.getvalue(),capture_output=True,timeout=12)
         if p.returncode: return None,None,'ocr_engine_error'
-        tokens=[(r['text'].strip(),float(r['conf'])) for r in csv.DictReader(io.StringIO(p.stdout.decode('utf8')),delimiter='\t') if r['level']=='5' and r['text'].strip()]
+        try:
+            reader=csv.DictReader(io.StringIO(p.stdout.decode('utf8')),delimiter='\t')
+            headers=reader.fieldnames or []
+            if len(headers)!=len(set(headers)) or not {'level','text','conf'}<=set(headers):
+                return None,None,'ocr_engine_error'
+            tokens=[]
+            for r in reader:
+                if None in r or any(v is None for v in r.values()) or r['level'] not in ('1','2','3','4','5'):
+                    return None,None,'ocr_engine_error'
+                if r['level']=='5' and r['text'].strip():
+                    score=float(r['conf'])
+                    if not math.isfinite(score) or not 0<=score<=100:
+                        return None,None,'ocr_engine_error'
+                    tokens.append((r['text'].strip(),score))
+        except (ValueError,csv.Error):
+            return None,None,'ocr_engine_error'
         if not tokens:return None,None,'no_legible_token'
         val=' '.join(t for t,_ in tokens); score=min(s for _,s in tokens)/100
         if score<conf.get('min_score',.60):return None,score,'low_ocr_score'
