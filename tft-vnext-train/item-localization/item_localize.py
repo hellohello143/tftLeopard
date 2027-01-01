@@ -10,23 +10,38 @@ def roi(rgb,box):
     h,w=rgb.shape[:2];x0,y0,x1,y1=map(int,clip(box,w,h))
     if x1<=x0 or y1<=y0:return None
     return np.asarray(Image.fromarray(rgb[y0:y1,x0:x1]).resize((24,24),Image.Resampling.BILINEAR),dtype=np.float32)/255
-def stats(a):
+def stats(a, channels=None):
     if not a.size:return [0.]*10
-    l=a.mean(2);s=a.max(2)-a.min(2)
+    l,s=(a.mean(2),a.max(2)-a.min(2)) if channels is None else channels
     return [*a.mean((0,1)),float(l.std()),float(s.mean()),float((l<.20).mean()),float((l>.72).mean()),float((s>.28).mean()),float(abs(np.diff(l,axis=0)).mean() if l.shape[0]>1 else 0),float(abs(np.diff(l,axis=1)).mean() if l.shape[1]>1 else 0)]
-def features(rgb,hint):
+def features(rgb,hint,*,cache_channels=False):
     box=hint['hint_xyxy'];w=box[2]-box[0];h=box[3]-box[1]
     if w<3 or h<3:return None
     inner=roi(rgb,box);context=roi(rgb,[box[0]-.4*w,box[1]-.4*h,box[2]+.4*w,box[3]+.4*h])
     if inner is None or context is None:return None
     a=[float(w),float(h),float(w/h)]
     # Multiple context regions to separate projected slot and nearby interference.
-    for region in (inner,inner[5:19,5:19],inner[:5],inner[-5:],inner[:,0:5],inner[:,-5:],context,context[6:18,6:18]):
-        a.extend(stats(region))
+    if cache_channels:
+        # Preserve each original channel reduction and the contiguous 2-D
+        # intermediate layout before subsequent mean/std/diff operations.
+        inner_channels=(inner.mean(2),inner.max(2)-inner.min(2))
+        context_channels=(context.mean(2),context.max(2)-context.min(2))
+        for region,ch,slice_ in ((inner,inner_channels,np.s_[:,:]),
+                (inner,inner_channels,np.s_[5:19,5:19]),(inner,inner_channels,np.s_[:5,:]),
+                (inner,inner_channels,np.s_[-5:,:]),(inner,inner_channels,np.s_[:,0:5]),
+                (inner,inner_channels,np.s_[:,-5:]),(context,context_channels,np.s_[:,:]),
+                (context,context_channels,np.s_[6:18,6:18])):
+            a.extend(stats(region[slice_],tuple(np.ascontiguousarray(c[slice_]) for c in ch)))
+    else:
+        for region in (inner,inner[5:19,5:19],inner[:5],inner[-5:],inner[:,0:5],inner[:,-5:],context,context[6:18,6:18]):
+            a.extend(stats(region))
     # Coarse spatial structure normalized to noisy hint.
     for yy in range(0,24,6):
         for xx in range(0,24,6):
-            patch=inner[yy:yy+6,xx:xx+6]; a.extend([float(patch.mean()),float((patch.max(2)-patch.min(2)).mean())])
+            patch=inner[yy:yy+6,xx:xx+6]
+            saturation=(np.ascontiguousarray(inner_channels[1][yy:yy+6,xx:xx+6])
+                        if cache_channels else patch.max(2)-patch.min(2))
+            a.extend([float(patch.mean()),float(saturation.mean())])
     return np.asarray(a,dtype=np.float32)
 def heuristic_state(f):
     # All channels from center statistics of noisy hint; fixed hand-tuned toy baseline.
@@ -34,8 +49,8 @@ def heuristic_state(f):
     if core[5]>.86 and core[4]<.10:return 'empty'
     if core[4]>.26 and core[3]>.11:return 'occupied'
     return 'unknown'
-def predict_many(rgb,hints,model,cutoff,baseline=False):
-    H,W=rgb.shape[:2]; raw=[features(rgb,h) for h in hints]
+def predict_many(rgb,hints,model,cutoff,baseline=False,*,cache_channels=False):
+    H,W=rgb.shape[:2]; raw=[features(rgb,h,cache_channels=cache_channels) for h in hints]
     indices=[j for j,f in enumerate(raw) if f is not None]
     outputs={}
     if not baseline and indices:

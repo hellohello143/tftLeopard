@@ -67,14 +67,19 @@ def timeline(db,game,pov,at):
     where game_id=? and pov_id=? and access='pov' and latest_ms<=? and available_ms<=? order by latest_ms,id""",(game,pov,at,at))
 def evidence(db,typ,id):
     t="facts" if typ=="fact" else "events";require(db.execute(f"select 1 from {t} where id=?",(id,)).fetchone() is not None,"unknown claim")
-    fact_ids={id} if typ=="fact" else {x["fact_id"] for x in query(db,"select fact_id from event_inputs where event_id=?",(id,))}
-    if fact_ids:
-        q=",".join("?" for _ in fact_ids);fact_ids|={r["id"] for r in query(db,f"""WITH RECURSIVE ancestry(id) AS (select id from facts where id in ({q}) union select l.parent_fact_id from lineage l join ancestry a on l.child_fact_id=a.id) select id from ancestry""",tuple(fact_ids))}
-    def spans(table,key,ids):
-        if not ids:return []
-        q=",".join("?" for _ in ids)
-        return [dec("evidence",r) for r in query(db,f"""select l.{key} claim_id,e.*,s.kind source_kind,s.locator,s.sha256,s.rights,s.rights_note from {table} l join evidence e on e.id=l.evidence_id join sources s on s.id=e.source_id where l.{key} in ({q}) order by l.{key},e.id""",tuple(sorted(ids)))]
-    return {"view":"research_not_decision_time","claim_id":id,"fact_chain":sorted(fact_ids),"evidence":spans("fact_evidence","fact_id",fact_ids)+(spans("event_evidence","event_id",{id}) if typ=="event" else [])}
+    # Seed ancestry directly in SQL: never bind a placeholder per ancestor/input.
+    seed="select id from facts where id=?" if typ=="fact" else "select fact_id from event_inputs where event_id=?"
+    ancestry=f"""WITH RECURSIVE ancestry(id) AS ({seed}
+      union select l.parent_fact_id from lineage l join ancestry a on l.child_fact_id=a.id) """
+    fact_ids=sorted(r["id"] for r in query(db,ancestry+"select id from ancestry",(id,)))
+    fact_spans=[dec("evidence",r) for r in query(db,ancestry+"""select l.fact_id claim_id,e.*,s.kind source_kind,s.locator,s.sha256,s.rights,s.rights_note
+      from ancestry a join fact_evidence l on l.fact_id=a.id join evidence e on e.id=l.evidence_id
+      join sources s on s.id=e.source_id order by l.fact_id,e.id""",(id,))]
+    event_spans=[dec("evidence",r) for r in query(db,"""select l.event_id claim_id,e.*,s.kind source_kind,s.locator,s.sha256,s.rights,s.rights_note
+      from event_evidence l join evidence e on e.id=l.evidence_id join sources s on s.id=e.source_id
+      where l.event_id=? order by l.event_id,e.id""",(id,))] if typ=="event" else []
+    return {"view":"research_not_decision_time","claim_id":id,"fact_chain":fact_ids,"evidence":fact_spans+event_spans}
+
 def inspect(db):
     return {"release":dict(db.execute("select key,value from release_meta")),"tables":{t:db.execute('select count(*) from '+t).fetchone()[0] for t in TABLES},"game_classes":query(db,"select dataset_class, count(*) games from games group by dataset_class"),"coverage":query(db,"select mode,access,status,count(*) claims from facts group by mode,access,status order by mode,access,status"),"splits":query(db,"select partition,count(*) games from games join split_groups on group_id=split_groups.id group by partition")}
 def main(argv=None):
