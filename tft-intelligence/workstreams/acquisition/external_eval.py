@@ -19,7 +19,15 @@ def dataset(local,keys):
     return out
 def refs():
     p=HERE/"reference"/"omni_tft_video_index.jsonl"
-    return {r["external_video_id"]:r for r in (json.loads(s) for s in p.open())}
+    index={}
+    with p.open() as f:
+        for line in f:
+            r=json.loads(line)
+            key=r["external_video_id"]
+            if key in index:
+                raise ValueError("duplicate external video reference")
+            index[key]=r
+    return index
 def score(rows,submissions,ref):
     ids={r["question_id"] for r in rows};seen={};stats=collections.defaultdict(lambda:[0,0,0]);groups=collections.defaultdict(lambda:[0,0])
     for s in submissions:
